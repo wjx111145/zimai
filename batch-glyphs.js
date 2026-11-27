@@ -1,0 +1,483 @@
+// 历史字形据小學堂及汉典公布的 CC0 资料，逐件核对来源和文件校验值。
+Object.assign(window.ANCIENT_GLYPHS, {
+  "person-oracle": {
+    "image": "assets/glyphs/batch/person-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》14207",
+    "source": "中研院小學堂字形资料 · 乙1938反 反 賓組，《甲骨文合集》14207，字形 42.F47E",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F47E",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/0850.svg",
+    "alt": "《甲骨文合集》14207中的「人」字形"
+  },
+  "person-seal": {
+    "image": "assets/glyphs/batch/person-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 人部",
+    "source": "汉典字形资料 · 《说文解字》 · 人部，字形 27.4EBA",
+    "url": "https://www.zdic.net/hans/%E4%BA%BA/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3E66C.svg",
+    "alt": "《说文解字》 · 人部中的「人」字形"
+  },
+  "large-oracle": {
+    "image": "assets/glyphs/batch/large-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》31198",
+    "source": "中研院小學堂字形资料 · 京津3857 無名組，《甲骨文合集》31198，字形 43.E63D",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E63D",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/2832.svg",
+    "alt": "《甲骨文合集》31198中的「大」字形"
+  },
+  "large-seal": {
+    "image": "assets/glyphs/batch/large-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 大部",
+    "source": "汉典字形资料 · 《说文解字》 · 大部，字形 27.5927",
+    "url": "https://www.zdic.net/hans/%E5%A4%A7/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3EDB1.svg",
+    "alt": "《说文解字》 · 大部中的「大」字形"
+  },
+  "hand-bronze": {
+    "image": "assets/glyphs/batch/hand-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 無㠱簋",
+    "source": "汉典字形资料 · 西周中期 · 無㠱簋，《殷周金文集成》4225，字形 33.EF17",
+    "url": "https://www.zdic.net/hans/%E6%89%8B/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/bronze/3906.svg",
+    "alt": "西周中期 · 無㠱簋中的「手」字形"
+  },
+  "hand-seal": {
+    "image": "assets/glyphs/batch/hand-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 手部",
+    "source": "汉典字形资料 · 《说文解字》 · 手部，字形 27.624B",
+    "url": "https://www.zdic.net/hans/%E6%89%8B/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3F30C.svg",
+    "alt": "《说文解字》 · 手部中的「手」字形"
+  },
+  "mouth-oracle": {
+    "image": "assets/glyphs/batch/mouth-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》31437",
+    "source": "中研院小學堂字形资料 · 佚286，《甲骨文合集》31437，字形 41.E51C",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.E51C",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/2059.svg",
+    "alt": "《甲骨文合集》31437中的「口」字形"
+  },
+  "mouth-bronze": {
+    "image": "assets/glyphs/batch/mouth-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 亞古父己卣",
+    "source": "中研院小學堂字形资料 · 商代晚期 · 亞古父己卣，《殷周金文集成》5215，字形 31.E4A9",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.E4A9",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/bronze/1699.svg",
+    "alt": "商代晚期 · 亞古父己卣中的「口」字形"
+  },
+  "eye-oracle": {
+    "image": "assets/glyphs/batch/eye-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》2167",
+    "source": "中研院小學堂字形资料 · 京津183，《甲骨文合集》2167，字形 41.F45F",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.F45F",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/6831.svg",
+    "alt": "《甲骨文合集》2167中的「目」字形"
+  },
+  "eye-seal": {
+    "image": "assets/glyphs/batch/eye-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 目部",
+    "source": "汉典字形资料 · 《说文解字》 · 目部，字形 27.76EE",
+    "url": "https://www.zdic.net/hans/%E7%9B%AE/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3D97F.svg",
+    "alt": "《说文解字》 · 目部中的「目」字形"
+  },
+  "ear-oracle": {
+    "image": "assets/glyphs/batch/ear-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》13631",
+    "source": "汉典字形资料 · 鐵138.2 𠂤賓間，《甲骨文合集》13631，字形 43.EC0A",
+    "url": "https://www.zdic.net/hans/%E8%80%B3/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/7633.svg",
+    "alt": "《甲骨文合集》13631中的「耳」字形"
+  },
+  "ear-seal": {
+    "image": "assets/glyphs/batch/ear-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 耳部",
+    "source": "汉典字形资料 · 《说文解字》 · 耳部，字形 27.8033",
+    "url": "https://www.zdic.net/hans/%E8%80%B3/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3F2E0.svg",
+    "alt": "《说文解字》 · 耳部中的「耳」字形"
+  },
+  "heart-oracle": {
+    "image": "assets/glyphs/batch/heart-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》6",
+    "source": "汉典字形资料 · 甲3510 賓組，《甲骨文合集》6，字形 42.ECBF",
+    "url": "https://www.zdic.net/hans/%E5%BF%83/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/4342.svg",
+    "alt": "《甲骨文合集》6中的「心」字形"
+  },
+  "heart-seal": {
+    "image": "assets/glyphs/batch/heart-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 心部",
+    "source": "汉典字形资料 · 《说文解字》 · 心部，字形 27.5FC3",
+    "url": "https://www.zdic.net/hans/%E5%BF%83/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3EE2A.svg",
+    "alt": "《说文解字》 · 心部中的「心」字形"
+  },
+  "foot-bronze": {
+    "image": "assets/glyphs/batch/foot-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 𤼈鐘",
+    "source": "汉典字形资料 · 西周中期 · 𤼈鐘，《殷周金文集成》248，字形 31.EA40",
+    "url": "https://www.zdic.net/hans/%E8%B6%B3/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/bronze/7418.svg",
+    "alt": "西周中期 · 𤼈鐘中的「足」字形"
+  },
+  "foot-seal": {
+    "image": "assets/glyphs/batch/foot-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 足部",
+    "source": "汉典字形资料 · 《说文解字》 · 足部，字形 27.8DB3",
+    "url": "https://www.zdic.net/hans/%E8%B6%B3/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3D5E5.svg",
+    "alt": "《说文解字》 · 足部中的「足」字形"
+  },
+  "sun-oracle": {
+    "image": "assets/glyphs/batch/sun-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》20975",
+    "source": "中研院小學堂字形资料 · 乙9067 𠂤組，《甲骨文合集》20975，字形 42.ED56",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.ED56",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/4846.svg",
+    "alt": "《甲骨文合集》20975中的「日」字形"
+  },
+  "sun-seal": {
+    "image": "assets/glyphs/batch/sun-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 日部",
+    "source": "汉典字形资料 · 《说文解字》 · 日部，字形 27.65E5",
+    "url": "https://www.zdic.net/hans/%E6%97%A5/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3E2F3.svg",
+    "alt": "《说文解字》 · 日部中的「日」字形"
+  },
+  "moon-oracle": {
+    "image": "assets/glyphs/batch/moon-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》13322",
+    "source": "中研院小學堂字形资料 · 京津516，《甲骨文合集》13322，字形 42.EEB1",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.EEB1",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/5099.svg",
+    "alt": "《甲骨文合集》13322中的「月」字形"
+  },
+  "moon-seal": {
+    "image": "assets/glyphs/batch/moon-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 月部",
+    "source": "汉典字形资料 · 《说文解字》 · 月部，字形 27.6708",
+    "url": "https://www.zdic.net/hans/%E6%9C%88/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3E37E.svg",
+    "alt": "《说文解字》 · 月部中的「月」字形"
+  },
+  "mountain-oracle": {
+    "image": "assets/glyphs/batch/mountain-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》7860",
+    "source": "中研院小學堂字形资料 · 佚67 賓組，《甲骨文合集》7860，字形 43.E51F",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E51F",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/3728.svg",
+    "alt": "《甲骨文合集》7860中的「山」字形"
+  },
+  "mountain-seal": {
+    "image": "assets/glyphs/batch/mountain-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 山部",
+    "source": "汉典字形资料 · 《说文解字》 · 山部，字形 27.5C71",
+    "url": "https://www.zdic.net/hans/%E5%B1%B1/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3EA5A.svg",
+    "alt": "《说文解字》 · 山部中的「山」字形"
+  },
+  "river-oracle": {
+    "image": "assets/glyphs/batch/river-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》21840",
+    "source": "中研院小學堂字形资料 · 乙1948，《甲骨文合集》21840，字形 43.E99A",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E99A",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/3767.svg",
+    "alt": "《甲骨文合集》21840中的「川」字形"
+  },
+  "river-bronze": {
+    "image": "assets/glyphs/batch/river-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 啟卣",
+    "source": "中研院小學堂字形资料 · 西周早期 · 啟卣，《殷周金文集成》5410，字形 33.EC98",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EC98",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/bronze/3122.svg",
+    "alt": "西周早期 · 啟卣中的「川」字形"
+  },
+  "fire-oracle": {
+    "image": "assets/glyphs/batch/fire-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》28189",
+    "source": "中研院小學堂字形资料 · 京津4634 無名組，《甲骨文合集》28189，字形 43.E521",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E521",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/5974.svg",
+    "alt": "《甲骨文合集》28189中的「火」字形"
+  },
+  "fire-seal": {
+    "image": "assets/glyphs/batch/fire-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 火部",
+    "source": "汉典字形资料 · 《说文解字》 · 火部，字形 27.706B",
+    "url": "https://www.zdic.net/hans/%E7%81%AB/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3ECDC.svg",
+    "alt": "《说文解字》 · 火部中的「火」字形"
+  },
+  "rain-oracle": {
+    "image": "assets/glyphs/batch/rain-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》14542",
+    "source": "中研院小學堂字形资料 · 乙7285，《甲骨文合集》14542，字形 43.EA49",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.EA49",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/9286.svg",
+    "alt": "《甲骨文合集》14542中的「雨」字形"
+  },
+  "rain-seal": {
+    "image": "assets/glyphs/batch/rain-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 雨部",
+    "source": "汉典字形资料 · 《说文解字》 · 雨部，字形 27.96E8",
+    "url": "https://www.zdic.net/hans/%E9%9B%A8/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3F1AF.svg",
+    "alt": "《说文解字》 · 雨部中的「雨」字形"
+  },
+  "tree-oracle": {
+    "image": "assets/glyphs/batch/tree-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》6",
+    "source": "汉典字形资料 · 甲3510 賓組，《甲骨文合集》6，字形 42.EA68",
+    "url": "https://www.zdic.net/hans/%E6%9C%A8/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/5163.svg",
+    "alt": "《甲骨文合集》6中的「木」字形"
+  },
+  "tree-seal": {
+    "image": "assets/glyphs/batch/tree-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 木部",
+    "source": "汉典字形资料 · 《说文解字》 · 木部，字形 27.6728",
+    "url": "https://www.zdic.net/hans/%E6%9C%A8/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3DFA9.svg",
+    "alt": "《说文解字》 · 木部中的「木」字形"
+  },
+  "grain-oracle": {
+    "image": "assets/glyphs/batch/grain-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》19804",
+    "source": "中研院小學堂字形资料 · 京都2983 𠂤組，《甲骨文合集》19804，字形 42.F0D5",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F0D5",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/7139.svg",
+    "alt": "《甲骨文合集》19804中的「禾」字形"
+  },
+  "grain-seal": {
+    "image": "assets/glyphs/batch/grain-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 禾部",
+    "source": "汉典字形资料 · 《说文解字》 · 禾部，字形 27.79BE",
+    "url": "https://www.zdic.net/hans/%E7%A6%BE/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3E3D3.svg",
+    "alt": "《说文解字》 · 禾部中的「禾」字形"
+  },
+  "horse-oracle": {
+    "image": "assets/glyphs/batch/horse-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》20072",
+    "source": "中研院小學堂字形资料 · 乙192 𠂤組，《甲骨文合集》20072，字形 43.E37B",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E37B",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/9543.svg",
+    "alt": "《甲骨文合集》20072中的「馬」字形"
+  },
+  "horse-seal": {
+    "image": "assets/glyphs/batch/horse-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 馬部",
+    "source": "汉典字形资料 · 《说文解字》 · 馬部，字形 27.99AC",
+    "url": "https://www.zdic.net/hans/%E9%A6%AC/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3EBA4.svg",
+    "alt": "《说文解字》 · 馬部中的「馬」字形"
+  },
+  "ox-oracle": {
+    "image": "assets/glyphs/batch/ox-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》9525",
+    "source": "中研院小學堂字形资料 · 乙6964 賓組，《甲骨文合集》9525，字形 41.E431",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.E431",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/6234.svg",
+    "alt": "《甲骨文合集》9525中的「牛」字形"
+  },
+  "ox-seal": {
+    "image": "assets/glyphs/batch/ox-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 牛部",
+    "source": "汉典字形资料 · 《说文解字》 · 牛部，字形 27.725B",
+    "url": "https://www.zdic.net/hans/%E7%89%9B/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3D33D.svg",
+    "alt": "《说文解字》 · 牛部中的「牛」字形"
+  },
+  "sheep-oracle": {
+    "image": "assets/glyphs/batch/sheep-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》19863",
+    "source": "中研院小學堂字形资料 · 乙146 𠂤組，《甲骨文合集》19863，字形 41.F7F3",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.F7F3",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/7473.svg",
+    "alt": "《甲骨文合集》19863中的「羊」字形"
+  },
+  "sheep-seal": {
+    "image": "assets/glyphs/batch/sheep-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 羊部",
+    "source": "汉典字形资料 · 《说文解字》 · 羊部，字形 27.7F8A",
+    "url": "https://www.zdic.net/hans/%E7%BE%8A/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3DA8B.svg",
+    "alt": "《说文解字》 · 羊部中的「羊」字形"
+  },
+  "fish-oracle": {
+    "image": "assets/glyphs/batch/fish-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》10480",
+    "source": "中研院小學堂字形资料 · 京津1510 賓組，《甲骨文合集》10480，字形 43.EB02",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.EB02",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/9667.svg",
+    "alt": "《甲骨文合集》10480中的「魚」字形"
+  },
+  "fish-bronze": {
+    "image": "assets/glyphs/batch/fish-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 伯魚父壺",
+    "source": "中研院小學堂字形资料 · 西周晚期 · 伯魚父壺，《殷周金文集成》9599，字形 33.EDCD",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EDCD",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/bronze/8498.svg",
+    "alt": "西周晚期 · 伯魚父壺中的「魚」字形"
+  },
+  "bird-oracle": {
+    "image": "assets/glyphs/batch/bird-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》11498",
+    "source": "中研院小學堂字形资料 · 乙6672 賓組，《甲骨文合集》11498，字形 42.E076",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.E076",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/9703.svg",
+    "alt": "《甲骨文合集》11498中的「鳥」字形"
+  },
+  "bird-seal": {
+    "image": "assets/glyphs/batch/bird-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 鳥部",
+    "source": "汉典字形资料 · 《说文解字》 · 鳥部，字形 27.9CE5",
+    "url": "https://www.zdic.net/hans/%E9%B3%A5/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3DAB3.svg",
+    "alt": "《说文解字》 · 鳥部中的「鳥」字形"
+  },
+  "shell-oracle": {
+    "image": "assets/glyphs/batch/shell-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》11432",
+    "source": "中研院小學堂字形资料 · 佚835，《甲骨文合集》11432，字形 42.ECCA",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.ECCA",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/8529.svg",
+    "alt": "《甲骨文合集》11432中的「貝」字形"
+  },
+  "shell-seal": {
+    "image": "assets/glyphs/batch/shell-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 貝部",
+    "source": "汉典字形资料 · 《说文解字》 · 貝部，字形 27.8C9D",
+    "url": "https://www.zdic.net/hans/%E8%B2%9D/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3E1EB.svg",
+    "alt": "《说文解字》 · 貝部中的「貝」字形"
+  },
+  "cauldron-oracle": {
+    "image": "assets/glyphs/batch/cauldron-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》20577",
+    "source": "中研院小學堂字形资料 · 乙9073 𠂤組，《甲骨文合集》20577，字形 42.F068",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F068",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/9899.svg",
+    "alt": "《甲骨文合集》20577中的「鼎」字形"
+  },
+  "cauldron-seal": {
+    "image": "assets/glyphs/batch/cauldron-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 鼎部",
+    "source": "汉典字形资料 · 《说文解字》 · 鼎部，字形 27.9F0E",
+    "url": "https://www.zdic.net/hans/%E9%BC%8E/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3E3C8.svg",
+    "alt": "《说文解字》 · 鼎部中的「鼎」字形"
+  },
+  "boat-oracle": {
+    "image": "assets/glyphs/batch/boat-oracle.svg",
+    "period": "甲骨文",
+    "label": "《甲骨文合集》11463",
+    "source": "中研院小學堂字形资料 · 京津2439，《甲骨文合集》11463，字形 42.F6F3",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F6F3",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/7905.svg",
+    "alt": "《甲骨文合集》11463中的「舟」字形"
+  },
+  "boat-seal": {
+    "image": "assets/glyphs/batch/boat-seal.svg",
+    "period": "小篆",
+    "label": "《说文解字》 · 舟部",
+    "source": "汉典字形资料 · 《说文解字》 · 舟部，字形 27.821F",
+    "url": "https://www.zdic.net/hans/%E8%88%9F/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3E882.svg",
+    "alt": "《说文解字》 · 舟部中的「舟」字形"
+  }
+});

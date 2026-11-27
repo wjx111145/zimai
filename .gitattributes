@@ -1,0 +1,3 @@
+# Keep the exact SVG bytes copied into the animation bundle.
+*.svg -text
+meaning-glyph-masks.js text eol=lf

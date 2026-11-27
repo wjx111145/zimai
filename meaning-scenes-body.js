@@ -1,0 +1,365 @@
+'use strict';
+
+(() => {
+  const bone = '#f3ead7';
+  const copper = '#e9b98c';
+  const ink = '#17231e';
+  const shadow = '#334538';
+  const skin = '#d8ae89';
+
+  function shape(ctx, geometry, fill, stroke, width = 1.5) {
+    const path = new Path2D(geometry);
+    if (fill) {
+      ctx.fillStyle = fill;
+      ctx.fill(path);
+    }
+    if (stroke) {
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = width;
+      ctx.stroke(path);
+    }
+  }
+
+  const grain = Array.from({ length: 105 }, (_, i) => [
+    (i * 139 + 67) % 600,
+    (i * 89 + 19) % 300,
+    1 + i % 3
+  ]);
+
+  function backdrop(ctx, ground = false) {
+    const wash = ctx.createRadialGradient(294, 139, 18, 302, 151, 305);
+    wash.addColorStop(0, '#26382f');
+    wash.addColorStop(1, ink);
+    ctx.fillStyle = wash;
+    ctx.fillRect(0, 0, 600, 300);
+    ctx.fillStyle = '#e9b98c18';
+    grain.forEach(([x, y, size]) => ctx.fillRect(x, y, size, 1));
+    if (ground) {
+      shape(ctx, 'M104 249 Q217 246 307 248 T489 249', null, '#e9b98c39');
+      shape(ctx, 'M133 254 L214 254 M229 257 L282 257 M326 255 L390 254 M403 258 L450 256', null, '#e9b98c23', 1);
+    }
+  }
+
+  function ellipse(ctx, x, y, rx, ry, fill) {
+    ctx.beginPath();
+    ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
+    ctx.fillStyle = fill;
+    ctx.fill();
+  }
+
+  function settle(t, end) {
+    const progress = Math.min(1, Math.max(0, t / end));
+    return 1 - (1 - progress) ** 3;
+  }
+
+  function scene(render) {
+    function paint(ctx, t, showContext) {
+      ctx.save();
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      render(ctx, t, showContext);
+      ctx.restore();
+    }
+
+    return {
+      draw: (ctx, t) => paint(ctx, t, true),
+      drawSubject: (ctx, t) => paint(ctx, t, false)
+    };
+  }
+
+  function walkingLeg(ctx, swing, bend, color) {
+    ctx.save();
+    ctx.rotate(swing);
+    shape(ctx, 'M-15 0 Q-4 8 12 1 L10 33 Q9 43 0 45 L-9 40 Z', color, ink);
+    ctx.translate(0, 41);
+    ctx.rotate(bend);
+    shape(ctx, 'M-9 -4 Q-2 1 9 -5 L6 25 Q6 30 10 32 L22 35 Q27 39 21 41 L-9 41 Q-12 37 -7 28 Z', color, ink);
+    shape(ctx, 'M-8 33 Q4 34 12 35 L22 37 Q25 39 21 41 L-8 41 Z', shadow, ink);
+    shape(ctx, 'M-3 1 Q-2 18 -6 32', null, '#8a765c', .9);
+    ctx.restore();
+  }
+
+  function walkingArm(ctx, swing, color, shoulder = -12) {
+    ctx.save();
+    ctx.translate(shoulder, -53);
+    ctx.rotate(swing);
+    shape(ctx, 'M-9 -8 Q0 -12 8 -4 L8 24 Q8 31 10 39 L4 46 L-4 43 L-7 28 L-11 17 Z', color, ink);
+    shape(ctx, 'M-4 35 L9 34 L11 42 Q8 53 1 53 Q-7 48 -4 35 Z', skin, ink);
+    shape(ctx, 'M-6 5 Q-3 14 -3 25', null, '#8b745e', 1.05);
+    ctx.restore();
+  }
+
+  function person(ctx, t, showContext) {
+    const step = t * 5.7 + .44;
+    const braking = Math.min(1, Math.max(0, (t - 2.12) / 1.08));
+    const stopping = braking * braking * (3 - 2 * braking);
+    const stride = 1 - stopping;
+    const x = 404 - (Math.min(t, 2.12) + 1.08 * (braking - braking * braking / 2)) * 38;
+    const bob = Math.abs(Math.sin(step)) * 4 * stride;
+    if (showContext) {
+      backdrop(ctx, true);
+      ellipse(ctx, x - 2, 250, 45, 5, '#0f191566');
+    }
+    ctx.save();
+    ctx.translate(x, 164 - bob);
+    ctx.scale(-1, 1);
+    walkingLeg(ctx, -.39 * Math.sin(step) * stride + .045 * stopping, .55 * Math.max(0, Math.cos(step)) * stride, '#a99270');
+    walkingArm(ctx, .40 * Math.sin(step) * stride, '#9d886b');
+    walkingLeg(ctx, .39 * Math.sin(step) * stride - .045 * stopping, .55 * Math.max(0, -Math.cos(step)) * stride, '#d5c4a4');
+    shape(ctx, 'M-9 -68 L7 -67 L11 -56 L-15 -55 Z', skin, ink);
+    shape(ctx, 'M-18 -62 Q-4 -68 12 -57 Q20 -35 23 10 Q-2 18 -25 8 Q-23 -23 -25 -41 Z', bone, ink);
+    shape(ctx, 'M-22 -24 Q-1 -18 19 -25 L20 -18 Q3 -11 -23 -17 Z', copper, ink, 1);
+    shape(ctx, 'M7 -56 Q0 -44 9 -24 M-13 -15 Q-14 1 -18 6 M-3 -13 L-1 12 M10 -14 Q14 -3 15 11', null, '#99886d', 1.3);
+    walkingArm(ctx, -.47 * Math.sin(step) * stride - .53 * stopping, bone, -12 + 17 * stopping);
+    shape(ctx, 'M-17 -92 Q-18 -111 -5 -115 Q13 -119 18 -103 L18 -94 L24 -86 L19 -84 L18 -75 Q13 -68 3 -72 L-4 -67 L-12 -73 Q-17 -80 -17 -92 Z', skin, ink);
+    shape(ctx, 'M-16 -86 Q-22 -90 -20 -101 Q-22 -114 -9 -117 Q8 -123 18 -105 Q12 -106 7 -106 Q0 -102 0 -92 Q-10 -96 -13 -86 Z', shadow, ink);
+    shape(ctx, 'M10 -94 L15 -94 M12 -81 L17 -80 M-7 -95 Q-11 -89 -6 -86', null, ink, 1.15);
+    ctx.restore();
+  }
+
+  function frontArm(ctx, sign, spread, color) {
+    ctx.save();
+    ctx.translate(sign * 26, -64);
+    ctx.rotate(-sign * spread);
+    shape(ctx, 'M-10 -6 Q-1 -12 10 -4 L9 24 L7 48 Q0 52 -8 48 L-10 25 Z', color, ink);
+    shape(ctx, 'M-7 46 L7 46 L8 56 L3 63 L-4 61 Q-8 58 -8 53 Z', skin, ink, 1.2);
+    shape(ctx, 'M-5 3 L-3 24 L-4 45 M3 25 L4 43', null, '#99886d', 1);
+    ctx.restore();
+  }
+
+  function frontFigure(ctx, x, y, scale, spread, color) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(scale, scale);
+    shape(ctx, 'M-21 1 L20 1 L21 39 L25 74 L33 78 L33 84 L8 84 L3 65 L1 32 L-1 32 L-5 63 L-10 84 L-34 84 L-33 78 L-25 74 L-24 43 Z', '#b29a78', ink);
+    shape(ctx, 'M-17 23 Q-15 47 -18 67 M16 23 Q14 44 18 67', null, '#8a7358', 1.1);
+    frontArm(ctx, -1, spread, color);
+    frontArm(ctx, 1, spread, color);
+    shape(ctx, 'M-9 -82 L9 -82 L12 -69 L-12 -69 Z', skin, ink);
+    shape(ctx, 'M-13 -72 Q-25 -71 -34 -61 L-26 -9 L-29 13 Q0 18 29 13 L26 -9 L34 -61 Q25 -71 13 -72 L0 -57 Z', color, ink);
+    shape(ctx, 'M-27 -16 Q0 -11 27 -16 L28 -9 Q0 -3 -28 -9 Z', copper, ink, 1);
+    shape(ctx, 'M-13 -71 Q-6 -53 5 -37 M-18 -7 L-19 11 M11 -6 L16 11', null, '#99886d', 1.1);
+    shape(ctx, 'M-17 -100 Q-16 -120 0 -122 Q16 -122 18 -102 L17 -91 Q14 -78 1 -76 Q-13 -78 -17 -91 Z', skin, ink);
+    shape(ctx, 'M-17 -98 Q-21 -108 -15 -118 Q-7 -125 4 -124 Q16 -124 18 -113 L18 -99 Q15 -113 10 -113 Q4 -109 -9 -110 Z', shadow, ink);
+    shape(ctx, 'M-10 -100 L-5 -100 M5 -100 L10 -100 M-3 -85 Q1 -83 4 -85', null, ink, 1.15);
+    ctx.restore();
+  }
+
+  function large(ctx, t, showContext) {
+    const open = .20 + 1.01 * settle(t, 1.15);
+    if (showContext) {
+      backdrop(ctx, true);
+      ellipse(ctx, 242, 250, 43, 4.5, '#0f191566');
+      ellipse(ctx, 411, 250, 26, 3.4, '#0f191566');
+      frontFigure(ctx, 411, 198, .58, .30, '#c3b99f');
+    }
+    frontFigure(ctx, 242, 164, .98, open, bone);
+  }
+
+  function finger(ctx, x, y, length, angle, width) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(angle);
+    const r = width / 2;
+    shape(ctx, `M${-r} 8 L${-r} ${-length + r} Q${-r} ${-length} 0 ${-length} Q${r} ${-length} ${r} ${-length + r} L${r} 8 Z`, bone, '#775b46', 1.5);
+    shape(ctx, `M${-r + 4} ${-length + 17} Q0 ${-length + 12} ${r - 4} ${-length + 17} M${-r + 4} ${-length * .46} L${r - 4} ${-length * .46 - 1}`, null, '#a8896e', .95);
+    ctx.restore();
+  }
+
+  function hand(ctx, t, showContext) {
+    if (showContext) backdrop(ctx);
+    const spread = .38 * settle(t, .9) + .04 * Math.sin(t * 3);
+    ctx.save();
+    ctx.translate(301, 181);
+    ctx.rotate(-.13 + .04 * Math.sin(t * 2));
+    finger(ctx, -37, -50, 51, -spread * .82, 20);
+    finger(ctx, -13, -61, 72, -spread * .23, 22);
+    finger(ctx, 12, -62, 81, spread * .25, 23);
+    finger(ctx, 33, -56, 66, spread, 20);
+    finger(ctx, -47, -14, 47, -.88 - spread * .65, 26);
+    shape(ctx, 'M-32 78 L-33 38 Q-39 24 -52 6 Q-65 -9 -58 -25 Q-53 -33 -44 -25 L-34 -11 L-43 -52 Q-43 -61 -31 -60 L-13 -64 Q0 -69 12 -65 L31 -60 Q42 -62 45 -47 Q51 -19 45 4 Q40 22 27 37 L26 78 Z', bone, '#775b46', 1.5);
+    shape(ctx, 'M-33 -7 Q-22 2 -22 24 M-23 -27 Q-4 -38 19 -27 M-17 -11 Q0 -17 21 -9 M-8 16 Q12 10 32 -5 M-22 40 Q0 44 23 37 M-21 46 Q1 49 22 43', null, '#a8896e', 1.35);
+    shape(ctx, 'M-26 66 L-25 57 M-19 68 L-19 59 M18 67 L18 57 M23 64 L23 55', null, '#a8896e', .9);
+    ctx.restore();
+  }
+
+  function mouth(ctx, t, showContext) {
+    if (showContext) backdrop(ctx);
+    const change = .54 + .43 * Math.sin(t * 3.2 - .6);
+    const height = 12 + change * 22;
+    ctx.save();
+    ctx.translate(300, 150);
+    if (showContext) {
+      shape(ctx, 'M-93 -54 Q-94 -119 0 -124 Q94 -119 93 -54 L90 8 Q78 75 37 104 L33 121 L-33 121 L-37 104 Q-78 75 -90 8 Z', '#947e65', '#ceb596', 1.7);
+      shape(ctx, 'M-91 -44 Q-110 -54 -111 -30 Q-113 -13 -91 1 M91 -44 Q110 -54 111 -30 Q113 -13 91 1', null, '#b9a084', 2);
+      shape(ctx, 'M-77 -68 Q-57 -78 -27 -67 M27 -67 Q57 -78 77 -68 M-67 -49 Q-51 -59 -30 -47 M30 -47 Q51 -59 67 -49 M-8 -53 Q-11 -27 -18 -12 Q0 2 17 -12', null, '#e6caab', 2.2);
+      ellipse(ctx, -48, -49, 3.4, 4.1, ink);
+      ellipse(ctx, 48, -49, 3.4, 4.1, ink);
+    }
+    shape(ctx, `M-61 30 Q-31 9 -6 17 Q0 22 6 17 Q31 9 61 30 Q36 ${40 + height} 0 ${43 + height} Q-36 ${40 + height} -61 30 Z`, copper, '#3c2d23', 2.2);
+    shape(ctx, `M-49 31 Q-29 23 -9 23 Q0 26 9 23 Q29 23 49 31 Q31 ${37 + height * .72} 0 ${37 + height * .83} Q-31 ${37 + height * .72} -49 31 Z`, '#30251f');
+    shape(ctx, 'M-36 29 Q-18 24 0 26 Q18 24 36 29 Q26 34 0 35 Q-26 34 -36 29 Z', bone);
+    shape(ctx, `M-23 ${37 + height * .66} Q0 ${32 + height * .71} 23 ${37 + height * .66} Q7 ${37 + height * .83} -7 ${37 + height * .83} Z`, '#b77562');
+    if (showContext) shape(ctx, `M-31 ${53 + height} Q0 ${62 + height} 31 ${53 + height}`, null, '#d0ae8a', 1.7);
+    ctx.restore();
+  }
+
+  function eye(ctx, t, showContext) {
+    if (showContext) backdrop(ctx);
+    const blink = Math.exp(-((t - 2.72) ** 2) / .017);
+    const open = Math.max(.08, 1 - blink);
+    const width = 127;
+    const upper = 82 * open;
+    const lower = 63 * open;
+    const gaze = 29 * Math.sin(t * 1.52 - .45);
+    ctx.save();
+    ctx.translate(300, 147);
+    if (showContext) shape(ctx, 'M-145 -81 Q-94 -127 -31 -111 Q40 -96 117 -70 Q42 -83 -32 -92 Q-100 -104 -145 -81 Z', '#baa282');
+    const lid = new Path2D(`M${-width} 8 Q-66 ${-upper} 0 ${-upper * .86} Q70 ${-upper * .70} ${width} 9 Q65 ${lower} 0 ${lower * .82} Q-67 ${lower * .62} ${-width} 8 Z`);
+    ctx.fillStyle = bone;
+    ctx.fill(lid);
+    ctx.save();
+    ctx.clip(lid);
+    ellipse(ctx, gaze, 2, 50, 50, '#a47452');
+    ellipse(ctx, gaze, 2, 44, 44, '#d0a06e');
+    for (let i = 0; i < 25; i++) {
+      const angle = i * Math.PI * 2 / 25;
+      const r = 25 + (i % 4) * 2;
+      shape(ctx, `M${gaze + Math.cos(angle) * r} ${2 + Math.sin(angle) * r} L${gaze + 42 * Math.cos(angle)} ${2 + 42 * Math.sin(angle)}`, null, '#846449', 1);
+    }
+    ellipse(ctx, gaze, 2, 22, 22, ink);
+    ellipse(ctx, gaze - 13, -16, 7, 7, '#fff5e2');
+    ellipse(ctx, gaze - 1, -8, 3, 3, '#fff5e2');
+    ctx.restore();
+    ctx.strokeStyle = copper;
+    ctx.lineWidth = 4;
+    ctx.stroke(lid);
+    shape(ctx, `M-116 -6 Q-51 ${-upper - 18} 5 ${-upper - 11} Q72 ${-upper * .64 - 15} 119 -5`, null, '#b99f7f', 2);
+    shape(ctx, `M-110 31 Q-49 ${lower + 10} 5 ${lower + 8} Q73 ${lower * .82 + 8} 109 40`, null, '#9d8366', 1.7);
+    ctx.restore();
+  }
+
+  function ear(ctx, t, showContext) {
+    if (showContext) backdrop(ctx);
+    ctx.save();
+    ctx.translate(337, 141);
+    shape(ctx, 'M-55 -61 Q-48 -105 -12 -109 Q35 -113 61 -74 Q75 -42 65 -2 Q57 22 38 47 Q27 62 22 88 Q15 112 -7 114 Q-31 113 -30 91 Q-30 76 -16 60 Q-4 40 -14 22 Q-21 10 -34 21 Q-46 26 -49 11 Q-49 1 -39 -12 Q-30 -25 -43 -37 Q-54 -43 -55 -61 Z', '#d3b08c', '#f3ead7', 2.4);
+    shape(ctx, 'M-37 -60 Q-27 -90 3 -88 Q45 -86 49 -48 Q52 -12 34 11 Q20 28 15 56 Q12 77 0 87 M-17 -39 Q0 -56 17 -41 Q27 -33 23 -12 Q15 8 5 18 Q-4 33 2 48 M-32 -17 Q-22 -10 -23 4 Q-20 11 -8 10 M7 19 Q14 32 9 56', null, '#755741', 4.4);
+    shape(ctx, 'M-30 -66 Q-13 -90 19 -77 M31 -67 Q43 -60 43 -42 M22 72 L14 89 M2 100 Q-4 104 -14 100', null, '#f6d8b3', 1.65);
+    ctx.restore();
+    if (!showContext) return;
+    for (let i = 0; i < 3; i++) {
+      const phase = (t * .63 + i / 3) % 1;
+      const x = 159 + 120 * phase;
+      const span = 25 + 16 * phase;
+      ctx.globalAlpha = Math.sin(Math.PI * phase) * .83;
+      shape(ctx, `M${x} ${140 - span} Q${x + 20} 139 ${x} ${140 + span}`, null, copper, 2.7);
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function heart(ctx, t, showContext) {
+    if (showContext) backdrop(ctx);
+    const phase = (t * 1.07 + .2) % 1;
+    const pulse = .075 * Math.exp(-((phase - .20) ** 2) / .006) + .031 * Math.exp(-((phase - .41) ** 2) / .0038);
+    ctx.save();
+    ctx.translate(298, 153);
+    ctx.scale(1 + pulse, 1 + pulse);
+    shape(ctx, 'M-54 -49 Q-78 -59 -73 -90 L-67 -108 L-45 -106 L-47 -78 Q-36 -70 -21 -72 L-15 -98 Q-13 -112 6 -116 Q28 -121 41 -103 L53 -98 L48 -79 L31 -83 Q17 -99 6 -96 L2 -69 L26 -56 Z', '#936d58', bone, 2);
+    shape(ctx, 'M-58 -54 Q-48 -76 -17 -71 Q14 -69 48 -45 Q75 -25 75 8 Q74 43 53 68 Q38 89 23 110 Q14 119 5 107 L-14 86 Q-45 67 -61 44 Q-86 9 -77 -24 Q-73 -42 -58 -54 Z', '#b77e6f', bone, 2.6);
+    shape(ctx, 'M-61 -38 Q-39 -47 -18 -34 Q1 -24 10 -3 Q-2 22 -3 41 Q-4 66 15 97 Q-25 70 -52 51 Q-75 27 -74 0 Q-72 -24 -61 -38 Z', '#d09581');
+    shape(ctx, 'M-32 -65 Q-1 -61 13 -37 Q24 -21 18 6 Q10 26 9 48 Q8 75 25 104 M-2 -4 Q-15 7 -31 8 Q-50 9 -62 28 M13 18 Q35 14 44 2 L56 -21 M9 48 Q38 50 45 70', null, '#f1c093', 3.2);
+    shape(ctx, 'M-60 -18 L-49 -25 M-66 -8 L-55 -13 M-56 44 L-44 42 M38 83 L43 76 M56 45 L61 32 M58 13 L63 2', null, '#e9b98c', 1.2);
+    ctx.restore();
+  }
+
+  function foot(ctx, t, showContext) {
+    const phase = (t * .65) % 1;
+    const lift = Math.sin(phase * Math.PI);
+    const x = 249 + 53 * settle(t, 3.8) + lift * 21;
+    const y = 235 - 28 * lift;
+    if (showContext) {
+      backdrop(ctx, true);
+      ellipse(ctx, x + 24, 250, 91 - 19 * lift, 4, '#0f191566');
+    }
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(-.28 * lift + .23 * Math.sin(Math.PI * 2 * phase));
+    shape(ctx, 'M-39 -127 Q-24 -136 6 -125 Q20 -105 16 -76 Q12 -54 26 -40 Q46 -23 76 -19 Q97 -17 105 -9 Q112 0 100 6 Q74 12 41 7 L19 2 Q8 1 -11 8 Q-26 13 -41 9 Q-55 4 -50 -12 Q-42 -39 -45 -65 Q-49 -99 -39 -127 Z', '#d4b291', bone, 2.5);
+    shape(ctx, 'M-42 -107 Q-15 -114 16 -103 M-45 -95 Q-17 -102 17 -91 M-33 -61 Q-22 -38 -26 -23 Q-32 -9 -44 -6 M3 -37 Q29 -13 61 -10 M40 -22 L65 -12 M77 -17 L81 -7 M88 -15 L93 -6 M98 -12 L102 -5', null, '#8f6b52', 1.6);
+    ctx.restore();
+  }
+
+  const trayBowl = 'M-128 -7 Q-126 -42 -66 -56 Q-22 -63 34 -49 L126 -25 Q145 -20 132 -8 L82 43 Q71 52 45 52 L-67 46 Q-116 37 -128 -7 Z';
+
+  function winnow(ctx, t, showContext) {
+    const rock = Math.sin(t * 4.7 - .34);
+    if (showContext) {
+      backdrop(ctx, true);
+      ellipse(ctx, 291, 250, 139, 8, '#0f191566');
+    }
+    ctx.save();
+    ctx.translate(292, 177 + 8 * rock);
+    ctx.rotate(.11 * rock - .08);
+    shape(ctx, 'M-129 -8 Q-133 44 -70 58 L44 62 Q75 62 90 47 L132 -8 L88 16 L-96 14 Z', '#ab764d', '#f0c799', 1.7);
+    shape(ctx, trayBowl, '#d0a371');
+    ctx.save();
+    ctx.clip(new Path2D(trayBowl));
+    for (let i = -14; i <= 14; i++) {
+      const x = i * 13;
+      shape(ctx, `M${x-75} 75 Q${x-14} 12 ${x+71} -68`, null, '#885f40', 1.55);
+      shape(ctx, `M${x-79} 70 Q${x-18} 9 ${x+67} -71`, null, '#ebc593', 1.4);
+      shape(ctx, `M${x-86} -73 Q${x-10} -4 ${x+91} 68`, null, '#9f714b', 1.5);
+      shape(ctx, `M${x-81} -77 Q${x-5} -9 ${x+96} 63`, null, '#f3d3a2', 1.5);
+    }
+    ctx.restore();
+    shape(ctx, trayBowl, null, '#f3ddb3', 3.3);
+    shape(ctx, 'M-125 -10 Q-128 -45 -67 -57 Q-24 -66 35 -51 L123 -28 M-120 -28 Q-109 -51 -67 -60 Q-29 -68 23 -57', null, '#8d6042', 4.6);
+    shape(ctx, 'M-117 28 Q-96 49 -69 53 L46 58 Q73 56 85 45', null, '#f1cc9c', 1.5);
+    if (showContext) {
+      for (let i = 0; i < 34; i++) {
+        const phase = (t * .75 + .55 + (i % 7) * .035) % 1;
+        const fall = Math.sin(phase * Math.PI);
+        const chaff = i > 24;
+        const x = -81 + (i * 37) % 133 + phase * (chaff ? 143 : 18);
+        const y = -8 + (i * 29) % 27 - fall * (39 + (i * 13) % 42) - (chaff ? phase * 35 : 0);
+        ctx.globalAlpha = chaff ? Math.min(.82, (1 - phase) * 2.2) : 1;
+        ellipse(ctx, x, y, chaff ? 2.2 : 3.2, chaff ? 1.15 : 2, chaff ? bone : '#edc88b');
+      }
+    }
+    ctx.restore();
+  }
+
+  function mound(ctx, t) {
+    const growth = settle(t, 1.6);
+    backdrop(ctx, true);
+    ctx.save();
+    ctx.translate(300, 244);
+    ctx.scale(1, .52 + .48 * growth);
+    shape(ctx, 'M-131 1 Q-110 -7 -78 -34 Q-59 -49 -36 -48 Q-19 -74 4 -88 Q21 -98 43 -78 L68 -47 Q98 -35 127 -1 Q58 8 -6 9 Q-78 7 -131 1 Z', '#ac7654', '#e9b98c', 2.3);
+    shape(ctx, 'M-131 1 Q-99 -16 -78 -34 Q-58 -48 -36 -48 Q-19 -74 4 -88 Q21 -98 43 -78 Q16 -76 1 -47 Q-5 -16 -39 4 Z', '#d6a06e');
+    shape(ctx, 'M-102 -7 Q-72 -13 -55 -28 M-31 -33 Q-25 -48 -10 -60 M-15 -7 Q0 -14 7 -32 M38 -53 Q53 -45 58 -35 M74 -24 Q94 -17 108 -8', null, '#f2c493', 1.4);
+    shape(ctx, 'M-45 0 L-32 -7 M6 -2 L13 -10 M28 -36 L36 -24 M71 -15 L81 -10 M-73 -16 L-64 -22', null, '#855b46', 1.6);
+    for (let i = 0; i < 25; i++) {
+      const x = -79 + (i * 41) % 154;
+      const y = -4 - (i * 13) % Math.max(7, 48 - Math.abs(x) * .44);
+      ellipse(ctx, x, y, 1.2 + (i % 4) * .35, .9, i % 2 ? '#885940' : '#eeb683');
+    }
+    ctx.restore();
+  }
+
+  window.ANCIENT_MEANING_SCENES ??= {};
+  Object.assign(window.ANCIENT_MEANING_SCENES, {
+    person: scene(person),
+    large: scene(large),
+    hand: scene(hand),
+    mouth: scene(mouth),
+    eye: scene(eye),
+    ear: scene(ear),
+    heart: scene(heart),
+    foot: scene(foot),
+    qi: scene(winnow),
+    ji: scene(winnow),
+    dui: { draw: mound }
+  });
+})();
