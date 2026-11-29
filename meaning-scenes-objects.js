@@ -268,19 +268,54 @@
     ctx.restore();
   }
 
-  function wing(ctx, angle, fill) {
+  function drawBirdWing(ctx, angle, fold, side, fill) {
+    const wrist = 57;
+    const tipAngle = angle - fold * .38;
+    const innerX = side * .24 * Math.cos(angle);
+    const innerY = .86 * (-Math.sin(angle) + side * .31 * Math.cos(angle));
+    const outerX = side * .24 * Math.cos(tipAngle) - fold * .34;
+    const outerY = .86 * (-Math.sin(tipAngle) + side * .31 * Math.cos(tipAngle));
+
+    // Keep the outer wing attached at the wrist as it flexes during the upstroke.
+    function point(x, span, height) {
+      const inner = Math.min(span, wrist);
+      const outer = span - inner;
+      return `${x + inner * innerX + outer * outerX} ${height + inner * innerY + outer * outerY}`;
+    }
+
     ctx.save();
-    ctx.translate(-4, -5);
-    ctx.rotate(angle);
-    shape(ctx, 'M4 6 Q-25 10 -48 -11 Q-84 -34 -104 -66 Q-88 -61 -77 -54 Q-94 -70 -94 -84 Q-75 -76 -62 -61 Q-69 -81 -65 -93 Q-42 -78 -38 -59 Q-42 -80 -31 -87 Q-13 -66 -14 -45 Q5 -39 10 -22 Q17 -3 4 6 Z', fill, copper, 1.1);
-    shape(ctx, 'M-6 -13 Q-30 -30 -74 -54 M-10 -19 Q-34 -39 -60 -62 M-9 -21 Q-28 -43 -38 -59 M-12 -25 Q-12 -40 -24 -60', null, '#8a7059', 1.25);
+    ctx.translate(-5, -5);
+    ellipse(ctx, 0, 0, 11, 7, fill);
+    const outline = `M${point(11, 0, -7)}
+      C${point(7, 19, -9)} ${point(4, 37, -8)} ${point(-4, 57, -6)}
+      Q${point(-14, 87, -7)} ${point(-33, 110, -7)}
+      Q${point(-49, 126, -6)} ${point(-61, 130, -5)}
+      Q${point(-60, 122, -4)} ${point(-56, 107, -1)}
+      Q${point(-67, 121, 1)} ${point(-75, 118, 2)}
+      Q${point(-75, 109, 3)} ${point(-66, 94, 4)}
+      Q${point(-77, 108, 5)} ${point(-83, 103, 6)}
+      Q${point(-83, 94, 7)} ${point(-72, 81, 8)}
+      Q${point(-82, 91, 9)} ${point(-86, 84, 10)}
+      Q${point(-81, 75, 10)} ${point(-71, 66, 11)}
+      C${point(-62, 62, 12)} ${point(-52, 49, 13)} ${point(-38, 39, 13)}
+      Q${point(-25, 19, 12)} ${point(-11, 4, 10)}`;
+    shape(ctx, `${outline} Q0 10 11 -7 Z`, fill);
+    shape(ctx, outline, null, copper, 1.1);
+    shape(ctx, `M${point(-6, 15, 1)} Q${point(-19, 41, 1)} ${point(-31, 61, 2)}
+      M${point(-31, 61, 2)} Q${point(-46, 82, 0)} ${point(-58, 121, -4)}
+      M${point(-36, 54, 5)} Q${point(-55, 76, 6)} ${point(-70, 109, 2)}
+      M${point(-44, 53, 9)} Q${point(-63, 71, 8)} ${point(-78, 95, 6)}`, null, '#8a7059', 1.25);
     ctx.restore();
   }
 
   function flyingBird(ctx, t, scenery = true) {
-    const beat = Math.sin(t * 11.1);
+    const phase = t * turn * 1.58;
+    const settling = Math.max(0, Math.min(1, (t - 2.39) / .72));
+    const effort = 1 - settling * settling * (3 - 2 * settling);
+    const angle = .14 + .94 * effort * Math.sin(phase + .19 * Math.cos(phase));
+    const fold = .14 + effort * (.25 + .23 * Math.cos(phase - .25));
     const x = 220 + t * 34;
-    const y = 158 - 38 * Math.sin(Math.min(t, 5) * .53);
+    const y = 158 - 38 * Math.sin(Math.min(t, 5) * .53) - 3.6 * effort * Math.sin(phase - .82);
     if (scenery) {
       backdrop(ctx);
       shape(ctx, 'M70 225 Q155 206 258 226 T541 221 M82 239 Q175 225 277 244 T530 238 M104 76 q32 -6 69 0 m201 12 q40 6 105 0', null, '#b5b99854', 1);
@@ -288,13 +323,13 @@
     ctx.save();
     ctx.translate(x, y);
     ctx.scale(.88, .88);
-    ctx.rotate(Math.cos(t * .6) * -.13);
-    wing(ctx, -.32 - beat * .49, '#af987c');
+    ctx.rotate(Math.cos(t * .6) * -.13 + .033 * effort * Math.sin(phase - .35));
+    drawBirdWing(ctx, angle, fold, -1, '#af987c');
     shape(ctx, 'M-36 1 Q-66 -1 -94 23 L-67 13 L-82 25 L-54 13 L-63 24 L-39 12 C-25 25 2 24 21 10 L47 -7 Q63 -13 64 -25 Q64 -33 54 -34 C40 -35 34 -25 31 -19 C12 -12 -18 -14 -36 1 Z', bone, copper, 1.15);
     shape(ctx, 'M61 -26 L82 -19 L63 -18 Z', copper, '#805b3d');
     shape(ctx, 'M10 6 Q26 12 44 -5 M-37 10 L-65 14', null, '#a98a6e', 1.15);
     ellipse(ctx, 55, -27, 2.4, 2.4, dark);
-    wing(ctx, beat * .8, '#e5d6b7');
+    drawBirdWing(ctx, angle, fold, 1, '#e5d6b7');
     ctx.restore();
   }
 

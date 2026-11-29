@@ -7,7 +7,7 @@ window.AncientCatalogSearch = (() => {
 
   function materialNumbers(terms) {
     return terms.flatMap((term) => Array.from(
-      normalize(term).matchAll(/(?:甲骨文合集|殷周金文集成|合集|京津|[孫孙]子)(\d+)([正反]?)/g),
+      normalize(term).matchAll(/(?:甲骨文合集|殷周金文集成|合集|集成|京津|[孫孙]子|合)(\d+)([正反]?)/g),
       ([, number, side]) => side ? [number, number + side] : [number]
     ).flat());
   }
@@ -90,6 +90,18 @@ window.AncientCatalogSearch = (() => {
       add(isMaterial ? 4 : 9, [...terms, ...materialNumbers(terms)], {
         note: `字形 · ${label}`, frame: frames.findIndex(({ glyph }) => glyph === key), witness: key
       });
+    }
+
+    for (const [archiveId, references] of entry.archiveRefs ?? []) {
+      for (const [witness, number, book] of references) {
+        const terms = [number, book].filter(Boolean);
+        const sourceId = witness.slice(witness.indexOf('-') + 1);
+        const expanded = number?.startsWith('合') && /^合\d/.test(number) ? `甲骨文合集${number.slice(1)}`
+          : number?.startsWith('集成') ? `殷周金文集成${number.slice(2)}` : '';
+        add(11, [...terms, expanded, sourceId, sourceId.replace('_', '.'), ...materialNumbers(terms)], {
+          note: `字形材料 · ${terms.join(' · ')}`, archiveId, witness
+        });
+      }
     }
 
     for (const label of entry.materialIds ?? []) {

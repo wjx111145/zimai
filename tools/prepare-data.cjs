@@ -9,14 +9,15 @@ const context = vm.createContext({ window: {} });
 for (const file of [
   'entries.js', 'glyphs.js', 'batch-glyphs.js', 'batch-nature.js', 'batch-body.js',
   'batch-objects.js', 'batch-catalog.js', 'evidence-catalog.js', 'meaning-scene-catalog.js',
-  'meaning-scenes-nature.js', 'meaning-scenes-body.js', 'meaning-scenes-objects.js'
+  'meaning-scenes-nature.js', 'meaning-scenes-body.js', 'meaning-scenes-objects.js',
+  'archive-explanations.js', 'meaning-scenes-archive.js', 'archive/index.js'
 ]) {
   vm.runInContext(readFileSync(join(root, file), 'utf8'), context, { filename: file });
 }
 
 const {
   ANCIENT_ENTRIES: entries, ANCIENT_GLYPHS: glyphs, ANCIENT_MEANING_SCENES: scenes,
-  AncientEvidenceCatalog, AncientMeaningCatalog
+  AncientEvidenceCatalog, AncientMeaningCatalog, ZimaiArchiveExplanations, ZimaiArchiveIndex
 } = context.window;
 const errors = AncientEvidenceCatalog.validate(entries, glyphs);
 const byId = new Map(entries.map((entry) => [entry.id, entry]));
@@ -38,7 +39,24 @@ for (const [id, meaning] of AncientMeaningCatalog.entries()) {
   }
 }
 for (const id of Object.keys(scenes)) {
-  if (!AncientMeaningCatalog.get(id)) errors.push(`Unlisted meaning scene ${id}`);
+  if (!AncientMeaningCatalog.get(id) && ZimaiArchiveExplanations[id]?.kind !== 'meaning') errors.push(`Unlisted meaning scene ${id}`);
+}
+for (const [id, explanation] of Object.entries(ZimaiArchiveExplanations)) {
+  const character = String.fromCodePoint(Number.parseInt(id.slice(1), 16));
+  const row = ZimaiArchiveIndex.rows.find(([title]) => title === character);
+  if (!row) {
+    errors.push(`Missing archive entry ${id}`);
+    continue;
+  }
+  const filename = `archive/shards/${row[5]}.js`;
+  vm.runInContext(readFileSync(join(root, filename), 'utf8'), context, { filename });
+  if (!context.window.ZimaiArchiveShards[row[5]][character].some(([witness]) => witness === explanation.witness)) {
+    errors.push(`Missing archive witness ${explanation.witness} for ${id}`);
+  }
+  if (explanation.kind === 'meaning') {
+    if (!scenes[id]?.draw || !scenes[id]?.drawSubject) errors.push(`Missing scene artwork for ${id}`);
+    assets.add(explanation.image);
+  }
 }
 if (errors.length) throw new Error(errors.join('\n'));
 

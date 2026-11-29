@@ -5,6 +5,7 @@ const glyphs = window.ANCIENT_GLYPHS;
 const exhibits = window.ANCIENT_EXHIBITS;
 const radicals = window.ANCIENT_RADICALS;
 const meaningCatalog = window.AncientMeaningCatalog;
+const archive = window.ZimaiArchive;
 const main = document.querySelector('#main-content');
 const siteTitle = '字脉 · 古汉字交互字库';
 const catalogPageSize = 36;
@@ -19,6 +20,8 @@ const entryLink = (id) => `#/entry/${encodeURIComponent(id)}`;
 
 let stopCurrentPlayback = () => {};
 let catalogIndex;
+let routeRevision = 0;
+let archiveUnavailable = false;
 
 function getEntry(id) {
   return entries.find((entry) => entry.id === id);
@@ -72,16 +75,21 @@ function entryCard(entry, match, lazyImage = false) {
     }
     if (match?.witness) params.set('witness', match.witness);
   }
-  const href = `${entryLink(entry.id)}${params.size ? `?${params}` : ''}`;
-  const glyph = glyphs[match?.witness] ?? entryGlyphs(entry)[0];
+  const href = `${entryLink(match?.archiveId ?? entry.id)}${params.size ? `?${params}` : ''}`;
+  const glyph = glyphs[match?.witness] ?? entryGlyphs(entry)[0] ?? (entry.thumbnail && { image: entry.thumbnail });
+  const representative = !glyph && entry.kind === 'archive' ? archive.representatives(entry.title)[0] : null;
+  const art = representative && Number.isInteger(representative[0]) && archive.periods[representative[0]]
+    ? `<span class="glyph-character archive-script-${representative[0]}">${escapeHtml(entry.title)}</span>`
+    : glyphMarkup(glyph, entry.title, '', lazyImage ? 'lazy' : '');
+  const summary = entry.kind === 'archive' ? `${entry.periods.join(' · ')} · ${entry.witnessCount} 条材料` : entry.shortGloss || entry.summary;
   return `<a class="entry-card" href="${escapeHtml(href)}">
-    <div class="card-art" aria-hidden="true">${glyphMarkup(glyph, entry.title, '', lazyImage ? 'lazy' : '')}</div>
+    <div class="card-art" aria-hidden="true">${art}</div>
     <div class="card-copy">
       <div class="card-title">
         <h3>${escapeHtml(entry.title)}</h3>
         ${entry.pinyin ? `<span class="card-pinyin">${escapeHtml(entry.pinyin)}</span>` : ''}
       </div>
-      <p>${escapeHtml(entry.shortGloss || entry.summary)}</p>
+      <p>${escapeHtml(summary)}</p>
       ${match?.note ? `<p class="card-match"><span>匹配</span> ${escapeHtml(match.note)}</p>` : ''}
     </div>
   </a>`;
@@ -326,16 +334,25 @@ function renderRadicalPreview(container, entry, group, period, stopPreview) {
 }
 
 function renderCatalog(params) {
-  catalogIndex ??= window.AncientCatalogSearch.create(entries, glyphs, radicals);
+  const catalogEntries = archive.data?.searchable ?? entries;
+  const catalogRadicals = { ...archive.data?.radicalMap, ...radicals };
+  catalogIndex ??= window.AncientCatalogSearch.create(catalogEntries, glyphs, catalogRadicals);
   const parts = [...new Set(entries.flatMap((entry) => entry.parts))];
-  const periods = [...new Set(entries.flatMap((entry) => entry.periods))];
-  const radicalGroups = new Map(Object.values(radicals)
+  const periods = [...new Set([...archive.periods, ...entries.flatMap((entry) => entry.periods)])];
+  const radicalGroups = new Map(Object.values(catalogRadicals).reverse()
     .map(([name, number]) => [String(number), `${name}部`])
     .sort(([left], [right]) => Number(left) - Number(right)));
+  if (archive.data) {
+    const familiarRadicals = new Set(Object.values(radicals).map(([, number]) => number));
+    for (const [number, name] of archive.data.meta.radicals ?? []) {
+      if (!familiarRadicals.has(number) && radicalGroups.has(String(number))) radicalGroups.set(String(number), `${name}部`);
+    }
+  }
   const options = (values) => values.map((value) => `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`).join('');
   main.innerHTML = `<section class="wrap inner" aria-labelledby="catalog-heading">
     <h1 id="catalog-heading">查字</h1>
     <p class="inner-desc">输入汉字、读音、文例或材料编号，也可以按字部、部件或书体浏览。</p>
+    ${archiveUnavailable ? '<p class="inner-desc">材料索引暂时无法载入，刷新后可重试。</p>' : ''}
     <div class="catalog-controls">
       <div class="field-search"><label for="catalog-query">搜索</label>${searchForm('catalog-query', params.get('q') || '', true)}</div>
       <div class="field"><label for="radical-filter">字部</label><select id="radical-filter"><option value="">全部字部</option>${[...radicalGroups].map(([number, name]) => `<option value="${number}">${escapeHtml(name)}</option>`).join('')}</select></div>
@@ -354,7 +371,7 @@ function renderCatalog(params) {
       <span class="catalog-page-position"></span>
       <button type="button" class="pill" data-page-step="1">下一页</button>
     </nav>
-    <div class="empty-state" hidden><p>样板字库里没有符合这些条件的字。</p><button class="pill" type="button" id="reset-search">查看全部样板</button></div>
+    <div class="empty-state" hidden><p>字库里没有符合这些条件的字。</p><button class="pill" type="button" id="reset-search">查看全部字头</button></div>
   </section>`;
   const input = main.querySelector('#catalog-query');
   const radical = main.querySelector('#radical-filter');
@@ -387,7 +404,7 @@ function renderCatalog(params) {
     count.textContent = found.join(' · ');
     const representative = radical.value && (
       heads.find(({ entry }) => matchesHeadword(entry, q)) ??
-      heads.find(({ entry }) => entry.title === radicals[entry.id]?.[0]) ?? heads[0]
+      heads.find(({ entry }) => entry.title === catalogRadicals[entry.id]?.[0] && entry.kind !== 'archive') ?? heads[0]
     );
     stopPreview = renderRadicalPreview(preview, representative?.entry, radicalGroups.get(radical.value), period.value, stopPreview) ?? stopPreview;
     const totalPages = Math.max(1, Math.ceil(matched.length / catalogPageSize));
@@ -594,6 +611,7 @@ function renderEntry(entry, params) {
   const exampleId = params.get('example');
   const selectedExample = entry.examples?.find((example) => example.id === exampleId);
   const selectedForm = entry.relations.find((relation) => relation.label === params.get('form'));
+  const relatedArchive = archive.data?.grouped.get(entry.id) ?? [];
   main.innerHTML = `<article class="wrap inner" aria-labelledby="entry-heading">
     <div class="breadcrumbs"><a href="#/catalog">字库</a><span aria-hidden="true">/</span><span>${escapeHtml(entry.title)}</span></div>
     <div class="entry-intro${entry.kind === 'material' ? ' material-intro' : ''}">
@@ -619,6 +637,10 @@ function renderEntry(entry, params) {
       </div>
     </section>
     ${witnessGallery(entry)}
+    ${relatedArchive.length ? `<section class="entry-extra" aria-labelledby="related-archive-heading">
+      <h2 id="related-archive-heading">更多字形材料</h2>
+      <ul class="source-list">${relatedArchive.map((record) => `<li><a class="text-link" href="${entryLink(record.id)}">${escapeHtml(record.title)} · ${record.witnessCount} 条材料</a></li>`).join('')}</ul>
+    </section>` : ''}
     ${entry.relations.length ? `<section class="entry-extra" aria-labelledby="relations-heading">
       <h2 id="relations-heading">相关写法与释读</h2>
       <ul class="relations-list">${entry.relations.map((relation) => {
@@ -900,6 +922,7 @@ function renderEntry(entry, params) {
 function renderSources() {
   main.innerHTML = `<article class="wrap inner sources-page" aria-labelledby="sources-heading">
     <h1 id="sources-heading">素材来源与授权</h1>
+    ${window.ZimaiArchiveView.sources(archive.data?.meta)}
     <section class="reference-section" aria-labelledby="asset-heading">
       <h2 id="asset-heading">展示图与字形</h2>
       <ul class="source-list">
@@ -924,15 +947,17 @@ function renderSources() {
   </article>`;
 }
 
-function renderRoute({ focus = false } = {}) {
+async function renderRoute({ focus = false } = {}) {
+  const revision = ++routeRevision;
   stopCurrentPlayback();
   stopCurrentPlayback = () => {};
   const [pathname, query] = (location.hash.slice(1) || '/').split('?');
   const [section, id] = pathname.split('/').filter(Boolean);
   const params = new URLSearchParams(query);
   let entry;
+  let entryId;
   if (section === 'entry' && id) {
-    try { entry = getEntry(decodeURIComponent(id)); }
+    try { entryId = decodeURIComponent(id); entry = getEntry(entryId); }
     catch (error) { if (!(error instanceof URIError)) throw error; }
   }
   let target = null;
@@ -941,13 +966,44 @@ function renderRoute({ focus = false } = {}) {
     if (active) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
+  const archiveRoute = section === 'entry' && !entry && /^u[0-9a-f]{4,6}$/.test(entryId ?? '');
+  const unidentifiedRoute = section === 'unidentified';
+  if ((section === 'catalog' || archiveRoute || unidentifiedRoute) && !archive.data && !archiveUnavailable) {
+    main.innerHTML = '<section class="wrap inner" aria-busy="true"><p role="status">正在载入古汉字材料…</p></section>';
+    try { await archive.load(entries); }
+    catch { archiveUnavailable = true; }
+    if (revision !== routeRevision) return;
+  }
+  const archiveEntry = archiveRoute && archive.data?.byId.get(entryId);
   if (section === 'catalog') renderCatalog(params);
   else if (section === 'sources') renderSources();
+  else if (unidentifiedRoute) main.innerHTML = window.ZimaiArchiveView.unidentified(archive.data?.meta.unidentifiedWitnesses ?? []);
   else if (entry) target = renderEntry(entry, params);
+  else if (archiveEntry) {
+    if (!main.querySelector('[aria-busy]')) main.innerHTML = '<section class="wrap inner" aria-busy="true"><p role="status">正在载入这个字的材料…</p></section>';
+    try {
+      const [witnesses, definitions, witnessFonts] = await Promise.all([
+        archive.witnesses(archiveEntry), archive.definitions(archiveEntry), archive.witnessFonts(archiveEntry)
+      ]);
+      if (revision !== routeRevision) return;
+      const curated = getEntry(archiveEntry.curatedId);
+      const selectedWitness = params.get('witness');
+      const explanation = window.ZimaiArchiveExplanations[archiveEntry.id];
+      main.innerHTML = window.ZimaiArchiveView.entry(archiveEntry, witnesses, {
+        selectedWitness, curatorUrl: curated && entryLink(curated.id), backUrl: routeCatalog(),
+        representatives: archive.representatives(archiveEntry.title), definitions, explanation, witnessFonts
+      });
+      stopCurrentPlayback = window.ZimaiArchiveMotion.mount(main, archiveEntry.id, explanation);
+      if (selectedWitness) target = [...main.querySelectorAll('[data-archive-witness]')].find((item) => item.dataset.archiveWitness === selectedWitness);
+    } catch {
+      if (revision !== routeRevision) return;
+      main.innerHTML = '<section class="wrap inner"><h1>字形材料暂时无法载入</h1><a class="text-link" href="#/catalog">回字库查找</a></section>';
+    }
+  }
   else if (section === 'entry') {
     main.innerHTML = '<section class="wrap inner"><h1>找不到这个字条</h1><p class="inner-desc"><a class="text-link" href="#/catalog">回字库查找</a></p></section>';
   } else renderHome();
-  document.title = entry ? `${entry.title} · 字脉` : siteTitle;
+  document.title = entry || archiveEntry ? `${(entry || archiveEntry).title} · 字脉` : siteTitle;
   if (target) {
     revealEntryPart(target);
     return;
