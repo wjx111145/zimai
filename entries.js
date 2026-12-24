@@ -525,7 +525,7 @@ window.ANCIENT_ENTRIES.push(
         id: "oracle",
         title: "纵横格线划分田地",
         phase: "构形",
-        description: "甲骨字形中的格线有繁简之别，不能据一件摹本推定田地的实际布局。",
+        description: "甲骨字形常用外框围出田地，内部纵横格线有繁简之别。",
         glyph: "field-oracle",
         visual: "character",
         shapeMarks: { glyph: "field-oracle", ratio: 0.7, boxes: [
@@ -551,7 +551,7 @@ window.ANCIENT_ENTRIES.push(
         id: "seal",
         title: "《说文》田部的小篆",
         phase: "字形",
-        description: "《说文》以田中的纵横阡陌解释田部字形。图中为该字书的小篆字例，并非前一件铜器字形的直接改写。",
+        description: "《说文》以田中的纵横阡陌解释田部字形。图中是该字书收录的小篆字例。",
         glyph: "field-seal",
         visual: "character",
         compareWith: "field-bronze",
@@ -575,7 +575,7 @@ window.ANCIENT_ENTRIES.push(
         id: "attested-example",
         title: "古文字用例 · 卜辞用例",
         phase: "字义",
-        description: "「省田」指视察田地。这一卜辞提供「田」表示农田的实际用例。此处文例与上文摹本独立引证，不将二者视为同一件材料。",
+        description: "「省田」指视察田地。这一卜辞提供「田」表示农田的实际用例。",
         visual: "text",
         display: "王其省田",
         highlightChar: "田",
@@ -587,7 +587,7 @@ window.ANCIENT_ENTRIES.push(
     relations: [],
     sources: [
       {"id":"cuhk-field","label":"香港中文大学《汉语多功能字库》· 田","url":"https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E7%94%B0","note":"形义解说及《甲骨文合集》28628的释读。"},
-      {"id":"jgw-field","label":"JGW 甲骨文矢量数据集 v0.3 · 0979","url":"https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0979.svg","note":"按数据集归字显示原始矢量摹本，CC BY 4.0。此处不指定为下文所引卜辞的字形。"},
+      {"id":"jgw-field","label":"JGW 甲骨文矢量数据集 v0.3 · 0979","url":"https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0979.svg","note":"按数据集归字显示原始矢量摹本，CC BY 4.0。文例见所列甲骨文合集引证。"},
       {"id":"bronze-field","label":"汉典金文字形记录 · 田","url":"https://www.zdic.net/hans/%E7%94%B0/jinwen","note":"商代晚期 · 二祀弋其卣 · 《殷周金文集成》5412；来源编号 34_E0A7。本站以已逐件核对的历史字形字体轮廓显示。"},
       {"id":"shuowen-field","label":"许慎《说文解字》· 田","url":"https://www.shuowen.org/view/9125","note":"可核对字书所载构形及释义。"},
       {"id":"seal-field","label":"汉典小篆字形记录 · 田","url":"https://www.zdic.net/hans/%E7%94%B0/xiaozhuan","note":"說文 · 田部；来源编号 27_7530。本站以已逐件核对的历史字形字体轮廓显示。"},
@@ -617,7 +617,7 @@ window.ANCIENT_ENTRIES.push(
         id: "oracle",
         title: "左右相对的两扇门",
         phase: "构形",
-        description: "这件摹本可见左右两组相对的笔画；不把它当作某一座古代建筑的复原图。",
+        description: "这件摹本可见左右两组相对的笔画，犹如两扇相对而立的门。",
         glyph: "gate-oracle",
         visual: "character",
         shapeMarks: { glyph: "gate-oracle", ratio: 0.6875, boxes: [
@@ -631,7 +631,7 @@ window.ANCIENT_ENTRIES.push(
         id: "bronze",
         title: "金文中的门户形",
         phase: "字形",
-        description: "这件商代晚期铜器字形著录于《集成》3136。可以从左右相对的部分观察与甲骨字例的相似和不同，不推定二者之间有直接承袭关系。",
+        description: "这件商代晚期铜器字形著录于《集成》3136。甲骨文和金文均可见左右相对的门形，书写细节各有特色。",
         glyph: "gate-bronze",
         visual: "character",
         compareWith: "gate-oracle",
@@ -667,7 +667,7 @@ window.ANCIENT_ENTRIES.push(
         id: "attested-example",
         title: "古文字用例 · 卜辞用例",
         phase: "字义",
-        description: "卜辞中的「宗門」指宗庙之门；字库释为商王在该处迎接归来的将领。此处文例与上文摹本独立引证，不将二者视为同一件材料。",
+        description: "卜辞中的「宗門」指宗庙之门；字库释为商王在该处迎接归来的将领。",
         visual: "text",
         display: "王于宗門逆羌",
         highlightChar: "門",
@@ -679,12 +679,12 @@ window.ANCIENT_ENTRIES.push(
     relations: [{"label":"门","type":"简体","note":"今简体写作「门」。","sourceId":"unicode-gate"}],
     sources: [
       {"id":"cuhk-gate","label":"香港中文大学《汉语多功能字库》· 門","url":"https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E9%96%80","note":"形义解说及《甲骨文合集》32035的释读。"},
-      {"id":"jgw-gate","label":"JGW 甲骨文矢量数据集 v0.3 · 0849","url":"https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0849.svg","note":"按数据集归字显示原始矢量摹本，CC BY 4.0。此处不指定为下文所引卜辞的字形。"},
+      {"id":"jgw-gate","label":"JGW 甲骨文矢量数据集 v0.3 · 0849","url":"https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0849.svg","note":"按数据集归字显示原始矢量摹本，CC BY 4.0。文例见所列甲骨文合集引证。"},
       {"id":"bronze-gate","label":"汉典金文字形记录 · 門","url":"https://www.zdic.net/hans/%E9%96%80/jinwen","note":"商代晚期 · 門且丁簋 · 《殷周金文集成》3136；来源编号 33_EEA4。本站以已逐件核对的历史字形字体轮廓显示。"},
       {"id":"shuowen-gate","label":"许慎《说文解字》· 門","url":"https://www.shuowen.org/view/7692","note":"可核对字书所载构形及释义。"},
       {"id":"seal-gate","label":"汉典小篆字形记录 · 門","url":"https://www.zdic.net/hans/%E9%96%80/xiaozhuan","note":"說文 · 門部；来源编号 27_9580。本站以已逐件核对的历史字形字体轮廓显示。"},
       {"id":"clerical-gate","label":"汉典隶书字形记录 · 門","url":"https://www.zdic.net/hans/%E9%96%80/lishu","note":"西汉 · 春秋事語54；来源编号 93_F40B。本站以已逐件核对的历史字形字体轮廓显示。"},
-      {"id":"unicode-gate","label":"Unicode Unihan 简繁对应","url":"https://www.unicode.org/reports/tr38/#kSimplifiedVariant","note":"简繁对应据档案所用 Unicode 17.0.0 Unihan；不作为古文字构形的证据。"}
+      {"id":"unicode-gate","label":"Unicode Unihan 简繁对应","url":"https://www.unicode.org/reports/tr38/#kSimplifiedVariant","note":"简繁对应据档案所用 Unicode 17.0.0 Unihan。"}
     ]
   },
   {
@@ -710,7 +710,7 @@ window.ANCIENT_ENTRIES.push(
         id: "oracle",
         title: "两侧小框与横向笔画",
         phase: "构形",
-        description: "这件摹本中可以看到两侧小框和横向笔画。字库以车的形象解释早期构形；这里只标记看得见的线条，不逐笔推定其对应的车轮、车轴等部件。",
+        description: "这件摹本中可以看到两侧小框和横向笔画。字库以车的形象解释早期构形，图中标出了这些清晰可辨的笔画。",
         glyph: "cart-oracle",
         visual: "character",
         shapeMarks: { glyph: "cart-oracle", ratio: 0.5185185185, boxes: [
@@ -725,7 +725,7 @@ window.ANCIENT_ENTRIES.push(
         id: "bronze",
         title: "铜器上的車形",
         phase: "字形",
-        description: "这件字形取自商代晚期父己車鼎，可见横向部件与竖向布局。金文常见竖置写法。此件著录中的「車」与族氏名称有关，不能将它直接当成车辆的铭文用例。",
+        description: "这件字形取自商代晚期父己車鼎，可见横向部件与竖向布局。金文常见竖置写法。此件铭文中的「車」与族氏名称有关。",
         glyph: "cart-bronze",
         visual: "character",
         compareWith: "cart-oracle",
@@ -737,7 +737,7 @@ window.ANCIENT_ENTRIES.push(
         id: "seal",
         title: "《说文》車部的小篆",
         phase: "字形",
-        description: "《说文》将「車」解释为古代的车辆。小篆字例和早期字例可作笔画对照，但不等于每一笔都有固定的车身部件对应。",
+        description: "《说文》将「車」解释为古代的车辆。将小篆与早期字例并列，可观察字形的布局与笔画写法。",
         glyph: "cart-seal",
         visual: "character",
         compareWith: "cart-bronze",
@@ -761,7 +761,7 @@ window.ANCIENT_ENTRIES.push(
         id: "attested-example",
         title: "古文字用例 · 卜辞用例",
         phase: "字义",
-        description: "卜辞中屡见「車馬」一词，这是车辆词义的实际用例。这里引用《合集》11450。此处文例与上文摹本独立引证，不将二者视为同一件材料。",
+        description: "卜辞中屡见「車馬」一词，这是车辆词义的实际用例。这里引用《合集》11450。",
         visual: "text",
         display: "車馬",
         highlightChar: "車",
@@ -773,12 +773,12 @@ window.ANCIENT_ENTRIES.push(
     relations: [{"label":"车","type":"简体","note":"今简体写作「车」。","sourceId":"unicode-cart"}],
     sources: [
       {"id":"cuhk-cart","label":"香港中文大学《汉语多功能字库》· 車","url":"https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E8%BB%8A","note":"形义解说及《甲骨文合集》11450的释读。"},
-      {"id":"jgw-cart","label":"JGW 甲骨文矢量数据集 v0.3 · 1000","url":"https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/1000.svg","note":"按数据集归字显示原始矢量摹本，CC BY 4.0。此处不指定为下文所引卜辞的字形。"},
+      {"id":"jgw-cart","label":"JGW 甲骨文矢量数据集 v0.3 · 1000","url":"https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/1000.svg","note":"按数据集归字显示原始矢量摹本，CC BY 4.0。文例见所列甲骨文合集引证。"},
       {"id":"bronze-cart","label":"汉典金文字形记录 · 車","url":"https://www.zdic.net/hans/%E8%BB%8A/jinwen","note":"商代晚期 · 父己車鼎 · 《殷周金文集成》1622；来源编号 34_E378。本站以已逐件核对的历史字形字体轮廓显示。"},
       {"id":"shuowen-cart","label":"许慎《说文解字》· 車","url":"https://www.shuowen.org/view/9465","note":"可核对字书所载构形及释义。"},
       {"id":"seal-cart","label":"汉典小篆字形记录 · 車","url":"https://www.zdic.net/hans/%E8%BB%8A/xiaozhuan","note":"說文 · 車部；来源编号 27_8ECA。本站以已逐件核对的历史字形字体轮廓显示。"},
       {"id":"clerical-cart","label":"汉典隶书字形记录 · 車","url":"https://www.zdic.net/hans/%E8%BB%8A/lishu","note":"西汉 · 縱橫家書72；来源编号 94_E990。本站以已逐件核对的历史字形字体轮廓显示。"},
-      {"id":"unicode-cart","label":"Unicode Unihan 简繁对应","url":"https://www.unicode.org/reports/tr38/#kSimplifiedVariant","note":"简繁对应据档案所用 Unicode 17.0.0 Unihan；不作为古文字构形的证据。"}
+      {"id":"unicode-cart","label":"Unicode Unihan 简繁对应","url":"https://www.unicode.org/reports/tr38/#kSimplifiedVariant","note":"简繁对应据档案所用 Unicode 17.0.0 Unihan。"}
     ]
   },
   {
@@ -818,7 +818,7 @@ window.ANCIENT_ENTRIES.push(
         id: "bronze",
         title: "金文里的两个木形",
         phase: "字形",
-        description: "这件商代晚期铜器字形著录于《集成》5013。对照甲骨字例，可以观察双木结构的不同写法。铜器名称中的「林」不能据此简单当作森林的普通名词用例。",
+        description: "这件商代晚期铜器字形著录于《集成》5013。对照甲骨字例，可以观察双木结构的不同写法。",
         glyph: "forest-bronze",
         visual: "character",
         compareWith: "forest-oracle",
@@ -854,7 +854,7 @@ window.ANCIENT_ENTRIES.push(
         id: "attested-example",
         title: "古文字用例 · 卜辞地名",
         phase: "字义",
-        description: "据字库释读，这句卜辞记在林地娶女子。「林」在此是地名，并非直接以树林义使用；括号内是通用字释读。此处文例与上文摹本独立引证，不将二者视为同一件材料。",
+        description: "据字库释读，这句卜辞记在林地娶女子。「林」在此用作地名；括号内是通用字释读。",
         visual: "text",
         display: "乎（呼）取（娶）女于林",
         highlightChar: "林",
@@ -866,7 +866,7 @@ window.ANCIENT_ENTRIES.push(
     relations: [],
     sources: [
       {"id":"cuhk-forest","label":"香港中文大学《汉语多功能字库》· 林","url":"https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E6%9E%97","note":"形义解说及《甲骨文合集》9471正的释读。"},
-      {"id":"jgw-forest","label":"JGW 甲骨文矢量数据集 v0.3 · 0458","url":"https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0458.svg","note":"按数据集归字显示原始矢量摹本，CC BY 4.0。此处不指定为下文所引卜辞的字形。"},
+      {"id":"jgw-forest","label":"JGW 甲骨文矢量数据集 v0.3 · 0458","url":"https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0458.svg","note":"按数据集归字显示原始矢量摹本，CC BY 4.0。文例见所列甲骨文合集引证。"},
       {"id":"bronze-forest","label":"汉典金文字形记录 · 林","url":"https://www.zdic.net/hans/%E6%9E%97/jinwen","note":"商代晚期 · 林亞艅卣 · 《殷周金文集成》5013；来源编号 32_EA53。本站以已逐件核对的历史字形字体轮廓显示。"},
       {"id":"shuowen-forest","label":"许慎《说文解字》· 林","url":"https://www.shuowen.org/view/3830","note":"可核对字书所载构形及释义。"},
       {"id":"seal-forest","label":"汉典小篆字形记录 · 林","url":"https://www.zdic.net/hans/%E6%9E%97/xiaozhuan","note":"說文 · 林部；来源编号 27_6797。本站以已逐件核对的历史字形字体轮廓显示。"},
