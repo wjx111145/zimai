@@ -103,6 +103,81 @@ window.ZimaiArchive = (() => {
     return window.ZimaiArchiveFontRepresentatives?.[character] ?? [];
   }
 
+  const periodKeys = ['oracle', 'bronze', 'seal', 'clerical'];
+  const atlasMeta = 'https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/data/meta/';
+  const jgwSource = 'https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/';
+
+  function comparisonWitness(row, period) {
+    if (!Array.isArray(row) || row[1] !== period || !row[0]?.startsWith(periodKeys[period] + '-')) return null;
+    const [id, , book, number, era, sourceId, sourceUrl, path, license] = row;
+    const jgw = /^oracle-(\d{4})$/.exec(id);
+    let sourceLabel;
+    if (jgw && license === 'CC-BY-4.0' && sourceId === jgw[1] && sourceUrl === jgwSource + sourceId + '.svg') {
+      sourceLabel = 'JGW v0.3 · CC BY 4.0';
+    } else if (!jgw && license === 'CC0-1.0' && /^https:\/\/xiaoxue\.iis\.sinica\.edu\.tw\//.test(sourceUrl)) {
+      sourceLabel = '中央研究院小學堂 · CC0 1.0';
+    } else if (!jgw && license === 'CC0-1.0' && /^https:\/\/www\.zdic\.net\//.test(sourceUrl)) {
+      sourceLabel = '汉典 · CC0 1.0';
+    } else return null;
+    // Paths are from the exact witness row, not from a character/name guess.
+    let image = typeof path === 'string' && /^(?:assets\/glyphs|archive\/illustrations)\/(?:[\w-]+\/)*[\w.-]+\.(?:svg|png|webp|jpe?g|avif)$/i.test(path) ? path : undefined;
+    if (jgw && image !== 'archive/illustrations/jgw-1203/' + sourceId + '.svg') image = undefined;
+    const citation = jgw ? '档案归字摹本 · JGW ' + sourceId
+      : [...new Set([era, book, number].filter(Boolean))].join(' · ') || sourceId || id;
+    return { period, citation, sourceUrl, sourceLabel, witnessId: id, image, jgw: Boolean(jgw) };
+  }
+
+  // One attested form per available script, in chronological script order.
+  // Prefer the existing default font glyph when it has an exact witness mapping;
+  // otherwise use a raw JGW image or a verified OpenType alternate. Don't
+  // silently fall back to the modern system font if an old-script font fails.
+  function comparisonStages(record, witnesses, witnessFonts = {}) {
+    const defaults = new Map(representatives(record.title));
+    const slots = witnessFonts.slots ?? {};
+    const availablePeriods = witnessFonts.availablePeriods ?? [];
+    return periods.flatMap((name, period) => {
+      if (!record.periods.includes(name)) return [];
+      const candidates = witnesses.map(row => comparisonWitness(row, period)).filter(Boolean);
+      const available = availablePeriods.includes(period);
+      const verified = candidates.flatMap(witness => {
+        const slot = slots[witness.witnessId];
+        return Number.isInteger(slot) && slot >= 0 && slot <= 9 ? [{ witness, slot }] : [];
+      }).sort((a, b) => a.slot - b.slot);
+      const zero = verified.filter(({ slot }) => slot === 0);
+      const exactDefault = zero.length === 1 ? zero[0] : undefined;
+      const alternate = verified.find(({ slot }) => slot > 0 && verified.filter(item => item.slot === slot).length === 1);
+      const local = candidates.filter(witness => witness.image);
+      const localDefault = local.find(witness => witness.image === record.thumbnail) ?? local[0];
+      const rawJgw = local.find(witness => witness.jgw && witness.image === record.thumbnail)
+        ?? local.find(witness => witness.jgw);
+      const stage = (witness, slot) => ({
+        period, citation: witness.citation, sourceUrl: witness.sourceUrl, sourceLabel: witness.sourceLabel,
+        witnessId: witness.witnessId,
+        ...(witness.image ? { image: witness.image } : {}),
+        ...(Number.isInteger(slot) ? { slot } : {}),
+        fontAvailable: !witness.image && available && Number.isInteger(slot)
+      });
+      // A failed font must not hide an available original material image.
+      if (!available && localDefault) return [stage(localDefault)];
+      if (exactDefault) return [stage(exactDefault.witness, exactDefault.slot)];
+      if (rawJgw) return [stage(rawJgw)];
+      if (alternate) return [stage(alternate.witness, alternate.slot)];
+      if (localDefault) return [stage(localDefault)];
+      if (defaults.has(period)) {
+        // The atlas caption describes this default glyph, but no exact witness
+        // ID has been matched. Credit the pinned atlas metadata itself.
+        return [{
+          period, citation: defaults.get(period) || '識印字库代表字形',
+          sourceUrl: atlasMeta + periodKeys[period] + '.js',
+          sourceLabel: '識印字库 · 代表字形题记', slot: 0, fontAvailable: available
+        }];
+      }
+      // The archive still has a record for this script even when resources
+      // fail to load. Keep the stage with its material credit, without ink.
+      return candidates.length ? [stage(candidates[0])] : [];
+    });
+  }
+
   async function definitions({ title: character, chunk }) {
     await Promise.allSettled([
       script(`archive/modern-definitions/${chunk}.js`), script('archive/definitions.js'), script('archive/supplemental-definitions.js')
@@ -121,11 +196,9 @@ window.ZimaiArchive = (() => {
   async function witnessFonts(record) {
     try {
       await script('archive/witness-fonts.js');
-    } catch {
-      return { slots: {}, availablePeriods: [] };
-    }
+    } catch { /* Default atlas representatives may still be available. */ }
     const slots = window.ZimaiWitnessFonts?.[record.title] ?? {};
-    if (!Object.keys(slots).length || !document.fonts) return { slots, availablePeriods: [] };
+    if (!document.fonts) return { slots, availablePeriods: [] };
     const available = await Promise.allSettled(periods.map((period, index) => record.periods.includes(period)
       ? document.fonts.load(`1em "${fontFamilies[index]}"`, record.title)
       : []));
@@ -148,5 +221,5 @@ window.ZimaiArchive = (() => {
     return rows;
   }
 
-  return { periods, load, witnesses, witnessFonts, representatives, definitions, meaningPlayer, get data() { return catalog; } };
+  return { periods, load, witnesses, witnessFonts, representatives, comparisonStages, definitions, meaningPlayer, get data() { return catalog; } };
 })();

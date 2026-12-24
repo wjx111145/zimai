@@ -16,3 +16,15 @@
 - 金文 3,459 字，49 个字体分片。[字形分片](https://github.com/InkStain258/glyph-atlas/tree/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts) · [题记数据](https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/data/meta/bronze.js)
 - 小篆 10,591 字，47 个字体分片。[字形分片](https://github.com/InkStain258/glyph-atlas/tree/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts) · [题记数据](https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/data/meta/seal.js)
 - 隶书 5,679 字，64 个字体分片。[字形分片](https://github.com/InkStain258/glyph-atlas/tree/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts) · [题记数据](https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/data/meta/clerical.js)
+
+## 跨书体代表字形对照
+
+每个字页只为档案中确有材料的书体建立阶段，按甲骨文、金文、小篆、隶书顺序呈现；这是有出处的字形对照，不是对某一件材料到下一件材料的连续造字过程的复原。
+
+在原有 21,832 个字体代表字形（字头 × 书体）基础上，补入 12 个已有独立图档而未进入代表字体的阶段：健（小篆，中央研究院小學堂，`seal-27_5065`，CC0 1.0），以及兆、匡、币、氣、片、畑、番、紟、罔、肜、驪（甲骨文，JGW 数据集归字，CC BY 4.0）。图档直接取各字的原始归档材料，不另画或变形。
+
+正常加载字体时，优先展示已在材料字形映射表中逐件核对且唯一的默认字体字形，并链接该件材料的出处；同一件材料若有独立原图，则使用原图。未核对默认字体材料的 JGW 字形优先使用数据集独立图档，题记显示原始编号，保留数据集归字的性质；无独立图档时可采用已核对的 OpenType 异体字形，但题记与出处须同时切换到对应材料。仍无法将字体默认字形与本站具体材料逐件对应的字形，保留識印原始默认字体、题记及固定版本元数据链接，不宣称已经匹配本站某件材料。
+
+合计覆盖 11,885 个字头、21,844 个阶段，其中 6,098 个字头有至少两种书体。字体或材料图档加载失败时，仍保留书体和出处，优先显示该书体现有独立图档；没有可用原图的阶段显示图形不可用，不以系统现代字体冒充历史字形。该统计基于现有档案及字体加载正常的情形，不代表所有已知古文字材料，也不推断未归字或缺少材料的书体。
+
+完整档案对照选取及出处校验：`node tools/test-crossforms-data.cjs`，包括 12 个补入图档的原始 Git blob 校验、所有阶段与档案材料的书体及来源对应、字体失败时的降级规则。浏览器实际字体加载另行测试。

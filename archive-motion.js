@@ -63,6 +63,108 @@ window.ZimaiArchiveMotion = (() => {
     };
   }
 
+  function comparison(root) {
+    const panels = [...root.querySelectorAll('[data-archive-panel]')];
+    const steps = [...root.querySelectorAll('button[data-archive-step]')];
+    const previous = root.querySelector('[data-comparison-prev]');
+    const next = root.querySelector('[data-comparison-next]');
+    const toggle = root.querySelector('[data-comparison-toggle]');
+    const replay = root.querySelector('[data-comparison-replay]');
+    const status = root.querySelector('[data-comparison-status]');
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let current = 0;
+    let visible = false;
+    let playing = !media.matches;
+    let timer;
+
+    function updateControls() {
+      previous.disabled = current === 0;
+      next.disabled = current === panels.length - 1;
+      toggle.disabled = media.matches;
+      toggle.textContent = current === panels.length - 1 ? '从头播放' : playing ? '暂停' : '继续';
+      const state = media.matches ? '手动切换' : current === panels.length - 1 ? '播放完毕' : playing && visible ? '播放中' : '已暂停';
+      const message = `${current + 1} / ${panels.length} · ${steps[current].textContent} · ${state}`;
+      if (status.textContent !== message) status.textContent = message;
+    }
+
+    function select(index) {
+      current = Math.max(0, Math.min(index, panels.length - 1));
+      panels.forEach((panel, i) => {
+        panel.classList.toggle('is-current', i === current);
+        panel.setAttribute('aria-hidden', String(i !== current));
+        panel.inert = i !== current;
+      });
+      steps.forEach((step, i) => step.setAttribute('aria-pressed', String(i === current)));
+      updateControls();
+    }
+
+    function schedule() {
+      clearTimeout(timer);
+      timer = undefined;
+      updateControls();
+      if (!visible || !playing || media.matches || current >= panels.length - 1) return;
+      timer = setTimeout(() => {
+        select(current + 1);
+        schedule();
+      }, 2800);
+    }
+
+    function seek(index) {
+      playing = false;
+      select(index);
+      schedule();
+    }
+
+    function restart() {
+      playing = !media.matches;
+      select(0);
+      schedule();
+    }
+
+    function motionPreferenceChanged() {
+      if (media.matches) playing = false;
+      schedule();
+    }
+
+    select(0);
+    const stopObserving = observe(root, (active) => {
+      visible = active;
+      schedule();
+    });
+    media.addEventListener('change', motionPreferenceChanged);
+    root.addEventListener('focusin', (event) => {
+      // A source link or step must remain available while being read/focused.
+      if (event.target === toggle || event.target === replay) return;
+      playing = false;
+      schedule();
+    });
+    steps.forEach((step, index) => step.addEventListener('click', () => seek(index)));
+    previous.addEventListener('click', () => seek(current - 1));
+    next.addEventListener('click', () => seek(current + 1));
+    replay.addEventListener('click', restart);
+    toggle.addEventListener('click', () => {
+      if (media.matches) return;
+      if (current === panels.length - 1) return restart();
+      playing = !playing;
+      schedule();
+    });
+    return () => {
+      clearTimeout(timer);
+      stopObserving();
+      media.removeEventListener('change', motionPreferenceChanged);
+    };
+  }
+
+  function imageFallback(image) {
+    const fail = () => {
+      image.hidden = true;
+      image.nextElementSibling.hidden = false;
+    };
+    image.addEventListener('error', fail);
+    if (image.complete && !image.naturalWidth) fail();
+    return () => image.removeEventListener('error', fail);
+  }
+
   function meaning(canvas, characterId, explanation) {
     let disposed = false;
     let visible = false;
@@ -87,7 +189,9 @@ window.ZimaiArchiveMotion = (() => {
   }
 
   function mount(root, characterId, explanation) {
-    const sequences = [...root.querySelectorAll('[data-archive-sequence]')].map(sequence);
+    const sequences = [...root.querySelectorAll('[data-archive-sequence]')].map((element) =>
+      element.querySelector('[data-comparison-toggle]') ? comparison(element) : sequence(element));
+    for (const image of root.querySelectorAll('[data-comparison-image]')) sequences.push(imageFallback(image));
     const canvas = root.querySelector('[data-archive-meaning]');
     if (canvas && explanation) sequences.push(meaning(canvas, characterId, explanation));
     return () => sequences.forEach((stop) => stop());

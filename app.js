@@ -999,7 +999,8 @@ async function renderRoute({ focus = false } = {}) {
       const explanation = window.ZimaiArchiveExplanations[archiveEntry.id];
       main.innerHTML = window.ZimaiArchiveView.entry(archiveEntry, witnesses, {
         selectedWitness, curatorUrl: curated && entryLink(curated.id), backUrl: routeCatalog(),
-        representatives: archive.representatives(archiveEntry.title), definitions, explanation, witnessFonts
+        representatives: archive.representatives(archiveEntry.title), definitions, explanation, witnessFonts,
+        comparisonStages: archive.comparisonStages(archiveEntry, witnesses, witnessFonts)
       });
       stopCurrentPlayback = window.ZimaiArchiveMotion.mount(main, archiveEntry.id, explanation);
       if (selectedWitness) target = [...main.querySelectorAll('[data-archive-witness]')].find((item) => item.dataset.archiveWitness === selectedWitness);
