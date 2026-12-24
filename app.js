@@ -286,10 +286,10 @@ function meaningSceneGlyph(entry) {
   return key && entryGlyphKeys(entry).includes(key) ? glyphs[key] : undefined;
 }
 
-function showSceneFallback(canvas) {
+function showSceneFallback(canvas, phase = 'unavailable') {
   const image = canvas.nextElementSibling.querySelector('[data-scene-image]');
   if (image) image.src = image.dataset.sceneImage;
-  canvas.dataset.phase = 'unavailable';
+  canvas.dataset.phase = phase;
 }
 
 function watchRadicalScene(canvas, entry) {
@@ -298,6 +298,7 @@ function watchRadicalScene(canvas, entry) {
   const observer = new IntersectionObserver(([item]) => {
     if (item.intersectionRatio < .25) return;
     observer.disconnect();
+    showSceneFallback(canvas, 'loading');
     meaningCatalog.load(entry.id).then((scene) => {
       if (!disposed) stop = window.AncientMeaningPlayer.preview(canvas, scene, meaningSceneGlyph(entry));
     }).catch(() => { if (!disposed) showSceneFallback(canvas); });
@@ -492,8 +493,8 @@ function renderStage(frame, entry, imageMode = '') {
     const { label } = meaningCatalog.get(entry.id);
     const target = meaningSceneGlyph(entry);
     return `<div class="meaning-scene">
-      <canvas class="meaning-canvas" width="900" height="450" role="img" aria-label="${escapeHtml(label)}">${escapeHtml(label)}</canvas>
-      <div class="meaning-scene-fallback">${glyphMarkup(target, entry.title, target?.alt, 'fallback')}</div>
+      <canvas class="meaning-canvas" width="900" height="450" role="img" aria-label="${escapeHtml(label)}" data-phase="loading">${escapeHtml(label)}</canvas>
+      <div class="meaning-scene-fallback">${glyphMarkup(target, entry.title, target?.alt, 'lazy')}</div>
       ${target ? `<span class="meaning-scene-source">摹本 · ${externalLink(target.url, target.label)}</span>` : ''}
     </div>`;
   }
@@ -632,6 +633,14 @@ function renderEntry(entry, params) {
           <span id="player-keyboard-hint" class="sr-only">方向键切换段落，空格暂停或继续。</span>
           <span class="frame-position"></span>
         </div>
+        <div class="motion-controls" role="group" aria-label="动画播放控制">
+          <button type="button" class="pill" data-motion-prev>上一段</button>
+          <button type="button" class="pill" data-motion-toggle>暂停</button>
+          <button type="button" class="pill" data-motion-replay>重播</button>
+          <button type="button" class="pill" data-motion-next>下一段</button>
+          <button type="button" class="pill" data-motion-retry hidden>重试动画</button>
+          <span class="motion-status" data-motion-status role="status"></span>
+        </div>
       </div>
       <div class="player-stage dark" id="player-stage"></div>
       <div class="player-copy" id="player-copy" aria-live="polite"></div>
@@ -670,6 +679,12 @@ function renderEntry(entry, params) {
   const copy = main.querySelector('#player-copy');
   const position = main.querySelector('.frame-position');
   const range = main.querySelector('#frame-range');
+  const previous = main.querySelector('[data-motion-prev]');
+  const toggle = main.querySelector('[data-motion-toggle]');
+  const replay = main.querySelector('[data-motion-replay]');
+  const next = main.querySelector('[data-motion-next]');
+  const retry = main.querySelector('[data-motion-retry]');
+  const playbackStatus = main.querySelector('[data-motion-status]');
   const chapterList = player.querySelector('.frame-tabs');
   const tabs = [...chapterList.querySelectorAll('[data-frame-index]')];
   const finalIndex = frames.length - 1;
@@ -701,7 +716,8 @@ function renderEntry(entry, params) {
   let inView = false;
   let playback = validWitness || frameIndex !== null || selectedExample || selectedForm ? 'paused' : 'auto';
   let resumeMode = 'auto';
-  let pauseVisuals = false;
+  let pauseVisuals = playback === 'paused';
+  let staticFrame = pauseVisuals;
   let remaining = null;
   let scheduledAt = 0;
   let activeMeaning = null;
@@ -719,26 +735,50 @@ function renderEntry(entry, params) {
     return Boolean(canvas && index === 0);
   }
 
+  function markSceneUnavailable() {
+    sceneUnavailable = true;
+    showSceneFallback(canvas);
+    if (openingScene()) {
+      playback = 'paused';
+      resumeMode = 'auto';
+    }
+  }
+
   function prepareScene() {
-    if (scenePlayer || sceneUnavailable) return;
+    if (scenePlayer || sceneUnavailable || sceneRequest) return;
     if (loadedScene) {
       scenePlayer = window.AncientMeaningPlayer.mount(canvas, loadedScene, meaningSceneGlyph(entry), {
         onComplete() {
           sceneComplete = true;
+          if (canvas.dataset.phase === 'unavailable') markSceneUnavailable();
           if (playback === 'preview') playback = 'paused';
           synchronizePlayback();
         }
       });
+      if (!scenePlayer.available) markSceneUnavailable();
       return;
     }
-    sceneRequest ??= meaningCatalog.load(entry.id).then((scene) => {
+    showSceneFallback(canvas, 'loading');
+    sceneRequest = meaningCatalog.load(entry.id).then((scene) => {
       loadedScene = scene;
     }).catch(() => {
-      sceneUnavailable = true;
-      if (!disposed) showSceneFallback(canvas);
-    }).then(() => {
+      if (!disposed) markSceneUnavailable();
+    }).finally(() => {
+      sceneRequest = null;
       if (!disposed) synchronizePlayback();
     });
+  }
+
+  function retryOpening() {
+    if (!openingScene() || !sceneUnavailable) return;
+    scenePlayer?.dispose();
+    scenePlayer = null;
+    sceneUnavailable = sceneComplete = false;
+    playback = resumeMode = 'preview';
+    pauseVisuals = false;
+    staticFrame = false;
+    showSceneFallback(canvas, 'loading');
+    synchronizePlayback();
   }
 
   function resetOpening() {
@@ -783,13 +823,29 @@ function renderEntry(entry, params) {
     timer = null;
   }
 
+  function updatePlaybackControls() {
+    previous.disabled = index === 0;
+    next.disabled = index === finalIndex;
+    toggle.disabled = reducedMotion.matches;
+    toggle.textContent = index === finalIndex ? '从头播放' : playback === 'paused' ? '继续' : '暂停';
+    retry.hidden = !(openingScene() && sceneUnavailable);
+    const message = openingScene() && sceneUnavailable ? '动画暂时无法载入，显示静态字形。'
+      : openingScene() && sceneRequest ? '正在载入动画…'
+      : reducedMotion.matches ? '已减少动态效果，可手动切换。'
+      : index === finalIndex ? '播放完毕'
+      : playback === 'paused' ? '已暂停' : '讲解播放';
+    if (playbackStatus.textContent !== message) playbackStatus.textContent = message;
+  }
+
   function synchronizePlayback() {
     if (disposed) return;
     const visible = inView && !document.hidden;
-    const canPlay = visible && !reducedMotion.matches && playback !== 'paused';
-    stage.classList.toggle('is-paused', !visible || reducedMotion.matches || pauseVisuals);
     const opening = openingScene();
     if (opening && visible) prepareScene();
+    const canPlay = visible && !reducedMotion.matches && playback !== 'paused';
+    stage.classList.toggle('is-paused', !visible || reducedMotion.matches || pauseVisuals);
+    stage.classList.toggle('is-static', staticFrame);
+    updatePlaybackControls();
     scenePlayer?.setRunning(opening && canPlay && !sceneComplete);
     if (!canPlay || playback === 'preview') {
       stopTimer(true);
@@ -822,6 +878,7 @@ function renderEntry(entry, params) {
     playback = 'paused';
     resumeMode = 'auto';
     pauseVisuals = false;
+    staticFrame = false;
     stopTimer(false);
     remaining = null;
     clearMeaning();
@@ -864,23 +921,39 @@ function renderEntry(entry, params) {
     scenePlayer?.dispose();
   };
 
-  range.addEventListener('keydown', (event) => {
-    if (event.key !== ' ') return;
-    event.preventDefault();
-    if (playback !== 'paused' && index !== finalIndex) {
-      holdPlayback();
-      return;
-    }
-    if (index === finalIndex) {
-      remaining = null;
-      resumeMode = 'auto';
-      selectFrame(0);
-    }
+  function restartPlayback() {
+    remaining = null;
+    stopTimer(false);
+    playback = reducedMotion.matches ? 'paused' : 'auto';
+    resumeMode = 'auto';
+    pauseVisuals = false;
+    staticFrame = false;
+    if (index === 0) resetOpening();
+    selectFrame(0);
+    synchronizePlayback();
+  }
+
+  function togglePlayback() {
+    if (reducedMotion.matches) return;
+    if (index === finalIndex) return restartPlayback();
+    if (playback !== 'paused') return holdPlayback();
     if (openingScene() && sceneComplete && resumeMode === 'preview') resetOpening();
     playback = resumeMode;
     pauseVisuals = false;
+    staticFrame = false;
     synchronizePlayback();
+  }
+
+  range.addEventListener('keydown', (event) => {
+    if (event.key !== ' ') return;
+    event.preventDefault();
+    togglePlayback();
   });
+  previous.addEventListener('click', () => seek(index - 1));
+  next.addEventListener('click', () => seek(index + 1));
+  toggle.addEventListener('click', togglePlayback);
+  replay.addEventListener('click', restartPlayback);
+  retry.addEventListener('click', retryOpening);
   tabs.forEach((button, i) => button.addEventListener('click', () => seek(i)));
   main.querySelectorAll('[data-meaning-frame]').forEach((button) => button.addEventListener('click', () => {
     seek(Number(button.dataset.meaningFrame));

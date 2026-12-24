@@ -27,3 +27,22 @@ python tools/import-archive.py --glyphs ../../work/glyph-research --unicode ../.
 《说文解字》采用 [Shuowen.org 转录](https://github.com/shuowenjiezi/shuowen)，授权见 [Apache 2.0](definitions/LICENSE-APACHE-2.0.txt)。只以重文收录的字形另行显示。《康熙字典》采用 [Samson Hoi 转录](https://github.com/samsonhoi/kangxi-dictionary/tree/40f3e0d1b543c8d51af25a62f89c8108e8bf55fb)及 [Simon Wiles 页位索引](https://simonwiles.net/projects/kangxi-zidian/)。转录授权见 [MIT](definitions/LICENSE-KANGXI-MIT.txt)。互见字保留对应关系和出处。
 
 本义动画的义项来源与目标摹本登记在 `../archive-explanations.js`。其中「㚕」小篆和「冊」甲骨文取汉典 CC0 字形 `27_E8BB`、`41_EB5E`，移除图角浅色标记后保留笔画轮廓。「㚕」的部件着色沿用源图的两个路径。跨书体动画按归档字头展示代表字形。
+
+### 新增字义意象（車、竹、米、自、林、矢、立、石）
+
+这八条场景沿用原始 JGW v0.3 字形矢量，不修补、不重绘古字笔画。义项和构形解说分别参照《说文解字》及香港中文大学《汉语多功能字库》的对应字页；画面是教学示意，不是历史造字过程的复原。
+
+| 字 | JGW 原始文件编号 | 《说文解字》 | 香港中文大学字库 |
+| --- | --- | --- | --- |
+| 車 | 1000 | [車部](https://www.shuowen.org/view/9465) | [車](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%BB%8A) |
+| 竹 | 0336 | [竹部](https://www.shuowen.org/view/2854) | [竹](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%AB%B9) |
+| 米 | 0545 | [米部](https://www.shuowen.org/view/4455) | [米](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%B1%B3) |
+| 自 | 0266 | [自部](https://www.shuowen.org/view/2215) | [自](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%87%AA) |
+| 林 | 0458 | [林部](https://www.shuowen.org/view/3830) | [林](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9E%97) |
+| 矢 | 0402 | [矢部](https://www.shuowen.org/view/3292) | [矢](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9F%A2) |
+| 立 | 0767 | [立部](https://www.shuowen.org/view/6644) | [立](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%AB%8B) |
+| 石 | 0684 | [石部](https://www.shuowen.org/view/5980) | [石](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9F%B3) |
+
+「竹」的部分甲骨字例有竹、冄异释；「石」的早期字形另有石磬形解释。这两个画面仅示字义，原始归字摹本另列，不做物象向甲骨字形的变形，以免误作确凿的构形证据。「米」的中间笔画解释也不一，本义场景只示谷粒，不复原该笔的具体来历。
+
+新增场景的数据查验：`node tools/prepare-data.cjs --check`；有 Playwright 和 Chromium 时运行 `node tools/test-archive-animation-content.cjs`（可通过 `CHROMIUM_PATH` 指定 Chromium），检查八条来源对应、字形原文件、场景绘制及透明笔形采样。无浏览器时可用已安装的 `@napi-rs/canvas`，追加 `--native-canvas` 进行实际栅格绘制检查（不等同浏览器测试）。

@@ -528,6 +528,301 @@
     ctx.restore();
   }
 
+
+  // These are illustrated subjects (not traced or invented historical glyphs).
+  // In each drawSubject pass only the subject contributes points to the morph.
+  function wheel(ctx, x, y, radius, rotation, far = false) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(rotation);
+    const rim = far ? '#947653' : '#c5a071';
+    ctx.beginPath();
+    ctx.arc(0, 0, radius, 0, turn);
+    ctx.strokeStyle = '#40372a';
+    ctx.lineWidth = 10;
+    ctx.stroke();
+    ctx.strokeStyle = rim;
+    ctx.lineWidth = 5.6;
+    ctx.stroke();
+    for (let i = 0; i < 10; i++) {
+      const a = i * turn / 10;
+      shape(ctx, `M${Math.cos(a) * 6} ${Math.sin(a) * 6} L${Math.cos(a) * (radius - 3)} ${Math.sin(a) * (radius - 3)}`, null, rim, 2.6);
+    }
+    ellipse(ctx, 0, 0, 8, 8, '#a27f55');
+    ellipse(ctx, -1, -1, 3.8, 3.8, '#e4c39b');
+    ctx.restore();
+  }
+
+  function cart(ctx, t, scenery = true) {
+    const x = 300 - 78 * (1 - ramp(t, .04, 3.35));
+    const rotation = (x - 220) / 43;
+    const bob = Math.sin(t * 8) * 1.5;
+    if (scenery) {
+      backdrop(ctx, '#46513a');
+      horizon(ctx, t * 17);
+      shape(ctx, 'M0 210 Q210 197 600 215 V275 Q292 253 0 269 Z', '#71664a');
+      shape(ctx, 'M0 228 Q210 212 600 231 M0 257 Q249 237 600 259', null, '#baa47a58', 1.5);
+      ellipse(ctx, x + 12, 240, 146, 8, '#141b1590');
+      for (let i = 0; i < 16; i++) {
+        const dust = ((i * 47 + t * 51) % 120);
+        ellipse(ctx, x - 70 - dust, 232 - dust * .11 + (i % 4) * 2, 1.5 + i % 3, .9, '#d5c29260');
+      }
+    }
+    ctx.save();
+    ctx.translate(x, 170 + bob);
+    wheel(ctx, 45, 22, 35, rotation, true);
+    shape(ctx, 'M-65 18 L45 20', null, '#7c6244', 10);
+    shape(ctx, 'M-115 -16 L-60 -35 L72 -27 L42 4 L-100 12 Z', '#b49a6b', '#ecd0a2', 1.5);
+    shape(ctx, 'M-115 -16 L-100 12 L42 4 L30 -28 Z', '#876947', '#d8bc91', 1.4);
+    shape(ctx, 'M-114 -16 L-122 -50 L-61 -69 L76 -53 L72 -27 L-60 -35 Z', '#b58c5e', '#ebc79b', 1.7);
+    shape(ctx, 'M-122 -50 L-59 -52 L76 -53 L-61 -69 Z', '#5d4935', '#a98c61', 1.5);
+    for (let i = 0; i < 8; i++) {
+      const px = -116 + i * 17;
+      shape(ctx, `M${px} -47 l6 25`, null, '#65483175', 1.2);
+    }
+    shape(ctx, 'M33 -27 L139 -2 L151 -14 L45 -41 Z', '#aa8354', '#d7b687', 1.6);
+    shape(ctx, 'M136 -2 L154 -15 M122 -7 L139 -20', null, '#ebcfa1', 1.8);
+    wheel(ctx, -62, 29, 43, rotation);
+    ctx.restore();
+  }
+
+  function bambooLeaves(ctx, x, y, angle, scale, color) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(angle);
+    ctx.scale(scale, scale);
+    shape(ctx, 'M0 0 Q13 -10 38 -1 Q18 7 0 0 Z', color, '#bec8a066', .65);
+    shape(ctx, 'M0 0 L32 0', null, '#cdd2ab80', .55);
+    ctx.restore();
+  }
+
+  function bambooPlant(ctx, t, scenery = true) {
+    if (scenery) {
+      backdrop(ctx, '#374a39');
+      horizon(ctx);
+      ellipse(ctx, 300, 253, 135, 9, '#12211c99');
+    }
+    for (let i = 0; i < 5; i++) {
+      const root = 225 + i * 37;
+      const height = [165, 209, 182, 215, 153][i];
+      const sweep = Math.sin(t * 2 + i * .9) * 9;
+      const top = root + (i - 2) * 13 + sweep;
+      const base = 246;
+      const tone = ['#819568', '#a9b880', '#668258', '#9db379', '#78955f'][i];
+      const at = f => [root + (top - root) * f * f, base - height * f];
+      for (let n = 0; n < 6; n++) {
+        const [ax, ay] = at(n / 6);
+        const [bx, by] = at((n + 1) / 6);
+        shape(ctx, `M${ax} ${ay} L${bx} ${by}`, null, '#344b37', 10 - n * .65);
+        shape(ctx, `M${ax} ${ay} L${bx} ${by}`, null, tone, 7.8 - n * .65);
+        shape(ctx, `M${ax - 3} ${ay + 1} h6`, null, '#d4d2a2', 1.3);
+      }
+      for (let j = 0; j < 4; j++) {
+        const [ax, ay] = at(.38 + j * .15);
+        const side = (i + j) % 2 ? -1 : 1;
+        const ex = ax + side * (31 + j * 7) + sweep * .4;
+        const ey = ay - 22 - j * 3;
+        shape(ctx, `M${ax} ${ay} Q${ex - side * 12} ${ay - 6} ${ex} ${ey}`, null, tone, 2);
+        for (let k = 0; k < 5; k++) {
+          const f = .42 + k * .145;
+          const lx = ax + (ex - ax) * f;
+          const ly = ay + (ey - ay) * f;
+          const tilt = Math.sin(t * 2.5 + k + i) * .11;
+          bambooLeaves(ctx, lx, ly, (side > 0 ? 0 : Math.PI) + (k % 2 ? -.5 : .47) + tilt, .7 + k % 2 * .25, k % 2 ? '#a3b581' : '#6f966e');
+        }
+      }
+    }
+  }
+
+  function kernels(ctx, t, scenery = true) {
+    const landed = ramp(t, .1, 3.05);
+    if (scenery) {
+      backdrop(ctx, '#473f30');
+      shape(ctx, 'M0 214 Q220 197 600 218 V300 H0 Z', '#313027');
+      ellipse(ctx, 300, 244, 119, 12, '#101b15a0');
+      // A plain vessel provides context; it is not part of the glyph morph.
+      ellipse(ctx, 300, 209, 100, 21, '#ad8158');
+      ellipse(ctx, 300, 209, 88, 16, '#554332');
+      shape(ctx, 'M200 209 Q218 252 300 255 Q382 252 400 209 Q300 235 200 209 Z', '#96724e', '#cda47c', 1.4);
+      shape(ctx, 'M224 233 Q300 250 376 233', null, '#e8c69b86', 1.6);
+    }
+    for (let i = 0; i < 64; i++) {
+      const f = (i * 23 % 61) / 61;
+      const a = i * 2.39996;
+      const endX = 300 + Math.cos(a) * (22 + 63 * f);
+      const endY = 206 + Math.sin(a) * (4 + 11 * f) - 8 * (1 - f);
+      const progress = ramp(landed, (i % 13) * .025, .60 + (i % 13) * .03);
+      const x = 300 + 37 * Math.sin(a) * (1 - progress) + (endX - 300) * progress;
+      const y = 34 + (i * 17 % 96) * (1 - progress) + (endY - 34) * progress;
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(a + 2 * (1 - progress));
+      ellipse(ctx, 0, 0, 3.9 + f * .9, 2.6, ['#e8c989', '#d0ab63', '#f2d9a0'][i % 3]);
+      shape(ctx, 'M-1 -1 q2 -1 3 0', null, '#fbecd0a0', .65);
+      ctx.restore();
+    }
+  }
+
+  function nose(ctx, t, scenery = true) {
+    const swell = Math.sin(t * 2.7) * 1.8;
+    if (scenery) {
+      backdrop(ctx, '#433b32');
+      // An understated portrait crop frames the nose, without dominating it.
+      shape(ctx, 'M195 36 Q220 12 300 19 Q380 12 405 36 Q438 103 410 196 Q388 252 300 282 Q212 252 190 196 Q162 103 195 36 Z', '#694e3e');
+      shape(ctx, 'M211 87 Q249 75 270 98 M330 98 Q351 75 389 87', null, '#b48d6d', 4);
+      shape(ctx, 'M214 114 Q239 102 262 116 M338 116 Q361 102 386 114', null, '#372e27', 3.2);
+      shape(ctx, 'M264 235 Q299 224 336 235 Q299 247 264 235', '#9a6c58', '#553f33', 1.2);
+      for (let i = 0; i < 3; i++) {
+        const f = (t * .42 + i / 3) % 1;
+        const y = 202 + f * 51;
+        ctx.globalAlpha = Math.sin(Math.PI * f) * .3;
+        shape(ctx, `M${281 - f * 15} ${y} q-8 8 -4 14 M${319 + f * 15} ${y} q8 8 4 14`, null, '#d8e0c6', 1.4);
+      }
+      ctx.globalAlpha = 1;
+    }
+    const skin = ctx.createLinearGradient(253, 169, 348, 169);
+    skin.addColorStop(0, '#94705a');
+    skin.addColorStop(.45, '#ddb390');
+    skin.addColorStop(1, '#a77d63');
+    shape(ctx, `M285 55 Q282 116 265 152 Q${245 - swell} 175 261 193 Q276 205 289 195 Q300 208 311 195 Q324 204 340 193 Q${355 + swell} 175 335 152 Q318 112 315 55 Q300 45 285 55 Z`, skin, '#d8b397', 1.45);
+    shape(ctx, 'M298 66 Q291 126 278 158 Q275 171 281 175', null, '#f2d3b7aa', 2.8);
+    shape(ctx, 'M263 191 Q274 180 287 192 M313 192 Q326 180 337 191', null, '#594139', 5);
+    ellipse(ctx, 299, 178, 16, 6, '#e6bfa0bf');
+  }
+
+  function woodland(ctx, t, scenery = true) {
+    if (scenery) {
+      backdrop(ctx, '#3e5041');
+      horizon(ctx);
+      shape(ctx, 'M0 226 Q130 214 300 230 T600 221 V300 H0 Z', '#304232');
+      for (let i = 0; i < 34; i++) {
+        const x = (i * 83 + 10) % 600;
+        const y = 232 + i * 31 % 62;
+        shape(ctx, `M${x} ${y} q4 -7 9 -7 M${x + 3} ${y} q5 -4 12 -3`, null, '#a6b08170', 1.05);
+      }
+      ellipse(ctx, 300, 249, 151, 10, '#18251b88');
+    }
+    for (const [i, base, h] of [[0, 235, 164], [1, 365, 181]]) {
+      const sway = Math.sin(t * 2.1 + i * 1.4) * 6;
+      const tx = base + sway;
+      const top = 247 - h;
+      const wood = ctx.createLinearGradient(base - 11, 0, base + 13, 0);
+      wood.addColorStop(0, '#765941');
+      wood.addColorStop(.45, '#c09c6a');
+      wood.addColorStop(1, '#8c7051');
+      shape(ctx, `M${base - 9} 245 Q${base - 4} 200 ${tx - 5} ${top + 40} L${tx} ${top} L${tx + 5} ${top + 40} Q${base + 9} 200 ${base + 11} 244 L${base + 32} 251 L${base - 27} 251 Z`, wood, '#d7b17b', 1.4);
+      for (let j = 0; j < 7; j++) {
+        const side = j % 2 ? -1 : 1;
+        const by = top + 28 + j * 9;
+        const ex = tx + side * (26 + (j % 4) * 11) + sway * .3;
+        const ey = by - 28 - (j % 3) * 8;
+        shape(ctx, `M${tx} ${by + 17} Q${tx + side * 12} ${by} ${ex} ${ey}`, null, '#9b7856', 5 - j * .27);
+        for (let k = 0; k < 8; k++) {
+          const a = k * 2.3999 + j;
+          const r = 7 + k * 2.8;
+          const px = ex + Math.cos(a) * r;
+          const py = ey + Math.sin(a) * r * .72;
+          ellipse(ctx, px, py, 13 + k % 3 * 2, 9 + k % 4, ['#74865a', '#8da36f', '#a6b37c', '#566e50'][(k + j) % 4]);
+        }
+      }
+      shape(ctx, `M${base - 5} 241 Q${base} 209 ${tx - 3} ${top + 56}`, null, '#edca916b', 1.55);
+    }
+  }
+
+  function arrow(ctx, t, scenery = true) {
+    const advance = ramp(t, .45, 2.9);
+    const x = 209 + 96 * advance;
+    const lift = -27 * Math.sin(advance * Math.PI);
+    if (scenery) {
+      backdrop(ctx, '#35423c');
+      for (let i = 0; i < 13; i++) {
+        const px = (i * 97 + 600 - t * 80 % 600) % 600;
+        const py = 64 + (i * 39 % 169);
+        shape(ctx, `M${px} ${py} h${35 + i % 4 * 13}`, null, '#c5c9a74b', 1.1);
+      }
+      if (advance > .03 && advance < .98) {
+        shape(ctx, `M${x - 105} ${157 + lift} q-44 2 -77 4 M${x - 112} ${162 + lift} l-48 2`, null, '#d7c39b84', 1.2);
+      }
+    }
+    ctx.save();
+    ctx.translate(x, 150 + lift);
+    ctx.rotate(-.09 * Math.cos(advance * Math.PI));
+    shape(ctx, 'M-125 0 L103 0', null, '#7e5b3f', 7);
+    shape(ctx, 'M-124 -1.5 L103 -1.5', null, '#e2bd86', 2.1);
+    shape(ctx, 'M92 -4 L112 -14 L132 0 L112 14 L92 4 Z', '#b8b5a7', '#eadfc4', 1.5);
+    shape(ctx, 'M104 0 H132 M112 -14 L104 0 L112 14', null, '#736f66', 1.1);
+    shape(ctx, 'M-122 -2 L-111 -22 Q-91 -17 -74 -4 L-87 -2 Z M-122 2 L-111 22 Q-91 17 -74 4 L-87 2 Z', '#b99d75', '#e5d2a9', 1.1);
+    for (let i = 0; i < 5; i++) {
+      const px = -113 + i * 7;
+      shape(ctx, `M${px} -2 l-3 -10 M${px} 2 l-3 10`, null, '#725638', .85);
+    }
+    shape(ctx, 'M-132 -2 L-125 0 L-132 2 M-83 -4 v8 M-79 -4 v8 M90 -4 v8', null, '#f2d9aa', 1.4);
+    ctx.restore();
+  }
+
+  function standing(ctx, t, scenery = true) {
+    const stretch = ramp(t, .1, 2.5);
+    const armX = 26 + 54 * stretch;
+    const armY = 177 - 50 * stretch;
+    if (scenery) {
+      backdrop(ctx, '#3c4537');
+      horizon(ctx);
+      shape(ctx, 'M135 245 H465', null, '#bca88285', 1.7);
+      ellipse(ctx, 300, 246, 81, 8, '#141d1790');
+    }
+    const skin = '#d6ae8a';
+    const cloth = ctx.createLinearGradient(265, 100, 335, 200);
+    cloth.addColorStop(0, '#b99d72');
+    cloth.addColorStop(.6, '#8c7954');
+    cloth.addColorStop(1, '#645a42');
+    ellipse(ctx, 300, 69, 20, 25, skin);
+    shape(ctx, 'M281 69 Q270 37 300 39 Q328 40 319 67 Q311 50 299 52 Q287 53 281 69 Z', '#463b2c');
+    shape(ctx, 'M291 88 H309 L310 102 H290 Z', skin, '#e7c3a2', 1);
+    for (const side of [-1, 1]) {
+      const shoulder = 300 + side * 23;
+      const mid = 300 + side * (armX * .58);
+      const end = 300 + side * armX;
+      shape(ctx, `M${shoulder} 112 Q${mid} ${(112 + armY) / 2} ${end} ${armY}`, null, skin, 15);
+      ellipse(ctx, end + side * 3, armY, 8, 5.8, '#e3b995');
+      shape(ctx, `M${end + side * 2} ${armY - 2} l${side * 7} -2 M${end + side * 2} ${armY + 1} l${side * 8} 0`, null, '#f2c8a5', 1.1);
+      shape(ctx, `M${300 + side * 10} 181 Q${300 + side * 17} 206 ${300 + side * 24} 238`, null, '#786a4d', 17.5);
+      shape(ctx, `M${300 + side * 24} 236 l${side * 12} 5 q${side * 5} 3 ${side * 2} 5 h${-side * 21} Z`, '#a18b61', '#d4b38a', 1.2);
+    }
+    shape(ctx, 'M275 99 Q300 91 325 99 L335 120 L321 132 L315 158 L331 184 Q300 196 269 184 L285 158 L279 132 L265 120 Z', cloth, '#cbb58c', 1.5);
+    shape(ctx, 'M282 103 L304 126 L319 103 M282 156 Q300 159 318 156 M281 180 Q300 186 321 180', null, '#e0c598a6', 1.5);
+    shape(ctx, 'M291 73 q3 1 5 0 M304 73 q3 1 5 0 M296 83 q4 1 8 0', null, '#674e3d', 1.2);
+  }
+
+  function stone(ctx, t, scenery = true) {
+    if (scenery) {
+      backdrop(ctx, '#42463d');
+      horizon(ctx);
+      shape(ctx, 'M0 225 Q145 205 268 222 T600 207 V300 H0 Z', '#394139');
+      ellipse(ctx, 300, 245, 135, 10, '#131d17a0');
+      for (let i = 0; i < 11; i++) {
+        const x = 80 + (i * 61) % 430;
+        const y = 237 + i % 4 * 7;
+        shape(ctx, `M${x - 11} ${y} l7 -10 l13 2 l6 9 Z`, '#777969', '#a8aa9266', .7);
+      }
+    }
+    const mineral = ctx.createLinearGradient(194, 65, 405, 236);
+    mineral.addColorStop(0, '#c4bda0');
+    mineral.addColorStop(.45, '#b4af98');
+    mineral.addColorStop(1, '#676c61');
+    shape(ctx, 'M177 227 L198 154 L224 91 L299 63 L353 78 L397 137 L423 220 L400 239 L208 241 Z', mineral, '#d0c8ac', 1.7);
+    shape(ctx, 'M224 91 L299 63 L353 78 L310 120 L249 131 Z', '#c9c2a6', '#e0d4b9', 1);
+    shape(ctx, 'M310 120 L353 78 L397 137 L423 220 L370 211 Z', '#77796c', '#b2ac95', 1);
+    shape(ctx, 'M198 154 L249 131 L310 120 L370 211 L208 241 L177 227 Z', '#979782');
+    for (let i = 0; i < 13; i++) {
+      const x = 210 + (i * 43) % 170;
+      const y = 137 + (i * 31) % 79;
+      shape(ctx, `M${x} ${y} l${7 + i % 5 * 3} ${-8 + i % 3 * 4}`, null, i % 2 ? '#6b6e5e90' : '#d0c8ac70', 1.35);
+    }
+    ctx.globalAlpha = .1 + .22 * ramp(t, .2, 3.1);
+    shape(ctx, 'M224 91 L299 63 L353 78 L310 120 L249 131 Z', '#f0d9a0');
+    ctx.globalAlpha = 1;
+  }
+
   function scene(paint) {
     return { draw: paint, drawSubject: (ctx, t) => paint(ctx, t, false) };
   }
@@ -543,6 +838,14 @@
     u6b62: scene(foot),
     u9e7f: scene(deer),
     u8c61: scene(elephant),
-    u9f9c: scene(turtle)
+    u9f9c: scene(turtle),
+    u8eca: scene(cart),
+    u7af9: scene(bambooPlant),
+    u7c73: scene(kernels),
+    u81ea: scene(nose),
+    u6797: scene(woodland),
+    u77e2: scene(arrow),
+    u7acb: scene(standing),
+    u77f3: scene(stone)
   });
 })();
