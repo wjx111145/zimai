@@ -145,3 +145,23 @@
 @media (max-width: 390px) {
   .archive-entry-header { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Cross-script comparison: genuine samples only, with visible transport. */
+.archive-comparison-note { color: var(--muted); font-size: .83rem; margin-top: .22rem; }
+.archive-comparison-controls { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; padding: .45rem .55rem; border-top: 1px solid var(--line); }
+.archive-comparison-controls .pill { min-height: 44px; justify-content: center; padding-inline: .65rem; }
+.archive-comparison-controls .pill:disabled { opacity: .5; cursor: default; }
+.archive-comparison-status { flex: 1 1 11rem; font-size: .83rem; color: var(--muted); }
+.archive-form-sequence .archive-sequence-steps button { min-height: 44px; overflow-wrap: anywhere; }
+.archive-form-sequence .archive-sequence-panel { transform: none; transition: opacity .34s ease; }
+.archive-form-sequence .archive-sequence-panel.is-current { z-index: 1; }
+.archive-form-sequence .archive-sequence-panel:not(.is-current) { pointer-events: none; }
+.archive-representative-picture { display: grid; place-items: center; width: min(100%, 8rem); min-height: 5.8rem; }
+.archive-form-sequence .archive-representative-picture { width: clamp(6.8rem, 12vw, 9rem); }
+.archive-representative-picture img { display: block; width: 100%; height: 100%; max-height: 9rem; object-fit: contain; }
+.archive-representative-picture [hidden] { display: none; }
+.archive-representative-unavailable { display: grid; place-items: center; min-height: 5.8rem; color: var(--muted); font-size: .85rem; text-align: center; }
+.archive-representative-list figcaption .text-link, .archive-form-sequence figcaption .text-link { color: var(--red); font-size: .78rem; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  .archive-form-sequence .archive-sequence-panel { transition: none; }
+}

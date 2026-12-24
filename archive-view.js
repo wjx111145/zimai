@@ -101,9 +101,21 @@ window.ZimaiArchiveView = (() => {
     </section>`;
   }
 
+  function comparisonControls(labels) {
+    return `<div class="archive-comparison-controls" role="group" aria-label="字形对照播放控制">
+      <button type="button" class="pill" data-comparison-prev disabled>上一段</button>
+      <button type="button" class="pill" data-comparison-toggle>暂停</button>
+      <button type="button" class="pill" data-comparison-replay>重播</button>
+      <button type="button" class="pill" data-comparison-next>下一段</button>
+      <span class="archive-comparison-status" data-comparison-status role="status">1 / ${labels.length} · ${escape(labels[0])}</span>
+    </div>`;
+  }
+
   function sequenceMarkup(panels, labels, className = '') {
+    const comparison = className === 'archive-form-sequence';
     return `<div class="archive-sequence ${className}" data-archive-sequence>
-      <div class="archive-sequence-stage">${panels.map((panel, index) => `<figure class="archive-sequence-panel${index === 0 ? ' is-current' : ''}" data-archive-panel aria-hidden="${index !== 0}">${panel}</figure>`).join('')}</div>
+      <div class="archive-sequence-stage">${panels.map((panel, index) => `<figure class="archive-sequence-panel${index === 0 ? ' is-current' : ''}" data-archive-panel aria-hidden="${index !== 0}"${comparison && index !== 0 ? ' inert' : ''}>${panel}</figure>`).join('')}</div>
+      ${comparison ? comparisonControls(labels) : ''}
       <div class="archive-sequence-steps" role="group" aria-label="选择查看的字形或部件">${labels.map((label, index) => `<button type="button" data-archive-step aria-pressed="${index === 0}">${escape(label)}</button>`).join('')}</div>
     </div>`;
   }
@@ -131,13 +143,32 @@ window.ZimaiArchiveView = (() => {
     </section>`;
   }
 
+  function representativeShape(stage, title) {
+    const { period, citation, sourceUrl, sourceLabel, slot, fontAvailable } = stage;
+    const image = localGlyph(stage.image);
+    const label = `${scripts[period]}「${title}」摹本`;
+    const unavailable = '<span class="archive-representative-unavailable">字形暂不可显示</span>';
+    let glyph = unavailable;
+    if (image) {
+      glyph = `<div class="archive-representative-picture">
+        <img data-comparison-image src="${escape(image)}" alt="${escape(label)}" width="120" height="120" decoding="async">
+        <span class="archive-representative-unavailable" hidden>字形暂不可显示</span>
+      </div>`;
+    } else if (fontAvailable === true && (slot === undefined || Number.isInteger(slot) && slot >= 0 && slot <= 9)) {
+      glyph = `<span class="archive-representative-shape archive-script-${period}" role="img" aria-label="${escape(label)}"${slot ? ` style="font-feature-settings:'ss0${slot}' 1"` : ''}>${escape(title)}</span>`;
+    }
+    return `${glyph}
+      <figcaption><strong>${scripts[period]}</strong>${citation ? `<span>${escape(citation)}</span>` : ''}
+        ${sourceLink(sourceUrl, sourceLabel || '查看出处')}</figcaption>`;
+  }
+
   function representativesMarkup(items, title) {
     if (!items.length) return '';
-    const shapes = items.map(([period, citation]) => `<span class="archive-representative-shape archive-script-${period}" aria-hidden="true">${escape(title)}</span>
-      <figcaption><strong>${scripts[period]}</strong>${citation ? `<span>${escape(citation)}</span>` : ''}</figcaption>`);
+    const shapes = items.map((stage) => representativeShape(stage, title));
     return `<section class="archive-representatives" aria-labelledby="archive-representatives-heading">
       <h2 id="archive-representatives-heading">${items.length > 1 ? '跨书体字形对照' : '代表字形'}</h2>
-      ${items.length > 1 ? sequenceMarkup(shapes, items.map(([period]) => scripts[period]), 'archive-form-sequence')
+      <p class="archive-comparison-note">按书体排列已收录的字形实例，仅作对照，不代表连续的演变过程。</p>
+      ${items.length > 1 ? sequenceMarkup(shapes, items.map(({ period }) => scripts[period]), 'archive-form-sequence')
       : `<div class="archive-representative-list"><figure>${shapes[0]}</figure></div>`}
     </section>`;
   }
@@ -154,7 +185,10 @@ window.ZimaiArchiveView = (() => {
     const back = internalHref(options.backUrl, '#/catalog');
     const curator = internalHref(options.curatorUrl, '');
     const total = record.witnessCount ?? witnesses.length;
-    const sampleGlyphs = (options.representatives ?? []).filter(([period]) => scripts[period] && Number.isInteger(period));
+    const sampleGlyphs = (Array.isArray(options.comparisonStages) ? options.comparisonStages
+      : (options.representatives ?? []).map(([period, citation]) => ({ period, citation, fontAvailable: true })))
+      .filter((stage) => Number.isInteger(stage?.period) && scripts[stage.period])
+      .sort((left, right) => left.period - right.period);
     const codepoint = record.title.codePointAt(0)?.toString(16).toUpperCase();
     const { explanation, definitions = {} } = options;
     const hasDefinition = Boolean(definitions.modern?.length || definitions.meanings?.length || definitions.supplement?.length || explanation);
