@@ -481,3 +481,184 @@ Object.assign(window.ANCIENT_GLYPHS, {
     "alt": "《说文解字》 · 舟部中的「舟」字形"
   }
 });
+
+// BEGIN GENERATED CURATED FOUR GLYPHS (tools/export-curated-four-glyphs.py)
+Object.assign(window.ANCIENT_GLYPHS, {
+  "field-oracle": {
+    "image": "archive/illustrations/jgw-1203/0979.svg",
+    "period": "甲骨文",
+    "label": "档案归字摹本 · JGW 0979",
+    "source": "Qing-sheng Li、Yu-lin Bian，《Oracle Bone Glyphs: Parametric Vector Dataset》v0.3（DOI:10.5281/zenodo.22467946）· 数据集归字「田」，编号 0979；原始 SVG 未改动",
+    "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0979.svg",
+    "license": "CC BY 4.0",
+    "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0979.svg",
+    "alt": "JGW 0979 数据集归字「田」的甲骨文摹本",
+    "witnessId": "oracle-0979"
+  },
+  "field-bronze": {
+    "image": "assets/glyphs/batch/field-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 二祀弋其卣 · 集成5412 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 商代晚期 · 二祀弋其卣 · 集成5412 · 字形 34_E0A7；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-9.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E7%94%B0/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+    "alt": "商代晚期 · 二祀弋其卣 · 集成5412 中「田」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-34_E0A7"
+  },
+  "field-seal": {
+    "image": "assets/glyphs/batch/field-seal.svg",
+    "period": "小篆",
+    "label": "說文‧田部 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 說文‧田部 · 字形 27_7530；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-4.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E7%94%B0/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧田部 中「田」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_7530"
+  },
+  "field-clerical": {
+    "image": "assets/glyphs/batch/field-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲32 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 西漢 · 老子甲32 · 字形 94_E630；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-13.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E7%94%B0/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "西漢 · 老子甲32 中「田」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-94_E630"
+  },
+  "gate-oracle": {
+    "image": "archive/illustrations/jgw-1203/0849.svg",
+    "period": "甲骨文",
+    "label": "档案归字摹本 · JGW 0849",
+    "source": "Qing-sheng Li、Yu-lin Bian，《Oracle Bone Glyphs: Parametric Vector Dataset》v0.3（DOI:10.5281/zenodo.22467946）· 数据集归字「門」，编号 0849；原始 SVG 未改动",
+    "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0849.svg",
+    "license": "CC BY 4.0",
+    "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0849.svg",
+    "alt": "JGW 0849 数据集归字「門」的甲骨文摹本",
+    "witnessId": "oracle-0849"
+  },
+  "gate-bronze": {
+    "image": "assets/glyphs/batch/gate-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 門且丁簋 · 集成3136 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 商代晚期 · 門且丁簋 · 集成3136 · 字形 33_EEA4；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-37.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E9%96%80/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-37.woff2",
+    "alt": "商代晚期 · 門且丁簋 · 集成3136 中「門」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-33_EEA4"
+  },
+  "gate-seal": {
+    "image": "assets/glyphs/batch/gate-seal.svg",
+    "period": "小篆",
+    "label": "說文‧門部 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 說文‧門部 · 字形 27_9580；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-33.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E9%96%80/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-33.woff2",
+    "alt": "說文‧門部 中「門」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_9580"
+  },
+  "gate-clerical": {
+    "image": "assets/glyphs/batch/gate-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 春秋事語54 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 西漢 · 春秋事語54 · 字形 93_F40B；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-51.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E9%96%80/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-51.woff2",
+    "alt": "西漢 · 春秋事語54 中「門」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-93_F40B"
+  },
+  "cart-oracle": {
+    "image": "archive/illustrations/jgw-1203/1000.svg",
+    "period": "甲骨文",
+    "label": "档案归字摹本 · JGW 1000",
+    "source": "Qing-sheng Li、Yu-lin Bian，《Oracle Bone Glyphs: Parametric Vector Dataset》v0.3（DOI:10.5281/zenodo.22467946）· 数据集归字「車」，编号 1000；原始 SVG 未改动",
+    "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/1000.svg",
+    "license": "CC BY 4.0",
+    "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/1000.svg",
+    "alt": "JGW 1000 数据集归字「車」的甲骨文摹本",
+    "witnessId": "oracle-1000"
+  },
+  "cart-bronze": {
+    "image": "assets/glyphs/batch/cart-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 父己車鼎 · 集成1622 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 商代晚期 · 父己車鼎 · 集成1622 · 字形 34_E378；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-35.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E8%BB%8A/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-35.woff2",
+    "alt": "商代晚期 · 父己車鼎 · 集成1622 中「車」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-34_E378"
+  },
+  "cart-seal": {
+    "image": "assets/glyphs/batch/cart-seal.svg",
+    "period": "小篆",
+    "label": "說文‧車部 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 說文‧車部 · 字形 27_8ECA；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-31.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E8%BB%8A/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-31.woff2",
+    "alt": "說文‧車部 中「車」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_8ECA"
+  },
+  "cart-clerical": {
+    "image": "assets/glyphs/batch/cart-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 縱橫家書72 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 西漢 · 縱橫家書72 · 字形 94_E990；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-48.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E8%BB%8A/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-48.woff2",
+    "alt": "西漢 · 縱橫家書72 中「車」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-94_E990"
+  },
+  "forest-oracle": {
+    "image": "archive/illustrations/jgw-1203/0458.svg",
+    "period": "甲骨文",
+    "label": "档案归字摹本 · JGW 0458",
+    "source": "Qing-sheng Li、Yu-lin Bian，《Oracle Bone Glyphs: Parametric Vector Dataset》v0.3（DOI:10.5281/zenodo.22467946）· 数据集归字「林」，编号 0458；原始 SVG 未改动",
+    "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0458.svg",
+    "license": "CC BY 4.0",
+    "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0458.svg",
+    "alt": "JGW 0458 数据集归字「林」的甲骨文摹本",
+    "witnessId": "oracle-0458"
+  },
+  "forest-bronze": {
+    "image": "assets/glyphs/batch/forest-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 林亞艅卣 · 集成5013 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 商代晚期 · 林亞艅卣 · 集成5013 · 字形 32_EA53；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-5.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E6%9E%97/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-5.woff2",
+    "alt": "商代晚期 · 林亞艅卣 · 集成5013 中「林」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-32_EA53"
+  },
+  "forest-seal": {
+    "image": "assets/glyphs/batch/forest-seal.svg",
+    "period": "小篆",
+    "label": "說文‧林部 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 說文‧林部 · 字形 27_6797；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-3.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E6%9E%97/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧林部 中「林」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_6797"
+  },
+  "forest-clerical": {
+    "image": "assets/glyphs/batch/forest-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 縱橫家書57 · 由已核验字体轮廓导出",
+    "source": "汉典字形资料 · 西漢 · 縱橫家書57 · 字形 92_E975；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-8.woff2，slot 0），非原始图档",
+    "url": "https://www.zdic.net/hans/%E6%9E%97/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-8.woff2",
+    "alt": "西漢 · 縱橫家書57 中「林」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-92_E975"
+  }
+});
+// END GENERATED CURATED FOUR GLYPHS

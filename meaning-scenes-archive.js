@@ -528,6 +528,100 @@
     ctx.restore();
   }
 
+  function wheel(ctx, x, y, radius, rotation, far = false) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(rotation);
+    const rim = far ? '#947653' : '#c5a071';
+    ctx.beginPath();
+    ctx.arc(0, 0, radius, 0, turn);
+    ctx.strokeStyle = '#40372a';
+    ctx.lineWidth = 10;
+    ctx.stroke();
+    ctx.strokeStyle = rim;
+    ctx.lineWidth = 5.6;
+    ctx.stroke();
+    for (let i = 0; i < 10; i++) {
+      const a = i * turn / 10;
+      shape(ctx, `M${Math.cos(a) * 6} ${Math.sin(a) * 6} L${Math.cos(a) * (radius - 3)} ${Math.sin(a) * (radius - 3)}`, null, rim, 2.6);
+    }
+    ellipse(ctx, 0, 0, 8, 8, '#a27f55');
+    ellipse(ctx, -1, -1, 3.8, 3.8, '#e4c39b');
+    ctx.restore();
+  }
+
+  function cart(ctx, t, scenery = true) {
+    const x = 300 - 78 * (1 - ramp(t, .04, 3.35));
+    const rotation = (x - 220) / 43;
+    const bob = Math.sin(t * 8) * 1.5;
+    if (scenery) {
+      backdrop(ctx, '#46513a');
+      horizon(ctx, t * 17);
+      shape(ctx, 'M0 210 Q210 197 600 215 V275 Q292 253 0 269 Z', '#71664a');
+      shape(ctx, 'M0 228 Q210 212 600 231 M0 257 Q249 237 600 259', null, '#baa47a58', 1.5);
+      ellipse(ctx, x + 12, 240, 146, 8, '#141b1590');
+      for (let i = 0; i < 16; i++) {
+        const dust = ((i * 47 + t * 51) % 120);
+        ellipse(ctx, x - 70 - dust, 232 - dust * .11 + (i % 4) * 2, 1.5 + i % 3, .9, '#d5c29260');
+      }
+    }
+    ctx.save();
+    ctx.translate(x, 170 + bob);
+    wheel(ctx, 45, 22, 35, rotation, true);
+    shape(ctx, 'M-65 18 L45 20', null, '#7c6244', 10);
+    shape(ctx, 'M-115 -16 L-60 -35 L72 -27 L42 4 L-100 12 Z', '#b49a6b', '#ecd0a2', 1.5);
+    shape(ctx, 'M-115 -16 L-100 12 L42 4 L30 -28 Z', '#876947', '#d8bc91', 1.4);
+    shape(ctx, 'M-114 -16 L-122 -50 L-61 -69 L76 -53 L72 -27 L-60 -35 Z', '#b58c5e', '#ebc79b', 1.7);
+    shape(ctx, 'M-122 -50 L-59 -52 L76 -53 L-61 -69 Z', '#5d4935', '#a98c61', 1.5);
+    for (let i = 0; i < 8; i++) {
+      const px = -116 + i * 17;
+      shape(ctx, `M${px} -47 l6 25`, null, '#65483175', 1.2);
+    }
+    shape(ctx, 'M33 -27 L139 -2 L151 -14 L45 -41 Z', '#aa8354', '#d7b687', 1.6);
+    shape(ctx, 'M136 -2 L154 -15 M122 -7 L139 -20', null, '#ebcfa1', 1.8);
+    wheel(ctx, -62, 29, 43, rotation);
+    ctx.restore();
+  }
+
+  function woodland(ctx, t, scenery = true) {
+    if (scenery) {
+      backdrop(ctx, '#3e5041');
+      horizon(ctx);
+      shape(ctx, 'M0 226 Q130 214 300 230 T600 221 V300 H0 Z', '#304232');
+      for (let i = 0; i < 34; i++) {
+        const x = (i * 83 + 10) % 600;
+        const y = 232 + i * 31 % 62;
+        shape(ctx, `M${x} ${y} q4 -7 9 -7 M${x + 3} ${y} q5 -4 12 -3`, null, '#a6b08170', 1.05);
+      }
+      ellipse(ctx, 300, 249, 151, 10, '#18251b88');
+    }
+    for (const [i, base, h] of [[0, 235, 164], [1, 365, 181]]) {
+      const sway = Math.sin(t * 2.1 + i * 1.4) * 6;
+      const tx = base + sway;
+      const top = 247 - h;
+      const wood = ctx.createLinearGradient(base - 11, 0, base + 13, 0);
+      wood.addColorStop(0, '#765941');
+      wood.addColorStop(.45, '#c09c6a');
+      wood.addColorStop(1, '#8c7051');
+      shape(ctx, `M${base - 9} 245 Q${base - 4} 200 ${tx - 5} ${top + 40} L${tx} ${top} L${tx + 5} ${top + 40} Q${base + 9} 200 ${base + 11} 244 L${base + 32} 251 L${base - 27} 251 Z`, wood, '#d7b17b', 1.4);
+      for (let j = 0; j < 7; j++) {
+        const side = j % 2 ? -1 : 1;
+        const by = top + 28 + j * 9;
+        const ex = tx + side * (26 + (j % 4) * 11) + sway * .3;
+        const ey = by - 28 - (j % 3) * 8;
+        shape(ctx, `M${tx} ${by + 17} Q${tx + side * 12} ${by} ${ex} ${ey}`, null, '#9b7856', 5 - j * .27);
+        for (let k = 0; k < 8; k++) {
+          const a = k * 2.3999 + j;
+          const r = 7 + k * 2.8;
+          const px = ex + Math.cos(a) * r;
+          const py = ey + Math.sin(a) * r * .72;
+          ellipse(ctx, px, py, 13 + k % 3 * 2, 9 + k % 4, ['#74865a', '#8da36f', '#a6b37c', '#566e50'][(k + j) % 4]);
+        }
+      }
+      shape(ctx, `M${base - 5} 241 Q${base} 209 ${tx - 3} ${top + 56}`, null, '#edca916b', 1.55);
+    }
+  }
+
   function scene(paint) {
     return { draw: paint, drawSubject: (ctx, t) => paint(ctx, t, false) };
   }
@@ -543,6 +637,10 @@
     u6b62: scene(foot),
     u9e7f: scene(deer),
     u8c61: scene(elephant),
-    u9f9c: scene(turtle)
+    u9f9c: scene(turtle),
+    field: scene(field),
+    gate: scene(door),
+    cart: scene(cart),
+    forest: scene(woodland)
   });
 })();
