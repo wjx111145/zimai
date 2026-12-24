@@ -6,7 +6,7 @@ window.ZimaiArchive = (() => {
   const requests = new Map();
   const idFor = (character) => `u${character.codePointAt(0).toString(16)}`;
   let catalog;
-  let typography;
+  let fontStyles;
 
   function script(path) {
     if (!requests.has(path)) {
@@ -72,27 +72,31 @@ window.ZimaiArchive = (() => {
   }
 
   async function load(curated) {
-    if (!catalog) {
-      await Promise.all([script('archive/index.js'), loadTypography()]);
-      catalog ??= compile(window.ZimaiArchiveIndex, curated);
-    }
+    await Promise.all([script('archive/index.js'), loadTypography()]);
+    catalog ??= compile(window.ZimaiArchiveIndex, curated);
     return catalog;
   }
 
+  function stylesheet() {
+    fontStyles ??= new Promise((resolve, reject) => {
+      const style = document.createElement('link');
+      style.rel = 'stylesheet';
+      style.href = 'archive/typography/fonts.css';
+      style.dataset.archiveFonts = '';
+      style.onload = resolve;
+      style.onerror = () => {
+        fontStyles = undefined;
+        style.remove();
+        reject(new Error('Cannot load archive fonts'));
+      };
+      document.head.append(style);
+    });
+    return fontStyles;
+  }
+
   async function loadTypography() {
-    typography ??= Promise.allSettled([
-      script('archive/typography/index.js'),
-      new Promise((resolve, reject) => {
-        const style = document.createElement('link');
-        style.rel = 'stylesheet';
-        style.href = 'archive/typography/fonts.css';
-        style.dataset.archiveFonts = '';
-        style.onload = resolve;
-        style.onerror = reject;
-        document.head.append(style);
-      })
-    ]);
-    await typography;
+    // Typography is optional. Cache successful resources, not failed attempts.
+    await Promise.allSettled([script('archive/typography/index.js'), stylesheet()]);
   }
 
   function representatives(character) {

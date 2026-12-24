@@ -21,7 +21,7 @@ const entryLink = (id) => `#/entry/${encodeURIComponent(id)}`;
 let stopCurrentPlayback = () => {};
 let catalogIndex;
 let routeRevision = 0;
-let archiveUnavailable = false;
+let indexedCatalogEntries;
 
 function getEntry(id) {
   return entries.find((entry) => entry.id === id);
@@ -336,7 +336,10 @@ function renderRadicalPreview(container, entry, group, period, stopPreview) {
 function renderCatalog(params) {
   const catalogEntries = archive.data?.searchable ?? entries;
   const catalogRadicals = { ...archive.data?.radicalMap, ...radicals };
-  catalogIndex ??= window.AncientCatalogSearch.create(catalogEntries, glyphs, catalogRadicals);
+  if (indexedCatalogEntries !== catalogEntries) {
+    catalogIndex = window.AncientCatalogSearch.create(catalogEntries, glyphs, catalogRadicals);
+    indexedCatalogEntries = catalogEntries;
+  }
   const parts = [...new Set(entries.flatMap((entry) => entry.parts))];
   const periods = [...new Set([...archive.periods, ...entries.flatMap((entry) => entry.periods)])];
   const radicalGroups = new Map(Object.values(catalogRadicals).reverse()
@@ -352,7 +355,7 @@ function renderCatalog(params) {
   main.innerHTML = `<section class="wrap inner" aria-labelledby="catalog-heading">
     <h1 id="catalog-heading">查字</h1>
     <p class="inner-desc">输入汉字、读音、文例或材料编号，也可以按字部、部件或书体浏览。</p>
-    ${archiveUnavailable ? '<p class="inner-desc">材料索引暂时无法载入，刷新后可重试。</p>' : ''}
+    ${!archive.data ? '<p class="inner-desc" role="status">材料索引暂时无法载入，目前仅显示精选字条。 <button type="button" class="pill" data-archive-retry>重试</button></p>' : ''}
     <div class="catalog-controls">
       <div class="field-search"><label for="catalog-query">搜索</label>${searchForm('catalog-query', params.get('q') || '', true)}</div>
       <div class="field"><label for="radical-filter">字部</label><select id="radical-filter"><option value="">全部字部</option>${[...radicalGroups].map(([number, name]) => `<option value="${number}">${escapeHtml(name)}</option>`).join('')}</select></div>
@@ -947,6 +950,10 @@ function renderSources() {
   </article>`;
 }
 
+function archiveError(message) {
+  return `<section class="wrap inner"><h1>${message}</h1><p class="inner-desc"><button type="button" class="pill" data-archive-retry>重试</button> <a class="text-link" href="#/catalog">回字库查找</a></p></section>`;
+}
+
 async function renderRoute({ focus = false } = {}) {
   const revision = ++routeRevision;
   stopCurrentPlayback();
@@ -968,16 +975,17 @@ async function renderRoute({ focus = false } = {}) {
   });
   const archiveRoute = section === 'entry' && !entry && /^u[0-9a-f]{4,6}$/.test(entryId ?? '');
   const unidentifiedRoute = section === 'unidentified';
-  if ((section === 'catalog' || archiveRoute || unidentifiedRoute) && !archive.data && !archiveUnavailable) {
-    main.innerHTML = '<section class="wrap inner" aria-busy="true"><p role="status">正在载入古汉字材料…</p></section>';
+  if (section === 'catalog' || archiveRoute || unidentifiedRoute) {
+    if (!archive.data) main.innerHTML = '<section class="wrap inner" aria-busy="true"><p role="status">正在载入古汉字材料…</p></section>';
     try { await archive.load(entries); }
-    catch { archiveUnavailable = true; }
+    catch { /* The next navigation or explicit retry can reload the index. */ }
     if (revision !== routeRevision) return;
   }
   const archiveEntry = archiveRoute && archive.data?.byId.get(entryId);
   if (section === 'catalog') renderCatalog(params);
   else if (section === 'sources') renderSources();
-  else if (unidentifiedRoute) main.innerHTML = window.ZimaiArchiveView.unidentified(archive.data?.meta.unidentifiedWitnesses ?? []);
+  else if ((archiveRoute || unidentifiedRoute) && !archive.data) main.innerHTML = archiveError('古汉字材料暂时无法载入');
+  else if (unidentifiedRoute) main.innerHTML = window.ZimaiArchiveView.unidentified(archive.data.meta.unidentifiedWitnesses ?? []);
   else if (entry) target = renderEntry(entry, params);
   else if (archiveEntry) {
     if (!main.querySelector('[aria-busy]')) main.innerHTML = '<section class="wrap inner" aria-busy="true"><p role="status">正在载入这个字的材料…</p></section>';
@@ -997,7 +1005,7 @@ async function renderRoute({ focus = false } = {}) {
       if (selectedWitness) target = [...main.querySelectorAll('[data-archive-witness]')].find((item) => item.dataset.archiveWitness === selectedWitness);
     } catch {
       if (revision !== routeRevision) return;
-      main.innerHTML = '<section class="wrap inner"><h1>字形材料暂时无法载入</h1><a class="text-link" href="#/catalog">回字库查找</a></section>';
+      main.innerHTML = archiveError('字形材料暂时无法载入');
     }
   }
   else if (section === 'entry') {
@@ -1018,6 +1026,11 @@ document.getElementById('skip-link').addEventListener('click', (event) => {
 });
 main.addEventListener('click', (event) => {
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+  if (event.target.closest('[data-archive-retry]')) {
+    event.preventDefault();
+    renderRoute({ focus: true });
+    return;
+  }
   const quote = event.target.closest('a.meaning-quote');
   if (quote?.hash !== location.hash) return;
   event.preventDefault();
