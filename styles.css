@@ -284,8 +284,9 @@ main:focus { outline: none; }
 .frame-link { background: transparent; border: 0; padding: .25rem 0; color: var(--red); text-decoration: underline; text-underline-offset: .23em; margin-top: .4rem; font-size: .9rem; }
 .player-controls { grid-column: 1 / -1; padding: .65rem 1.1rem; border-bottom: 1px solid var(--line); }
 .player-control-row { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }
-.frame-tabs button { padding-inline: .6rem; border: 1px solid var(--line); background: transparent; }
-.frame-tabs button:hover { border-color: var(--red); }
+.player-play-toggle, .frame-tabs button { padding-inline: .6rem; border: 1px solid var(--line); background: transparent; }
+.player-play-toggle:hover, .frame-tabs button:hover { border-color: var(--red); }
+.player-play-toggle { min-height: 36px; font-size: .85rem; white-space: nowrap; }
 .player-controls input[type='range'] { min-width: 86px; flex: 1; accent-color: var(--red); }
 .frame-position { min-width: 2.75rem; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; font-size: .9rem; }
 .frame-tabs { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .36rem; padding: .65rem 1.1rem; border-top: 1px solid var(--line); }
