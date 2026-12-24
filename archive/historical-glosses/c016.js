@@ -1,0 +1,42 @@
+'use strict';
+
+// Independently written plain-language glosses of the cited historical records.
+window.ZimaiHistoricalGlossShards ??= Object.create(null);
+window.ZimaiHistoricalGlossShards.c016 = {
+  "欚": [
+    {
+      "text": "江中航行的一种大船。",
+      "source": {
+        "kind": "shuowen",
+        "text": "江中大船名。",
+        "label": "《说文解字》",
+        "section": "卷六 · 木部",
+        "url": "https://www.shuowen.org/view/3772"
+      }
+    }
+  ],
+  "歖": [
+    {
+      "text": "突然感到欣喜。",
+      "source": {
+        "kind": "shuowen",
+        "text": "卒喜也。",
+        "label": "《说文解字》",
+        "section": "卷八 · 欠部",
+        "url": "https://www.shuowen.org/view/5528"
+      }
+    }
+  ],
+  "汓": [
+    {
+      "text": "浮在水面上行进。",
+      "source": {
+        "kind": "shuowen",
+        "text": "浮行水上也。",
+        "label": "《说文解字》",
+        "section": "卷十一 · 水部",
+        "url": "https://www.shuowen.org/view/7254"
+      }
+    }
+  ]
+};

@@ -178,8 +178,53 @@ window.ZimaiArchive = (() => {
     });
   }
 
+  // A missing manifest/shard is not evidence that a gloss has not been written.
+  // Failed network requests and scripts that did not register valid data retry
+  // on the next detail navigation (successful loads remain cached).
+  async function historicalResource(path, read, validate) {
+    try {
+      await script(path);
+      const value = read();
+      if (validate(value)) return value;
+      throw new Error(`Invalid historical gloss resource ${path}`);
+    } catch (error) {
+      requests.delete(path);
+      throw error;
+    }
+  }
+
+  async function historicalGlosses(character, chunk, sources) {
+    const pending = { historicalGlosses: [], historicalGlossStatus: 'pending' };
+    try {
+      const chunks = await historicalResource(
+        'archive/historical-glosses/index.js', () => window.ZimaiHistoricalGlossIndex?.chunks,
+        value => Array.isArray(value) && value.every(item => typeof item === 'string' && /^c\d+$/u.test(item))
+      );
+      if (!chunks.includes(chunk)) return pending;
+      const shardPath = `archive/historical-glosses/${chunk}.js`;
+      const rows = await historicalResource(
+        shardPath, () => window.ZimaiHistoricalGlossShards?.[chunk],
+        value => value && typeof value === 'object' && !Array.isArray(value)
+      );
+      if (!Object.prototype.hasOwnProperty.call(rows, character)) return pending;
+      const glosses = rows[character];
+      const fields = ['text', 'label', 'section', 'url'];
+      if (!Array.isArray(glosses) || !glosses.length || !glosses.every(row =>
+        typeof row?.text === 'string' && row.text.trim() && typeof row.source?.url === 'string' &&
+        /^https:\/\//u.test(row.source.url) &&
+        Object.prototype.hasOwnProperty.call(sources, row.source.kind) &&
+        sources[row.source.kind].some(original => fields.every(field => original[field] === row.source[field])))) {
+        requests.delete(shardPath);
+        throw new Error(`Unverified historical gloss for ${character}`);
+      }
+      return { historicalGlosses: glosses, historicalGlossStatus: 'present' };
+    } catch {
+      return { historicalGlosses: [], historicalGlossStatus: 'unavailable' };
+    }
+  }
+
   async function definitions({ title: character, chunk }) {
-    await Promise.allSettled([
+    const loaded = await Promise.allSettled([
       script(`archive/modern-definitions/${chunk}.js`), script('archive/definitions.js'), script('archive/supplemental-definitions.js')
     ]);
     const modern = window.ZimaiModernDefinitions?.[character] ?? [];
@@ -188,9 +233,14 @@ window.ZimaiArchive = (() => {
     const forms = sources.filter((item) => item.section.includes('重文'));
     const meanings = sources.filter((item) => !item.section.includes('重文'));
     const related = supplement.map(([text, label, section, url]) => ({ text, label, section, url }));
-    return { modern, forms, meanings,
-      references: related.filter(({ section }) => section.startsWith('字书互见')),
-      supplement: related.filter(({ section }) => !section.startsWith('字书互见')) };
+    const references = related.filter(({ section }) => section.startsWith('字书互见'));
+    const supplemental = related.filter(({ section }) => !section.startsWith('字书互见'));
+    const definitionsUnavailable = loaded.some(result => result.status === 'rejected');
+    // This layer supplements historical records, never modifies or replaces official modern rows.
+    const historical = !modern.length && (meanings.length || supplemental.length)
+      ? await historicalGlosses(character, chunk, { shuowen: meanings, supplemental })
+      : { historicalGlosses: [], historicalGlossStatus: 'not-applicable' };
+    return { modern, forms, meanings, references, supplement: supplemental, definitionsUnavailable, ...historical };
   }
 
   async function witnessFonts(record) {

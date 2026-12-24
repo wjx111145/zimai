@@ -19,6 +19,7 @@
   - 部首与普通话读音：Unicode 17.0.0 Unihan（`kRSUnicode` / `kMandarin`）
   - 古字书释文：《说文解字》（Shuowen.org）与《康熙字典》（Samson Hoi 转录 + 同文书局页位索引）
   - 现代释义：《重編國語辭典修訂本》（按原字头与读音摘录，保留书证）
+  - 古义白话释读：依据已收古字书原文独立整理，与现代辞典释义分开展示，保留逐条出处
 
 ## 主要功能
 
@@ -30,7 +31,7 @@
 ## 技术架构与目录结构
 
 - **纯静态零构建前端**：HTML / CSS / 原生 JavaScript，无需打包工具即可通过任意静态托管（如 GitHub Pages）发布。
-- **按需懒加载**：首屏仅加载核心视图与精选索引，进入字库、词条详情或查阅释义时再按分片（`archive/shards/*.js`、`archive/modern-definitions/*.js`）及字体分片（`archive/typography/*.woff2`）动态加载。
+- **按需懒加载**：首屏仅加载核心视图与精选索引，进入字库、词条详情或查阅释义时再按分片（`archive/shards/*.js`、`archive/modern-definitions/*.js`、`archive/historical-glosses/*.js`）及字体分片（`archive/typography/*.woff2`）动态加载。
 - **无障碍设计**：支持跳转正文链接、语义化地标与 ARIA 状态提示。
 
 ```text
