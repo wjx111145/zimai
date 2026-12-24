@@ -471,15 +471,50 @@ function renderComparedGlyph(glyph, annotation, imageMode) {
   </figure>`;
 }
 
+// Keep labels on the outside of the original glyph, reserving room for
+// neighbouring labels without changing the actual highlighted rectangles.
+function layoutShapeLabels(boxes) {
+  const gap = 28; // percent of glyph height; clears one line even in compact previews
+  const lanes = { left: [], right: [] };
+  const labels = boxes.map((box, index) => {
+    const x = box.x + box.w / 2;
+    return { index, x, y: box.y + box.h / 2,
+      preferred: x < 40 || (x <= 60 && index % 2 === 1) ? 'left' : 'right' };
+  });
+  // Give strongly left/right features priority; flexible central features can
+  // move to the opposite side when their preferred lane is occupied.
+  for (const item of [...labels].sort((a, b) => Math.abs(b.x - 50) - Math.abs(a.x - 50))) {
+    const other = item.preferred === 'left' ? 'right' : 'left';
+    const clear = side => lanes[side].every(label => Math.abs(label.y - item.y) >= gap);
+    item.side = !clear(item.preferred) && clear(other) ? other : item.preferred;
+    lanes[item.side].push(item);
+  }
+  for (const lane of Object.values(lanes)) {
+    lane.sort((a, b) => a.y - b.y);
+    if (!lane.length) continue;
+    const spacing = Math.min(gap, 100 / Math.max(1, lane.length - 1));
+    let previous = -spacing;
+    for (const item of lane) {
+      item.top = Math.max(item.y, previous + spacing);
+      previous = item.top;
+    }
+    // Center any displaced group, staying within the original glyph height.
+    const adjustment = lane.reduce((sum, item) => sum + item.y - item.top, 0) / lane.length;
+    const shift = Math.max(-lane[0].top, Math.min(100 - lane.at(-1).top, adjustment));
+    for (const item of lane) item.top = Math.round((item.top + shift) * 1000) / 1000;
+  }
+  return labels;
+}
+
 function renderShapeMarks(glyph, marks, imageMode) {
+  const labels = layoutShapeLabels(marks.boxes);
   const image = escapeHtml(glyph.image);
   const mask = imageMode === 'stage' ? '' : `;--ink-mask:url('${image}')`;
   return `<div class="shape-evidence" style="--ink-ratio:${marks.ratio}${mask}"${imageMode === 'stage' ? ` data-stage-mask="${image}"` : ''}>
     ${glyphMarkup(glyph, '', glyph.alt, imageMode)}
     ${marks.boxes.map(({ label, x, y, w, h }, index) => {
-      const center = x + w / 2;
-      const labelOnLeft = center < 40 || (center <= 60 && index % 2 === 1);
-      return `<span class="shape-mark${labelOnLeft ? ' mark-label-left' : ''}" aria-hidden="true" style="--x:${x}%;--y:${y}%;--w:${w}%;--h:${h}%;--mark-order:${index}">
+      const { side, top } = labels[index];
+      return `<span class="shape-mark${side === 'left' ? ' mark-label-left' : ''}" aria-hidden="true" style="--x:${x}%;--y:${y}%;--w:${w}%;--h:${h}%;--label-y:${top}%;--mark-order:${index}">
         <span class="shape-mark-outline"></span>
         <span class="shape-mark-label">${escapeHtml(label)}</span>
       </span>`;
