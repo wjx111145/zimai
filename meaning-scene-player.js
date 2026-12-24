@@ -15,7 +15,11 @@ window.AncientMeaningPlayer = (() => {
       const script = document.createElement('script');
       script.src = maskScript.href;
       script.addEventListener('load', () => resolve(window.ANCIENT_MEANING_GLYPH_MASKS), { once: true });
-      script.addEventListener('error', reject, { once: true });
+      script.addEventListener('error', (error) => {
+        bundledMasks = undefined;
+        script.remove();
+        reject(error);
+      }, { once: true });
       document.head.append(script);
     });
     return bundledMasks;
@@ -143,8 +147,13 @@ window.AncientMeaningPlayer = (() => {
     }
   }
 
-  function mount(canvas, scene, glyph, { onComplete } = {}) {
-    const context = canvas.getContext('2d');
+  function mount(canvas, scene, glyph, { onComplete, noMorph = false } = {}) {
+    let context;
+    try { context = canvas.getContext('2d'); } catch { /* Canvas unavailable. */ }
+    if (!context) {
+      canvas.dataset.phase = 'unavailable';
+      return { available: false, setRunning() {}, reset() {}, dispose() {} };
+    }
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const scale = canvas.width / 600;
     let elapsed = 0;
@@ -152,11 +161,11 @@ window.AncientMeaningPlayer = (() => {
     let animation = null;
     let running = false;
     let preparation = null;
-    let morph;
+    let morph = noMorph ? null : undefined;
     let waited = 0;
 
     function ensureMorph() {
-      if (preparation || morph !== undefined) return;
+      if (noMorph || preparation || morph !== undefined) return;
       const attempt = new AbortController();
       preparation = attempt;
       prepareMorph(scene, glyph, attempt.signal).catch(() => null).then((prepared) => {
@@ -167,7 +176,14 @@ window.AncientMeaningPlayer = (() => {
     }
 
     function paint(time) {
-      if (!context) return;
+      if ((motion.matches && glyph?.image) || (noMorph && time >= gatherTime)) {
+        canvas.dataset.phase = 'static';
+        return;
+      }
+      if (glyph?.image && !noMorph && morph === null && time >= gatherTime) {
+        canvas.dataset.phase = 'unavailable';
+        return;
+      }
       context.setTransform(scale, 0, 0, scale, 0, 0);
       context.clearRect(0, 0, 600, 300);
       context.save();
@@ -224,13 +240,13 @@ window.AncientMeaningPlayer = (() => {
       elapsed = 0;
       waited = 0;
       previous = null;
-      if (morph === null) morph = undefined;
+      if (morph === null && !noMorph) morph = undefined;
       updatePreference();
     }
 
     motion.addEventListener('change', updatePreference);
     reset();
-    return { setRunning, reset, dispose() {
+    return { available: true, setRunning, reset, dispose() {
       setRunning(false);
       preparation?.abort();
       motion.removeEventListener('change', updatePreference);

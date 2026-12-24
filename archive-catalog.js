@@ -134,8 +134,16 @@ window.ZimaiArchive = (() => {
     return { slots, availablePeriods };
   }
 
+  const archiveMeaningBundles = new Set(['nature', 'animals', 'objects', 'materials', 'human']);
+
   async function meaningPlayer(id) {
-    await Promise.all([script('meaning-scene-player.js'), script('meaning-scenes-archive.js')]);
+    const bundle = window.ZimaiArchiveExplanations?.[id]?.bundle;
+    if (bundle !== undefined && !archiveMeaningBundles.has(bundle)) {
+      throw new Error(`Unknown archive animation bundle ${bundle}`);
+    }
+    const artwork = bundle === undefined ? script('meaning-scenes-archive.js')
+      : script('meaning-scenes-archive-bulk-shared.js').then(() => script(`meaning-scenes-archive-bulk-${bundle}.js`));
+    await Promise.all([script('meaning-scene-player.js'), artwork]);
     const scene = window.ANCIENT_MEANING_SCENES?.[id];
     if (!scene?.draw || !window.AncientMeaningPlayer) throw new Error(`Missing archive scene ${id}`);
     return scene;

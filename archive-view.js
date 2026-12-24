@@ -84,8 +84,8 @@ window.ZimaiArchiveView = (() => {
     if (!main.length && !forms.length && !references.length && !hasModern) return '';
     return `<section class="archive-definitions" aria-labelledby="archive-definition-heading">
       <h2 id="archive-definition-heading">${main.length || hasModern ? '字义' : '字书字形记载'}</h2>
-      ${explanation ? `<div class="archive-original"><strong>${explanation.kind === 'meaning' ? '本义' : '《说文》释义'}</strong>
-        <p>${escape(explanation.gloss)}</p>${sourceLink(explanation.readingSource ?? explanation.source, explanation.readingSource ? '教育部《异体字字典》' : '香港中文大学《汉语多功能字库》')}
+      ${explanation ? `<div class="archive-original"><strong>${escape(explanation.kind === 'meaning' ? explanation.phase || '本义' : '《说文》释义')}</strong>
+        <p>${escape(explanation.gloss)}</p>${sourceLink(explanation.readingSource ?? explanation.source, explanation.readingSource ? '教育部《异体字字典》' : explanation.sourceLabel || '香港中文大学《汉语多功能字库》')}
       </div>` : ''}
       ${modern.length ? explanation
         ? `<details class="archive-definition-more"><summary>现代释义</summary>${modernDefinitionRows(modern, reading)}</details>`
@@ -101,9 +101,20 @@ window.ZimaiArchiveView = (() => {
     </section>`;
   }
 
+  function motionControls(sequence = false) {
+    return `<div class="motion-controls" role="group" aria-label="动画播放控制">
+      ${sequence ? '<button type="button" class="pill" data-motion-prev>上一段</button>' : ''}
+      <button type="button" class="pill" data-motion-toggle>暂停</button>
+      <button type="button" class="pill" data-motion-replay>重播</button>
+      ${sequence ? '<button type="button" class="pill" data-motion-next>下一段</button>' : '<button type="button" class="pill" data-motion-retry hidden>重试</button>'}
+      <span class="motion-status" data-motion-status role="status"></span>
+    </div>`;
+  }
+
   function sequenceMarkup(panels, labels, className = '') {
     return `<div class="archive-sequence ${className}" data-archive-sequence>
       <div class="archive-sequence-stage">${panels.map((panel, index) => `<figure class="archive-sequence-panel${index === 0 ? ' is-current' : ''}" data-archive-panel aria-hidden="${index !== 0}">${panel}</figure>`).join('')}</div>
+      ${motionControls(true)}
       <div class="archive-sequence-steps" role="group" aria-label="选择查看的字形或部件">${labels.map((label, index) => `<button type="button" data-archive-step aria-pressed="${index === 0}">${escape(label)}</button>`).join('')}</div>
     </div>`;
   }
@@ -113,12 +124,13 @@ window.ZimaiArchiveView = (() => {
     const image = localGlyph(explanation.image);
     const glyphCredit = sourceLink(explanation.glyphUrl, explanation.glyphLabel);
     if (explanation.kind === 'meaning') return `<section class="archive-explanation" aria-labelledby="archive-motion-heading">
-      <h2 id="archive-motion-heading">本义动画</h2>
-      <div class="archive-meaning-screen dark">
-        <canvas class="meaning-canvas" width="900" height="450" role="img" data-archive-meaning aria-label="${escape(explanation.label)}">${escape(explanation.label)}</canvas>
-        <div class="archive-scene-fallback" aria-hidden="true"><img src="${escape(image)}" alt="" loading="lazy"></div>
+      <h2 id="archive-motion-heading">${escape(!explanation.phase || explanation.phase === '本义' ? '本义动画' : explanation.phase)}</h2>
+      ${explanation.note ? `<p class="archive-motion-note">${escape(explanation.note)}</p>` : ''}
+      <div data-archive-player><div class="archive-meaning-screen dark">
+        <canvas class="meaning-canvas" width="900" height="450" role="img" data-archive-meaning data-phase="loading" aria-label="${escape(explanation.label)}">${escape(explanation.label)}</canvas>
+        <div class="archive-scene-fallback"><img src="${escape(image)}" alt="${escape(explanation.glyphLabel)}" loading="lazy"></div>
         <span class="archive-motion-source">${glyphCredit}</span>
-      </div>
+      </div>${motionControls()}</div>
     </section>`;
     const panels = explanation.parts.map(([part, note, layer]) => `<div class="archive-component-shape" aria-label="${escape(title)}的小篆，标出${escape(part)}">
       <img src="${escape(image)}" alt="" loading="lazy">

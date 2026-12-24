@@ -77,3 +77,22 @@ input.motion-timeline:is(:hover, :active)::-moz-range-thumb { box-shadow: 0 0 0 
   .motion-deck > .motion-layer, .exhibit-periods button, .exhibit-periods button::before { transition: none; }
   input.motion-timeline::-webkit-slider-thumb { transition: none; }
 }
+
+/* Shared, visible transport controls for keyboard and touch. */
+.motion-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; padding-block: .35rem; }
+.motion-controls .pill { min-height: 44px; justify-content: center; padding-inline: .65rem; }
+.motion-controls .pill:disabled { opacity: .52; cursor: default; }
+.motion-controls .pill[hidden] { display: none; }
+.motion-status { color: var(--muted); font-size: .83rem; }
+.archive-sequence > .motion-controls, [data-archive-player] > .motion-controls { padding: .45rem .55rem; }
+.archive-sequence > .motion-controls { border-top: 1px solid var(--line); }
+.archive-motion-note { color: var(--muted); max-width: 56rem; margin-block: .4rem; }
+.archive-sequence-steps button { min-height: 44px; overflow-wrap: anywhere; }
+.archive-sequence-panel:not(.is-current) { pointer-events: none; }
+.meaning-canvas:is([data-phase='loading'], [data-phase='static'], [data-phase='unavailable']) { visibility: hidden; }
+.meaning-canvas:is([data-phase='loading'], [data-phase='static']) + :is(.meaning-scene-fallback, .archive-scene-fallback) { display: grid; }
+.meaning-canvas:is([data-phase='loading'], [data-phase='static']) ~ :is(.meaning-scene-source, .archive-motion-source) { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .motion-frame > .motion-layer.is-current :is(.sun-disc, .addition-start span, .addition-result, .shape-mark, .glyph-outline) { animation: none !important; }
+}
+.player-stage.is-static .motion-layer.is-current :is(.sun-disc, .addition-start span, .addition-result, .shape-mark, .glyph-outline) { animation: none !important; }
