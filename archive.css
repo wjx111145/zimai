@@ -153,9 +153,27 @@
 .archive-comparison-controls .pill:disabled { opacity: .5; cursor: default; }
 .archive-comparison-status { flex: 1 1 11rem; font-size: .83rem; color: var(--muted); }
 .archive-form-sequence .archive-sequence-steps button { min-height: 44px; overflow-wrap: anywhere; }
-.archive-form-sequence .archive-sequence-panel { transform: none; transition: opacity .34s ease; }
+.archive-form-sequence .archive-sequence-panel { transform: none; transition: none; }
 .archive-form-sequence .archive-sequence-panel.is-current { z-index: 1; }
 .archive-form-sequence .archive-sequence-panel:not(.is-current) { pointer-events: none; }
+.archive-form-sequence .archive-sequence-panel:not(.is-current) figcaption { visibility: hidden; }
+/* Reveal the original artwork only. No synthetic intermediate glyphs, no
+   animated captions; the selected specimen's source remains readable. */
+.archive-form-sequence .is-ink-leaving { animation: archive-ink-fade .72s ease-out both; }
+.archive-form-sequence .is-ink-entering [data-comparison-ink] {
+  --ink-start: inset(0 100% 0 0);
+  animation: archive-ink-reveal .84s cubic-bezier(.22,.61,.36,1) both;
+}
+.archive-form-sequence .is-ink-reverse [data-comparison-ink] { --ink-start: inset(0 0 0 100%); }
+@keyframes archive-ink-reveal {
+  from { opacity: 0; clip-path: var(--ink-start); }
+  45% { opacity: .75; }
+  to { opacity: 1; clip-path: inset(0); }
+}
+@keyframes archive-ink-fade {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
 .archive-representative-picture { display: grid; place-items: center; width: min(100%, 8rem); min-height: 5.8rem; }
 .archive-form-sequence .archive-representative-picture { width: clamp(6.8rem, 12vw, 9rem); }
 .archive-representative-picture img { display: block; width: 100%; height: 100%; max-height: 9rem; object-fit: contain; }
@@ -163,5 +181,6 @@
 .archive-representative-unavailable { display: grid; place-items: center; min-height: 5.8rem; color: var(--muted); font-size: .85rem; text-align: center; }
 .archive-representative-list figcaption .text-link, .archive-form-sequence figcaption .text-link { color: var(--red); font-size: .78rem; overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) {
-  .archive-form-sequence .archive-sequence-panel { transition: none; }
+  .archive-form-sequence .archive-sequence-panel { transition: none; animation: none; }
+  .archive-form-sequence [data-comparison-ink] { animation: none !important; clip-path: none; opacity: 1; }
 }

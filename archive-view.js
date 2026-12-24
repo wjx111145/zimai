@@ -150,12 +150,12 @@ window.ZimaiArchiveView = (() => {
     const unavailable = '<span class="archive-representative-unavailable">字形暂不可显示</span>';
     let glyph = unavailable;
     if (image) {
-      glyph = `<div class="archive-representative-picture">
+      glyph = `<div class="archive-representative-picture" data-comparison-ink>
         <img data-comparison-image src="${escape(image)}" alt="${escape(label)}" width="120" height="120" decoding="async">
         <span class="archive-representative-unavailable" hidden>字形暂不可显示</span>
       </div>`;
     } else if (fontAvailable === true && (slot === undefined || Number.isInteger(slot) && slot >= 0 && slot <= 9)) {
-      glyph = `<span class="archive-representative-shape archive-script-${period}" role="img" aria-label="${escape(label)}"${slot ? ` style="font-feature-settings:'ss0${slot}' 1"` : ''}>${escape(title)}</span>`;
+      glyph = `<span class="archive-representative-shape archive-script-${period}" data-comparison-ink role="img" aria-label="${escape(label)}"${slot ? ` style="font-feature-settings:'ss0${slot}' 1"` : ''}>${escape(title)}</span>`;
     }
     return `${glyph}
       <figcaption><strong>${scripts[period]}</strong>${citation ? `<span>${escape(citation)}</span>` : ''}
@@ -167,7 +167,7 @@ window.ZimaiArchiveView = (() => {
     const shapes = items.map((stage) => representativeShape(stage, title));
     return `<section class="archive-representatives" aria-labelledby="archive-representatives-heading">
       <h2 id="archive-representatives-heading">${items.length > 1 ? '跨书体字形对照' : '代表字形'}</h2>
-      <p class="archive-comparison-note">按书体排列已收录的字形实例，仅作对照，不代表连续的演变过程。</p>
+      <p class="archive-comparison-note">按书体排列已收录的字形实例，仅作对照，不代表连续的演变过程。${items.length > 1 ? '转场仅为视觉呈现。' : ''}</p>
       ${items.length > 1 ? sequenceMarkup(shapes, items.map(({ period }) => scripts[period]), 'archive-form-sequence')
       : `<div class="archive-representative-list"><figure>${shapes[0]}</figure></div>`}
     </section>`;

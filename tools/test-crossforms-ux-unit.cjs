@@ -23,6 +23,8 @@ function render(comparisonStages, options = {}) {
   assert.match(html, /font-feature-settings:'ss02' 1/);
   assert.match(html, /https:\/\/example.org\/clerical/);
   assert.match(html, /data-comparison-replay/);
+  assert.match(html, /转场仅为视觉呈现/);
+  assert.equal((html.match(/data-comparison-ink/g) ?? []).length, 2, 'only the actual image and font endpoints are wrapped');
   assert.doesNotMatch(html, /archive-script-[01]/, 'do not invent omitted scripts');
   console.log('PASS authentic image, font slot, sources and controls');
 }
@@ -31,7 +33,7 @@ function render(comparisonStages, options = {}) {
   assert.match(html, /代表字形/);
   assert.match(html, /字形暂不可显示/);
   assert.match(html, /https:\/\/example.org\/only/);
-  assert.doesNotMatch(html, /archive-script-2|data-comparison-replay/);
+  assert.doesNotMatch(html, /archive-script-2|data-comparison-replay|data-comparison-ink/);
   console.log('PASS unavailable historical font is not rendered as modern Han glyph');
 }
 {
@@ -49,10 +51,10 @@ function render(comparisonStages, options = {}) {
 }
 
 function element(textContent = '') {
-  const events = new Map(), attrs = new Map();
+  const events = new Map(), attrs = new Map(), classes = new Set();
   return {
     textContent, dataset: {}, disabled: false,
-    classList: { toggle() {} },
+    classList: { toggle(name,on) { if (on) classes.add(name); else classes.delete(name); }, contains(name) { return classes.has(name); } },
     addEventListener(name, fn) { if (!events.has(name)) events.set(name, new Set()); events.get(name).add(fn); },
     removeEventListener(name, fn) { events.get(name)?.delete(fn); },
     event(name, event = {}) { for (const fn of events.get(name) ?? []) fn({ target: this, ...event }); },
@@ -66,6 +68,10 @@ function setup(reduced = false) {
   let now = 0, nextJob = 0, notify;
   const jobs = new Map();
   const panels = [element(), element(), element()], steps = [element('甲骨文'), element('小篆'), element('隶书')];
+  const inks = panels.map(() => element());
+  const images = [null, null, null];
+  panels.forEach((panel, i) => panel.querySelector = (selector) =>
+    selector === '[data-comparison-ink]' ? inks[i] : selector === '[data-comparison-image]' ? images[i] : null);
   const controls = Object.fromEntries(['prev','toggle','replay','next','status'].map(key => [key, element()]));
   const sequence = Object.assign(element(), {
     querySelectorAll(selector) { return selector === '[data-archive-panel]' ? panels : selector === 'button[data-archive-step]' ? steps : []; },
@@ -93,7 +99,7 @@ function setup(reduced = false) {
   const stop = env.window.ZimaiArchiveMotion.mount(root);
   const show = (visible=true) => notify([{ intersectionRatio: visible ? 1 : 0 }]);
   const selected = () => steps.findIndex(s=>s.getAttribute('aria-pressed')==='true');
-  return { media,document,panels,steps,controls,advance,show,selected,stop,jobs };
+  return { media,document,panels,steps,controls,advance,show,selected,stop,jobs,sequence,inks,images };
 }
 {
   const t = setup();
@@ -133,4 +139,62 @@ function setup(reduced = false) {
   assert.equal(image.nextElementSibling.hidden, false);
   stop();
   console.log('PASS failed local image displays explicit fallback');
+}
+
+{
+  const t = setup();
+  const state = (name) => t.panels.map(p=>p.classList.contains(name));
+  t.show();
+  assert.deepEqual(state('is-ink-entering'), [false,false,false], 'no initial transition');
+  t.controls.next.event('click');
+  assert.deepEqual(state('is-ink-entering'), [false,true,false]);
+  assert.deepEqual(state('is-ink-leaving'), [true,false,false]);
+  assert.equal(t.panels[0].inert,true);
+  t.controls.next.event('click');
+  assert.deepEqual(state('is-ink-entering'), [false,false,true], 'rapid step clears obsolete transition');
+  assert.deepEqual(state('is-ink-leaving'), [false,true,false]);
+  t.sequence.event('animationend', { target: t.inks[1], animationName: 'archive-ink-reveal' });
+  assert.deepEqual(state('is-ink-entering'), [false,false,true], 'stale animation event ignored');
+  t.sequence.event('animationend', { target: t.inks[2], animationName: 'archive-ink-reveal' });
+  assert.deepEqual(state('is-ink-entering'), [false,false,false]);
+  assert.deepEqual(state('is-ink-leaving'), [false,false,false]);
+  t.controls.prev.event('click');
+  assert.deepEqual(state('is-ink-reverse'), [false,true,false]);
+  t.controls.replay.event('click');
+  assert.deepEqual(state('is-ink-entering'), [false,false,false], 'replay settles immediately at first endpoint');
+  assert.equal(t.selected(),0);
+  t.stop();
+  console.log('PASS directional adjacent ink reveal, rapid steps, stale completion and replay settlement');
+}
+{
+  const t = setup();
+  const noEffects = () => assert.ok(t.panels.every(panel => !panel.classList.contains('is-ink-entering') && !panel.classList.contains('is-ink-leaving')));
+  t.show(); t.controls.next.event('click');
+  t.document.hidden = true; t.document.event('visibilitychange');
+  noEffects(); assert.equal(t.selected(),1);
+  t.controls.prev.event('click'); noEffects();
+  t.document.hidden = false; t.document.event('visibilitychange');
+  t.controls.next.event('click'); t.show(false); noEffects();
+  t.show(); t.controls.prev.event('click');
+  t.media.matches = true; t.media.event('change'); noEffects();
+  t.controls.next.event('click'); noEffects();
+  t.stop();
+  console.log('PASS hidden, offscreen and live reduced-motion changes settle selected endpoint');
+}
+{
+  const t = setup();
+  const noEffects = () => assert.ok(t.panels.every(panel => !panel.classList.contains('is-ink-entering') && !panel.classList.contains('is-ink-leaving')));
+  t.show(); t.inks[1] = null;
+  t.controls.next.event('click'); noEffects();
+  t.controls.prev.event('click'); noEffects();
+  t.inks[1] = element();
+  t.images[1] = { complete: false, naturalWidth: 0 };
+  t.controls.next.event('click'); noEffects();
+  t.controls.prev.event('click'); noEffects();
+  t.images[1] = { complete: true, naturalWidth: 200 };
+  t.controls.next.event('click');
+  assert.ok(t.panels[1].classList.contains('is-ink-entering'));
+  t.sequence.event('error', { target: t.images[1] }); noEffects();
+  t.stop();
+  console.log('PASS unavailable, pending and failed images never leave partial animated glyph');
 }

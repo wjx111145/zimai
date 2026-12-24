@@ -72,7 +72,7 @@ window.ZimaiArchiveMotion = (() => {
     const replay = root.querySelector('[data-comparison-replay]');
     const status = root.querySelector('[data-comparison-status]');
     const media = window.matchMedia('(prefers-reduced-motion: reduce)');
-    let current = 0;
+    let current = -1;
     let visible = false;
     let playing = !media.matches;
     let timer;
@@ -87,13 +87,37 @@ window.ZimaiArchiveMotion = (() => {
       if (status.textContent !== message) status.textContent = message;
     }
 
-    function select(index) {
-      current = Math.max(0, Math.min(index, panels.length - 1));
+    function settleTransition() {
+      for (const panel of panels) {
+        panel.classList.toggle('is-ink-entering', false);
+        panel.classList.toggle('is-ink-leaving', false);
+        panel.classList.toggle('is-ink-reverse', false);
+      }
+    }
+
+    function hasReadyInk(panel) {
+      if (!panel?.querySelector('[data-comparison-ink]')) return false;
+      const image = panel.querySelector('[data-comparison-image]');
+      return !image || (!image.hidden && image.complete && image.naturalWidth > 0);
+    }
+
+    function select(index, animate = true) {
+      const before = current;
+      const target = Math.max(0, Math.min(index, panels.length - 1));
+      settleTransition();
+      const reveal = animate && visible && !media.matches && before >= 0 &&
+        Math.abs(target - before) === 1 && hasReadyInk(panels[before]) && hasReadyInk(panels[target]);
+      current = target;
       panels.forEach((panel, i) => {
         panel.classList.toggle('is-current', i === current);
         panel.setAttribute('aria-hidden', String(i !== current));
         panel.inert = i !== current;
       });
+      if (reveal) {
+        panels[before].classList.toggle('is-ink-leaving', true);
+        panels[current].classList.toggle('is-ink-entering', true);
+        panels[current].classList.toggle('is-ink-reverse', current < before);
+      }
       steps.forEach((step, i) => step.setAttribute('aria-pressed', String(i === current)));
       updateControls();
     }
@@ -117,25 +141,41 @@ window.ZimaiArchiveMotion = (() => {
 
     function restart() {
       playing = !media.matches;
-      select(0);
+      select(0, false);
       schedule();
     }
 
     function motionPreferenceChanged() {
-      if (media.matches) playing = false;
+      if (media.matches) {
+        playing = false;
+        settleTransition();
+      }
       schedule();
     }
 
     select(0);
     const stopObserving = observe(root, (active) => {
       visible = active;
+      if (!active) settleTransition();
       schedule();
     });
     media.addEventListener('change', motionPreferenceChanged);
+    function transitionEnded(event) {
+      if (event.animationName === 'archive-ink-reveal' &&
+          event.target === panels[current]?.querySelector('[data-comparison-ink]')) settleTransition();
+    }
+    function transitionImageFailed(event) {
+      if (panels.some((panel) =>
+        (panel === panels[current] || panel.classList.contains('is-ink-leaving')) &&
+        panel.querySelector('[data-comparison-image]') === event.target)) settleTransition();
+    }
+    root.addEventListener('animationend', transitionEnded);
+    root.addEventListener('error', transitionImageFailed, true);
     root.addEventListener('focusin', (event) => {
       // A source link or step must remain available while being read/focused.
       if (event.target === toggle || event.target === replay) return;
       playing = false;
+      settleTransition();
       schedule();
     });
     steps.forEach((step, index) => step.addEventListener('click', () => seek(index)));
@@ -146,10 +186,14 @@ window.ZimaiArchiveMotion = (() => {
       if (media.matches) return;
       if (current === panels.length - 1) return restart();
       playing = !playing;
+      if (!playing) settleTransition();
       schedule();
     });
     return () => {
       clearTimeout(timer);
+      settleTransition();
+      root.removeEventListener('animationend', transitionEnded);
+      root.removeEventListener('error', transitionImageFailed, true);
       stopObserving();
       media.removeEventListener('change', motionPreferenceChanged);
     };
