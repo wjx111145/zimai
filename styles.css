@@ -241,7 +241,7 @@ main:focus { outline: none; }
   aspect-ratio: var(--ink-ratio);
 }
 .shape-evidence .glyph-picture { width: 100%; height: 100%; }
-.shape-mark { position: absolute; inset: 0; pointer-events: none; animation: shape-highlight .55s calc(.2s + var(--mark-order) * .63s) ease-out both; }
+.shape-mark { --label-y: calc(var(--y) + var(--h) / 2); position: absolute; inset: 0; pointer-events: none; animation: shape-highlight .55s calc(.2s + var(--mark-order) * .63s) ease-out both; }
 .shape-mark::before {
   content: '';
   position: absolute;
@@ -251,7 +251,7 @@ main:focus { outline: none; }
   clip-path: inset(var(--y) calc(100% - var(--x) - var(--w)) calc(100% - var(--y) - var(--h)) var(--x));
 }
 .shape-mark-outline { position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h); border: 1px solid #e9b98cb2; border-radius: 3px; }
-.shape-mark-label { position: absolute; left: calc(100% + .6rem); top: calc(var(--y) + var(--h) / 2); transform: translateY(-50%); white-space: nowrap; color: var(--gold); font-size: clamp(.73rem, 1.1vw, .92rem); line-height: 1.2; }
+.shape-mark-label { position: absolute; left: calc(100% + .6rem); top: var(--label-y); transform: translateY(-50%); white-space: nowrap; color: var(--gold); font-size: clamp(.73rem, 1.1vw, .92rem); line-height: 1.2; }
 .mark-label-left .shape-mark-label { right: calc(100% + .6rem); left: auto; }
 @keyframes shape-highlight { from { opacity: 0; } to { opacity: 1; } }
 .radical-stage.player-stage { min-height: clamp(155px, 17vw, 205px); }
