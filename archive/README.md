@@ -46,3 +46,74 @@ python tools/import-archive.py --glyphs ../../work/glyph-research --unicode ../.
 「竹」的部分甲骨字例有竹、冄异释；「石」的早期字形另有石磬形解释。这两个画面仅示字义，原始归字摹本另列，不做物象向甲骨字形的变形，以免误作确凿的构形证据。「米」的中间笔画解释也不一，本义场景只示谷粒，不复原该笔的具体来历。
 
 新增场景的数据查验：`node tools/prepare-data.cjs --check`；有 Playwright 和 Chromium 时运行 `node tools/test-archive-animation-content.cjs`（可通过 `CHROMIUM_PATH` 指定 Chromium），检查八条来源对应、字形原文件、场景绘制及透明笔形采样。无浏览器时可用已安装的 `@napi-rs/canvas`，追加 `--native-canvas` 进行实际栅格绘制检查（不等同浏览器测试）。
+
+### 扩充六十字字义示意场景
+
+在上批八字基础上，再增 60 字，按自然与植物（15）、动物（12）、工具与器物（14）、材料（8）、人体与行动（11）分组。字义参照档案中已逐字登记的《说文解字》条目；白话释义与场景说明见 `../archive-explanations.js`，每条均链接对应原文。场景仅为字义示意，不将物象变形为古字，不据《说文》释义推定某件甲骨摹本的造字过程。特别注意「豆」是古食器，不是豆类植物；「走」取趋行之义；「爪」取覆手之义；「井」「麥」「風」不演绎古字书中传说或其他古代解释。
+
+甲骨摹本另列，均沿用 JGW v0.3 档案归字，不修补、不重绘。以下编号为原始文件编号，原始文件见 [JGW v0.3 数据库](https://github.com/aylqs2025/oracle-bone-jgw-1203/tree/v0.3/data/svg_polyline)（CC BY 4.0）；具体归字、链接及授权仍可通过各字档案核对。
+
+| 场景组 | 字 | JGW 编号 | 《说文解字》 |
+| --- | --- | --- | --- |
+| nature | 丘 | 0621 | [丘条](https://www.shuowen.org/view/5209) |
+| nature | 井 | 0384 | [井条](https://www.shuowen.org/view/3175) |
+| nature | 冰 | 0827 | [冰条](https://www.shuowen.org/view/7471) |
+| nature | 土 | 0970 | [土条](https://www.shuowen.org/view/8974) |
+| nature | 旦 | 0506 | [旦条](https://www.shuowen.org/view/4256) |
+| nature | 泉 | 0824 | [泉条](https://www.shuowen.org/view/7453) |
+| nature | 谷 | 0826 | [谷条](https://www.shuowen.org/view/7462) |
+| nature | 雲 | 0839 | [雲条](https://www.shuowen.org/view/7538) |
+| nature | 風 | 0960 | [風条](https://www.shuowen.org/view/8932) |
+| nature | 李 | 1105 | [李条](https://www.shuowen.org/view/3408) |
+| nature | 杏 | 0429 | [杏条](https://www.shuowen.org/view/3406) |
+| nature | 桑 | 0463 | [桑条](https://www.shuowen.org/view/3842) |
+| nature | 森 | 0461 | [森条](https://www.shuowen.org/view/3838) |
+| nature | 麥 | 0419 | [麥条](https://www.shuowen.org/view/3333) |
+| nature | 黍 | 0544 | [黍条](https://www.shuowen.org/view/4444) |
+| animals | 兔 | 0718 | [兔条](https://www.shuowen.org/view/6262) |
+| animals | 熊 | 1159 | [熊条](https://www.shuowen.org/view/6380) |
+| animals | 燕 | 0842 | [燕条](https://www.shuowen.org/view/7648) |
+| animals | 狐 | 1150 | [狐条](https://www.shuowen.org/view/6348) |
+| animals | 狼 | 0730 | [狼条](https://www.shuowen.org/view/6345) |
+| animals | 虎 | 0368 | [虎条](https://www.shuowen.org/view/3102) |
+| animals | 豕 | 0691 | [豕条](https://www.shuowen.org/view/6047) |
+| animals | 隹 | 0273 | [隹条](https://www.shuowen.org/view/2270) |
+| animals | 雀 | 0275 | [雀条](https://www.shuowen.org/view/2277) |
+| animals | 雉 | 0276 | [雉条](https://www.shuowen.org/view/2280) |
+| animals | 雞 | 0277 | [雞条](https://www.shuowen.org/view/2282) |
+| animals | 鼠 | 1151 | [鼠条](https://www.shuowen.org/view/6359) |
+| objects | 刀 | 0320 | [刀条](https://www.shuowen.org/view/2732) |
+| objects | 刃 | 0331 | [刃条](https://www.shuowen.org/view/2800) |
+| objects | 戈 | 0908 | [戈条](https://www.shuowen.org/view/8332) |
+| objects | 斤 | 0994 | [斤条](https://www.shuowen.org/view/9427) |
+| objects | 斧 | 0995 | [斧条](https://www.shuowen.org/view/9428) |
+| objects | 壺 | 0756 | [壺条](https://www.shuowen.org/view/6607) |
+| objects | 皿 | 0370 | [皿条](https://www.shuowen.org/view/3122) |
+| objects | 盂 | 0371 | [盂条](https://www.shuowen.org/view/3123) |
+| objects | 爵 | 0390 | [爵条](https://www.shuowen.org/view/3186) |
+| objects | 缶 | 0401 | [缶条](https://www.shuowen.org/view/3270) |
+| objects | 豆 | 0362 | [豆条](https://www.shuowen.org/view/3080) |
+| objects | 鬲 | 0184 | [鬲条](https://www.shuowen.org/view/1846) |
+| objects | 鼓 | 0361 | [鼓条](https://www.shuowen.org/view/2041) |
+| objects | 磬 | 0685 | [磬条](https://www.shuowen.org/view/6010) |
+| materials | 巾 | 0580 | [巾条](https://www.shuowen.org/view/4832) |
+| materials | 帛 | 0582 | [帛条](https://www.shuowen.org/view/4905) |
+| materials | 糸 | 0941 | [糸条](https://www.shuowen.org/view/8473) |
+| materials | 絲 | 0953 | [絲条](https://www.shuowen.org/view/8737) |
+| materials | 衣 | 0627 | [衣条](https://www.shuowen.org/view/5230) |
+| materials | 角 | 0334 | [角条](https://www.shuowen.org/view/2815) |
+| materials | 羽 | 0271 | [羽条](https://www.shuowen.org/view/2233) |
+| materials | 玉 | 0032 | [玉条](https://www.shuowen.org/view/81) |
+| human | 休 | 0454 | [休条](https://www.shuowen.org/view/3799) |
+| human | 從 | 0617 | [從条](https://www.shuowen.org/view/5203) |
+| human | 盥 | 0376 | [盥条](https://www.shuowen.org/view/3145) |
+| human | 眉 | 0265 | [眉条](https://www.shuowen.org/view/2210) |
+| human | 舌 | 0146 | [舌条](https://www.shuowen.org/view/941) |
+| human | 骨 | 0315 | [骨条](https://www.shuowen.org/view/2559) |
+| human | 齒 | 0136 | [齒条](https://www.shuowen.org/view/1277) |
+| human | 身 | 1132 | [身条](https://www.shuowen.org/view/5226) |
+| human | 走 | 1062 | [走条](https://www.shuowen.org/view/978) |
+| human | 老 | 0630 | [老条](https://www.shuowen.org/view/5351) |
+| human | 爪 | 0187 | [爪条](https://www.shuowen.org/view/1872) |
+
+证据复查：`node tools/test-bulk-evidence.cjs`（可追加 `--native-canvas`，在已安装 `@napi-rs/canvas` 时实际解码并检查全部原始 SVG 的有效像素）。该测试逐字校验档案索引、分片来源及授权、字书原文链接、原始 SVG 的 Git blob 校验值、保守字义示意标记；不等同于独立古文字学鉴定或场景播放器浏览器回归测试。
