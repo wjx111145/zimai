@@ -26,4 +26,17 @@ python tools/import-archive.py --glyphs ../../work/glyph-research --unicode ../.
 
 《说文解字》采用 [Shuowen.org 转录](https://github.com/shuowenjiezi/shuowen)，授权见 [Apache 2.0](definitions/LICENSE-APACHE-2.0.txt)。只以重文收录的字形另行显示。《康熙字典》采用 [Samson Hoi 转录](https://github.com/samsonhoi/kangxi-dictionary/tree/40f3e0d1b543c8d51af25a62f89c8108e8bf55fb)及 [Simon Wiles 页位索引](https://simonwiles.net/projects/kangxi-zidian/)。转录授权见 [MIT](definitions/LICENSE-KANGXI-MIT.txt)。互见字保留对应关系和出处。
 
+### 古义白话释读
+
+`historical-glosses/` 是字脉独立整理的白话释读，专门补充已有古代字书释文、未收现代辞典释义的字头。释读解释的是所引用古书中的义项，不替代官方现代释义、不推定现代读音。字页分别展示白话释读、出处链接和原文；互见字、繁体对应字仍保留原始来源关系和标注。没有可靠释文的字不强行补写。
+
+数据使用和字头档案一致的分片编号。清单 `historical-glosses/index.js` 设置 `window.ZimaiHistoricalGlossIndex = {chunks: [...]}`，只列出非空分片；每个分片将按字头索引的释读行注册到 `window.ZimaiHistoricalGlossShards[chunk]`。每行包含独立撰写的 `text` 和 `source` 对象（`kind` 为 `shuowen` 或 `supplemental`；`text`、`label`、`section`、`url` 为已收古字书释文的精确原值）。不得把单纯互见或重文字形记载当作独立字义，也不得改写教育部 CC BY-ND 辞典数据。补录后运行：
+
+```bash
+node tools/check-historical-glosses.cjs
+node tools/test-historical-glosses-unit.cjs
+```
+
+校验覆盖字头、分片、现代释义缺项、原始来源逐字段对应和重复项；白话内容的语义准确性仍需对照古字书人工复核。有效清单无记录时保留待补提示；清单或分片载入失败时区分为暂时无法载入，后续进页会重试。
+
 本义动画的义项来源与目标摹本登记在 `../archive-explanations.js`。其中「㚕」小篆和「冊」甲骨文取汉典 CC0 字形 `27_E8BB`、`41_EB5E`，移除图角浅色标记后保留笔画轮廓。「㚕」的部件着色沿用源图的两个路径。跨书体动画按归档字头展示代表字形。

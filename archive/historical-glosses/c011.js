@@ -1,0 +1,54 @@
+'use strict';
+
+// Independently written plain-language glosses of the cited historical records.
+window.ZimaiHistoricalGlossShards ??= Object.create(null);
+window.ZimaiHistoricalGlossShards.c011 = {
+  "彝": [
+    {
+      "text": "宗庙里常用的礼器。",
+      "source": {
+        "kind": "shuowen",
+        "text": "宗廟常器也。",
+        "label": "《说文解字》",
+        "section": "卷十三 · 糸部",
+        "url": "https://www.shuowen.org/view/8721"
+      }
+    }
+  ],
+  "彶": [
+    {
+      "text": "急速行走。",
+      "source": {
+        "kind": "shuowen",
+        "text": "急行也。",
+        "label": "《说文解字》",
+        "section": "卷二 · 彳部",
+        "url": "https://www.shuowen.org/view/1233"
+      }
+    }
+  ],
+  "恒": [
+    {
+      "text": "恒常不变。",
+      "source": {
+        "kind": "shuowen",
+        "text": "常也。",
+        "label": "《说文解字》",
+        "section": "卷十三 · 二部",
+        "url": "https://www.shuowen.org/view/8970"
+      }
+    }
+  ],
+  "愼": [
+    {
+      "text": "小心谨慎。",
+      "source": {
+        "kind": "shuowen",
+        "text": "謹也。",
+        "label": "《说文解字》",
+        "section": "卷十 · 心部",
+        "url": "https://www.shuowen.org/view/6679"
+      }
+    }
+  ]
+};

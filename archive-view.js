@@ -77,20 +77,29 @@ window.ZimaiArchiveView = (() => {
   }
 
   function definitionsMarkup(definitions = {}, explanation, reading) {
-    const { modern = [], meanings = [], supplement = [], forms = [], references = [] } = definitions;
+    const { modern = [], meanings = [], supplement = [], forms = [], references = [],
+      historicalGlosses = [], historicalGlossStatus, definitionsUnavailable } = definitions;
     const main = meanings.length ? meanings : supplement;
     const additional = meanings.length ? supplement : [];
     const hasModern = modern.length > 0 || Boolean(explanation);
-    if (!main.length && !forms.length && !references.length && !hasModern) return '';
+    const hasHistorical = historicalGlosses.length > 0;
+    if (!main.length && !forms.length && !references.length && !hasModern && !hasHistorical && !definitionsUnavailable) return '';
     return `<section class="archive-definitions" aria-labelledby="archive-definition-heading">
-      <h2 id="archive-definition-heading">${main.length || hasModern ? '字义' : '字书字形记载'}</h2>
+      <h2 id="archive-definition-heading">${main.length || hasModern || hasHistorical ? '字义' : '字书字形记载'}</h2>
       ${explanation ? `<div class="archive-original"><strong>${explanation.kind === 'meaning' ? '本义' : '《说文》释义'}</strong>
         <p>${escape(explanation.gloss)}</p>${sourceLink(explanation.readingSource ?? explanation.source, explanation.readingSource ? '教育部《异体字字典》' : '香港中文大学《汉语多功能字库》')}
       </div>` : ''}
       ${modern.length ? explanation
         ? `<details class="archive-definition-more"><summary>现代释义</summary>${modernDefinitionRows(modern, reading)}</details>`
         : `<div class="archive-modern"><h3>现代释义</h3>${modernDefinitionRows(modern, reading)}</div>` : ''}
-      ${main.length && !hasModern ? '<p class="archive-entry-status">白话释义待补</p>' : ''}
+      ${hasHistorical ? `<div class="archive-modern archive-historical-gloss"><h3>古义白话释读</h3>
+        <p class="archive-entry-status">据古字书原文独立整理，仅解释所载古义，不等同现代释义。</p>
+        ${definitionRows(historicalGlosses.map(({ text, source }) => ({ text, label: `据${source.label}`, section: source.section, url: source.url })))}
+      </div>` : ''}
+      ${main.length && !hasModern && !hasHistorical ? historicalGlossStatus === 'unavailable'
+        ? '<p class="archive-entry-status" role="status">古义白话释读暂时无法载入，可再次进入本页重试。</p>'
+        : !definitionsUnavailable ? '<p class="archive-entry-status">白话释义待补</p>' : '' : ''}
+      ${definitionsUnavailable ? '<p class="archive-entry-status" role="status">部分字书释文暂时无法载入，可再次进入本页重试。</p>' : ''}
       ${main.length ? `<details class="archive-definition-more"${hasModern ? '' : ' open'}><summary>古字书原文</summary>${definitionRows(main)}
         ${additional.length ? `<details class="archive-definition-more"><summary>其他古字书释文</summary>${definitionRows(additional)}</details>` : ''}
       </details>` : ''}
@@ -191,7 +200,7 @@ window.ZimaiArchiveView = (() => {
       .sort((left, right) => left.period - right.period);
     const codepoint = record.title.codePointAt(0)?.toString(16).toUpperCase();
     const { explanation, definitions = {} } = options;
-    const hasDefinition = Boolean(definitions.modern?.length || definitions.meanings?.length || definitions.supplement?.length || explanation);
+    const hasDefinition = Boolean(definitions.modern?.length || definitions.meanings?.length || definitions.supplement?.length || definitions.historicalGlosses?.length || explanation);
     const reading = explanation?.reading ?? record.pinyin;
     return `<article class="wrap inner archive-entry" aria-labelledby="entry-heading">
       <div class="breadcrumbs"><a href="${back}">字库</a><span aria-hidden="true">/</span><span>材料档案</span></div>
@@ -201,7 +210,7 @@ window.ZimaiArchiveView = (() => {
           ${reading ? `<span class="entry-pinyin">${escape(reading)}</span>` : ''}
           ${codepoint ? `<span class="archive-codepoint">U+${codepoint}</span>` : ''}
         </div>
-        ${curator || !hasDefinition ? `<p class="archive-entry-status">${curator ? `<a href="${curator}" class="text-link">查看讲解</a>` : '字库释义待补'}</p>` : ''}
+        ${curator || !hasDefinition ? `<p class="archive-entry-status">${curator ? `<a href="${curator}" class="text-link">查看讲解</a>` : definitions.definitionsUnavailable ? '字库释义暂时无法载入' : '字库释义待补'}</p>` : ''}
       </header>
       ${definitionsMarkup(definitions, explanation, reading)}
       ${explanationMarkup(explanation, record.title)}
@@ -252,6 +261,9 @@ window.ZimaiArchiveView = (() => {
         <li><strong>古字书释文</strong>
           <p>《说文解字》取 Shuowen.org 的 Apache 2.0 数据，按原字头或明确重文摘引。《康熙字典》取 Samson Hoi 的 MIT 转录，依据 Simon Wiles 的页位索引定位原书影印。</p>
           <div class="source-actions">${sourceLink('https://github.com/shuowenjiezi/shuowen', 'Shuowen.org 数据')}${sourceLink('https://github.com/samsonhoi/kangxi-dictionary/tree/40f3e0d1b543c8d51af25a62f89c8108e8bf55fb', '《康熙字典》数字转录')}${sourceLink('https://simonwiles.net/projects/kangxi-zidian/', '同文书局本页位索引')}${sourceLink('https://www.kangxizidian.com/', '原书影印')}</div>
+        </li>
+        <li><strong>古义白话释读</strong>
+          <p>字脉依据上述古字书原文独立整理白话释读，逐条保留原文出处，不改写教育部现代辞典原文，也不将古义视为现代通行含义。字书互见或繁体对应的来源关系仍以所引字书标注为准。</p>
         </li>
         <li><strong>汉典与中研院小學堂</strong>
           <p>档案中标为 CC0 1.0 的摹本及字形属性依据各来源的授权声明。小學堂的授权范围为通过检索取得的字形图片及字形属性。</p>
