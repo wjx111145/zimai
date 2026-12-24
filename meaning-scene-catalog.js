@@ -47,6 +47,13 @@ window.AncientMeaningCatalog = (() => {
     ['boat', 'boat-oracle', '船', '划着桨前行的船']
   ]);
 
+  group('meaning-scenes-archive.js', [
+    ['field', 'field-oracle', '田地', '从田野到俯视的田地与田界', '本义', 'cuhk-field'],
+    ['gate', 'gate-oracle', '门户', '两扇门扉徐徐开启', '本义', 'cuhk-gate'],
+    ['cart', 'cart-oracle', '车辆', '带有车轮、车轴和车厢的木车行进', '本义', 'cuhk-cart'],
+    ['forest', 'forest-oracle', '成片的树木', '两棵树的枝叶随风摆动', '本义', 'cuhk-forest']
+  ]);
+
   function loadScript(path) {
     if (!requests.has(path)) {
       const script = document.createElement('script');

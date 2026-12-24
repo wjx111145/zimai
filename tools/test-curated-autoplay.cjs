@@ -1,0 +1,51 @@
+'use strict';
+// Exercise the existing shared renderer and actual timeline using a deterministic
+// clock, viewport and scene-completion adapter (no browser dependency).
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const read=name=>fs.readFileSync(path.join(__dirname,'..',name),'utf8');
+function el(){
+ const events=new Map(),attrs=new Map(),classes=new Set();
+ return {textContent:'',dataset:{},style:{setProperty(){}},classList:{add(...a){a.forEach(v=>classes.add(v))},remove(...a){a.forEach(v=>classes.delete(v))},toggle(k,b){b?classes.add(k):classes.delete(k)}},addEventListener(k,f){const set=events.get(k)||new Set();set.add(f);events.set(k,set)},removeEventListener(k,f){events.get(k)?.delete(f)},fire(k,e={}){for(const f of events.get(k)||[])f({target:this,preventDefault(){},...e})},setAttribute(k,v){attrs.set(k,v)},getAttribute(k){return attrs.get(k)},removeAttribute(k){attrs.delete(k)},querySelectorAll(){return []},after(){},replaceChildren(){}};
+}
+async function setup(id,reduced=false,params=''){
+ const main=el(),player=el(),copy=el(),stage=el(),canvas=el(),range=el(),pos=el(),tabs=el(),toggle=el();
+ const media=Object.assign(el(),{matches:reduced}),doc=Object.assign(el(),{hidden:false,createElement:el,getElementById:el,querySelector:()=>main});
+ let now=0,seq=0,observer,onComplete,running=false,resets=0,markup='';const jobs=new Map();
+ const window={addEventListener(){},matchMedia:()=>media,ZimaiArchive:{},AncientMeaningPlayer:{mount(_canvas,_scene,_glyph,opts){onComplete=opts.onComplete;return {setRunning(v){running=v},reset(){resets++},dispose(){}}}}};
+ const ctx=vm.createContext({window,document:doc,URLSearchParams,performance:{now:()=>now},IntersectionObserver:class{constructor(f){observer=f}observe(){}disconnect(){}},setTimeout(fn,ms){const k=++seq;jobs.set(k,{at:now+ms,fn});return k},clearTimeout(k){jobs.delete(k)}});
+ for(const file of ['entries.js','glyphs.js','batch-glyphs.js','batch-nature.js','batch-body.js','batch-objects.js','batch-catalog.js','radicals.js','exhibits.js','meaning-scene-catalog.js','catalog-search.js','motion.js'])vm.runInContext(read(file),ctx,{filename:file});
+ window.AncientMeaningCatalog.load=async()=>({});
+ vm.runInContext(read('app.js').replace(/\nrenderRoute\(\);\s*$/,'\n'),ctx,{filename:'app.js'});
+ const entry=window.ANCIENT_ENTRIES.find(x=>x.id===id),frames=Array.from({length:entry.frames.length+1},el);
+ main.querySelector=s=>({'#entry-player':player,'#player-stage':stage,'#player-copy':copy,'.frame-position':pos,'#frame-range':range,'#player-play-toggle':toggle}[s]);
+ player.querySelector=s=>s==='.frame-tabs'?tabs:s==='#player-play-toggle'?toggle:null;
+ tabs.querySelectorAll=()=>frames;
+ stage.querySelector=s=>s==='.meaning-canvas'?canvas:null;
+ Object.defineProperty(main,'innerHTML',{set(v){markup=v}});
+ vm.runInContext(`renderEntry(getEntry(${JSON.stringify(id)}),new URLSearchParams(${JSON.stringify(params)}))`,ctx);
+ const advance=ms=>{const end=now+ms;let next;while((next=[...jobs].sort((a,b)=>a[1].at-b[1].at)[0])&&next[1].at<=end){now=next[1].at;jobs.delete(next[0]);next[1].fn()}now=end};
+ const visible=async(v=true)=>{observer([{intersectionRatio:v?1:0}]);await new Promise(r=>setImmediate(r))};
+ await visible();
+ return {markup,entry,range,toggle,frames,pos,visible,doc,media,advance,complete:()=>onComplete(),running:()=>running,resets:()=>resets};
+}
+(async()=>{
+ for(const id of ['water','mouth','field','gate','cart','forest']){
+ let a=await setup(id);
+ assert.equal(a.range.valueAsNumber,0);assert.equal(a.running(),true);
+ a.complete();assert.equal(a.range.valueAsNumber,1,id+' initial opener auto advances');
+ a.advance(60000);assert.equal(a.range.valueAsNumber,a.frames.length-1,id+' automatically reaches final chapter');
+ a.frames[0].fire('click');assert.equal(a.running(),true,id+' clicking opener replays it');
+ a.complete();assert.equal(a.range.valueAsNumber,1,id+' clicking opening must continue through subsequent chapters, not stop');
+ assert.doesNotMatch(a.markup,/id="player-play-toggle"/,'do not add visible pause controls');
+ a.frames[2].fire('click');assert.equal(a.range.valueAsNumber,2);a.advance(60000);assert.equal(a.range.valueAsNumber,2,'manual chapter selection stays paused');
+ a.range.fire('keydown',{key:' '});a.advance(60000);assert.equal(a.range.valueAsNumber,a.frames.length-1,'continue from selected chapter');
+ a.range.fire('keydown',{key:' '});assert.equal(a.range.valueAsNumber,0,'replay from end');a.complete();assert.equal(a.range.valueAsNumber,1);
+ a.range.fire('keydown',{key:' '});a.advance(60000);assert.equal(a.range.valueAsNumber,1,'original space key pauses');a.range.fire('keydown',{key:' '});
+ await a.visible(false);a.advance(60000);assert.equal(a.range.valueAsNumber,1,'offscreen pauses');
+ await a.visible();a.advance(60000);assert.equal(a.range.valueAsNumber,a.frames.length-1,'visible resumes');
+ console.log('PASS complete autoplay, manual seek, resume and replay',id);
+ }
+ const a=await setup('field',true);assert.equal(a.running(),false);a.frames[2].fire('click');a.advance(60000);assert.equal(a.range.valueAsNumber,2);
+ const b=await setup('field',false,'frame=1');assert.equal(b.range.valueAsNumber,2);b.advance(60000);assert.equal(b.range.valueAsNumber,2,'explicit chapter deep link remains paused');
+ console.log('PASS reduced motion and deep links');
+})().catch(e=>{console.error(e);process.exitCode=1});

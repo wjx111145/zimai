@@ -725,7 +725,6 @@ function renderEntry(entry, params) {
       scenePlayer = window.AncientMeaningPlayer.mount(canvas, loadedScene, meaningSceneGlyph(entry), {
         onComplete() {
           sceneComplete = true;
-          if (playback === 'preview') playback = 'paused';
           synchronizePlayback();
         }
       });
@@ -791,7 +790,7 @@ function renderEntry(entry, params) {
     const opening = openingScene();
     if (opening && visible) prepareScene();
     scenePlayer?.setRunning(opening && canPlay && !sceneComplete);
-    if (!canPlay || playback === 'preview') {
+    if (!canPlay) {
       stopTimer(true);
       return;
     }
@@ -831,7 +830,7 @@ function renderEntry(entry, params) {
   function commitSeek(target) {
     if (canvas && target === 0) {
       resetOpening();
-      playback = resumeMode = 'preview';
+      playback = resumeMode = 'auto';
     }
     synchronizePlayback();
   }
@@ -876,7 +875,6 @@ function renderEntry(entry, params) {
       resumeMode = 'auto';
       selectFrame(0);
     }
-    if (openingScene() && sceneComplete && resumeMode === 'preview') resetOpening();
     playback = resumeMode;
     pauseVisuals = false;
     synchronizePlayback();

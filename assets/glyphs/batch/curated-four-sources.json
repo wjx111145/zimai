@@ -1,0 +1,313 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "field-oracle": {
+      "character": "田",
+      "chunk": "c020",
+      "period": 0,
+      "witnessId": "oracle-0979",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0979.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0979.svg",
+      "gitBlob": "9de89b6d34e9ac910199e133e20dae9b4ddcde10",
+      "sha256": "ef56b679ba00260068c61ae90607fcde3d689638d090274d9602f147a73a549a"
+    },
+    "field-bronze": {
+      "character": "田",
+      "chunk": "c020",
+      "period": 1,
+      "witnessId": "bronze-34_E0A7",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%94%B0/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/field-bronze.svg",
+      "font": "archive/typography/bronze-9.woff2",
+      "fontSha256": "742f0467d0ef0b390b506a115a00a42e8b71405fa280777c816f56a717ded105",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+      "fontGitBlob": "059c4f4ea9d5f1e93614399e586ce6919ec03725",
+      "slot": 0,
+      "glyphName": "uni7530",
+      "viewBox": [
+        156.2,
+        -810.0,
+        689.1333333333334,
+        859.1818181818181
+      ],
+      "sha256": "bb01e7589aecd9f427e5ea6eac255fb51011b3e61f812a973cccb7f0ba150fdb"
+    },
+    "field-seal": {
+      "character": "田",
+      "chunk": "c020",
+      "period": 2,
+      "witnessId": "seal-27_7530",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%94%B0/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/field-seal.svg",
+      "font": "archive/typography/seal-4.woff2",
+      "fontSha256": "e08d46e5afe101691f55c5a0fe1d574a8adf876bc2247dfced85934765349465",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+      "fontGitBlob": "f658aab82b68e2a1f86e4d97b842e7bbcbc6699c",
+      "slot": 0,
+      "glyphName": "uni7530",
+      "viewBox": [
+        171.11111111111111,
+        -810.0,
+        658.0,
+        856.1142857142858
+      ],
+      "sha256": "83c70712c180a2325fb2ce3dcff859d2a972c1cdfbd71f882c8b803f21c33b1b"
+    },
+    "field-clerical": {
+      "character": "田",
+      "chunk": "c020",
+      "period": 3,
+      "witnessId": "clerical-94_E630",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%94%B0/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/field-clerical.svg",
+      "font": "archive/typography/clerical-13.woff2",
+      "fontSha256": "8ffbfd86566d1011fa6e2bfbabc1ac3671b8133deef1c44799fe9a0c39c9c6a3",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+      "fontGitBlob": "bdac1bc86fd5f1d65819c2c5db664c7b315afede",
+      "slot": 0,
+      "glyphName": "uni7530",
+      "viewBox": [
+        70.0,
+        -705.6666666666666,
+        855.8181818181819,
+        652.1666666666666
+      ],
+      "sha256": "56c8f3c04b4fa9fc7d20486b9e7e1449143aaf1e246d10e1a3de79d635868ed4"
+    },
+    "gate-oracle": {
+      "character": "門",
+      "chunk": "c033",
+      "period": 0,
+      "witnessId": "oracle-0849",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0849.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0849.svg",
+      "gitBlob": "2b8b37f5887e2fab808899b7263c713db49c8c1d",
+      "sha256": "89536951dae604128f5b5292870b9c0305accd918c51754ebe15d11a4801f18b"
+    },
+    "gate-bronze": {
+      "character": "門",
+      "chunk": "c033",
+      "period": 1,
+      "witnessId": "bronze-33_EEA4",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%96%80/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gate-bronze.svg",
+      "font": "archive/typography/bronze-37.woff2",
+      "fontSha256": "c8075b4c264a05994444b23a801db449573f467466bde08dfb629c6d36608296",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-37.woff2",
+      "fontGitBlob": "4ae1c9d023e8c16ac9e1c6b220410bb6dd9e28d4",
+      "slot": 0,
+      "glyphName": "uni9580",
+      "viewBox": [
+        92.53846153846153,
+        -806.78125,
+        815.9615384615385,
+        855.7043269230769
+      ],
+      "sha256": "77ec12e2b77f0d9a39e282a04772efbdfb986466bb76056f54e0f58af4cf519c"
+    },
+    "gate-seal": {
+      "character": "門",
+      "chunk": "c033",
+      "period": 2,
+      "witnessId": "seal-27_9580",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%96%80/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gate-seal.svg",
+      "font": "archive/typography/seal-33.woff2",
+      "fontSha256": "09035071a22d628eb3e75550c95dae80398d7b053e26b692f683dc8972ecf49f",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-33.woff2",
+      "fontGitBlob": "3b6fe4811ff9594b911be1967a8acfdc33fba57e",
+      "slot": 0,
+      "glyphName": "uni9580",
+      "viewBox": [
+        250.0,
+        -810.0,
+        498.20000000000005,
+        858.8181818181819
+      ],
+      "sha256": "5c50af929c5ec5ff14cf4707d4aec50d9d10b1a9a15852ab174e00e01151f94e"
+    },
+    "gate-clerical": {
+      "character": "門",
+      "chunk": "c033",
+      "period": 3,
+      "witnessId": "clerical-93_F40B",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%96%80/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gate-clerical.svg",
+      "font": "archive/typography/clerical-51.woff2",
+      "fontSha256": "2c75b74666d79c915348a4680645bb7e2f3b33e52a62852622d73477bdc91715",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-51.woff2",
+      "fontGitBlob": "2976f3198f2504fd4bb395460f2cc5679bf91144",
+      "slot": 0,
+      "glyphName": "uni9580",
+      "viewBox": [
+        129.8181818181818,
+        -807.0588235294117,
+        741.1818181818182,
+        853.2167182662538
+      ],
+      "sha256": "7b680282aec064c0c708ffd582ec05cbc9622c17b5d8385549b5739390c71d8a"
+    },
+    "cart-oracle": {
+      "character": "車",
+      "chunk": "c030",
+      "period": 0,
+      "witnessId": "oracle-1000",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/1000.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/1000.svg",
+      "gitBlob": "f413295c96e9b168b0b9235412fde7e7c600c7aa",
+      "sha256": "4676be4cb7e8a30592363dca29e33098d4a0a5f032cafffc275599b13c73c030"
+    },
+    "cart-bronze": {
+      "character": "車",
+      "chunk": "c030",
+      "period": 1,
+      "witnessId": "bronze-34_E378",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%BB%8A/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/cart-bronze.svg",
+      "font": "archive/typography/bronze-35.woff2",
+      "fontSha256": "987475f976baf3d414215eb45a4aaa5a1c7d4023d2e23686ef5c8918026e6c98",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-35.woff2",
+      "fontGitBlob": "a2fe32ec58506de54c7141f430c224184173f9a0",
+      "slot": 0,
+      "glyphName": "uni8ECA",
+      "viewBox": [
+        70.0,
+        -772.2222222222222,
+        859.3333333333334,
+        784.4722222222222
+      ],
+      "sha256": "3cc21fd8b6b596ef7e593bd67fa13ec05a5361cd0815b3a2893b262d7cb02cee"
+    },
+    "cart-seal": {
+      "character": "車",
+      "chunk": "c030",
+      "period": 2,
+      "witnessId": "seal-27_8ECA",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%BB%8A/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/cart-seal.svg",
+      "font": "archive/typography/seal-31.woff2",
+      "fontSha256": "a2d1928fbf515d2a766c90dfb69b571daf7711ef9e5e7803285f65042f77d800",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-31.woff2",
+      "fontGitBlob": "03016553fdd387dd93d4e87baf7005cf2215053e",
+      "slot": 0,
+      "glyphName": "uni8ECA",
+      "viewBox": [
+        245.9090909090909,
+        -810.0,
+        508.0909090909091,
+        859.5
+      ],
+      "sha256": "c48a71e4aa9a3ad5325bacb4d75a6e3d066cae66f59bccc77edc916508704c2b"
+    },
+    "cart-clerical": {
+      "character": "車",
+      "chunk": "c030",
+      "period": 3,
+      "witnessId": "clerical-94_E990",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%BB%8A/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/cart-clerical.svg",
+      "font": "archive/typography/clerical-48.woff2",
+      "fontSha256": "7b4eff1dbd4f8baf8f57c091ad0db4448f49a629def258cff3af6343335d3af4",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-48.woff2",
+      "fontGitBlob": "b3ba3af9beddce1336948f8a304057e710b035ba",
+      "slot": 0,
+      "glyphName": "uni8ECA",
+      "viewBox": [
+        239.0,
+        -805.7894736842105,
+        517.2727272727273,
+        854.0394736842105
+      ],
+      "sha256": "38a8b1b92ac9a081f5b011a3bc14352c36105bb2cbecc81b33ff5b70e7e05abe"
+    },
+    "forest-oracle": {
+      "character": "林",
+      "chunk": "c014",
+      "period": 0,
+      "witnessId": "oracle-0458",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0458.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0458.svg",
+      "gitBlob": "8d95aa4ea6238b32321e6d8458690ae5b1c5a158",
+      "sha256": "ce966122115c8856bf40e0c010a844a1defaa506a4fb192b03804f1eaa2d19a3"
+    },
+    "forest-bronze": {
+      "character": "林",
+      "chunk": "c014",
+      "period": 1,
+      "witnessId": "bronze-32_EA53",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%9E%97/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/forest-bronze.svg",
+      "font": "archive/typography/bronze-5.woff2",
+      "fontSha256": "1b44d5a89b9a7c11f545ac32e8c69bfb784d39bbb0e0867fe4a9e486d260fe53",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-5.woff2",
+      "fontGitBlob": "cef1647615efb008f01a5faa78d7eda3f8d5bfae",
+      "slot": 0,
+      "glyphName": "uni6797",
+      "viewBox": [
+        76.33333333333333,
+        -810.0,
+        845.2380952380952,
+        856.1333333333333
+      ],
+      "sha256": "b90734669c9a0e7463a1c6aa14557315bb9ed890854ee129ac2cf5d2b663c237"
+    },
+    "forest-seal": {
+      "character": "林",
+      "chunk": "c014",
+      "period": 2,
+      "witnessId": "seal-27_6797",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%9E%97/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/forest-seal.svg",
+      "font": "archive/typography/seal-3.woff2",
+      "fontSha256": "c164b390751f7136d54d7744ee6d14ec18933d58d2d6062d1bfbbe058294b5fd",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+      "fontGitBlob": "bce1f07e160aad7675aa914d329833e86d7ffbe0",
+      "slot": 0,
+      "glyphName": "uni6797",
+      "viewBox": [
+        219.0,
+        -810.0,
+        559.8461538461538,
+        857.28125
+      ],
+      "sha256": "9fcbb95da2f7476a39afc0bc14073f8d07b391b8dbf7ffc7154146e588d39daf"
+    },
+    "forest-clerical": {
+      "character": "林",
+      "chunk": "c014",
+      "period": 3,
+      "witnessId": "clerical-92_E975",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%9E%97/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/forest-clerical.svg",
+      "font": "archive/typography/clerical-8.woff2",
+      "fontSha256": "20a60bab62d9899ad86cbaf8196f2d2b3aacafae1c0da86b6ff6cd48579efc2d",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-8.woff2",
+      "fontGitBlob": "abbed311e6e4d84fb69af8d5ac5787f506b7e3e2",
+      "slot": 0,
+      "glyphName": "uni6797",
+      "viewBox": [
+        72.0,
+        -672.5,
+        858.0,
+        585.5
+      ],
+      "sha256": "85c3f047071614c50e0afb93df47ac02c39d87b12f998831d0437c59de319def"
+    }
+  }
+}

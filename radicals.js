@@ -32,5 +32,9 @@ window.ANCIENT_RADICALS = {
   bird: ['鸟', 196],
   shell: ['贝', 154],
   cauldron: ['鼎', 206],
-  boat: ['舟', 137]
+  boat: ['舟', 137],
+  field: ['田', 102],
+  gate: ['門', 169],
+  cart: ['車', 159],
+  forest: ['木', 75]
 };
