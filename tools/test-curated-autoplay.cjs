@@ -36,15 +36,16 @@ async function setup(id,reduced=false,params=''){
  a.advance(60000);assert.equal(a.range.valueAsNumber,a.frames.length-1,id+' automatically reaches final chapter');
  a.frames[0].fire('click');assert.equal(a.running(),true,id+' clicking opener replays it');
  a.complete();assert.equal(a.range.valueAsNumber,1,id+' clicking opening must continue through subsequent chapters, not stop');
- assert.match(a.markup,/id="player-play-toggle"/,'visible playback control');
+ assert.doesNotMatch(a.markup,/id="player-play-toggle"/,'do not add visible pause controls');
  a.frames[2].fire('click');assert.equal(a.range.valueAsNumber,2);a.advance(60000);assert.equal(a.range.valueAsNumber,2,'manual chapter selection stays paused');
- assert.equal(a.toggle.textContent,'继续播放');a.toggle.fire('click');a.advance(60000);assert.equal(a.range.valueAsNumber,a.frames.length-1,'continue from selected chapter');
- a.toggle.fire('click');assert.equal(a.range.valueAsNumber,0,'replay from end');a.complete();assert.equal(a.range.valueAsNumber,1);
+ a.range.fire('keydown',{key:' '});a.advance(60000);assert.equal(a.range.valueAsNumber,a.frames.length-1,'continue from selected chapter');
+ a.range.fire('keydown',{key:' '});assert.equal(a.range.valueAsNumber,0,'replay from end');a.complete();assert.equal(a.range.valueAsNumber,1);
+ a.range.fire('keydown',{key:' '});a.advance(60000);assert.equal(a.range.valueAsNumber,1,'original space key pauses');a.range.fire('keydown',{key:' '});
  await a.visible(false);a.advance(60000);assert.equal(a.range.valueAsNumber,1,'offscreen pauses');
  await a.visible();a.advance(60000);assert.equal(a.range.valueAsNumber,a.frames.length-1,'visible resumes');
  console.log('PASS complete autoplay, manual seek, resume and replay',id);
  }
- const a=await setup('field',true);assert.equal(a.running(),false);assert.equal(a.toggle.disabled,true);a.frames[2].fire('click');a.advance(60000);assert.equal(a.range.valueAsNumber,2);
+ const a=await setup('field',true);assert.equal(a.running(),false);a.frames[2].fire('click');a.advance(60000);assert.equal(a.range.valueAsNumber,2);
  const b=await setup('field',false,'frame=1');assert.equal(b.range.valueAsNumber,2);b.advance(60000);assert.equal(b.range.valueAsNumber,2,'explicit chapter deep link remains paused');
  console.log('PASS reduced motion and deep links');
 })().catch(e=>{console.error(e);process.exitCode=1});

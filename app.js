@@ -627,7 +627,6 @@ function renderEntry(entry, params) {
     <section class="player" id="entry-player" tabindex="-1" aria-label="${escapeHtml(entry.title)}字源讲解">
       <div class="player-controls">
         <div class="player-control-row">
-          <button type="button" id="player-play-toggle" class="player-play-toggle">暂停</button>
           <label class="sr-only" for="frame-range">讲解进度</label>
           <input id="frame-range" type="range" min="0" max="${frames.length - 1}" value="0" step="1" title="聚焦后按空格暂停或继续" aria-describedby="player-keyboard-hint">
           <span id="player-keyboard-hint" class="sr-only">方向键切换段落，空格暂停或继续。</span>
@@ -670,7 +669,6 @@ function renderEntry(entry, params) {
   const stage = main.querySelector('#player-stage');
   const copy = main.querySelector('#player-copy');
   const position = main.querySelector('.frame-position');
-  const playToggle = main.querySelector('#player-play-toggle');
   const range = main.querySelector('#frame-range');
   const chapterList = player.querySelector('.frame-tabs');
   const tabs = [...chapterList.querySelectorAll('[data-frame-index]')];
@@ -788,8 +786,6 @@ function renderEntry(entry, params) {
     if (disposed) return;
     const visible = inView && !document.hidden;
     const canPlay = visible && !reducedMotion.matches && playback !== 'paused';
-    playToggle.disabled = reducedMotion.matches;
-    playToggle.textContent = reducedMotion.matches ? '手动切换' : index === finalIndex ? '重新播放' : playback === 'paused' ? '继续播放' : '暂停';
     stage.classList.toggle('is-paused', !visible || reducedMotion.matches || pauseVisuals);
     const opening = openingScene();
     if (opening && visible) prepareScene();
@@ -867,8 +863,9 @@ function renderEntry(entry, params) {
     scenePlayer?.dispose();
   };
 
-  function togglePlayback() {
-    if (reducedMotion.matches) return;
+  range.addEventListener('keydown', (event) => {
+    if (event.key !== ' ') return;
+    event.preventDefault();
     if (playback !== 'paused' && index !== finalIndex) {
       holdPlayback();
       return;
@@ -881,12 +878,6 @@ function renderEntry(entry, params) {
     playback = resumeMode;
     pauseVisuals = false;
     synchronizePlayback();
-  }
-  playToggle.addEventListener('click', togglePlayback);
-  range.addEventListener('keydown', (event) => {
-    if (event.key !== ' ') return;
-    event.preventDefault();
-    togglePlayback();
   });
   tabs.forEach((button, i) => button.addEventListener('click', () => seek(i)));
   main.querySelectorAll('[data-meaning-frame]').forEach((button) => button.addEventListener('click', () => {
