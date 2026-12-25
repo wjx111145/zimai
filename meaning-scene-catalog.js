@@ -17,13 +17,13 @@ window.AncientMeaningCatalog = (() => {
     ['river', 'river-oracle', '河流', '河水沿河道流动'],
     ['fire', 'fire-oracle', '火焰', '火苗向上跳动，火星升散'],
     ['rain', 'rain-oracle', '雨水', '雨滴落下，在地面积水中激起涟漪'],
-    ['tree', 'tree-oracle', '树木', '一棵树在风中摆动，地面以下露出树根'],
-    ['grain', 'grain-oracle', '谷物', '禾秆随风摆动，成熟的穗向下弯垂'],
+    ['tree', 'tree-oracle', '树木', '一棵树在风中摆动，地面以下露出树根', '本义', 'cuhk-tree'],
+    ['grain', 'grain-oracle', '谷物', '禾秆随风摆动，成熟的穗向下弯垂', '本义', 'cuhk-grain'],
     ['water', 'waterOracle', '水', '水滴落入水面，涟漪向外扩展', '本义', 'cuhk-water']
   ]);
 
   group('meaning-scenes-body.js', [
-    ['person', 'person-oracle', '人类的通称', '侧身行走的人'],
+    ['person', 'person-oracle', '人类的通称', '侧身行走的人', '本义', 'cuhk-person'],
     ['large', 'large-oracle', '成年人', '展开双臂的成人'],
     ['hand', 'hand-bronze', '手掌和手指', '张开五指的手'],
     ['mouth', 'mouth-oracle', '嘴', '正在张合的嘴'],
@@ -38,7 +38,7 @@ window.AncientMeaningCatalog = (() => {
 
   group('meaning-scenes-objects.js', [
     ['horse', 'horse-oracle', '马匹', '一匹奔跑的马'],
-    ['ox', 'ox-oracle', '牛', '低头吃草的牛'],
+    ['ox', 'ox-oracle', '牛', '低头吃草的牛', '本义', 'cuhk-ox'],
     ['sheep', 'sheep-oracle', '羊', '跳起来的羊'],
     ['fish', 'fish-oracle', '鱼', '摆尾游动的鱼'],
     ['bird', 'bird-oracle', '鸟', '张翅飞行的鸟'],

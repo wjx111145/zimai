@@ -1,25 +1,5 @@
 window.ANCIENT_BATCH.push(
   {
-    id: "person",
-    witnesses: ["person-oracle", "person-seal"],
-    title: "人",
-    pinyin: "rén",
-    shortGloss: "人类的通称，也可指一个人。",
-    shape: "早期字形取人的侧面，画出站立的人和下垂的手臂。",
-    shapeMarks: { glyph: "person-oracle", ratio: 0.2108, boxes: [
-      { label: "头部", x: 35, y: 0, w: 26, h: 20 },
-      { label: "侧立身形", x: 27, y: 36, w: 73, h: 64 }
-    ] },
-    aliases: ["人", "亻", "ren", "rén", "人类", "侧身"],
-    parts: ["人", "亻"],
-    example: {
-      text: "余一人",
-      description: "「余一人」是商王的自称。",
-      citation: "《甲骨文合集》20328",
-      url: "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E4%BA%BA"
-    }
-  },
-  {
     id: "large",
     witnesses: ["large-oracle", "large-seal"],
     title: "大",

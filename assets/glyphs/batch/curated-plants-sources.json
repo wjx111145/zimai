@@ -1,0 +1,131 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "tree-oracle": {
+      "character": "木",
+      "chunk": "c014",
+      "witnessId": "oracle-0428",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0428.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0428.svg",
+      "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0428.svg",
+      "sha256": "fe1ca8f77edb50f293df5bfd7751e5e6ff752ce70ff5da0eeb2e359eb09ee603",
+      "gitBlob": "8fb184a5443cee8571eee3ece4fbe45ebfc90dae"
+    },
+    "tree-bronze": {
+      "character": "木",
+      "chunk": "c014",
+      "witnessId": "bronze-32_E92A",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%9C%A8/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/tree-bronze.svg",
+      "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+      "sha256": "944be452c24a405098bae94c602e91550c0c932afb7e03909cf62c3533ab266a",
+      "font": "bronze-6.woff2",
+      "fontSha256": "0b3d081565642ead659d2f325c38c03129a846114dfb1ef7feccfc72c48d7640",
+      "fontGitBlob": "687b4bbeed30a2cbf114c4be77c7c4c867314922",
+      "slot": 0,
+      "glyphName": "uni6728",
+      "viewBox": [
+        356.6666666666667,
+        -809.25,
+        287.3333333333333,
+        857.8214285714286
+      ]
+    },
+    "tree-seal": {
+      "character": "木",
+      "chunk": "c014",
+      "witnessId": "seal-27_6728",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%9C%A8/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/tree-seal.svg",
+      "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3DFA9.svg",
+      "sha256": "ced37974def3ee3ac8c9ed185ff7d2dc00f260dadd7f30024329d99a181ff3af"
+    },
+    "tree-clerical": {
+      "character": "木",
+      "chunk": "c014",
+      "witnessId": "clerical-92_E66C",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%9C%A8/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/tree-clerical.svg",
+      "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-9.woff2",
+      "sha256": "bb9145c5a3574680be14c25cf7f0d20d5b557544f0de96ac02423abc28e103fb",
+      "font": "clerical-9.woff2",
+      "fontSha256": "c74b00645d3115d9da7ac40d625311261eed6486acfddb38ef341dcfec146a00",
+      "fontGitBlob": "499337bc0b08ca0f423bffc94a3fff192f940cce",
+      "slot": 0,
+      "glyphName": "uni6728",
+      "viewBox": [
+        71.4,
+        -803.0,
+        855.4181818181819,
+        846.0
+      ]
+    },
+    "grain-oracle": {
+      "character": "禾",
+      "chunk": "c022",
+      "witnessId": "oracle-0536",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0536.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0536.svg",
+      "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0536.svg",
+      "sha256": "83fa33a94cb88d4e66adb572227665a0937c53c46dab18b43f959e1bc5821e81",
+      "gitBlob": "556762852c28f3d26683abdb1c3ba124373e99cc"
+    },
+    "grain-bronze": {
+      "character": "禾",
+      "chunk": "c022",
+      "witnessId": "bronze-31_EA60",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.EA60",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/grain-bronze.svg",
+      "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-3.woff2",
+      "sha256": "1d25dbffe8cb3a3ef2efce7200ad169360b84a45fb12933571f7416e4bba1f1e",
+      "font": "bronze-3.woff2",
+      "fontSha256": "8b0265ea3d99c7465d3c93cb665f7d692ca844c48944e4ac356cf42c1a1b8f85",
+      "fontGitBlob": "9e82755ab8f22765a28eabc09e259784e01300e3",
+      "slot": 0,
+      "glyphName": "uni79BE",
+      "viewBox": [
+        134.0,
+        -810.0,
+        732.0,
+        860.0
+      ]
+    },
+    "grain-seal": {
+      "character": "禾",
+      "chunk": "c022",
+      "witnessId": "seal-27_79BE",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%A6%BE/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/grain-seal.svg",
+      "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/seal/3E3D3.svg",
+      "sha256": "0f733cf285f5ba2c8477d007e15c8b3741a46e865a9147c0d63e8aaa97a1efab"
+    },
+    "grain-clerical": {
+      "character": "禾",
+      "chunk": "c022",
+      "witnessId": "clerical-92_EFC1",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%A6%BE/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/grain-clerical.svg",
+      "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-4.woff2",
+      "sha256": "6c0c5684b386cf997fb120c349cf32d78e3e0297d369f214ff82f886fbf7bc2a",
+      "font": "clerical-4.woff2",
+      "fontSha256": "db246ac0861327dbfd2dc9cfe5571d5293fcd5ca8965c371015e2f76d857ce1c",
+      "fontGitBlob": "33b1f67a8a963d2f1116c872a135b2ccb0f19493",
+      "slot": 0,
+      "glyphName": "uni79BE",
+      "viewBox": [
+        70.0,
+        -736.2631578947369,
+        859.1428571428571,
+        713.7631578947369
+      ]
+    }
+  }
+}

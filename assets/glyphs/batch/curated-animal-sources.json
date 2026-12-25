@@ -1,0 +1,137 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "horse-bronze": {
+      "character": "馬",
+      "chunk": "c035",
+      "period": 1,
+      "witnessId": "bronze-33_E881",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%A6%AC/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/horse-bronze.svg",
+      "font": "archive/typography/bronze-38.woff2",
+      "fontSha256": "1bb7a4e676d9e3a40bdd9e0eac6b99d2f06ad1406fae416e030663a540c6c482",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-38.woff2",
+      "fontGitBlob": "512e30540cffe3cd816dd292a3504f45b4e3ddb2",
+      "slot": 0,
+      "glyphName": "uni99AC",
+      "viewBox": [
+        315.45454545454544,
+        -808.2666666666667,
+        370.54545454545456,
+        858.2666666666667
+      ],
+      "sha256": "4d9ffbdc1b5384a427ba0cec84fcf24850dd325d52a8cf9243f494915d957e4a"
+    },
+    "horse-clerical": {
+      "character": "馬",
+      "chunk": "c035",
+      "period": 3,
+      "witnessId": "clerical-93_E75D",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E75D",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/horse-clerical.svg",
+      "font": "archive/typography/clerical-53.woff2",
+      "fontSha256": "48614c9114835f24602feaf1700a86da5d9387581e2dd7cf617ddaead6a53ca9",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-53.woff2",
+      "fontGitBlob": "8658d953e674b8c8e823534a549dbfbac79e18d4",
+      "slot": 0,
+      "glyphName": "uni99AC",
+      "viewBox": [
+        138.0,
+        -810.0,
+        724.0,
+        860.0
+      ],
+      "sha256": "654fcfb6466bb799233a0585e66fb213d44196e95b72cd18c44a84bb17ede699"
+    },
+    "horse-oracle": {
+      "character": "馬",
+      "chunk": "c035",
+      "period": 0,
+      "witnessId": "oracle-43_E37B",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E37B",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/horse-oracle.svg",
+      "gitBlob": "2e804307c03adbb31baf01b2671488905cd61de5",
+      "sha256": "9e36784d68766108076dffc70a93956d8b17e5a1bd6ae8908cceb0dff725d965"
+    },
+    "horse-seal": {
+      "character": "馬",
+      "chunk": "c035",
+      "period": 2,
+      "witnessId": "seal-27_99AC",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%A6%AC/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/horse-seal.svg",
+      "gitBlob": "f289276224c4bad4cf969309f97149678015ab8c",
+      "sha256": "5e83fe06ca7fd622c223e5f30a57f305121bc6dbc88d99386d35acc5cdd1c009"
+    },
+    "sheep-bronze": {
+      "character": "羊",
+      "chunk": "c024",
+      "period": 1,
+      "witnessId": "bronze-31_F643",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%BE%8A/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sheep-bronze.svg",
+      "font": "archive/typography/bronze-11.woff2",
+      "fontSha256": "3783cf6b6837f82688797b9b5133fd88bf1e773cf7d99e570dc4bb93a8e6d047",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-11.woff2",
+      "fontGitBlob": "8439b0b929639a2c99dc08498b2415bb1e15bab3",
+      "slot": 0,
+      "glyphName": "uni7F8A",
+      "viewBox": [
+        152.75,
+        -810.0,
+        695.5,
+        858.6
+      ],
+      "sha256": "d3fe6765b51de9e65c3cd45749abe8141c1262fc32f088dfe45c8b5158e0db9a"
+    },
+    "sheep-clerical": {
+      "character": "羊",
+      "chunk": "c024",
+      "period": 3,
+      "witnessId": "clerical-91_F4D5",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%BE%8A/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sheep-clerical.svg",
+      "font": "archive/typography/clerical-15.woff2",
+      "fontSha256": "862b7fa8a83146540f49f1fec24611789600203f4f4a066e78e3473b7bef8bb3",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-15.woff2",
+      "fontGitBlob": "df2dfc67f54d0944ef09a084e8c237b2616b6d68",
+      "slot": 0,
+      "glyphName": "uni7F8A",
+      "viewBox": [
+        172.2,
+        -809.2857142857143,
+        655.0222222222221,
+        857.952380952381
+      ],
+      "sha256": "4339645d4a12920f5beeac87f1ddfd9fdae8f538c9d58d79ce8a6aeaa4bda873"
+    },
+    "sheep-oracle": {
+      "character": "羊",
+      "chunk": "c024",
+      "period": 0,
+      "witnessId": "oracle-41_F7F3",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.F7F3",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sheep-oracle.svg",
+      "gitBlob": "849b4bbcaed908fddf6a4c4a5f5ac05b96ddfcd9",
+      "sha256": "2ee67804168b9bf248772484e0e9b69f29f17339db8eaa9bb26cc73116b7c509"
+    },
+    "sheep-seal": {
+      "character": "羊",
+      "chunk": "c024",
+      "period": 2,
+      "witnessId": "seal-27_7F8A",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%BE%8A/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sheep-seal.svg",
+      "gitBlob": "8a2986cff471ff7253bc8029e83cff2fe6885691",
+      "sha256": "394dd6273be8face2d418839d92a09d3aecf6286af758b6a0edc519c71ff778f"
+    }
+  }
+}
