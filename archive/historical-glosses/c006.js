@@ -39,6 +39,18 @@ window.ZimaiHistoricalGlossShards.c006 = {
       }
     }
   ],
+  "吕": [
+    {
+      "text": "文献中的古国名，即吕国。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【註】周及呂皆國名。",
+        "label": "《康熙字典》繁体「呂」条",
+        "section": "Unihan 繁体对应「呂」·丑集上·口部·第181页第3字",
+        "url": "https://www.kangxizidian.com/kangxi/0181.gif"
+      }
+    }
+  ],
   "启": [
     {
       "text": "打开。",
@@ -48,6 +60,18 @@ window.ZimaiHistoricalGlossShards.c006 = {
         "label": "《说文解字》",
         "section": "卷二 · 口部",
         "url": "https://www.shuowen.org/view/869"
+      }
+    }
+  ],
+  "咏": [
+    {
+      "text": "唱歌、吟唱。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】本作詠，歌也。",
+        "label": "《康熙字典》",
+        "section": "丑集上·口部·第185页第7字",
+        "url": "https://www.kangxizidian.com/kangxi/0185.gif"
       }
     }
   ]

@@ -27,6 +27,18 @@ window.ZimaiHistoricalGlossShards.c009 = {
       }
     }
   ],
+  "宫": [
+    {
+      "text": "房屋、居室。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】室也。",
+        "label": "《康熙字典》繁体「宮」条",
+        "section": "Unihan 繁体对应「宮」·寅集上·宀部·第285页第16字",
+        "url": "https://www.kangxizidian.com/kangxi/0285.gif"
+      }
+    }
+  ],
   "寍": [
     {
       "text": "安宁、平安。",

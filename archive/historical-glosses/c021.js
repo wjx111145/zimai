@@ -14,5 +14,17 @@ window.ZimaiHistoricalGlossShards.c021 = {
         "url": "https://www.shuowen.org/view/7255"
       }
     }
+  ],
+  "禄": [
+    {
+      "text": "福气、福佑。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】福也。",
+        "label": "《康熙字典》繁体「祿」条",
+        "section": "Unihan 繁体对应「祿」·午集下·示部·第844页第8字",
+        "url": "https://www.kangxizidian.com/kangxi/0844.gif"
+      }
+    }
   ]
 };

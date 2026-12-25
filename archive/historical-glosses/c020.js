@@ -38,5 +38,29 @@ window.ZimaiHistoricalGlossShards.c020 = {
         "url": "https://www.shuowen.org/view/9155"
       }
     }
+  ],
+  "痹": [
+    {
+      "text": "古字书所说的湿病，即与湿气相关的病症。",
+      "source": {
+        "kind": "shuowen",
+        "text": "溼病也。",
+        "label": "《说文解字》",
+        "section": "卷七 · 疒部",
+        "url": "https://www.shuowen.org/view/4732"
+      }
+    }
+  ],
+  "瘧": [
+    {
+      "text": "寒热交替、时发时止的病症。",
+      "source": {
+        "kind": "shuowen",
+        "text": "熱寒休作。",
+        "label": "《说文解字》",
+        "section": "卷七 · 疒部",
+        "url": "https://www.shuowen.org/view/4726"
+      }
+    }
   ]
 };

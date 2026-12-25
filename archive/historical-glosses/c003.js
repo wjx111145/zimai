@@ -3,6 +3,18 @@
 // Independently written plain-language glosses of the cited historical records.
 window.ZimaiHistoricalGlossShards ??= Object.create(null);
 window.ZimaiHistoricalGlossShards.c003 = {
+  "个": [
+    {
+      "text": "用于数东西的量词，相当于“枚”。",
+      "source": {
+        "kind": "supplemental",
+        "text": "枚也。",
+        "label": "《康熙字典》",
+        "section": "子集上·丨部·第78页第23字",
+        "url": "https://www.kangxizidian.com/kangxi/0078.gif"
+      }
+    }
+  ],
   "乇": [
     {
       "text": "草的叶子。",
