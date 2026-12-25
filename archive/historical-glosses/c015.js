@@ -15,6 +15,18 @@ window.ZimaiHistoricalGlossShards.c015 = {
       }
     }
   ],
+  "梧": [
+    {
+      "text": "梧桐树。",
+      "source": {
+        "kind": "shuowen",
+        "text": "梧桐木。",
+        "label": "《说文解字》",
+        "section": "卷六 · 木部",
+        "url": "https://www.shuowen.org/view/3520"
+      }
+    }
+  ],
   "梪": [
     {
       "text": "木制的豆，一种古代盛放食物的器皿。",

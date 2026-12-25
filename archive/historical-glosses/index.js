@@ -4,6 +4,7 @@
 window.ZimaiHistoricalGlossIndex = {
   "chunks": [
     "c003",
+    "c004",
     "c005",
     "c006",
     "c007",
@@ -15,11 +16,20 @@ window.ZimaiHistoricalGlossIndex = {
     "c014",
     "c015",
     "c016",
+    "c017",
     "c018",
+    "c019",
     "c020",
     "c021",
     "c022",
     "c023",
-    "c024"
+    "c024",
+    "c025",
+    "c026",
+    "c027",
+    "c028",
+    "c031",
+    "c035",
+    "c036"
   ]
 };

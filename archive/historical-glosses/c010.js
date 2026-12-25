@@ -15,6 +15,18 @@ window.ZimaiHistoricalGlossShards.c010 = {
       }
     }
   ],
+  "崎": [
+    {
+      "text": "形容地势险峻。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】險也。",
+        "label": "《康熙字典》",
+        "section": "寅集中·山部·第313页第19字",
+        "url": "https://www.kangxizidian.com/kangxi/0313.gif"
+      }
+    }
+  ],
   "帀": [
     {
       "text": "环绕一周。",
@@ -24,6 +36,18 @@ window.ZimaiHistoricalGlossShards.c010 = {
         "label": "《说文解字》",
         "section": "卷六 · 帀部",
         "url": "https://www.shuowen.org/view/3845"
+      }
+    }
+  ],
+  "异": [
+    {
+      "text": "古字“异”指举起。",
+      "source": {
+        "kind": "shuowen",
+        "text": "舉也。",
+        "label": "《说文解字》",
+        "section": "卷三 · 𠬞部",
+        "url": "https://www.shuowen.org/view/1755"
       }
     }
   ]
