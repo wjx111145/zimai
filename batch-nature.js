@@ -1,47 +1,5 @@
 window.ANCIENT_BATCH.push(
   {
-    id: 'sun',
-    witnesses: ['sun-oracle', 'sun-seal'],
-    title: '日',
-    pinyin: 'rì',
-    shortGloss: '太阳。也指白昼或一天。',
-    shape: '早期字形以外框表示日轮，框里常有一个点。甲骨上的外框有圆有方。',
-    shapeMarks: { glyph: 'sun-oracle', ratio: 1.0585, boxes: [
-      { label: '日轮上缘', x: 1, y: 1, w: 96, h: 34 },
-      { label: '框内一点', x: 30, y: 43, w: 47, h: 29 }
-    ] },
-    aliases: ['ri', 'rì', '太阳', '白昼', '日蚀', '日食'],
-    parts: ['日'],
-    relations: [{ label: '𡆠', type: '字书所记异体', note: '《说文解字》收为「日」的古文。' }],
-    meanings: [
-      { id: 'sun', type: 'original', label: '本义', gloss: '太阳。', frame: 0, examples: ['ancient-example'] },
-      { id: 'daylight', type: 'usage', label: '白昼', gloss: '与「夕」相对，指白天。', examples: ['heji-33871'] },
-      { id: 'day-unit', type: 'usage', label: '纪时用法', gloss: '以一天为单位计时。', examples: ['heji-12314'] }
-    ],
-    examples: [
-      { id: 'ancient-example', text: '日有食', description: '「日」指太阳，「食」读作「蚀」，「日有食」即发生日食。',
-        citation: '《甲骨文合集》11480', title: '卜辞记下的日食', sourceId: 'form-and-meaning' },
-      { id: 'heji-33871', text: '今日雨，夕雨', description: '这条卜辞将白天和夜晚分开记述。',
-        citation: '《甲骨文合集》33871', title: '和「夕」相对的「日」', sourceId: 'form-and-meaning' },
-      { id: 'heji-12314', text: '自今五日雨', description: '「五日」以一天为单位，合计五天。',
-        citation: '《甲骨文合集》12314', title: '「五日」按天计时', sourceId: 'form-and-meaning' }
-    ]
-  },
-  {
-    id: 'moon',
-    witnesses: ['moon-oracle', 'moon-seal'],
-    title: '月',
-    pinyin: 'yuè',
-    shortGloss: '月亮。也指历法中的月份。',
-    shape: '甲骨文和金文把月亮画成弯曲的轮廓，内侧有的加点。这个字也用来记月份。',
-    shapeMarks: { glyph: 'moon-oracle', ratio: 0.3918, boxes: [
-      { label: '弯曲的月轮', x: 0, y: 27, w: 48, h: 56 }
-    ] },
-    aliases: ['yue', 'yuè', '月亮', '月食', '月蚀', '月份', '月牙'],
-    parts: ['月'],
-    example: { text: '之夕，月㞢食', description: '「之夕」指当天夜晚，「㞢」是「有」。「月㞢食」记的是月食。', citation: '《甲骨文合集》11483正', url: 'https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/ancient.php?start=470' }
-  },
-  {
     id: 'mountain',
     witnesses: ['mountain-oracle', 'mountain-seal'],
     title: '山',
@@ -100,35 +58,430 @@ window.ANCIENT_BATCH.push(
     aliases: ['yu', 'yǔ', 'yù', '雨滴', '雨水', '下雨', '今日雨'],
     parts: ['雨'],
     example: { text: '今日雨', description: '「雨」在「今日雨」里作动词，意思是今天下雨。', citation: '《甲骨文合集》9757', url: 'https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E9%9B%A8' }
-  },
-  {
-    id: 'tree',
-    witnesses: ['tree-oracle', 'tree-seal'],
-    title: '木',
-    pinyin: 'mù',
-    shortGloss: '树木。也指木材。',
-    shape: '甲骨文和金文画出一棵树，中间是树干，枝条向上生长，树根在下方分开。',
-    shapeMarks: { glyph: 'tree-oracle', ratio: 1, boxes: [
-      { label: '向上的枝条', x: 36, y: 10, w: 26, h: 37 },
-      { label: '分开的树根', x: 37, y: 67, w: 26, h: 26 }
-    ] },
-    aliases: ['mu', 'mù', '树', '樹', '树木', '树根', '木材', '种树', '埶木'],
-    parts: ['木'],
-    example: { text: '埶木', description: '「埶」指栽种，「木」指树。「埶木」就是种树。', citation: '《甲骨文合集》5749', url: 'https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E6%9C%A8' }
-  },
-  {
-    id: 'grain',
-    witnesses: ['grain-oracle', 'grain-seal'],
-    title: '禾',
-    pinyin: 'hé',
-    shortGloss: '谷子，也可泛指谷物。',
-    shape: '甲骨文画出整株禾，上方可见下垂的穗和叶，下方是茎和根。金文和小篆大体延续这个结构。',
-    shapeMarks: { glyph: 'grain-oracle', ratio: 0.5315, boxes: [
-      { label: '下垂的禾穗', x: 0, y: 0, w: 52, h: 46 },
-      { label: '下部的根', x: 35, y: 71, w: 55, h: 29 }
-    ] },
-    aliases: ['he', 'hé', '谷物', '谷子', '穀物', '禾穗', '粟', '受禾'],
-    parts: ['禾'],
-    example: { text: '今岁受禾', description: '「今岁」是今年，「受禾」指获得谷物收成。', citation: '《甲骨文合集》28232', url: 'https://wxs.swu.edu.cn/info/1024/1413.htm' }
   }
+);
+
+// Curated 木、禾 lessons retain the existing routes.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "tree",
+  "title": "木",
+  "pinyin": "mù",
+  "shortGloss": "树木，也指木材。",
+  "summary": "早期字形像一株树，竖立的树干连接上方的枝和下方的根。",
+  "meanings": [
+    {
+      "id": "original",
+      "type": "original",
+      "label": "本义",
+      "gloss": "树木，也指木材。",
+      "sourceId": "cuhk-tree",
+      "frame": 0
+    },
+    {
+      "id": "attested-usage",
+      "type": "usage",
+      "label": "卜辞用例",
+      "gloss": "埶是栽种的意思，埶木即种树。",
+      "sourceId": "cuhk-tree",
+      "frame": 4,
+      "highlight": "埶木",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "埶木",
+      "citation": "《甲骨文合集》5749",
+      "sourceId": "cuhk-tree",
+      "frame": 4,
+      "highlight": "埶木"
+    }
+  ],
+  "aliases": [
+    "木",
+    "mu",
+    "mù",
+    "树",
+    "樹",
+    "树木",
+    "树根",
+    "木材",
+    "种树",
+    "埶木"
+  ],
+  "parts": [
+    "木"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "tree-oracle",
+    "tree-bronze",
+    "tree-seal",
+    "tree-clerical"
+  ],
+  "materialIds": [
+    "0428",
+    "32_E92A",
+    "27_6728",
+    "92_E66C",
+    "商代晚期 · 木父丁爵 · 集成8477",
+    "說文 · 木部",
+    "西汉 · 老子甲84",
+    "《甲骨文合集》5749"
+  ],
+  "frames": [
+    {
+      "id": "glyph-tree-oracle",
+      "title": "一株树的形状",
+      "phase": "构形",
+      "description": "早期字形像一株树，竖立的树干连接上方的枝和下方的根。",
+      "glyph": "tree-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "tree-oracle",
+        "ratio": 1.75,
+        "boxes": [
+          {
+            "label": "树枝",
+            "x": 15,
+            "y": 8,
+            "w": 70,
+            "h": 36
+          },
+          {
+            "label": "树根",
+            "x": 19,
+            "y": 54,
+            "w": 62,
+            "h": 30
+          }
+        ]
+      },
+      "evidence": "JGW 0428",
+      "sourceIds": [
+        "cuhk-tree",
+        "oracle-tree"
+      ]
+    },
+    {
+      "id": "glyph-tree-bronze",
+      "title": "金文里的木",
+      "phase": "字形",
+      "description": "中央直画连起上下枝根。",
+      "glyph": "tree-bronze",
+      "visual": "character",
+      "compareWith": "tree-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照",
+      "evidence": "商代晚期 · 木父丁爵 · 集成8477",
+      "sourceIds": [
+        "bronze-tree",
+        "cuhk-tree"
+      ]
+    },
+    {
+      "id": "glyph-tree-seal",
+      "title": "小篆里的木",
+      "phase": "字形",
+      "description": "小篆字形保持以竖画为主干的结构，上部枝条与下部根形相接。",
+      "glyph": "tree-seal",
+      "visual": "character",
+      "compareWith": "tree-bronze",
+      "compareCaption": "金文与小篆字形实例对照",
+      "evidence": "說文 · 木部",
+      "sourceIds": [
+        "seal-tree",
+        "cuhk-tree"
+      ]
+    },
+    {
+      "id": "glyph-tree-clerical",
+      "title": "隶书里的木",
+      "phase": "字形",
+      "description": "帛书上的笔势转向横向舒展，可对照小篆的写法。",
+      "glyph": "tree-clerical",
+      "visual": "character",
+      "compareWith": "tree-seal",
+      "compareCaption": "小篆与隶书字形实例对照",
+      "evidence": "西汉 · 老子甲84",
+      "sourceIds": [
+        "clerical-tree",
+        "cuhk-tree"
+      ]
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "古文字用例",
+      "phase": "字义",
+      "description": "埶是栽种的意思，埶木即种树。",
+      "visual": "text",
+      "display": "埶木",
+      "highlightChar": "木",
+      "evidence": "《甲骨文合集》5749",
+      "citations": [
+        {
+          "label": "《甲骨文合集》5749",
+          "sourceId": "cuhk-tree"
+        }
+      ],
+      "sourceIds": [
+        "cuhk-tree"
+      ]
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "cuhk-tree",
+      "label": "香港中文大学《汉语多功能字库》· 木",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E6%9C%A8",
+      "note": "形义解说与古文字用例。"
+    },
+    {
+      "id": "oracle-tree",
+      "label": "JGW 原始摹本 · 木",
+      "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0428.svg",
+      "note": "原始数据集归字，CC BY 4.0。"
+    },
+    {
+      "id": "bronze-tree",
+      "label": "金文字形记录 · 木",
+      "url": "https://www.zdic.net/hans/%E6%9C%A8/jinwen",
+      "note": "字形编号 32_E92A，CC0 1.0。"
+    },
+    {
+      "id": "seal-tree",
+      "label": "小篆字形记录 · 木",
+      "url": "https://www.zdic.net/hans/%E6%9C%A8/xiaozhuan",
+      "note": "字形编号 27_6728，CC0 1.0。"
+    },
+    {
+      "id": "clerical-tree",
+      "label": "隶书字形记录 · 木",
+      "url": "https://www.zdic.net/hans/%E6%9C%A8/lishu",
+      "note": "字形编号 92_E66C，CC0 1.0。"
+    }
+  ]
+},
+{
+  "id": "grain",
+  "title": "禾",
+  "pinyin": "hé",
+  "shortGloss": "谷子，也可泛指谷物。",
+  "summary": "古文字画出整株禾，上部呈禾穗与叶形，下部见茎根。",
+  "meanings": [
+    {
+      "id": "original",
+      "type": "original",
+      "label": "本义",
+      "gloss": "谷子，也可泛指谷物。",
+      "sourceId": "cuhk-grain",
+      "frame": 0
+    },
+    {
+      "id": "attested-usage",
+      "type": "usage",
+      "label": "卜辞用例",
+      "gloss": "卜辞占问当年能否获得谷物收成。",
+      "sourceId": "example-source-grain",
+      "frame": 4,
+      "highlight": "今岁受禾",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "今岁受禾",
+      "citation": "《甲骨文合集》28232",
+      "sourceId": "example-source-grain",
+      "frame": 4,
+      "highlight": "今岁受禾"
+    }
+  ],
+  "aliases": [
+    "禾",
+    "he",
+    "hé",
+    "谷物",
+    "谷子",
+    "穀物",
+    "禾穗",
+    "粟",
+    "受禾"
+  ],
+  "parts": [
+    "禾"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "grain-oracle",
+    "grain-bronze",
+    "grain-seal",
+    "grain-clerical"
+  ],
+  "materialIds": [
+    "0536",
+    "31_EA60",
+    "27_79BE",
+    "92_EFC1",
+    "西周晚期 · 三年師兌簋 · 集成4318",
+    "說文 · 禾部",
+    "西汉 · 縱橫家書6",
+    "《甲骨文合集》28232"
+  ],
+  "frames": [
+    {
+      "id": "glyph-grain-oracle",
+      "title": "一株成熟的禾",
+      "phase": "构形",
+      "description": "古文字画出整株禾，上部呈禾穗与叶形，下部见茎根。",
+      "glyph": "grain-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "grain-oracle",
+        "ratio": 1.565217391304348,
+        "boxes": [
+          {
+            "label": "禾穗",
+            "x": 12,
+            "y": 9,
+            "w": 42,
+            "h": 43
+          },
+          {
+            "label": "茎根",
+            "x": 23,
+            "y": 44,
+            "w": 56,
+            "h": 46
+          }
+        ]
+      },
+      "evidence": "JGW 0536",
+      "sourceIds": [
+        "cuhk-grain",
+        "oracle-grain"
+      ]
+    },
+    {
+      "id": "glyph-grain-bronze",
+      "title": "金文里的禾",
+      "phase": "字形",
+      "description": "金文字例保留整株植物的形状，可与甲骨文的穗、茎对照。",
+      "glyph": "grain-bronze",
+      "visual": "character",
+      "compareWith": "grain-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照",
+      "evidence": "西周晚期 · 三年師兌簋 · 集成4318",
+      "sourceIds": [
+        "bronze-grain",
+        "cuhk-grain"
+      ]
+    },
+    {
+      "id": "glyph-grain-seal",
+      "title": "小篆里的禾",
+      "phase": "字形",
+      "description": "小篆字例延续禾的整体结构，观察上端穗形及下部茎画。",
+      "glyph": "grain-seal",
+      "visual": "character",
+      "compareWith": "grain-bronze",
+      "compareCaption": "金文与小篆字形实例对照",
+      "evidence": "說文 · 禾部",
+      "sourceIds": [
+        "seal-grain",
+        "cuhk-grain"
+      ]
+    },
+    {
+      "id": "glyph-grain-clerical",
+      "title": "隶书里的禾",
+      "phase": "字形",
+      "description": "西汉帛书以较舒展的笔势书写禾字。",
+      "glyph": "grain-clerical",
+      "visual": "character",
+      "compareWith": "grain-seal",
+      "compareCaption": "小篆与隶书字形实例对照",
+      "evidence": "西汉 · 縱橫家書6",
+      "sourceIds": [
+        "clerical-grain",
+        "cuhk-grain"
+      ]
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "古文字用例",
+      "phase": "字义",
+      "description": "卜辞占问当年能否获得谷物收成。",
+      "visual": "text",
+      "display": "今岁受禾",
+      "highlightChar": "禾",
+      "evidence": "《甲骨文合集》28232",
+      "citations": [
+        {
+          "label": "《甲骨文合集》28232",
+          "sourceId": "example-source-grain"
+        }
+      ],
+      "sourceIds": [
+        "example-source-grain"
+      ]
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "cuhk-grain",
+      "label": "香港中文大学《汉语多功能字库》· 禾",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E7%A6%BE",
+      "note": "形义解说与古文字用例。"
+    },
+    {
+      "id": "oracle-grain",
+      "label": "JGW 原始摹本 · 禾",
+      "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0536.svg",
+      "note": "原始数据集归字，CC BY 4.0。"
+    },
+    {
+      "id": "bronze-grain",
+      "label": "金文字形记录 · 禾",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.EA60",
+      "note": "字形编号 31_EA60，CC0 1.0。"
+    },
+    {
+      "id": "seal-grain",
+      "label": "小篆字形记录 · 禾",
+      "url": "https://www.zdic.net/hans/%E7%A6%BE/xiaozhuan",
+      "note": "字形编号 27_79BE，CC0 1.0。"
+    },
+    {
+      "id": "clerical-grain",
+      "label": "隶书字形记录 · 禾",
+      "url": "https://www.zdic.net/hans/%E7%A6%BE/lishu",
+      "note": "字形编号 92_EFC1，CC0 1.0。"
+    },
+    {
+      "id": "example-source-grain",
+      "label": "邓飞：《一组甲骨卜辞语料中“翌”之意义推论》",
+      "url": "https://wxs.swu.edu.cn/info/1024/1413.htm",
+      "note": "引录《甲骨文合集》28232。"
+    }
+  ]
+}
 );

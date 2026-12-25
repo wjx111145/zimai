@@ -1,0 +1,54 @@
+'use strict';
+const fs=require('fs'), path=require('path'), vm=require('vm'), assert=require('assert/strict'), crypto=require('crypto');
+if (!process.argv[2]) throw Error('usage: node tools/common-baseline.cjs SOURCE_DIRECTORY');
+const sources=process.argv[2];
+const read=n=>fs.readFileSync(path.join(sources,n+'.txt'),'utf8');
+const parse=t=>[...t.matchAll(/^(\d{4})[\t ]+(\p{Script=Han})[^\r\n]*$/gmu)].filter(x=>+x[1]<=3500);
+const a=parse(read('a')), b=parse(read('b')).slice(0,3500);
+assert.equal(a.length,3500);assert.deepEqual(a.map(x=>x.slice(1,3)),b.map(x=>x.slice(1,3)));
+const level=a.map(x=>x[2]);assert.equal(new Set(level).size,3500);
+const mapping=new Map();const retained=new Set();let last='';
+for(const line of read('mapping').split(/\r?\n/)){
+ const [num,char,trad,variant]=line.split('\t');if(/^\d{4}$/.test(num)) last=char;
+ if(!last||(!/^\d{4}$/.test(num)&&num!=='〃'))continue;
+ if(trad?.includes('～'))retained.add(last);
+ const r=mapping.get(last)||new Set();for(const t of (trad||'').matchAll(/\p{Script=Han}/gu))r.add(t[0]);mapping.set(last,r);
+}
+const context=vm.createContext({window:{}});
+const load=f=>vm.runInContext(fs.readFileSync(path.join(__dirname,'..',f),'utf8'),context,{filename:f});
+for(const f of ['archive/index.js','archive/definitions.js','archive/supplemental-definitions.js','archive/historical-glosses/index.js','entries.js','glyphs.js','batch-glyphs.js','batch-nature.js','batch-body.js','batch-objects.js','batch-catalog.js','meaning-scene-catalog.js','catalog-search.js','radicals.js'])load(f);
+const w=context.window; const heads=new Map(w.ZimaiArchiveIndex.rows.map(x=>[x[0],x]));
+for(const f of fs.readdirSync(path.join(__dirname,'../archive/modern-definitions')).filter(x=>/^c\d+\.js$/.test(x)))load('archive/modern-definitions/'+f);
+for(const f of w.ZimaiHistoricalGlossIndex.chunks)load('archive/historical-glosses/'+f+'.js');
+const modern=new Set(Object.entries(w.ZimaiModernDefinitions).filter(([h,rows])=>rows.some(r=>r.text?.trim())).map(([h])=>h));
+const gloss=new Set(Object.values(w.ZimaiHistoricalGlossShards).flatMap(s=>Object.entries(s).filter(([h,rows])=>rows.some(r=>r.text?.trim())).map(([h])=>h)));
+const curated=w.ANCIENT_ENTRIES.filter(e=>e.kind!=='material');
+const searchable=new Map();for(const e of curated){for(const h of [e.title,...e.relations.filter(r=>r.type==='繁体').map(r=>r.label),...e.aliases.filter(h=>/^\p{Script=Han}$/u.test(h))]){if(!searchable.has(h))searchable.set(h,new Set());searchable.get(h).add(e);}}
+const candidate=h=>(w.ZimaiArchiveDefinitions[h]||[]).some(r=>!r.section.includes('重文'))||(w.ZimaiArchiveSupplementalDefinitions[h]||[]).some(r=>!r[2].startsWith('字书互见'));
+const raw=level.map(h=>{
+ const alt=[...(mapping.get(h)||[])];const direct=searchable.get(h)||new Set();
+ const safeAlt=alt.length===1&&!retained.has(h)?alt.filter(t=>heads.has(t)||searchable.has(t)):[];
+ const lookup=[h,...safeAlt];
+ const ecs=lookup.flatMap(c=>[...(searchable.get(c)||[])]);
+ // Direct title or explicit 繁体 relation, or standard one-to-one counterpart. Do not count generic alias.
+ const matched=ecs.filter(e=>lookup.includes(e.title)||e.relations.some(r=>r.type==='繁体'&&lookup.includes(r.label))|| (direct.has(e)&&alt.includes(e.title)));
+ const curatedMeaning=matched.some(e=>e.shortGloss?.trim()&&e.meanings?.some(m=>m.gloss?.trim()));
+ const relationHeads=matched.flatMap(e=>[e.title,...e.relations.filter(r=>r.type==='繁体').map(r=>r.label)]).filter(t=>lookup.includes(t));
+ const mapped=[...new Set([...lookup,...relationHeads])];
+ const exact=heads.has(h), modernExact=modern.has(h), glossExact=gloss.has(h);
+ const modernMapped=mapped.some(t=>modern.has(t)), glossMapped=mapped.some(t=>gloss.has(t));
+ const directEntries=[...new Set(matched.filter(e=>direct.has(e)))];
+ const directLinkedHeads=[...new Set([h,...directEntries.flatMap(e=>[e.title,...e.relations.filter(r=>r.type==='繁体').map(r=>r.label)])])].filter(t=>mapped.includes(t));
+ const directModern=directLinkedHeads.some(t=>modern.has(t)),directGloss=directLinkedHeads.some(t=>gloss.has(t)),directExplanation=directEntries.some(e=>e.shortGloss?.trim()&&e.meanings?.some(m=>m.gloss?.trim()));
+ return {h,exact,modernExact,glossExact,alt,mapped,modernMapped,glossMapped,directModern,directGloss,directExplanation,directLinkedHeads,retainsMeaning:retained.has(h),directCurated:matched.filter(e=>direct.has(e)).map(e=>e.id),curatedMeaning,curatedIds:[...new Set(matched.map(e=>e.id))],
+ candidates:mapped.filter(t=>heads.has(t)&&!modern.has(t)&&!gloss.has(t)&&candidate(t)),ambiguous:alt.length>1||retained.has(h)&&alt.length>0};
+});
+const n=f=>raw.filter(f).length;
+const missing=raw.filter(r=>!r.modernMapped&&!r.glossMapped&&!r.curatedMeaning);
+const scenes=curated.filter(e=>w.AncientMeaningCatalog.get(e.id)).map(e=>({id:e.id,title:e.title,frames:e.frames.length,periods:e.periods,sourceCount:e.sources.length,example:!!e.examples?.length,marks:e.frames.some(f=>f.shapeMarks),hasSource:!!w.AncientMeaningCatalog.get(e.id).sourceId}));
+const approvedTemplates=new Set(['water','mouth','field','gate','cart','forest']);
+const approvedAnimationHeads=raw.filter(r=>r.curatedIds.some(id=>approvedTemplates.has(id))).map(r=>r.h);
+const result={approvedAnimationHeads,hashes:Object.fromEntries(['a','b','mapping'].map(k=>[k,crypto.createHash('sha256').update(read(k)).digest('hex')])), exactHeads:n(r=>r.exact),directModern:n(r=>r.directModern),directGlossOnly:n(r=>!r.directModern&&r.directGloss),directCuratedOnly:n(r=>!r.directModern&&!r.directGloss&&r.directExplanation),directExplained:n(r=>r.directModern||r.directGloss||r.directExplanation),modernExact:n(r=>r.exact&&r.modernExact),glossExact:n(r=>r.exact&&!r.modernExact&&r.glossExact),modernMapped:n(r=>r.modernMapped),glossMappedOnly:n(r=>!r.modernMapped&&r.glossMapped),curatedOnly:n(r=>!r.modernMapped&&!r.glossMapped&&r.curatedMeaning),totalExplained:n(r=>r.modernMapped||r.glossMapped||r.curatedMeaning),mappedHeads:n(r=>r.mapped.some(h=>heads.has(h))),ambiguous:n(r=>r.ambiguous),candidateCount:missing.reduce((s,r)=>s+r.candidates.length,0),candidateHeads:[...new Set(missing.flatMap(r=>r.candidates))],missing,scenes,rows:raw};
+fs.writeFileSync(path.join(sources,'baseline.json'),JSON.stringify(result,null,2));
+console.log(JSON.stringify({...result,missing:undefined,rows:undefined,scenes:undefined},null,2));
+console.log('scene audit',scenes);

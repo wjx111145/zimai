@@ -874,3 +874,1373 @@ window.ANCIENT_ENTRIES.push(
     ]
   }
 );
+
+// Curated lessons preserving the original 人、牛 catalogue routes.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "person",
+  "title": "人",
+  "pinyin": "rén",
+  "shortGloss": "人类的通称，也可指一个人。",
+  "summary": "早期字形取人的侧面，画出站立的人和垂下的手臂。",
+  "meanings": [
+    {
+      "id": "original",
+      "type": "original",
+      "label": "本义",
+      "gloss": "人类的通称，也可指一个人。",
+      "sourceId": "cuhk-person",
+      "frame": 0
+    },
+    {
+      "id": "attested-usage",
+      "type": "usage",
+      "label": "商王的自称",
+      "gloss": "卜辞中的「余一人」是商王的自称。",
+      "sourceId": "cuhk-person",
+      "frame": 4,
+      "highlight": "余一人",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "余一人",
+      "citation": "《甲骨文合集》20328",
+      "sourceId": "cuhk-person",
+      "frame": 4,
+      "highlight": "余一人"
+    }
+  ],
+  "aliases": [
+    "人",
+    "rén",
+    "亻",
+    "ren",
+    "人类",
+    "侧身"
+  ],
+  "parts": [
+    "人",
+    "亻"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "person-oracle",
+    "person-bronze",
+    "person-seal",
+    "person-clerical"
+  ],
+  "materialIds": [
+    "合14207",
+    "乙1938反",
+    "42_F47E",
+    "作冊般甗",
+    "集成944",
+    "32_F71B",
+    "說文‧人部",
+    "27_4EBA",
+    "縱橫家書56",
+    "92_F564",
+    "《甲骨文合集》20328"
+  ],
+  "frames": [
+    {
+      "id": "glyph-person-oracle",
+      "title": "甲骨文中的人字",
+      "phase": "构形",
+      "description": "摹本用弯曲的主笔画表现侧身立姿，旁边一笔表现手臂。",
+      "glyph": "person-oracle",
+      "visual": "character",
+      "evidence": "《甲骨文合集》14207",
+      "sourceIds": [
+        "oracle-person",
+        "cuhk-person"
+      ],
+      "shapeMarks": {
+        "glyph": "person-oracle",
+        "ratio": 0.2108,
+        "boxes": [
+          {
+            "label": "头部",
+            "x": 35,
+            "y": 0,
+            "w": 26,
+            "h": 20
+          },
+          {
+            "label": "侧立身形",
+            "x": 27,
+            "y": 36,
+            "w": 73,
+            "h": 64
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-person-bronze",
+      "title": "金文中的人字",
+      "phase": "字形",
+      "description": "商代晚期作冊般甗中的人字，形体仍保留侧立身形。",
+      "glyph": "person-bronze",
+      "visual": "character",
+      "evidence": "商代晚期 · 作冊般甗 · 集成944 · 由已核验字体轮廓导出",
+      "sourceIds": [
+        "bronze-person",
+        "cuhk-person"
+      ],
+      "compareWith": "person-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-person-seal",
+      "title": "小篆中的人字",
+      "phase": "字形",
+      "description": "《说文》人部的小篆，主笔和旁笔连成细长的曲线。",
+      "glyph": "person-seal",
+      "visual": "character",
+      "evidence": "《说文解字》 · 人部",
+      "sourceIds": [
+        "seal-person",
+        "cuhk-person"
+      ],
+      "compareWith": "person-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-person-clerical",
+      "title": "隶书中的人字",
+      "phase": "字形",
+      "description": "西汉帛书《纵横家书》56中的人字，笔画转为隶书的书写形态。",
+      "glyph": "person-clerical",
+      "visual": "character",
+      "evidence": "西漢 · 縱橫家書56 · 由已核验字体轮廓导出",
+      "sourceIds": [
+        "clerical-person",
+        "cuhk-person"
+      ],
+      "compareWith": "person-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "古文字用例 · 商王的自称",
+      "phase": "字义",
+      "description": "卜辞中的「余一人」是商王的自称。",
+      "visual": "text",
+      "display": "余一人",
+      "highlightChar": "人",
+      "evidence": "《甲骨文合集》20328",
+      "citations": [
+        {
+          "label": "《甲骨文合集》20328",
+          "sourceId": "cuhk-person"
+        }
+      ],
+      "sourceIds": [
+        "cuhk-person"
+      ]
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "cuhk-person",
+      "label": "香港中文大学《汉语多功能字库》· 人",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E4%BA%BA",
+      "note": "古文字形义及用例解说。"
+    },
+    {
+      "id": "oracle-person",
+      "label": "《甲骨文合集》14207",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F47E",
+      "note": "中研院小學堂字形资料 · 乙1938反 反 賓組，《甲骨文合集》14207，字形 42.F47E"
+    },
+    {
+      "id": "bronze-person",
+      "label": "商代晚期 · 作冊般甗 · 集成944 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E4%BA%BA/jinwen",
+      "note": "汉典字形资料 · 商代晚期 · 作冊般甗 · 集成944 · 字形 32_F71B；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-7.woff2，slot 0）"
+    },
+    {
+      "id": "seal-person",
+      "label": "《说文解字》 · 人部",
+      "url": "https://www.zdic.net/hans/%E4%BA%BA/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 人部，字形 27.4EBA"
+    },
+    {
+      "id": "clerical-person",
+      "label": "西漢 · 縱橫家書56 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E4%BA%BA/lishu",
+      "note": "汉典字形资料 · 西漢 · 縱橫家書56 · 字形 92_F564；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-10.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "ox",
+  "title": "牛",
+  "pinyin": "niú",
+  "shortGloss": "牛。早期字形取牛头入字。",
+  "summary": "早期字形取牛头入字，上方两道向外弯曲的笔画表现牛角。",
+  "meanings": [
+    {
+      "id": "original",
+      "type": "original",
+      "label": "本义",
+      "gloss": "牛。",
+      "sourceId": "cuhk-ox",
+      "frame": 0
+    },
+    {
+      "id": "attested-usage",
+      "type": "usage",
+      "label": "赏赐牲畜",
+      "gloss": "友簋铭文中「易」读作「赐」，「易牛三」指赏赐三头牛。",
+      "sourceId": "example-ox",
+      "frame": 4,
+      "highlight": "易牛三",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "易牛三",
+      "citation": "友簋器内底铭文",
+      "sourceId": "example-ox",
+      "frame": 4,
+      "highlight": "易牛三"
+    }
+  ],
+  "aliases": [
+    "牛",
+    "niú",
+    "牛角",
+    "牛头",
+    "牜",
+    "牲畜"
+  ],
+  "parts": [
+    "牛",
+    "牜"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "ox-oracle",
+    "ox-bronze",
+    "ox-seal",
+    "ox-clerical"
+  ],
+  "materialIds": [
+    "合9525",
+    "乙6964",
+    "41_E431",
+    "曶鼎",
+    "集成2838",
+    "31_E47B",
+    "說文‧牛部",
+    "27_725B",
+    "天文雜占1.2",
+    "91_E653",
+    "友簋器内底铭文"
+  ],
+  "frames": [
+    {
+      "id": "glyph-ox-oracle",
+      "title": "甲骨文中的牛字",
+      "phase": "构形",
+      "description": "甲骨字例中，上方的两道曲笔向两侧展开，与中央纵笔相接。",
+      "glyph": "ox-oracle",
+      "visual": "character",
+      "evidence": "《甲骨文合集》9525",
+      "sourceIds": [
+        "oracle-ox",
+        "cuhk-ox"
+      ],
+      "shapeMarks": {
+        "glyph": "ox-oracle",
+        "ratio": 0.4851,
+        "boxes": [
+          {
+            "label": "牛角",
+            "x": 0,
+            "y": 0,
+            "w": 98,
+            "h": 49
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-ox-bronze",
+      "title": "金文中的牛字",
+      "phase": "字形",
+      "description": "西周中期曶鼎中的牛字，保留上部两角与中央纵向笔画。",
+      "glyph": "ox-bronze",
+      "visual": "character",
+      "evidence": "西周中期 · 曶鼎 · 集成2838 · 由已核验字体轮廓导出",
+      "sourceIds": [
+        "bronze-ox",
+        "cuhk-ox"
+      ],
+      "compareWith": "ox-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-ox-seal",
+      "title": "小篆中的牛字",
+      "phase": "字形",
+      "description": "《说文》牛部的小篆，上部保留弯曲角形。",
+      "glyph": "ox-seal",
+      "visual": "character",
+      "evidence": "《说文解字》 · 牛部",
+      "sourceIds": [
+        "seal-ox",
+        "cuhk-ox"
+      ],
+      "compareWith": "ox-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-ox-clerical",
+      "title": "隶书中的牛字",
+      "phase": "字形",
+      "description": "西汉帛书《天文杂占》1.2中的牛字，横画和纵画体现隶书的笔势。",
+      "glyph": "ox-clerical",
+      "visual": "character",
+      "evidence": "西漢 · 天文雜占1.2 · 由已核验字体轮廓导出",
+      "sourceIds": [
+        "clerical-ox",
+        "cuhk-ox"
+      ],
+      "compareWith": "ox-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "古文字用例 · 赏赐牲畜",
+      "phase": "字义",
+      "description": "友簋铭文中「易」读作「赐」，「易牛三」指赏赐三头牛。",
+      "visual": "text",
+      "display": "易牛三",
+      "highlightChar": "牛",
+      "evidence": "友簋器内底铭文",
+      "citations": [
+        {
+          "label": "友簋器内底铭文",
+          "sourceId": "example-ox"
+        }
+      ],
+      "sourceIds": [
+        "example-ox"
+      ]
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "cuhk-ox",
+      "label": "香港中文大学《汉语多功能字库》· 牛",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E7%89%9B",
+      "note": "古文字形义及用例解说。"
+    },
+    {
+      "id": "oracle-ox",
+      "label": "《甲骨文合集》9525",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.E431",
+      "note": "中研院小學堂字形资料 · 乙6964 賓組，《甲骨文合集》9525，字形 41.E431"
+    },
+    {
+      "id": "bronze-ox",
+      "label": "西周中期 · 曶鼎 · 集成2838 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E7%89%9B/jinwen",
+      "note": "汉典字形资料 · 西周中期 · 曶鼎 · 集成2838 · 字形 31_E47B；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-6.woff2，slot 0）"
+    },
+    {
+      "id": "seal-ox",
+      "label": "《说文解字》 · 牛部",
+      "url": "https://www.zdic.net/hans/%E7%89%9B/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 牛部，字形 27.725B"
+    },
+    {
+      "id": "clerical-ox",
+      "label": "西漢 · 天文雜占1.2 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E7%89%9B/lishu",
+      "note": "汉典字形资料 · 西漢 · 天文雜占1.2 · 字形 91_E653；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-9.woff2，slot 0）"
+    },
+    {
+      "id": "example-ox",
+      "label": "国立故宫博物院 · 友簋",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1401?dep=U",
+      "note": "器内底铭文著录。"
+    }
+  ]
+}
+);
+
+// 日、月：在原有物象开场和文例上补足金文、隶书及材料对照。
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "sun",
+  "title": "日",
+  "pinyin": "rì",
+  "shortGloss": "太阳。也指白昼或一天。",
+  "summary": "早期字形以外框表示日轮，框里常有一个点。甲骨上的外框有圆有方。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "sun",
+      "type": "original",
+      "label": "本义",
+      "gloss": "太阳。",
+      "examples": [
+        "ancient-example"
+      ]
+    },
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 5,
+      "highlight": "今日雨，夕雨",
+      "id": "daylight",
+      "type": "usage",
+      "label": "白昼",
+      "gloss": "与「夕」相对，指白天。",
+      "examples": [
+        "heji-33871"
+      ]
+    },
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 6,
+      "highlight": "自今五日雨",
+      "id": "day-unit",
+      "type": "usage",
+      "label": "纪时用法",
+      "gloss": "以一天为单位计时。",
+      "examples": [
+        "heji-12314"
+      ]
+    }
+  ],
+  "aliases": [
+    "日",
+    "rì",
+    "ri",
+    "太阳",
+    "白昼",
+    "日蚀",
+    "日食"
+  ],
+  "parts": [
+    "日"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》11480",
+    "《甲骨文合集》33871",
+    "《甲骨文合集》12314",
+    "《甲骨文合集》20975",
+    "商代晚期 · 戈厚作兄日辛簋 · 集成3665",
+    "bronze-32_EE81",
+    "《说文解字》 · 日部",
+    "西漢 · 老子甲138",
+    "clerical-92_ED1F"
+  ],
+  "witnesses": [
+    "sun-oracle",
+    "sun-bronze",
+    "sun-seal",
+    "sun-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-sun-oracle",
+      "title": "甲骨文里的「日」",
+      "phase": "构形",
+      "description": "早期字形以外框表示日轮，框里常有一个点。甲骨上的外框有圆有方。",
+      "glyph": "sun-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "sun-oracle",
+        "ratio": 1.0585,
+        "boxes": [
+          {
+            "label": "日轮上缘",
+            "x": 1,
+            "y": 1,
+            "w": 96,
+            "h": 34
+          },
+          {
+            "label": "框内一点",
+            "x": 30,
+            "y": 43,
+            "w": 47,
+            "h": 29
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》20975",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-oracle"
+      ]
+    },
+    {
+      "id": "glyph-sun-bronze",
+      "title": "金文里的「日」",
+      "phase": "字形",
+      "description": "这件商代晚期铜器上的「日」保留日轮形，所选字例内部留空，与甲骨文框内有短画的字例形成对照。",
+      "glyph": "sun-bronze",
+      "visual": "character",
+      "compareWith": "sun-oracle",
+      "compareCaption": "甲骨文与金文字形对照",
+      "evidence": "商代晚期 · 戈厚作兄日辛簋 · 集成3665",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-bronze"
+      ]
+    },
+    {
+      "id": "glyph-sun-seal",
+      "title": "小篆里的「日」",
+      "phase": "字形",
+      "description": "《说文》日部的小篆字例有较规整的外框，上下由横画隔开。",
+      "glyph": "sun-seal",
+      "visual": "character",
+      "compareWith": "sun-bronze",
+      "compareCaption": "金文与小篆字形对照",
+      "evidence": "《说文解字》 · 日部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-seal"
+      ]
+    },
+    {
+      "id": "glyph-sun-clerical",
+      "title": "隶书里的「日」",
+      "phase": "字形",
+      "description": "西汉帛书《老子》甲本第138号字例中，中间横画与外框左侧相接；笔势较小篆更不规整。",
+      "glyph": "sun-clerical",
+      "visual": "character",
+      "compareWith": "sun-seal",
+      "compareCaption": "小篆与隶书字形对照",
+      "evidence": "西漢 · 老子甲138",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-clerical"
+      ]
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "卜辞记下的日食",
+      "phase": "字义",
+      "description": "「日」指太阳，「食」读作「蚀」，「日有食」即发生日食。",
+      "display": "日有食",
+      "visual": "text",
+      "highlightChar": "日",
+      "evidence": "《甲骨文合集》11480",
+      "citations": [
+        {
+          "label": "《甲骨文合集》11480",
+          "sourceId": "form-and-meaning"
+        }
+      ],
+      "sourceIds": [
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "example-heji-33871",
+      "title": "和「夕」相对的「日」",
+      "phase": "字义",
+      "description": "这条卜辞将白天和夜晚分开记述。",
+      "display": "今日雨，夕雨",
+      "visual": "text",
+      "highlightChar": "日",
+      "evidence": "《甲骨文合集》33871",
+      "citations": [
+        {
+          "label": "《甲骨文合集》33871",
+          "sourceId": "form-and-meaning"
+        }
+      ],
+      "sourceIds": [
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "example-heji-12314",
+      "title": "「五日」按天计时",
+      "phase": "字义",
+      "description": "「五日」以一天为单位，合计五天。",
+      "display": "自今五日雨",
+      "visual": "text",
+      "highlightChar": "日",
+      "evidence": "《甲骨文合集》12314",
+      "citations": [
+        {
+          "label": "《甲骨文合集》12314",
+          "sourceId": "form-and-meaning"
+        }
+      ],
+      "sourceIds": [
+        "form-and-meaning"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "日有食",
+      "citation": "《甲骨文合集》11480",
+      "sourceId": "form-and-meaning",
+      "frame": 4,
+      "highlight": "日有食"
+    },
+    {
+      "id": "heji-33871",
+      "text": "今日雨，夕雨",
+      "citation": "《甲骨文合集》33871",
+      "sourceId": "form-and-meaning",
+      "frame": 5,
+      "highlight": "今日雨，夕雨"
+    },
+    {
+      "id": "heji-12314",
+      "text": "自今五日雨",
+      "citation": "《甲骨文合集》12314",
+      "sourceId": "form-and-meaning",
+      "frame": 6,
+      "highlight": "自今五日雨"
+    }
+  ],
+  "relations": [
+    {
+      "sourceId": "form-and-meaning",
+      "label": "𡆠",
+      "type": "字书所记异体",
+      "note": "《说文解字》收为「日」的古文。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 日",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%97%A5",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "witness-oracle",
+      "label": "甲骨文字形 · 《甲骨文合集》20975",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.ED56",
+      "note": "中研院小學堂字形资料 · 乙9067 𠂤組，《甲骨文合集》20975，字形 42.ED56"
+    },
+    {
+      "id": "witness-bronze",
+      "label": "金文字形 · 商代晚期 · 戈厚作兄日辛簋 · 集成3665",
+      "url": "https://www.zdic.net/hans/%E6%97%A5/jinwen",
+      "note": "汉典字形资料 · 商代晚期 · 戈厚作兄日辛簋 · 集成3665 · 字形 32_EE81；識印固定版本字体轮廓（bronze-8.woff2，slot 0）"
+    },
+    {
+      "id": "witness-seal",
+      "label": "小篆字形 · 《说文解字》 · 日部",
+      "url": "https://www.zdic.net/hans/%E6%97%A5/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 日部，字形 27.65E5"
+    },
+    {
+      "id": "witness-clerical",
+      "label": "隶书字形 · 西漢 · 老子甲138",
+      "url": "https://www.zdic.net/hans/%E6%97%A5/lishu",
+      "note": "汉典字形资料 · 西漢 · 老子甲138 · 字形 92_ED1F；識印固定版本字体轮廓（clerical-11.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "moon",
+  "title": "月",
+  "pinyin": "yuè",
+  "shortGloss": "月亮。也指历法中的月份。",
+  "summary": "甲骨文和金文把月亮画成弯曲的轮廓，内侧有的加点。这个字也用来记月份。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "月亮。也指历法中的月份。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "之夕，月㞢食",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "「之夕」指当天夜晚，「㞢」是「有」。「月㞢食」记的是月食。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "月",
+    "yuè",
+    "yue",
+    "月亮",
+    "月食",
+    "月蚀",
+    "月份",
+    "月牙"
+  ],
+  "parts": [
+    "月"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》11483正",
+    "《甲骨文合集》13322",
+    "商代晚期 · 二祀弋其卣 · 集成5412",
+    "bronze-32_EFE7",
+    "《说文解字》 · 月部",
+    "西漢 · 群臣上醻題字",
+    "clerical-92_EE91"
+  ],
+  "witnesses": [
+    "moon-oracle",
+    "moon-bronze",
+    "moon-seal",
+    "moon-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-moon-oracle",
+      "title": "甲骨文里的「月」",
+      "phase": "构形",
+      "description": "甲骨文和金文把月亮画成弯曲的轮廓，内侧有的加点。这个字也用来记月份。",
+      "glyph": "moon-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "moon-oracle",
+        "ratio": 0.3918,
+        "boxes": [
+          {
+            "label": "弯曲的月轮",
+            "x": 0,
+            "y": 27,
+            "w": 48,
+            "h": 56
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》13322",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-oracle"
+      ]
+    },
+    {
+      "id": "glyph-moon-bronze",
+      "title": "金文里的「月」",
+      "phase": "字形",
+      "description": "商代晚期铜器《集成》5412字例呈弯曲的月形，可与甲骨文并排看其轮廓和内笔。",
+      "glyph": "moon-bronze",
+      "visual": "character",
+      "compareWith": "moon-oracle",
+      "compareCaption": "甲骨文与金文字形对照",
+      "evidence": "商代晚期 · 二祀弋其卣 · 集成5412",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-bronze"
+      ]
+    },
+    {
+      "id": "glyph-moon-seal",
+      "title": "小篆里的「月」",
+      "phase": "字形",
+      "description": "《说文》月部的小篆仍可见弯曲的外轮廓和两道内笔，下方内笔与外轮廓相接。",
+      "glyph": "moon-seal",
+      "visual": "character",
+      "compareWith": "moon-bronze",
+      "compareCaption": "金文与小篆字形对照",
+      "evidence": "《说文解字》 · 月部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-seal"
+      ]
+    },
+    {
+      "id": "glyph-moon-clerical",
+      "title": "隶书里的「月」",
+      "phase": "字形",
+      "description": "西汉群臣上醻题字的「月」右侧呈弯曲外轮廓，里面可见两道短竖，与小篆的内横不同。",
+      "glyph": "moon-clerical",
+      "visual": "character",
+      "compareWith": "moon-seal",
+      "compareCaption": "小篆与隶书字形对照",
+      "evidence": "西漢 · 群臣上醻題字",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-clerical"
+      ]
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「月」",
+      "phase": "字义",
+      "description": "「之夕」指当天夜晚，「㞢」是「有」。「月㞢食」记的是月食。",
+      "display": "之夕，月㞢食",
+      "visual": "text",
+      "highlightChar": "月",
+      "evidence": "《甲骨文合集》11483正",
+      "citations": [
+        {
+          "label": "《甲骨文合集》11483正",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "之夕，月㞢食",
+      "citation": "《甲骨文合集》11483正",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "之夕，月㞢食"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 月",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9C%88",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》11483正",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/ancient.php?start=470",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "witness-oracle",
+      "label": "甲骨文字形 · 《甲骨文合集》13322",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.EEB1",
+      "note": "中研院小學堂字形资料 · 京津516，《甲骨文合集》13322，字形 42.EEB1"
+    },
+    {
+      "id": "witness-bronze",
+      "label": "金文字形 · 商代晚期 · 二祀弋其卣 · 集成5412",
+      "url": "https://www.zdic.net/hans/%E6%9C%88/jinwen",
+      "note": "汉典字形资料 · 商代晚期 · 二祀弋其卣 · 集成5412 · 字形 32_EFE7；識印固定版本字体轮廓（bronze-12.woff2，slot 0）"
+    },
+    {
+      "id": "witness-seal",
+      "label": "小篆字形 · 《说文解字》 · 月部",
+      "url": "https://www.zdic.net/hans/%E6%9C%88/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 月部，字形 27.6708"
+    },
+    {
+      "id": "witness-clerical",
+      "label": "隶书字形 · 西漢 · 群臣上醻題字",
+      "url": "https://www.zdic.net/hans/%E6%9C%88/lishu",
+      "note": "汉典字形资料 · 西漢 · 群臣上醻題字 · 字形 92_EE91；識印固定版本字体轮廓（clerical-16.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+
+// Curated animal lessons: original object scenes, four archival witnesses, cited uses.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "horse",
+  "title": "马",
+  "pinyin": "mǎ",
+  "shortGloss": "马匹。",
+  "summary": "甲骨文中可以辨认出马的头、颈上的鬃毛和尾巴。金文还常用几道笔画保留鬃毛的轮廓。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "马匹。",
+      "type": "original"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "車馬",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "「車馬」把车辆和马匹并称。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "马",
+    "馬",
+    "mǎ",
+    "马匹",
+    "车马",
+    "司马"
+  ],
+  "parts": [
+    "馬",
+    "马"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》10405正",
+    "20072",
+    "2594",
+    "33_E881",
+    "27_99AC",
+    "93_E75D"
+  ],
+  "witnesses": [
+    "horse-oracle",
+    "horse-bronze",
+    "horse-seal",
+    "horse-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-horse-oracle",
+      "title": "甲骨文中的「馬」",
+      "phase": "字形",
+      "description": "甲骨字形呈马的侧面，头与颈上鬃毛容易辨认。",
+      "glyph": "horse-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "horse-oracle",
+        "ratio": 0.5201,
+        "boxes": [
+          {
+            "label": "马头",
+            "x": 0,
+            "y": 0,
+            "w": 67,
+            "h": 17
+          },
+          {
+            "label": "鬃毛",
+            "x": 57,
+            "y": 19,
+            "w": 43,
+            "h": 31
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》20072",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-oracle"
+      ]
+    },
+    {
+      "id": "glyph-horse-bronze",
+      "visual": "character",
+      "glyph": "horse-bronze",
+      "title": "铜器上的「馬」",
+      "phase": "字形",
+      "description": "铜器上的字形仍保留马的轮廓和鬃毛，线条与甲骨文的刻写有所不同。",
+      "evidence": "商代晚期 · 戊寅作父丁方鼎 · 集成2594",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-bronze"
+      ],
+      "compareWith": "horse-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-horse-seal",
+      "title": "《说文》小篆「馬」",
+      "phase": "字形",
+      "description": "小篆用规整的笔画组织马头、鬃毛和足尾等形体。",
+      "glyph": "horse-seal",
+      "visual": "character",
+      "compareWith": "horse-bronze",
+      "compareCaption": "金文与小篆字形实例对照",
+      "evidence": "《说文解字》馬部",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-seal"
+      ]
+    },
+    {
+      "id": "glyph-horse-clerical",
+      "visual": "character",
+      "glyph": "horse-clerical",
+      "title": "帛书隶书中的「馬」",
+      "phase": "字形",
+      "description": "马王堆帛书目录中的早期隶书字形可与小篆对照，观察笔画的简省。",
+      "evidence": "《五十二病方》目录 · 秦代著录",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-clerical"
+      ],
+      "compareWith": "horse-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「马」",
+      "phase": "字义",
+      "description": "「車馬」把车辆和马匹并称。",
+      "display": "車馬",
+      "visual": "text",
+      "highlightChar": "馬",
+      "evidence": "《甲骨文合集》10405正",
+      "citations": [
+        {
+          "label": "《甲骨文合集》10405正",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "車馬",
+      "citation": "《甲骨文合集》10405正",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "車馬"
+    }
+  ],
+  "relations": [
+    {
+      "label": "馬",
+      "type": "繁体",
+      "note": "简体写作「马」。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 馬",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%A6%AC",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》10405正",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E9%A6%AC",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-oracle",
+      "label": "《甲骨文合集》20072",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E37B",
+      "note": "中研院小學堂字形资料 · 乙192 𠂤組，《甲骨文合集》20072，字形 43.E37B"
+    },
+    {
+      "id": "artifact-bronze",
+      "label": "商代晚期 · 戊寅作父丁方鼎 · 集成2594 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E9%A6%AC/jinwen",
+      "note": "档案材料 · 商代晚期 · 戊寅作父丁方鼎 · 集成2594 · 来源编号 33_E881；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-38.woff2，slot 0"
+    },
+    {
+      "id": "artifact-seal",
+      "label": "《说文解字》 · 馬部",
+      "url": "https://www.zdic.net/hans/%E9%A6%AC/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 馬部，字形 27.99AC"
+    },
+    {
+      "id": "artifact-clerical",
+      "label": "秦 · 五十二病方.目錄 · 由已核验字体轮廓导出",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E75D",
+      "note": "档案材料 · 秦 · 五十二病方.目錄 · 来源编号 93_E75D；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-53.woff2，slot 0"
+    }
+  ]
+},
+{
+  "id": "sheep",
+  "title": "羊",
+  "pinyin": "yáng",
+  "shortGloss": "羊。古文字中有借作「祥」的用法。",
+  "summary": "早期的「羊」画的是带角的羊头。看上方对称的两笔，可以辨认形体里特意画出的羊角。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "animal",
+      "type": "original",
+      "label": "本义",
+      "gloss": "指羊这种动物。",
+      "examples": [
+        "heji-738"
+      ]
+    },
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 4,
+      "highlight": "不羊莫大焉",
+      "id": "auspicious",
+      "type": "loan",
+      "label": "通读「祥」",
+      "gloss": "表示吉祥。「不羊」读作「不祥」。",
+      "examples": [
+        "ancient-example"
+      ],
+      "searchMatch": {
+        "terms": [
+          "祥",
+          "吉祥",
+          "不祥"
+        ],
+        "label": "铭文中通读作「祥」"
+      }
+    }
+  ],
+  "aliases": [
+    "羊",
+    "yáng",
+    "羊角"
+  ],
+  "parts": [
+    "羊"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "中山王方壶铭文",
+    "《甲骨文合集》738正",
+    "19863",
+    "1106",
+    "31_F643",
+    "27_7F8A",
+    "91_F4D5"
+  ],
+  "witnesses": [
+    "sheep-oracle",
+    "sheep-bronze",
+    "sheep-seal",
+    "sheep-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-sheep-oracle",
+      "title": "甲骨文中的「羊」",
+      "phase": "字形",
+      "description": "甲骨字形上部的对称笔画取羊头上的一双角。",
+      "glyph": "sheep-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "sheep-oracle",
+        "ratio": 0.6908,
+        "boxes": [
+          {
+            "label": "羊角",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 47
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》19863",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-oracle"
+      ]
+    },
+    {
+      "id": "glyph-sheep-bronze",
+      "visual": "character",
+      "glyph": "sheep-bronze",
+      "title": "铜器上的「羊」",
+      "phase": "字形",
+      "description": "这件羊鼎上的金文字例也保留上方的角形和居中的纵向笔画。",
+      "evidence": "商代晚期 · 羊鼎 · 集成1106",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-bronze"
+      ],
+      "compareWith": "sheep-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-sheep-seal",
+      "title": "《说文》小篆「羊」",
+      "phase": "字形",
+      "description": "小篆把羊角等构形成分组织成匀整而对称的笔画。",
+      "glyph": "sheep-seal",
+      "visual": "character",
+      "compareWith": "sheep-bronze",
+      "compareCaption": "金文与小篆字形实例对照",
+      "evidence": "《说文解字》羊部",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-seal"
+      ]
+    },
+    {
+      "id": "glyph-sheep-clerical",
+      "visual": "character",
+      "glyph": "sheep-clerical",
+      "title": "帛书隶书中的「羊」",
+      "phase": "字形",
+      "description": "西汉帛书字例中，规整的篆形转为舒展的隶书笔势。",
+      "evidence": "西汉 · 《春秋事语》20",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-clerical"
+      ],
+      "compareWith": "sheep-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "中山王方壶上的「不羊」",
+      "phase": "字义",
+      "description": "「不羊」读作「不祥」，「不羊莫大焉」意为没有比这更不祥的事。",
+      "display": "不羊莫大焉",
+      "visual": "text",
+      "highlightChar": "羊",
+      "evidence": "中山王方壶铭文",
+      "citations": [
+        {
+          "label": "中山王方壶铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    },
+    {
+      "id": "example-heji-738",
+      "title": "卜辞中的「三羊」",
+      "phase": "字义",
+      "description": "卜辞列出用作燎祭的三只羊、两头猪和三条狗。「三羊」指三只羊。",
+      "display": "三羊、二豖、三犬",
+      "visual": "text",
+      "highlightChar": "羊",
+      "evidence": "《甲骨文合集》738正",
+      "citations": [
+        {
+          "label": "《甲骨文合集》738正",
+          "sourceId": "heji-738"
+        }
+      ],
+      "sourceIds": [
+        "heji-738"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "不羊莫大焉",
+      "citation": "中山王方壶铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "不羊莫大焉"
+    },
+    {
+      "id": "heji-738",
+      "text": "三羊、二豖、三犬",
+      "citation": "《甲骨文合集》738正",
+      "sourceId": "heji-738",
+      "frame": 5,
+      "highlight": "三羊、二豖、三犬"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 羊",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BE%8A",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "中山王方壶铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BE%8A",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "heji-738",
+      "label": "《甲骨文合集》738正",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BE%8A",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-oracle",
+      "label": "《甲骨文合集》19863",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.F7F3",
+      "note": "中研院小學堂字形资料 · 乙146 𠂤組，《甲骨文合集》19863，字形 41.F7F3"
+    },
+    {
+      "id": "artifact-bronze",
+      "label": "商代晚期 · 羊鼎 · 集成1106 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E7%BE%8A/jinwen",
+      "note": "档案材料 · 商代晚期 · 羊鼎 · 集成1106 · 来源编号 31_F643；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-11.woff2，slot 0"
+    },
+    {
+      "id": "artifact-seal",
+      "label": "《说文解字》 · 羊部",
+      "url": "https://www.zdic.net/hans/%E7%BE%8A/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 羊部，字形 27.7F8A"
+    },
+    {
+      "id": "artifact-clerical",
+      "label": "西漢 · 春秋事語20 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E7%BE%8A/lishu",
+      "note": "档案材料 · 西漢 · 春秋事語20 · 来源编号 91_F4D5；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-15.woff2，slot 0"
+    }
+  ]
+}
+);
