@@ -2244,3 +2244,1303 @@ window.ANCIENT_ENTRIES.push(
   ]
 }
 );
+
+// Curated 目、耳 lessons retain the existing routes.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "eye",
+  "title": "目",
+  "pinyin": "mù",
+  "shortGloss": "眼睛。也可表示观看、察看。",
+  "summary": "甲骨文和金文都保留了眼睛的轮廓。金文中已见把眼形竖起的写法，战国文字多沿用竖形。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "眼睛。也可表示观看、察看。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "王其疒目",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "「疒目」指眼睛有病，卜问的是商王的眼疾。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "目",
+    "mù",
+    "mu",
+    "眼",
+    "眼睛",
+    "眼目",
+    "察看"
+  ],
+  "parts": [
+    "目"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》165正",
+    "41_F45F",
+    "31_F37B",
+    "27_76EE",
+    "91_F375",
+    "京津183 · 合集2167",
+    "西周早期 · 目爵 · 集成7494",
+    "說文‧目部",
+    "西漢 · 春秋事語21"
+  ],
+  "witnesses": [
+    "eye-oracle",
+    "eye-bronze",
+    "eye-seal",
+    "eye-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-eye-oracle",
+      "title": "甲骨文里的「目」",
+      "phase": "构形",
+      "description": "眼形斜置，中间的弯笔表现眼睛内部的形态。",
+      "glyph": "eye-oracle",
+      "visual": "character",
+      "evidence": "《甲骨文合集》2167",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-oracle"
+      ],
+      "shapeMarks": {
+        "glyph": "eye-oracle",
+        "ratio": 0.7742,
+        "boxes": [
+          {
+            "label": "斜置的眼形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 75
+          },
+          {
+            "label": "中间弯笔",
+            "x": 50,
+            "y": 15,
+            "w": 17,
+            "h": 39
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-eye-bronze",
+      "title": "金文里的「目」",
+      "phase": "字形",
+      "description": "目爵上的字形竖立，仍能看出眼睛的外廓和内侧的弯笔。该器铭的「目」用作族氏名。",
+      "glyph": "eye-bronze",
+      "visual": "character",
+      "evidence": "西周早期 · 目爵 · 集成7494",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-bronze"
+      ],
+      "compareWith": "eye-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-eye-seal",
+      "title": "小篆里的「目」",
+      "phase": "字形",
+      "description": "眼睛的外廓写成竖长的圆角轮廓，内部变为横线。",
+      "glyph": "eye-seal",
+      "visual": "character",
+      "evidence": "《说文解字》 · 目部",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-seal"
+      ],
+      "compareWith": "eye-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-eye-clerical",
+      "title": "隶书里的「目」",
+      "phase": "字形",
+      "description": "汉代简帛上的「目」已呈方整外框，内侧横画的笔势更接近今字。",
+      "glyph": "eye-clerical",
+      "visual": "character",
+      "evidence": "西汉 · 春秋事语21",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-clerical"
+      ],
+      "compareWith": "eye-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「目」",
+      "phase": "字义",
+      "description": "「疒目」指眼睛有病，卜问的是商王的眼疾。",
+      "display": "王其疒目",
+      "visual": "text",
+      "highlightChar": "目",
+      "evidence": "《甲骨文合集》165正",
+      "citations": [
+        {
+          "label": "《甲骨文合集》165正",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "王其疒目",
+      "citation": "《甲骨文合集》165正",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "王其疒目"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 目",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E7%9B%AE&sub=1",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》165正",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9B%AE",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-oracle",
+      "label": "《甲骨文合集》2167",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.F45F",
+      "note": "京津183 · 合集2167 · 来源编号 41_F45F；原始摹本，CC0 1.0。"
+    },
+    {
+      "id": "artifact-bronze",
+      "label": "西周早期 · 目爵 · 集成7494",
+      "url": "https://www.zdic.net/hans/%E7%9B%AE/jinwen",
+      "note": "西周早期 · 目爵 · 集成7494 · 来源编号 31_F37B；識印固定版本字体轮廓（bronze-6.woff2，slot 0）"
+    },
+    {
+      "id": "artifact-seal",
+      "label": "《说文解字》 · 目部",
+      "url": "https://www.zdic.net/hans/%E7%9B%AE/xiaozhuan",
+      "note": "說文‧目部 · 来源编号 27_76EE；原始摹本，CC0 1.0。"
+    },
+    {
+      "id": "artifact-clerical",
+      "label": "西汉 · 春秋事语21",
+      "url": "https://www.zdic.net/hans/%E7%9B%AE/lishu",
+      "note": "西漢 · 春秋事語21 · 来源编号 91_F375；識印固定版本字体轮廓（clerical-9.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "ear",
+  "title": "耳",
+  "pinyin": "ěr",
+  "shortGloss": "耳朵。古书中也借作句末语气词。",
+  "summary": "甲骨文和金文都用线条描出耳朵的形状。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "ear",
+      "type": "original",
+      "label": "本义",
+      "gloss": "耳朵。卜辞以「疾耳」记耳朵有病。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "前言戲之耳",
+      "id": "particle",
+      "type": "loan",
+      "label": "假借作语气词",
+      "gloss": "放在句末，可表示「罢了」。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "耳",
+    "ěr",
+    "er",
+    "耳朵",
+    "听觉"
+  ],
+  "parts": [
+    "耳"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《论语·阳货》「子之武城」章",
+    "43_EC0A",
+    "33_EEDE",
+    "27_8033",
+    "93_F4BC",
+    "鐵138.2 · 合集13631",
+    "商代晚期 · 危耳卣 · 集成4867",
+    "說文‧耳部",
+    "西漢 · 老子甲後209"
+  ],
+  "witnesses": [
+    "ear-oracle",
+    "ear-bronze",
+    "ear-seal",
+    "ear-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-ear-oracle",
+      "title": "甲骨文里的「耳」",
+      "phase": "构形",
+      "description": "外侧弧线和内侧曲折轮廓，像耳朵的外形。",
+      "glyph": "ear-oracle",
+      "visual": "character",
+      "evidence": "《甲骨文合集》13631",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-oracle"
+      ],
+      "shapeMarks": {
+        "glyph": "ear-oracle",
+        "ratio": 1,
+        "boxes": [
+          {
+            "label": "耳廓",
+            "x": 24,
+            "y": 5,
+            "w": 50,
+            "h": 91
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-ear-bronze",
+      "title": "金文里的「耳」",
+      "phase": "字形",
+      "description": "危耳卣的耳字保留弧形外廓，内部笔画写得更加分明。",
+      "glyph": "ear-bronze",
+      "visual": "character",
+      "evidence": "商代晚期 · 危耳卣 · 集成4867",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-bronze"
+      ],
+      "compareWith": "ear-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-ear-seal",
+      "title": "小篆里的「耳」",
+      "phase": "字形",
+      "description": "小篆将耳朵轮廓整理成长形，内部横线与右侧长笔相连。",
+      "glyph": "ear-seal",
+      "visual": "character",
+      "evidence": "《说文解字》 · 耳部",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-seal"
+      ],
+      "compareWith": "ear-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-ear-clerical",
+      "title": "隶书里的「耳」",
+      "phase": "字形",
+      "description": "汉代帛书的耳字，内部横画和右侧长竖趋于方折，逐渐接近今天的写法。",
+      "glyph": "ear-clerical",
+      "visual": "character",
+      "evidence": "西汉 · 老子甲後209",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-clerical"
+      ],
+      "compareWith": "ear-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「耳」",
+      "phase": "字义",
+      "description": "「耳」在句末相当于「罢了」。孔子说先前的话只是开个玩笑。",
+      "display": "前言戲之耳",
+      "visual": "text",
+      "highlightChar": "耳",
+      "evidence": "《论语·阳货》「子之武城」章",
+      "citations": [
+        {
+          "label": "《论语·阳货》「子之武城」章",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "前言戲之耳",
+      "citation": "《论语·阳货》「子之武城」章",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "前言戲之耳"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 耳",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E8%80%B3&sub=1",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《论语·阳货》「子之武城」章",
+      "url": "https://zh.wikisource.org/zh/論語/陽貨第十七",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-oracle",
+      "label": "《甲骨文合集》13631",
+      "url": "https://www.zdic.net/hans/%E8%80%B3/jiaguwen",
+      "note": "鐵138.2 · 合集13631 · 来源编号 43_EC0A；原始摹本，CC0 1.0。"
+    },
+    {
+      "id": "artifact-bronze",
+      "label": "商代晚期 · 危耳卣 · 集成4867",
+      "url": "https://www.zdic.net/hans/%E8%80%B3/jinwen",
+      "note": "商代晚期 · 危耳卣 · 集成4867 · 来源编号 33_EEDE；識印固定版本字体轮廓（bronze-2.woff2，slot 0）"
+    },
+    {
+      "id": "artifact-seal",
+      "label": "《说文解字》 · 耳部",
+      "url": "https://www.zdic.net/hans/%E8%80%B3/xiaozhuan",
+      "note": "說文‧耳部 · 来源编号 27_8033；原始摹本，CC0 1.0。"
+    },
+    {
+      "id": "artifact-clerical",
+      "label": "西汉 · 老子甲後209",
+      "url": "https://www.zdic.net/hans/%E8%80%B3/lishu",
+      "note": "西漢 · 老子甲後209 · 来源编号 93_F4BC；識印固定版本字体轮廓（clerical-2.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+// Curated 心、舟 lessons preserve their original player routes.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "heart",
+  "title": "心",
+  "pinyin": "xīn",
+  "shortGloss": "心脏。也表示心思、想法。",
+  "summary": "早期字形象心脏，甲骨文的外廓下端相连。金文笔形渐繁，小篆保留心形，隶书改为便于书写的笔画。心也引申为心思、想法。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "心脏。也表示心思、想法。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "王有心征",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "「有心」指有某种打算，「有心征」就是有意征伐。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "心",
+    "xīn",
+    "忄",
+    "⺗",
+    "xin",
+    "心脏",
+    "心思"
+  ],
+  "parts": [
+    "心",
+    "忄",
+    "⺗"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》6928，按通用字释读",
+    "《甲骨文合集》6（甲3510，宾组）",
+    "42_ECBF",
+    "春秋中期 · 𦅫鎛 · 集成271",
+    "bronze-33_EB49",
+    "《说文解字》心部",
+    "27_5FC3",
+    "西汉 · 老子甲24",
+    "clerical-93_EC45"
+  ],
+  "witnesses": [
+    "heart-oracle",
+    "heart-bronze",
+    "heart-seal",
+    "heart-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-heart-oracle",
+      "title": "甲骨文里的「心」",
+      "phase": "构形",
+      "description": "《甲骨文合集》6的「心」字表现心形外廓与下端尖笔。",
+      "glyph": "heart-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "heart-oracle",
+        "ratio": 1,
+        "boxes": [
+          {
+            "label": "心形外廓",
+            "x": 18,
+            "y": 4,
+            "w": 63,
+            "h": 92
+          },
+          {
+            "label": "下端尖笔",
+            "x": 44,
+            "y": 74,
+            "w": 20,
+            "h": 22
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》6（甲3510，宾组）",
+      "sourceIds": [
+        "artifact-oracle",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-heart-bronze",
+      "title": "金文里的「心」",
+      "phase": "字形",
+      "description": "「心」在金文中仍取心脏之形。这件春秋中期铜器字形可与甲骨文相对照。",
+      "glyph": "heart-bronze",
+      "visual": "character",
+      "evidence": "春秋中期 · 𦅫鎛 · 集成271",
+      "sourceIds": [
+        "artifact-bronze",
+        "form-and-meaning"
+      ],
+      "compareWith": "heart-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-heart-seal",
+      "title": "小篆里的「心」",
+      "phase": "字形",
+      "description": "《说文》将「心」列为独立字部，篆字依旧可辨心形轮廓。",
+      "glyph": "heart-seal",
+      "visual": "character",
+      "compareWith": "heart-bronze",
+      "compareCaption": "金文与小篆字形实例对照",
+      "evidence": "《说文解字》心部",
+      "sourceIds": [
+        "artifact-seal",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-heart-clerical",
+      "title": "隶书里的「心」",
+      "phase": "字形",
+      "description": "西汉帛书《老子》甲本24中的字形，体现了隶书的书写笔势。",
+      "glyph": "heart-clerical",
+      "visual": "character",
+      "evidence": "西汉 · 老子甲24",
+      "sourceIds": [
+        "artifact-clerical",
+        "form-and-meaning"
+      ],
+      "compareWith": "heart-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「心」",
+      "phase": "字义",
+      "description": "「有心」指有某种打算，「有心征」就是有意征伐。",
+      "display": "王有心征",
+      "visual": "text",
+      "highlightChar": "心",
+      "evidence": "《甲骨文合集》6928，按通用字释读",
+      "citations": [
+        {
+          "label": "《甲骨文合集》6928，按通用字释读",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "王有心征",
+      "citation": "《甲骨文合集》6928，按通用字释读",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "王有心征"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 心",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BF%83",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》6928，按通用字释读",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BF%83",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-oracle",
+      "label": "《甲骨文合集》6（甲3510，宾组）",
+      "url": "https://www.zdic.net/hans/%E5%BF%83/jiaguwen",
+      "note": "汉典字形资料 · 甲3510 賓組，《甲骨文合集》6，字形 42.ECBF"
+    },
+    {
+      "id": "artifact-bronze",
+      "label": "春秋中期 · 𦅫鎛 · 集成271",
+      "url": "https://www.zdic.net/hans/%E5%BF%83/jinwen",
+      "note": "汉典字形资料 · 春秋中期 · 𦅫鎛 · 集成271 · 字形 33_EB49；識印固定版本字体轮廓（bronze-10.woff2，slot 0）"
+    },
+    {
+      "id": "artifact-seal",
+      "label": "《说文解字》心部",
+      "url": "https://www.zdic.net/hans/%E5%BF%83/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 心部，字形 27.5FC3"
+    },
+    {
+      "id": "artifact-clerical",
+      "label": "西汉 · 老子甲24",
+      "url": "https://www.zdic.net/hans/%E5%BF%83/lishu",
+      "note": "汉典字形资料 · 西漢 · 老子甲24 · 字形 93_EC45；識印固定版本字体轮廓（clerical-14.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "boat",
+  "title": "舟",
+  "pinyin": "zhōu",
+  "shortGloss": "船。早期字形取自木船。",
+  "summary": "早期「舟」取象于木船，长形外廓十分醒目。金文、小篆延续船形，隶书采用更为简便的书写笔势。有些字里的舟旁后来与月旁混写。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "船。早期字形取自木船。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "汎彼柏舟，亦汎其流",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "「柏舟」是柏木做的船。开头两句写船随水漂流。",
+      "examples": [
+        "ancient-example"
+      ]
+    },
+    {
+      "sourceId": "boat-pass-usage",
+      "frame": 5,
+      "highlight": "屯三舟為一航",
+      "id": "usage-boat-pass",
+      "label": "金文用例",
+      "gloss": "三艘船组成一组航行。",
+      "examples": [
+        "bronze-boat-pass"
+      ]
+    }
+  ],
+  "aliases": [
+    "舟",
+    "zhōu",
+    "木船",
+    "船舶",
+    "乘舟",
+    "舟船",
+    "鄂君啟舟節",
+    "鄂君启舟节"
+  ],
+  "parts": [
+    "舟"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《诗经·邶风·柏舟》首章",
+    "《甲骨文合集》11463（京津2439）",
+    "42_F6F3",
+    "商代晚期 · 舟丏父丁卣 · 集成5073",
+    "bronze-33_E317",
+    "《说文解字》舟部",
+    "27_821F",
+    "西汉 · 縱橫家書169",
+    "clerical-93_E25B",
+    "鄂君啟舟節",
+    "集成12113"
+  ],
+  "witnesses": [
+    "boat-oracle",
+    "boat-bronze",
+    "boat-seal",
+    "boat-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-boat-oracle",
+      "title": "甲骨文里的「舟」",
+      "phase": "构形",
+      "description": "京津2439的「舟」以长形外廓表现船体。",
+      "glyph": "boat-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "boat-oracle",
+        "ratio": 0.3918,
+        "boxes": [
+          {
+            "label": "船体轮廓",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》11463（京津2439）",
+      "sourceIds": [
+        "artifact-oracle",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-boat-bronze",
+      "title": "金文里的「舟」",
+      "phase": "字形",
+      "description": "商代晚期舟丏父丁卣上的「舟」，保留早期取象于船的构形。",
+      "glyph": "boat-bronze",
+      "visual": "character",
+      "evidence": "商代晚期 · 舟丏父丁卣 · 集成5073",
+      "sourceIds": [
+        "artifact-bronze",
+        "form-and-meaning"
+      ],
+      "compareWith": "boat-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-boat-seal",
+      "title": "小篆里的「舟」",
+      "phase": "字形",
+      "description": "《说文》列「舟」为独立字部，篆文字形仍保留船形特点。",
+      "glyph": "boat-seal",
+      "visual": "character",
+      "compareWith": "boat-bronze",
+      "compareCaption": "金文与小篆字形实例对照",
+      "evidence": "《说文解字》舟部",
+      "sourceIds": [
+        "artifact-seal",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-boat-clerical",
+      "title": "隶书里的「舟」",
+      "phase": "字形",
+      "description": "西汉帛书《纵横家书》169中的舟字表现出隶书的笔画形态。",
+      "glyph": "boat-clerical",
+      "visual": "character",
+      "evidence": "西汉 · 縱橫家書169",
+      "sourceIds": [
+        "artifact-clerical",
+        "form-and-meaning"
+      ],
+      "compareWith": "boat-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「舟」",
+      "phase": "字义",
+      "description": "「柏舟」是柏木做的船。开头两句写船随水漂流。",
+      "display": "汎彼柏舟，亦汎其流",
+      "visual": "text",
+      "highlightChar": "舟",
+      "evidence": "《诗经·邶风·柏舟》首章",
+      "citations": [
+        {
+          "label": "《诗经·邶风·柏舟》首章",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    },
+    {
+      "id": "example-bronze-boat-pass",
+      "title": "古文字用例 · 舟节铭文",
+      "phase": "字义",
+      "description": "战国舟节中这段文字规定集合三艘船为一航，用于水路运输。",
+      "display": "屯三舟為一航",
+      "visual": "text",
+      "highlightChar": "舟",
+      "evidence": "鄂君啟舟節铭文（集成12113），按通用字释读",
+      "citations": [
+        {
+          "label": "鄂君啟舟節铭文（集成12113），按通用字释读",
+          "sourceId": "boat-pass-usage"
+        }
+      ],
+      "sourceIds": [
+        "boat-pass-usage"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "汎彼柏舟，亦汎其流",
+      "citation": "《诗经·邶风·柏舟》首章",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "汎彼柏舟，亦汎其流"
+    },
+    {
+      "id": "bronze-boat-pass",
+      "text": "屯三舟為一航",
+      "citation": "鄂君啟舟節铭文（集成12113），按通用字释读",
+      "sourceId": "boat-pass-usage",
+      "frame": 5,
+      "highlight": "屯三舟為一航"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 舟",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%88%9F",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《诗经·邶风·柏舟》首章",
+      "url": "https://zh.wikisource.org/zh-hant/詩經/柏舟_(邶風)",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-oracle",
+      "label": "《甲骨文合集》11463（京津2439）",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F6F3",
+      "note": "中研院小學堂字形资料 · 京津2439，《甲骨文合集》11463，字形 42.F6F3"
+    },
+    {
+      "id": "artifact-bronze",
+      "label": "商代晚期 · 舟丏父丁卣 · 集成5073",
+      "url": "https://www.zdic.net/hans/%E8%88%9F/jinwen",
+      "note": "汉典字形资料 · 商代晚期 · 舟丏父丁卣 · 集成5073 · 字形 33_E317；識印固定版本字体轮廓（bronze-13.woff2，slot 0）"
+    },
+    {
+      "id": "artifact-seal",
+      "label": "《说文解字》舟部",
+      "url": "https://www.zdic.net/hans/%E8%88%9F/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 舟部，字形 27.821F"
+    },
+    {
+      "id": "artifact-clerical",
+      "label": "西汉 · 縱橫家書169",
+      "url": "https://www.zdic.net/hans/%E8%88%9F/lishu",
+      "note": "汉典字形资料 · 西漢 · 縱橫家書169 · 字形 93_E25B；識印固定版本字体轮廓（clerical-17.woff2，slot 0）"
+    },
+    {
+      "id": "boat-pass-usage",
+      "label": "香港中文大学《汉语多功能字库》· 舟节铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E8%88%9F&sub=1",
+      "note": "鄂君啟舟節铭文及释读。"
+    }
+  ]
+}
+);
+
+// Curated 鳥、鼎: retain legacy lesson and chapter IDs.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "bird",
+  "title": "鸟",
+  "pinyin": "niǎo",
+  "shortGloss": "鸟类。早期字形呈现鸟的侧面。",
+  "summary": "早期「鳥」取鸟的侧面，从一些字例里能辨认出喙和尾巴。形体里靠下的爪后来可以写成四点。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "鸟类。早期字形呈现鸟的侧面。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "乎取生芻鳥",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "「乎」读作「呼」。港中大字库把「生芻鳥」释为活的雏鸟。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "鸟",
+    "鳥",
+    "niǎo",
+    "飞禽",
+    "雏鸟",
+    "隹"
+  ],
+  "parts": [
+    "鳥",
+    "鸟"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》116正",
+    "《甲骨文合集》11498",
+    "西周早期 · 鳥壬侜鼎 · 集成2176 · 由已核验字体轮廓导出",
+    "《说文解字》 · 鳥部",
+    "西漢 · 老子甲36 · 由已核验字体轮廓导出"
+  ],
+  "witnesses": [
+    "bird-oracle",
+    "bird-bronze",
+    "bird-seal",
+    "bird-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-bird-oracle",
+      "title": "甲骨文里的「鸟」",
+      "phase": "构形",
+      "description": "早期「鳥」取鸟的侧面，从一些字例里能辨认出喙和尾巴。形体里靠下的爪后来可以写成四点。",
+      "glyph": "bird-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "bird-oracle",
+        "ratio": 0.4667,
+        "boxes": [
+          {
+            "label": "鸟头与喙",
+            "x": 4,
+            "y": 0,
+            "w": 96,
+            "h": 26
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》11498",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-oracle"
+      ]
+    },
+    {
+      "id": "glyph-bird-bronze",
+      "title": "金文里的「鸟」",
+      "phase": "字形",
+      "glyph": "bird-bronze",
+      "visual": "character",
+      "evidence": "西周早期 · 鳥壬侜鼎 · 集成2176 · 由已核验字体轮廓导出",
+      "description": "西周早期鳥壬侜鼎上的鳥字，可与甲骨文的鸟头、鸟身和尾部对照。",
+      "compareWith": "bird-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-bronze"
+      ]
+    },
+    {
+      "id": "glyph-bird-seal",
+      "title": "小篆里的「鸟」",
+      "phase": "字形",
+      "description": "《说文》鳥部收录的小篆，线条以篆书的笔势组织。",
+      "glyph": "bird-seal",
+      "visual": "character",
+      "compareWith": "bird-bronze",
+      "compareCaption": "金文与小篆字形实例对照",
+      "evidence": "《说文解字》 · 鳥部",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-seal"
+      ]
+    },
+    {
+      "id": "glyph-bird-clerical",
+      "title": "隶书里的「鸟」",
+      "phase": "字形",
+      "glyph": "bird-clerical",
+      "visual": "character",
+      "evidence": "西漢 · 老子甲36 · 由已核验字体轮廓导出",
+      "description": "西汉帛书《老子》甲本的鳥字，呈现隶书笔势。",
+      "compareWith": "bird-seal",
+      "compareCaption": "小篆与隶书字形实例对照",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-clerical"
+      ]
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「鸟」",
+      "phase": "字义",
+      "description": "「乎」读作「呼」。港中大字库把「生芻鳥」释为活的雏鸟。",
+      "display": "乎取生芻鳥",
+      "visual": "text",
+      "highlightChar": "鳥",
+      "evidence": "《甲骨文合集》116正",
+      "citations": [
+        {
+          "label": "《甲骨文合集》116正",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "乎取生芻鳥",
+      "citation": "《甲骨文合集》116正",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "乎取生芻鳥"
+    }
+  ],
+  "relations": [
+    {
+      "label": "鳥",
+      "type": "繁体",
+      "note": "简体写作「鸟」。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 鳥",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%B3%A5",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》116正",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E7%94%9F&sub=1",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-oracle",
+      "label": "《甲骨文合集》11498",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.E076",
+      "note": "中研院小學堂字形资料 · 乙6672 賓組，《甲骨文合集》11498，字形 42.E076"
+    },
+    {
+      "id": "artifact-bronze",
+      "label": "西周早期 · 鳥壬侜鼎 · 集成2176 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E9%B3%A5/jinwen",
+      "note": "档案材料 · 西周早期 · 鳥壬侜鼎 · 集成2176 · 来源编号 31_F674；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-39.woff2，slot 0"
+    },
+    {
+      "id": "artifact-seal",
+      "label": "《说文解字》 · 鳥部",
+      "url": "https://www.zdic.net/hans/%E9%B3%A5/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 鳥部，字形 27.9CE5"
+    },
+    {
+      "id": "artifact-clerical",
+      "label": "西漢 · 老子甲36 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E9%B3%A5/lishu",
+      "note": "档案材料 · 西漢 · 老子甲36 · 来源编号 91_F522；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-54.woff2，slot 0"
+    }
+  ]
+},
+{
+  "id": "cauldron",
+  "title": "鼎",
+  "pinyin": "dǐng",
+  "shortGloss": "古代煮食或盛放食物的器具。",
+  "summary": "早期「鼎」用器身、耳和足表现鼎的外形。古代的鼎有多种式样，字例里的轮廓也随之有别。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "古代煮食或盛放食物的器具。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "新異鼎",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "按刘兴隆的释读，「新異鼎」是新铸而出色的鼎。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "鼎",
+    "dǐng",
+    "青铜鼎",
+    "三足",
+    "圆鼎",
+    "礼器",
+    "貞",
+    "贞"
+  ],
+  "parts": [
+    "鼎"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》31000，刘兴隆释读",
+    "《甲骨文合集》20577",
+    "商代晚期 · 鼎方彝 · 集成9837 · 由已核验字体轮廓导出",
+    "《说文解字》 · 鼎部",
+    "西漢 · 老子甲後428 · 由已核验字体轮廓导出"
+  ],
+  "witnesses": [
+    "cauldron-oracle",
+    "cauldron-bronze",
+    "cauldron-seal",
+    "cauldron-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-cauldron-oracle",
+      "title": "甲骨文里的「鼎」",
+      "phase": "构形",
+      "description": "早期「鼎」用器身、耳和足表现鼎的外形。古代的鼎有多种式样，字例里的轮廓也随之有别。",
+      "glyph": "cauldron-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "cauldron-oracle",
+        "ratio": 0.7736,
+        "boxes": [
+          {
+            "label": "鼎耳",
+            "x": 14,
+            "y": 0,
+            "w": 72,
+            "h": 25
+          },
+          {
+            "label": "鼎足",
+            "x": 0,
+            "y": 59,
+            "w": 100,
+            "h": 41
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》20577",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-oracle"
+      ]
+    },
+    {
+      "id": "glyph-cauldron-bronze",
+      "title": "金文里的「鼎」",
+      "phase": "字形",
+      "glyph": "cauldron-bronze",
+      "visual": "character",
+      "evidence": "商代晚期 · 鼎方彝 · 集成9837 · 由已核验字体轮廓导出",
+      "description": "商代晚期鼎方彝上的鼎字，用古文字的线条表现容器形态。",
+      "compareWith": "cauldron-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-bronze"
+      ]
+    },
+    {
+      "id": "glyph-cauldron-seal",
+      "title": "小篆里的「鼎」",
+      "phase": "字形",
+      "description": "《说文》鼎部的小篆保留器形的构字线索，笔画组织更规整。",
+      "glyph": "cauldron-seal",
+      "visual": "character",
+      "compareWith": "cauldron-bronze",
+      "compareCaption": "金文与小篆字形实例对照",
+      "evidence": "《说文解字》 · 鼎部",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-seal"
+      ]
+    },
+    {
+      "id": "glyph-cauldron-clerical",
+      "title": "隶书里的「鼎」",
+      "phase": "字形",
+      "glyph": "cauldron-clerical",
+      "visual": "character",
+      "evidence": "西漢 · 老子甲後428 · 由已核验字体轮廓导出",
+      "description": "西汉帛书《老子》甲本后部的鼎字，可与小篆对照笔势。",
+      "compareWith": "cauldron-seal",
+      "compareCaption": "小篆与隶书字形实例对照",
+      "sourceIds": [
+        "form-and-meaning",
+        "artifact-clerical"
+      ]
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「鼎」",
+      "phase": "字义",
+      "description": "按刘兴隆的释读，「新異鼎」是新铸而出色的鼎。",
+      "display": "新異鼎",
+      "visual": "text",
+      "highlightChar": "鼎",
+      "evidence": "《甲骨文合集》31000，刘兴隆释读",
+      "citations": [
+        {
+          "label": "《甲骨文合集》31000，刘兴隆释读",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "新異鼎",
+      "citation": "《甲骨文合集》31000，刘兴隆释读",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "新異鼎"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 鼎",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%BC%8E",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》31000，刘兴隆释读",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E9%BC%8E",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-oracle",
+      "label": "《甲骨文合集》20577",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F068",
+      "note": "中研院小學堂字形资料 · 乙9073 𠂤組，《甲骨文合集》20577，字形 42.F068"
+    },
+    {
+      "id": "artifact-bronze",
+      "label": "商代晚期 · 鼎方彝 · 集成9837 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E9%BC%8E/jinwen",
+      "note": "档案材料 · 商代晚期 · 鼎方彝 · 集成9837 · 来源编号 32_F181；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-1.woff2，slot 0"
+    },
+    {
+      "id": "artifact-seal",
+      "label": "《说文解字》 · 鼎部",
+      "url": "https://www.zdic.net/hans/%E9%BC%8E/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 鼎部，字形 27.9F0E"
+    },
+    {
+      "id": "artifact-clerical",
+      "label": "西漢 · 老子甲後428 · 由已核验字体轮廓导出",
+      "url": "https://www.zdic.net/hans/%E9%BC%8E/lishu",
+      "note": "档案材料 · 西漢 · 老子甲後428 · 来源编号 92_EF96；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-2.woff2，slot 0"
+    }
+  ]
+}
+);

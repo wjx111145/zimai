@@ -1,0 +1,137 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "heart-bronze": {
+      "character": "心",
+      "chunk": "c011",
+      "witnessId": "bronze-33_EB49",
+      "period": 1,
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BF%83/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/heart-bronze.svg",
+      "font": "archive/typography/bronze-10.woff2",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+      "fontGitBlob": "13188351737e6899114a6bc4de3e387dc6f1531e",
+      "fontSha256": "5d98dbf83f3dd70bb0275504f73b6579fd5ed7fd15ba98a935a3c4fa57c087f0",
+      "slot": 0,
+      "glyphName": "uni5FC3",
+      "viewBox": [
+        203.0,
+        -810,
+        593.0,
+        860
+      ],
+      "sha256": "f7d0840d431b1f62b29486dd1e3a41a875984876149e4026bf44b83e5970a442"
+    },
+    "heart-clerical": {
+      "character": "心",
+      "chunk": "c011",
+      "witnessId": "clerical-93_EC45",
+      "period": 3,
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BF%83/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/heart-clerical.svg",
+      "font": "archive/typography/clerical-14.woff2",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-14.woff2",
+      "fontGitBlob": "3ffd15ab145230e6d7609852507f4035c585e3f8",
+      "fontSha256": "85338c8ebaf6cce0f482df3098141d44d471ca13d5e8cd83686e8ed1de41608c",
+      "slot": 1,
+      "glyphName": "glyph00099",
+      "viewBox": [
+        107,
+        -807.0,
+        782.8461538461538,
+        857.0
+      ],
+      "sha256": "87b5b9e4088a1f9507e001232b577a23f4f880e11b35ab5ca463f45a55d213b3"
+    },
+    "boat-bronze": {
+      "character": "舟",
+      "chunk": "c025",
+      "witnessId": "bronze-33_E317",
+      "period": 1,
+      "sourceUrl": "https://www.zdic.net/hans/%E8%88%9F/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/boat-bronze.svg",
+      "font": "archive/typography/bronze-13.woff2",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+      "fontGitBlob": "c0fc07216faa28a2c303578092a1098d0f5b27d3",
+      "fontSha256": "00742701400f0059888cc6c8d08f242938b58f2e4ad83581d657cf12a04dabab",
+      "slot": 0,
+      "glyphName": "uni821F",
+      "viewBox": [
+        70,
+        -557.1428571428571,
+        860,
+        356.1428571428571
+      ],
+      "sha256": "d09a115e487b4c2a829be0cd940ce75e6d31dfab0feac857f1799bed0156f771"
+    },
+    "boat-clerical": {
+      "character": "舟",
+      "chunk": "c025",
+      "witnessId": "clerical-93_E25B",
+      "period": 3,
+      "sourceUrl": "https://www.zdic.net/hans/%E8%88%9F/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/boat-clerical.svg",
+      "font": "archive/typography/clerical-17.woff2",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-17.woff2",
+      "fontGitBlob": "7f785c8e2dd3dd198a21797db0228fe5baf79632",
+      "fontSha256": "72c46de3abdd044b5e4325c1a81f1ae77902fe8127cc756ec1ded066554792ea",
+      "slot": 0,
+      "glyphName": "uni821F",
+      "viewBox": [
+        182,
+        -807.2,
+        634.2,
+        857.2
+      ],
+      "sha256": "38f6c3112c7d0944eae5bb1b04013e612cbc7e46b9e20450dce0df6dfd1e9154"
+    },
+    "heart-oracle": {
+      "character": "心",
+      "chunk": "c011",
+      "witnessId": "oracle-42_ECBF",
+      "period": 0,
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BF%83/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/heart-oracle.svg",
+      "gitBlob": "1848b3a4a834c3781df263178b9c18dd99ca9ae4",
+      "sha256": "2c57ff9b907a0e8187643af3418b0be613eeb0aa389975d38d7dc23d40ce1b35"
+    },
+    "heart-seal": {
+      "character": "心",
+      "chunk": "c011",
+      "witnessId": "seal-27_5FC3",
+      "period": 2,
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BF%83/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/heart-seal.svg",
+      "gitBlob": "f88c0229273b27711a35d492e830128ef90bc6af",
+      "sha256": "37b8d4a08d9cd226a30dc71e88e563d57ad1654948a55ac976c0f2c0323fe204"
+    },
+    "boat-oracle": {
+      "character": "舟",
+      "chunk": "c025",
+      "witnessId": "oracle-42_F6F3",
+      "period": 0,
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F6F3",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/boat-oracle.svg",
+      "gitBlob": "104d1bbe78458690f2b5f6188d43baa77f09e28c",
+      "sha256": "8d1948bd26c659d75be21656a37a263bef1735eaa764609f720b564bb74fb025"
+    },
+    "boat-seal": {
+      "character": "舟",
+      "chunk": "c025",
+      "witnessId": "seal-27_821F",
+      "period": 2,
+      "sourceUrl": "https://www.zdic.net/hans/%E8%88%9F/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/boat-seal.svg",
+      "gitBlob": "cd59a3601a748509cd1751db1d9765ceb2f87938",
+      "sha256": "d4fa2f818f592fb3b699a1cdda4a85c6c0cfc0a4577eeddede0fef270704f06a"
+    }
+  }
+}

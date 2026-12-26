@@ -902,3 +902,199 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END CURATED ANIMAL GLYPHS
+
+// BEGIN GENERATED CURATED MOUNTAIN RAIN GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "mountain-bronze": {
+    "image": "assets/glyphs/batch/mountain-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 山簋 · 集成3032",
+    "source": "汉典字形资料 · 西周早期 · 山簋 · 集成3032 · 字形 33_E72F；識印固定版本字体轮廓（bronze-8.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%B1%B1/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-8.woff2",
+    "alt": "西周早期 · 山簋 · 集成3032中的「山」金文字形",
+    "witnessId": "bronze-33_E72F"
+  },
+  "mountain-clerical": {
+    "image": "assets/glyphs/batch/mountain-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲後336",
+    "source": "汉典字形资料 · 西漢 · 老子甲後336 · 字形 93_E540；識印固定版本字体轮廓（clerical-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%B1%B1/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-11.woff2",
+    "alt": "西漢 · 老子甲後336中的「山」隶书字形",
+    "witnessId": "clerical-93_E540"
+  },
+  "rain-bronze": {
+    "image": "assets/glyphs/batch/rain-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 子雨己鼎 · 集成1717",
+    "source": "汉典字形资料 · 商代晚期 · 子雨己鼎 · 集成1717 · 字形 33_ED61；識印固定版本字体轮廓（bronze-12.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%9B%A8/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "商代晚期 · 子雨己鼎 · 集成1717中的「雨」金文字形",
+    "witnessId": "bronze-33_ED61"
+  },
+  "rain-clerical": {
+    "image": "assets/glyphs/batch/rain-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲138",
+    "source": "汉典字形资料 · 西漢 · 老子甲138 · 字形 93_F2A1；識印固定版本字体轮廓（clerical-16.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%9B%A8/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "西漢 · 老子甲138中的「雨」隶书字形",
+    "witnessId": "clerical-93_F2A1"
+  }
+});
+// END GENERATED CURATED MOUNTAIN RAIN GLYPHS
+
+// BEGIN GENERATED CURATED EYE EAR GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "eye-bronze": {
+    "image": "assets/glyphs/batch/eye-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 目爵 · 集成7494",
+    "source": "汉典字形资料 · 西周早期 · 目爵 · 集成7494 · 字形 31_F37B；識印固定版本字体轮廓（bronze-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%9B%AE/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+    "alt": "西周早期 · 目爵 · 集成7494中的「目」金文字形",
+    "witnessId": "bronze-31_F37B"
+  },
+  "eye-clerical": {
+    "image": "assets/glyphs/batch/eye-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 春秋事語21",
+    "source": "汉典字形资料 · 西漢 · 春秋事語21 · 字形 91_F375；識印固定版本字体轮廓（clerical-9.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%9B%AE/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-9.woff2",
+    "alt": "西漢 · 春秋事語21中的「目」隶书字形",
+    "witnessId": "clerical-91_F375"
+  },
+  "ear-bronze": {
+    "image": "assets/glyphs/batch/ear-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 危耳卣 · 集成4867",
+    "source": "汉典字形资料 · 商代晚期 · 危耳卣 · 集成4867 · 字形 33_EEDE；識印固定版本字体轮廓（bronze-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%80%B3/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "商代晚期 · 危耳卣 · 集成4867中的「耳」金文字形",
+    "witnessId": "bronze-33_EEDE"
+  },
+  "ear-clerical": {
+    "image": "assets/glyphs/batch/ear-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲後209",
+    "source": "汉典字形资料 · 西漢 · 老子甲後209 · 字形 93_F4BC；識印固定版本字体轮廓（clerical-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%80%B3/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-2.woff2",
+    "alt": "西漢 · 老子甲後209中的「耳」隶书字形",
+    "witnessId": "clerical-93_F4BC"
+  }
+});
+// END GENERATED CURATED EYE EAR GLYPHS
+
+// BEGIN GENERATED CURATED HEART BOAT GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "heart-bronze": {
+    "image": "assets/glyphs/batch/heart-bronze.svg",
+    "period": "金文",
+    "label": "春秋中期 · 𦅫鎛 · 集成271",
+    "source": "汉典字形资料 · 春秋中期 · 𦅫鎛 · 集成271 · 字形 33_EB49；識印固定版本字体轮廓（bronze-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BF%83/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "春秋中期 · 𦅫鎛 · 集成271中的「心」金文字形",
+    "witnessId": "bronze-33_EB49"
+  },
+  "heart-clerical": {
+    "image": "assets/glyphs/batch/heart-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲24",
+    "source": "汉典字形资料 · 西漢 · 老子甲24 · 字形 93_EC45；識印固定版本字体轮廓（clerical-14.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%BF%83/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-14.woff2",
+    "alt": "西漢 · 老子甲24中的「心」隶书字形",
+    "witnessId": "clerical-93_EC45"
+  },
+  "boat-bronze": {
+    "image": "assets/glyphs/batch/boat-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 舟丏父丁卣 · 集成5073",
+    "source": "汉典字形资料 · 商代晚期 · 舟丏父丁卣 · 集成5073 · 字形 33_E317；識印固定版本字体轮廓（bronze-13.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%88%9F/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+    "alt": "商代晚期 · 舟丏父丁卣 · 集成5073中的「舟」金文字形",
+    "witnessId": "bronze-33_E317"
+  },
+  "boat-clerical": {
+    "image": "assets/glyphs/batch/boat-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 縱橫家書169",
+    "source": "汉典字形资料 · 西漢 · 縱橫家書169 · 字形 93_E25B；識印固定版本字体轮廓（clerical-17.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%88%9F/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-17.woff2",
+    "alt": "西漢 · 縱橫家書169中的「舟」隶书字形",
+    "witnessId": "clerical-93_E25B"
+  }
+});
+// END GENERATED CURATED HEART BOAT GLYPHS
+
+// BEGIN CURATED BIRD CAULDRON GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "bird-bronze": {
+    "image": "assets/glyphs/batch/bird-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 鳥壬侜鼎 · 集成2176 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周早期 · 鳥壬侜鼎 · 集成2176 · 来源编号 31_F674；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-39.woff2，slot 0",
+    "url": "https://www.zdic.net/hans/%E9%B3%A5/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-39.woff2",
+    "alt": "西周早期 · 鳥壬侜鼎 · 集成2176 中「鳥」的金文字形，已核验字体轮廓",
+    "witnessId": "bronze-31_F674"
+  },
+  "bird-clerical": {
+    "image": "assets/glyphs/batch/bird-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲36 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西漢 · 老子甲36 · 来源编号 91_F522；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-54.woff2，slot 0",
+    "url": "https://www.zdic.net/hans/%E9%B3%A5/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-54.woff2",
+    "alt": "西漢 · 老子甲36 中「鳥」的隶书字形，已核验字体轮廓",
+    "witnessId": "clerical-91_F522"
+  },
+  "cauldron-bronze": {
+    "image": "assets/glyphs/batch/cauldron-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 鼎方彝 · 集成9837 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 商代晚期 · 鼎方彝 · 集成9837 · 来源编号 32_F181；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-1.woff2，slot 0",
+    "url": "https://www.zdic.net/hans/%E9%BC%8E/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-1.woff2",
+    "alt": "商代晚期 · 鼎方彝 · 集成9837 中「鼎」的金文字形，已核验字体轮廓",
+    "witnessId": "bronze-32_F181"
+  },
+  "cauldron-clerical": {
+    "image": "assets/glyphs/batch/cauldron-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲後428 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西漢 · 老子甲後428 · 来源编号 92_EF96；識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-2.woff2，slot 0",
+    "url": "https://www.zdic.net/hans/%E9%BC%8E/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-2.woff2",
+    "alt": "西漢 · 老子甲後428 中「鼎」的隶书字形，已核验字体轮廓",
+    "witnessId": "clerical-92_EF96"
+  }
+});
+// END CURATED BIRD CAULDRON GLYPHS
