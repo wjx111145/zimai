@@ -49,6 +49,24 @@ const scenes=curated.filter(e=>w.AncientMeaningCatalog.get(e.id)).map(e=>({id:e.
 const approvedTemplates=new Set(['water','mouth','field','gate','cart','forest']);
 const approvedAnimationHeads=raw.filter(r=>r.curatedIds.some(id=>approvedTemplates.has(id))).map(r=>r.h);
 const result={approvedAnimationHeads,hashes:Object.fromEntries(['a','b','mapping'].map(k=>[k,crypto.createHash('sha256').update(read(k)).digest('hex')])), exactHeads:n(r=>r.exact),directModern:n(r=>r.directModern),directGlossOnly:n(r=>!r.directModern&&r.directGloss),directCuratedOnly:n(r=>!r.directModern&&!r.directGloss&&r.directExplanation),directExplained:n(r=>r.directModern||r.directGloss||r.directExplanation),modernExact:n(r=>r.exact&&r.modernExact),glossExact:n(r=>r.exact&&!r.modernExact&&r.glossExact),modernMapped:n(r=>r.modernMapped),glossMappedOnly:n(r=>!r.modernMapped&&r.glossMapped),curatedOnly:n(r=>!r.modernMapped&&!r.glossMapped&&r.curatedMeaning),totalExplained:n(r=>r.modernMapped||r.glossMapped||r.curatedMeaning),mappedHeads:n(r=>r.mapped.some(h=>heads.has(h))),ambiguous:n(r=>r.ambiguous),candidateCount:missing.reduce((s,r)=>s+r.candidates.length,0),candidateHeads:[...new Set(missing.flatMap(r=>r.candidates))],missing,scenes,rows:raw};
+// Report the independent search layer separately; baseline direct counts stay
+// unchanged so the alias generator cannot consume its own output.
+const aliasFile=path.join(__dirname,'../archive/common-search-aliases.js');
+if(fs.existsSync(aliasFile)){
+ load('archive/common-search-aliases.js');
+ const aliases=new Map(w.ZimaiCommonSearchAliases??[]);
+ const curatedTerms=new Set(curated.flatMap(e=>[e.title,...(e.aliases??[]),...(e.relations??[]).map(r=>r.label)]));
+ const added=raw.filter(r=>{
+  const target=aliases.get(r.h);
+  return target&&!r.exact&&!r.directModern&&!r.directGloss&&!r.directExplanation&&
+   r.mapped.includes(target)&&heads.has(target)&&!curatedTerms.has(r.h)&&!curatedTerms.has(target)&&
+   (modern.has(target)||gloss.has(target));
+ });
+ result.searchAliasAdditional=added.length;
+ result.searchAliasModern=added.filter(r=>modern.has(aliases.get(r.h))).length;
+ result.searchAliasHistorical=added.length-result.searchAliasModern;
+ result.directWithSearchAliases=result.directExplained+added.length;
+}
 fs.writeFileSync(path.join(sources,'baseline.json'),JSON.stringify(result,null,2));
 console.log(JSON.stringify({...result,missing:undefined,rows:undefined,scenes:undefined},null,2));
 console.log('scene audit',scenes);
