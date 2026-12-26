@@ -133,8 +133,8 @@
     ctx.scale(scale, scale);
     shape(ctx, 'M-21 1 L20 1 L21 39 L25 74 L33 78 L33 84 L8 84 L3 65 L1 32 L-1 32 L-5 63 L-10 84 L-34 84 L-33 78 L-25 74 L-24 43 Z', '#b29a78', ink);
     shape(ctx, 'M-17 23 Q-15 47 -18 67 M16 23 Q14 44 18 67', null, '#8a7358', 1.1);
-    frontArm(ctx, -1, spread, color);
-    frontArm(ctx, 1, spread, color);
+    frontArm(ctx, -1, Array.isArray(spread) ? spread[0] : spread, color);
+    frontArm(ctx, 1, Array.isArray(spread) ? spread[1] : spread, color);
     shape(ctx, 'M-9 -82 L9 -82 L12 -69 L-12 -69 Z', skin, ink);
     shape(ctx, 'M-13 -72 Q-25 -71 -34 -61 L-26 -9 L-29 13 Q0 18 29 13 L26 -9 L34 -61 Q25 -71 13 -72 L0 -57 Z', color, ink);
     shape(ctx, 'M-27 -16 Q0 -11 27 -16 L28 -9 Q0 -3 -28 -9 Z', copper, ink, 1);
@@ -361,85 +361,251 @@
     ctx.restore();
   }
 
+  // These openers retain the established palette and subject-only particle source;
+  // the painted subject isolates a recognizable pictorial clue before glyph assembly.
   function brow(ctx,t,showContext) {
-    eye(ctx,t,showContext);
-    const lift=8*Math.sin(t*2);
-    shape(ctx,`M185 ${74-lift} Q265 ${34-lift} 375 ${63-lift} Q300 ${50-lift} 189 ${84-lift} Z`,shadow,copper,1.3);
-  }
-  function body(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    ctx.save();ctx.translate(300,153);ctx.rotate(.07*Math.sin(t*2));
-    ellipse(ctx,0,-92,21,29,skin);
-    shape(ctx,'M-17 -59 Q13 -63 30 -38 Q58 0 27 35 L17 85 L-20 85 L-8 35 Q-32 6 -23 -36 Z',bone,ink);
-    ellipse(ctx,27,0,4,4,copper);
-    shape(ctx,'M-17 -47 Q-6 1 27 0',null,skin,11);ctx.restore();
-  }
-  function step(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    for(let i=0;i<2;i++){ctx.save();ctx.translate(252+i*96,180);walkingLeg(ctx,Math.sin(t*5+i*Math.PI)*.42,.25,bone);ctx.restore();}
-  }
-  function woman(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    ctx.save();ctx.translate(300,176+12*settle(t,1.1));
-    ellipse(ctx,-12,-97,24,29,skin);ellipse(ctx,-27,-108,15,23,shadow);
-    shape(ctx,'M-29 -72 Q-1 -81 15 -49 L29 17 L69 44 Q73 59 48 62 L-50 62 Q-62 43 -33 26 L-19 -7 Z',bone,ink);
-    shape(ctx,'M-23 -60 L-9 -21 L30 -7 M7 -62 L22 -35 L-12 -18',null,skin,12);
+    if(showContext)backdrop(ctx);
+    eye(ctx,t,false);
+    const lift=6*Math.sin(t*2);
+    ctx.save();ctx.translate(0,-lift);
+    shape(ctx,'M177 61 Q231 24 284 31 Q341 36 407 72 Q350 51 306 52 Q239 47 184 73 Z', '#725c44',copper,1.4);
+    for(let i=0;i<23;i++){const x=185+i*9.4;const y=42+Math.abs(x-279)*.20;
+      shape(ctx,`M${x} ${y+16} q5 -6 8 -8`,null,'#ba9872',1.1);}
     ctx.restore();
   }
+
+  function profileHead(ctx,x,y,scale,oldHair=false) {
+    ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);
+    shape(ctx,'M-13 17 L-13 30 L9 30 L10 15 Z',skin,ink);
+    shape(ctx,'M-20 -10 Q-21 -31 1 -34 Q20 -34 22 -12 L21 -4 L28 4 L22 7 Q22 17 13 22 Q1 26 -8 20 L-17 13 Z',skin,ink);
+    shape(ctx,'M-20 -6 Q-29 -20 -17 -34 Q-4 -46 13 -36 Q23 -32 24 -16 Q15 -18 7 -25 Q0 -14 -14 -8 L-16 5 Z',oldHair?'#d8d2ba':shadow,ink);
+    shape(ctx,'M12 -8 L18 -8 M15 13 L21 13 M-12 -5 Q-17 -6 -14 4 Q-10 10 -7 4',null,ink,1.4);
+    if(oldHair) {
+      shape(ctx,'M18 9 Q26 23 13 38 Q8 25 6 19 M-18 -27 Q-7 -35 11 -30', '#d8d2ba',ink,1);
+      shape(ctx,'M10 -17 L18 -14 M13 -4 L18 -2',null,'#88745b',1);
+    }
+    ctx.restore();
+  }
+
+  function body(ctx,t,showContext) {
+    const breathe=1.8*Math.sin(t*2.7), touch=settle(t,1.25);
+    if(showContext){backdrop(ctx,true);ellipse(ctx,301,250,48,4,'#0f191566');}
+    ctx.save();ctx.translate(300,164);
+    walkingLeg(ctx,.04,0,'#ad9576');ctx.save();ctx.translate(-10,0);walkingLeg(ctx,-.10,0,'#d5c4a4');ctx.restore();
+    shape(ctx,`M-18 -63 Q-4 -70 12 -58 Q30 -45 ${33+breathe} -15 Q${37+breathe} 4 26 15 Q0 21 -27 9 L-27 -35 Z`,bone,ink,1.6);
+    shape(ctx,'M-24 -17 Q-1 -11 28 -18 L29 -10 Q4 -4 -25 -10 Z',copper,ink);
+    shape(ctx,'M-16 -60 L9 -29 M-16 -9 L-19 10 M8 -7 L10 12',null,'#99886d',1.25);
+    profileHead(ctx,-4,-89,.83);
+    // Bent elbow and wrist physically meet the abdomen, not a detached mark.
+    const hx=14+16*touch,hy=-23+9*touch;
+    shape(ctx,`M-22 -50 Q-34 -40 -25 -23 L-6 -6 L${hx} ${hy+1} L${hx-4} ${hy-9} L-9 -22 L-11 -47 Z`, '#d4c5a6',ink);
+    ellipse(ctx,hx,hy-4,7,5,skin);
+    shape(ctx,`M${hx-2} ${hy-1} l5 -2`,null,'#97755e',1);
+    if(showContext){ctx.strokeStyle='#f1bf85aa';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(26,-15,20+3*Math.sin(t*2),27,0,0,Math.PI*2);ctx.stroke();}
+    ctx.restore();
+  }
+
+  function footprint(ctx,x,y,ang,color='#bba383') {
+    ctx.save();ctx.translate(x,y);ctx.rotate(ang);
+    shape(ctx,'M-12 30 Q-24 20 -17 5 Q-13 -7 -18 -20 Q-20 -38 -4 -44 Q14 -47 20 -31 Q23 -20 12 -4 Q4 10 8 21 Q14 37 -1 39 Q-9 39 -12 30 Z',color);
+    for(let i=0;i<5;i++){const r=7-i*.85;ellipse(ctx,-13+i*7,-51+i*1.5,r,r*.95,color);}
+    ctx.restore();
+  }
+  function step(ctx,t,showContext) {
+    // Both footprints remain present in the subject-only phase, in staggered order.
+    if(showContext){
+      backdrop(ctx,true);person(ctx,t,false);
+      const progress=settle(t,2.3);
+      ctx.save();ctx.globalAlpha=.82;ctx.translate(520,228);ctx.scale(.62,.36);
+      footprint(ctx,-80,-10,-.9,'#bfa985');
+      ctx.globalAlpha=.32+.50*progress;footprint(ctx,-176,21,-.9,'#bfa985');ctx.restore();
+    }else{
+      footprint(ctx,265,101,-.14,bone);footprint(ctx,335,201,.14,copper);
+    }
+  }
+
+  function kneelingFigure(ctx,t,withInfant=false) {
+    const lower=settle(t,1.15), lift=3*Math.sin(t*2)* (withInfant?1:0);
+    ctx.save();ctx.translate(285,204+10*lower);
+    // Bent lower leg, foot, and knee remain legible under the overlapping robe.
+    shape(ctx,'M-14 5 Q5 16 37 7 Q63 5 74 22 L72 32 L18 34 Q-10 30 -18 19 Z','#b9ab8c',ink);
+    shape(ctx,'M-9 20 Q-20 21 -29 29 Q-33 35 -22 38 L15 37 L24 32 L13 24 Z','#8f795d',ink);
+    shape(ctx,'M-15 -65 Q2 -72 21 -47 L35 -3 Q58 7 62 18 Q40 32 7 25 Q-12 23 -22 11 Q-11 -4 -24 -27 Z',bone,ink,1.7);
+    shape(ctx,'M-17 -60 Q-8 -42 11 -24 M-18 0 Q11 12 26 10 M4 -5 Q15 9 17 17',null,'#a29376',1.2);
+    shape(ctx,'M-20 -10 Q3 -1 28 -9 L31 -2 Q7 10 -17 -2 Z',copper,ink);
+    profileHead(ctx,-11,-91,.86);
+    ellipse(ctx,-31,-119,13,13,shadow);
+    if(withInfant) {
+      // The swaddle overlaps the mother's arms, with head and facial features visible.
+      ctx.save();ctx.translate(27,-43+lift);ctx.rotate(-.18);
+      shape(ctx,'M-2 -6 Q20 -15 39 2 Q53 17 39 27 Q15 38 0 24 Z','#d4b59b',ink,1.4);
+      shape(ctx,'M3 0 L37 25 M0 12 L26 31',null,'#a18468',1.1);
+      ellipse(ctx,-14,3,17,18,skin);
+      shape(ctx,'M-30 0 Q-26 -17 -10 -15 Q1 -11 2 0 Q-7 -8 -12 -2 Q-24 -4 -30 0 Z',shadow,ink);
+      shape(ctx,'M-9 3 L-5 3 M-6 11 L-2 11',null,ink,1);
+      ctx.restore();
+      shape(ctx,`M-12 -57 Q-24 -51 -14 -30 L16 -15 L43 ${-24+lift} L41 ${-32+lift} L17 -26 L1 -41 L-1 -53 Z`,'#d4c5a6',ink);
+      ellipse(ctx,43,-28+lift,7,4.8,skin);
+      shape(ctx,`M22 -48 L31 -37 L17 ${-35+lift} L10 ${-40+lift}`,null,skin,6);
+    }else{
+      const reach=6*lower;
+      shape(ctx,`M-16 -58 Q-26 -53 -16 -29 L5 -18 L${24+reach} -17 L${28+reach} -24 L11 -29 L1 -47 L-1 -59 Z`,'#d4c5a6',ink,1.3);
+      shape(ctx,`M19 -51 Q29 -44 31 -31 L19 -24 L${9+reach} -29 L16 -39 Z`,bone,ink);
+      ellipse(ctx,27+reach,-21,7,4.8,skin);ellipse(ctx,12+reach,-28,7,4.2,skin);
+      shape(ctx,`M${27+reach} -19 l5 -1`,null,'#967358',1);
+    }
+    ctx.restore();
+  }
+  function woman(ctx,t,showContext) {
+    if(showContext){backdrop(ctx,true);ellipse(ctx,312,250,71,5,'#0f191566');}
+    kneelingFigure(ctx,t);
+  }
   function child(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    const spread=.4+.55*settle(t,1.2);
-    frontFigure(ctx,300,179,.64,spread,bone);
+    if(showContext){backdrop(ctx,true);ellipse(ctx,302,249,48,4,'#0f191566');}
+    const raise=.19+.32*settle(t,1.1)+.14*Math.sin(t*3);
+    ctx.save();ctx.translate(300,162);
+    shape(ctx,'M-31 26 Q-37 41 -25 69 L-37 78 Q-39 86 -23 87 L-9 82 L-5 55 L4 55 L9 81 L22 87 Q38 88 37 79 L25 69 Q37 39 31 26 Z','#d0ae90',ink);
+    for(const sign of [-1,1]){
+      ctx.save();ctx.translate(sign*30,-17);ctx.rotate(-sign*raise);
+      shape(ctx,`M${sign*-4} -9 Q${sign*17} -12 ${sign*26} -3 L${sign*46} -17 Q${sign*54} -19 ${sign*55} -10 Q${sign*52} -2 ${sign*47} 0 L${sign*18} 14 L0 11 Z`,skin,ink);
+      shape(ctx,`M${sign*38} -10 l${sign*6} 4`,null,'#a18062',1);ctx.restore();
+    }
+    shape(ctx,'M-14 -36 Q0 -28 14 -36 L29 -20 Q40 7 32 28 Q0 38 -33 28 Q-40 8 -28 -20 Z',bone,ink);
+    shape(ctx,'M-14 -32 Q-1 -18 13 -32 M-7 -13 Q0 0 8 9 M-23 24 Q0 29 23 24',null,'#ac987a',1.4);
+    ellipse(ctx,0,-67,37,42,skin);
+    shape(ctx,'M-35 -62 Q-44 -96 -15 -107 Q0 -113 17 -105 Q39 -100 37 -76 Q29 -85 17 -87 L7 -94 Q-11 -82 -32 -78 Z',shadow,ink);
+    ellipse(ctx,-14,-64,3,4,ink);ellipse(ctx,14,-64,3,4,ink);
+    shape(ctx,'M-9 -48 Q0 -42 9 -48 M0 -62 L-2 -53 L3 -52',null,'#76543f',1.5);
+    ctx.restore();
   }
   function mother(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    woman(ctx,t,false);
-    ctx.save();ctx.translate(324,143-9*settle(t,1));ctx.rotate(-.55);
-    ellipse(ctx,-19,-10,16,16,skin);
-    shape(ctx,'M-1 -22 Q32 -17 40 1 Q31 23 -1 19 Z',copper,ink);ctx.restore();
+    if(showContext){backdrop(ctx,true);ellipse(ctx,312,250,71,5,'#0f191566');}
+    kneelingFigure(ctx,t,true);
   }
+
   function father(ctx,t,showContext) {
     if(showContext)backdrop(ctx);
-    shape(ctx,'M305 25 L320 25 L320 274 L305 274 Z','#99774e',copper);
-    ctx.save();ctx.translate(38,24);ctx.rotate(-.12);hand(ctx,t,false);ctx.restore();
+    const tilt=.17-.34*settle(t,1.6);
+    ctx.save();ctx.translate(300,151);ctx.rotate(tilt);
+    shape(ctx,'M-13 -124 Q-1 -130 12 -123 L12 123 Q0 130 -13 123 Z','#87603b',copper,2);
+    shape(ctx,'M-5 -118 Q3 -75 -3 -35 M5 50 L6 118',null,'#bc986b',1.5);
+    // Knuckles overlap the shaft: fingers are curled around it, with thumb opposing.
+    shape(ctx,'M-125 10 L-69 -21 Q-58 -29 -44 -19 L-24 -38 Q-13 -48 7 -44 L14 -21 L14 49 Q-20 56 -50 32 L-76 31 L-124 51 Z',skin,ink,1.8);
+    for(let i=0;i<4;i++){
+      let y=-38+i*22;
+      shape(ctx,`M-32 ${y} Q-8 ${y-15} 22 ${y-6} Q36 ${y-1} 28 ${y+12} Q18 ${y+21} -3 ${y+13} L-26 ${y+10} Z`,bone,'#775b46',1.25);
+      shape(ctx,`M11 ${y-5} Q17 ${y+2} 15 ${y+10}`,null,'#aa8d6d',1.2);
+    }
+    shape(ctx,'M-56 -17 Q-35 -41 -7 -15 L15 7 Q25 24 9 29 Q1 31 -9 21 L-23 9 Q-44 16 -57 4 Z',skin,'#775b46',1.8);
+    shape(ctx,'M-8 -10 Q-4 2 5 12 M-45 8 Q-36 21 -19 27',null,'#aa8d6d',1.2);
+    ctx.restore();
+  }
+
+  function friendHands(ctx,t) {
+    const near=settle(Math.max(0,t-1.7),1.2);
+    // The two same-oriented hands remain distinct and touch at their sides.
+    ctx.save();ctx.translate(-77+41*near,13);ctx.scale(.84,.84);hand(ctx,t,false);ctx.restore();
+    ctx.save();ctx.translate(110-41*near,13);ctx.scale(.84,.84);hand(ctx,t,false);ctx.restore();
   }
   function friend(ctx,t,showContext) {
-    if(showContext)backdrop(ctx);
-    const x=58-18*settle(t,1);
-    ctx.save();ctx.translate(-x,5);ctx.scale(.95,.95);hand(ctx,t,false);ctx.restore();
-    ctx.save();ctx.translate(x,25);ctx.scale(.95,.95);hand(ctx,t,false);ctx.restore();
+    if(!showContext){friendHands(ctx,t);return;}
+    backdrop(ctx,true);
+    // First show two companions moving together and clasping hands. Then the
+    // close-up singles out the two same-oriented hand forms of the old character.
+    const outRaw=Math.max(0,Math.min(1,(t-1.85)/.55));
+    const inRaw=Math.max(0,Math.min(1,(t-2.15)/.70));
+    const contextAlpha=1-outRaw*outRaw*(3-2*outRaw);
+    const focus=inRaw*inRaw*(3-2*inRaw);
+    if(contextAlpha>0) {
+      const meet=settle(t,1.4);
+      const left=211+11*meet, right=389-11*meet;
+      const reach=.24+.92*meet;
+      ctx.save();ctx.globalAlpha=contextAlpha;
+      ellipse(ctx,left,250,40,4,'#0f191566');ellipse(ctx,right,250,40,4,'#0f191566');
+      frontFigure(ctx,left,168,.96,[.08,reach],bone);
+      frontFigure(ctx,right,170,.94,[reach,.08],'#aeb997');
+      // Distinct clothes and hair ties establish two people, not mirrored hands.
+      shape(ctx,`M${right-12} 61 Q${right} 53 ${right+12} 61 L${right+10} 66 Q${right} 62 ${right-10} 67 Z`,'#be9d69',ink,1);
+      if(meet>.76) {
+        ctx.save();ctx.globalAlpha*=Math.min(1,(meet-.76)/.20);
+        shape(ctx,'M293 123 Q299 120 305 124 L309 129 Q310 133 305 135 L298 133 L291 129 Q289 126 293 123 Z',skin,ink,1.1);
+        shape(ctx,'M296 126 L303 129 M295 129 L301 132',null,'#987759',.9);ctx.restore();
+      }
+      ctx.restore();
+    }
+    if(focus>0){
+      ctx.save();ctx.globalAlpha=focus;friendHands(ctx,t);ctx.restore();
+    }
   }
   function rest(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    shape(ctx,'M347 251 L355 45 L370 45 L380 251 Z','#887454',copper);
-    ellipse(ctx,354,62,102,49,'#61765a');
-    ctx.save();ctx.translate(313,192);ctx.rotate(.2);frontFigure(ctx,0,0,.72,.15,bone);ctx.restore();
+    if(showContext){backdrop(ctx,true);ellipse(ctx,345,251,94,5,'#0f191566');}
+    // Forked trunk and clustered leaf masses; shoulder visibly reaches the trunk.
+    shape(ctx,'M319 251 Q330 216 331 153 L322 89 L338 76 L350 135 L377 104 L384 116 L354 156 Q354 214 368 249 L351 253 L340 246 Z','#81664c',copper,1.5);
+    shape(ctx,'M341 236 Q339 190 343 163 M343 142 L332 104 M352 144 L376 115',null,'#bc9469',1.5);
+    const sway=Math.sin(t*1.6)*3;
+    for(const [x,y,rx,ry,c] of [[281,91,61,32,'#4d674e'],[319,60,59,37,'#627c58'],[368,56,63,40,'#536d50'],[405,91,51,35,'#6f865e'],[347,102,65,30,'#627c58']]) {
+      ellipse(ctx,x+sway,y,rx,ry,c);
+    }
+    shape(ctx,'M288 99 Q311 80 334 88 M373 80 Q390 68 416 90 M307 66 Q321 49 345 57',null,'#a3af7a',1.4);
+    const lean=.06+.18*settle(t,1.6);
+    ctx.save();ctx.translate(307,178);ctx.rotate(lean);
+    frontFigure(ctx,0,0,.84,.11,bone);ctx.restore();
   }
 
   function elderBrother(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    frontFigure(ctx,300,165,.90,.34+.15*Math.sin(t*3),bone);
-    ellipse(ctx,300,88,8,4+2*Math.sin(t*4)**2,ink);
+    if(showContext){backdrop(ctx,true);ellipse(ctx,280,250,100,4,'#0f191566');}
+    if(showContext)frontFigure(ctx,363,200,.62,.08,'#c3b99f');
+    frontFigure(ctx,267,166,1,.17+.08*Math.sin(t*3),bone);
+    ellipse(ctx,267,81,4.8,1.7+1.7*Math.sin(t*3.4)**2,ink);
   }
   function youngerBrother(ctx,t,showContext) {
     if(showContext)backdrop(ctx);
-    shape(ctx,'M291 38 L310 38 L310 267 L291 267 Z','#95744d',copper,2);
-    for(let i=0;i<7;i++) {
-      const y=60+i*25;
-      if(i<7*settle(t,.9))shape(ctx,`M285 ${y} Q300 ${y+16} 316 ${y+12}`,null,bone,7);
+    ctx.save();ctx.translate(300,150);ctx.rotate(.10);
+    shape(ctx,'M-18 -123 Q0 -130 18 -123 L18 123 Q0 128 -18 123 Z','#947047',copper,2);
+    const amount=1+6*settle(t,1.45);
+    for(let i=0;i<7;i++){
+      const a=Math.max(0,Math.min(1,amount-i));if(!a)continue;
+      ctx.save();ctx.globalAlpha=a;
+      const y=-96+i*28;
+      // Far arc is visible beyond the edges; front diagonal joins the next loop.
+      shape(ctx,`M26 ${y+5} C43 ${y-11} -37 ${y-21} -26 ${y-7}`,null,'#90775b',6);
+      shape(ctx,`M-26 ${y-7} Q-15 ${y+3} 26 ${y+5}`,null,'#e2c39a',9);
+      shape(ctx,`M-18 ${y-4} Q2 ${y+4} 20 ${y+4}`,null,bone,2);
+      ctx.restore();
     }
+    ctx.restore();
   }
   function old(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    ctx.save();ctx.translate(310,177);
-    ctx.rotate(-.20-.025*Math.sin(t*2));
-    frontFigure(ctx,-18,0,.79,.22,bone);
-    shape(ctx,'M35 -34 Q48 -37 46 -15 L40 76',null,'#98744c',9);ctx.restore();
+    const bob=1.4*Math.sin(t*2.8);
+    if(showContext){backdrop(ctx,true);ellipse(ctx,300,250,68,4,'#0f191566');}
+    ctx.save();ctx.translate(291,166+bob);
+    walkingLeg(ctx,-.13,.15,'#a99578');ctx.save();ctx.translate(-9,0);walkingLeg(ctx,.12,.08,'#c9b89b');ctx.restore();
+    shape(ctx,'M-20 -55 Q-27 -77 -4 -76 Q14 -73 25 -49 Q38 -16 23 10 L-25 8 Q-25 -15 -20 -39 Z','#c6b498',ink,1.8);
+    shape(ctx,'M-17 -62 Q-5 -46 16 -36 M-20 -10 Q4 -3 25 -8 M-7 1 L-8 8',null,'#928169',1.4);
+    profileHead(ctx,20,-87,.78,true);
+    // Staff base remains planted at the floor throughout the body sway.
+    shape(ctx,`M60 ${84-bob} L64 -28 Q64 -43 54 -44 Q45 -45 44 -36`,null,'#9c744c',8);
+    shape(ctx,'M-7 -53 Q-19 -43 -8 -28 L36 -23 L56 -30 L53 -39 L31 -35 L5 -45 L4 -53 Z',bone,ink,1.5);
+    ellipse(ctx,55,-35,8,6.4,skin);shape(ctx,'M53 -31 L60 -33 M52 -35 L61 -36',null,'#8b6d53',1);
+    ctx.restore();
   }
   function seeing(ctx,t,showContext) {
-    if(showContext)backdrop(ctx,true);
-    woman(ctx,t,false);
-    ctx.save();ctx.translate(150,-15);ctx.scale(.50,.50);eye(ctx,t,false);ctx.restore();
+    if(showContext){backdrop(ctx,true);ellipse(ctx,312,250,70,5,'#0f191566');}
+    kneelingFigure(ctx,t);
+    // A modest, prominent eye inset uses a single callout line rather than becoming
+    // an extra head. In full context a bird-like target gives the gaze a direction.
+    ctx.save();ctx.translate(0,-2);
+    if(showContext)ellipse(ctx,392,85,53,37,'#334538');
+    shape(ctx,'M351 86 Q390 49 435 86 Q394 118 351 86 Z',bone,copper,1.8);
+    ellipse(ctx,400,85,17,17,'#b48a5e');ellipse(ctx,402,85,8.5,9,ink);ellipse(ctx,398,81,3,3,bone);
+    if(showContext)shape(ctx,'M350 103 L303 115',null,'#d5b28a',1.6);ctx.restore();
+    if(showContext){
+      shape(ctx,'M470 129 Q495 123 530 128',null,'#a58c66',4);
+      shape(ctx,'M489 120 Q470 105 474 100 L493 109 Q499 95 514 104 Q519 108 518 118 Q511 128 498 125 Z','#b1a583',copper,1.3);
+      ellipse(ctx,514,104,9,9,'#c6b18a');
+      shape(ctx,'M522 103 L533 107 L522 110 Z',copper,ink,1);ellipse(ctx,516,102,1.8,1.8,ink);
+      shape(ctx,'M496 113 Q504 105 511 115 Q503 119 497 122 M503 124 L501 129 M509 124 L508 129',null,'#6d624b',1.4);
+    }
   }
   function speech(ctx,t,showContext) {
     mouth(ctx,t,showContext);
