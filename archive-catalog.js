@@ -64,6 +64,16 @@ window.ZimaiArchive = (() => {
         periods: [...new Set([...entry.periods, ...related.flatMap((record) => record.periods)])],
         archiveRefs: related.flatMap((record) => record.archiveRefs) };
     });
+    // These are search-only correspondences, never aliases of the stored headword.
+    // Recheck ownership each time the catalog is built so later exact heads win.
+    const curatedTerms = new Set(curated.filter((entry) => entry.kind !== 'material').flatMap((entry) =>
+      [entry.title, ...(entry.aliases ?? []), ...entry.relations.map((item) => item.label)]));
+    for (const [from, to] of window.ZimaiCommonSearchAliases ?? []) {
+      if (!/^\p{Script=Han}$/u.test(from) || !/^\p{Script=Han}$/u.test(to) || from === to ||
+          byCharacter.has(from) || curatedTerms.has(from) || owners.has(to) || curatedTerms.has(to)) continue;
+      const target = byCharacter.get(to);
+      if (target) (target.lookupAliases ??= []).push(from);
+    }
     for (const record of byId.values()) {
       record.curatedId = owners.get(record.title);
       if (!record.curatedId) searchable.push(record);

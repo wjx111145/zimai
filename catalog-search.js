@@ -54,14 +54,20 @@ window.AncientCatalogSearch = (() => {
     const relations = entry.relations ?? [];
     const parts = entry.parts ?? [];
     const candidates = [];
-    function add(rank, terms, match = {}, exactOnly = false) {
+    function add(rank, terms, match = {}, exactOnly = false, exactHan = '') {
       const words = [...new Set(terms.map(normalize).filter(Boolean))];
-      if (words.length) candidates.push({ rank, words, match, exactOnly });
+      if (words.length) candidates.push({ rank, words, match, exactOnly, exactHan });
     }
 
     const isMaterial = entry.kind === 'material';
     if (!isMaterial) {
       add(0, [entry.title, ...relations.filter(({ type }) => type === '繁体').map(({ label }) => label)], {}, true);
+    }
+
+    if (entry.kind === 'archive') {
+      for (const from of entry.lookupAliases ?? []) {
+        add(1, [from], { note: `规范字 · ${from} → ${entry.title}` }, true, from);
+      }
     }
 
     const examples = getExamples(entry, frames);
@@ -129,9 +135,10 @@ window.AncientCatalogSearch = (() => {
     return { entry, candidates, radical: radicals[entry.id]?.[1], parts: new Set(parts), periods: new Set(entry.periods) };
   }
 
-  function bestMatch(candidates, term) {
+  function bestMatch(candidates, term, raw) {
     let result;
-    for (const { words, rank, match, exactOnly } of candidates) {
+    for (const { words, rank, match, exactOnly, exactHan } of candidates) {
+      if (exactHan && raw !== exactHan) continue;
       const exact = words.includes(term);
       if (!exact && (exactOnly || !words.some((word) => word.includes(term)))) continue;
       const score = exact ? rank : rank + partialMatchPenalty;
@@ -149,7 +156,7 @@ window.AncientCatalogSearch = (() => {
         const hits = [];
         for (const record of index) {
           if ((radical && record.radical !== radicalNumber) || (part && !record.parts.has(part)) || (period && !record.periods.has(period))) continue;
-          const result = term ? bestMatch(record.candidates, term) : { score: 0, match: {} };
+          const result = term ? bestMatch(record.candidates, term, String(q).trim()) : { score: 0, match: {} };
           if (result) hits.push({ entry: record.entry, ...result });
         }
         if (term) hits.sort((left, right) => left.score - right.score);
