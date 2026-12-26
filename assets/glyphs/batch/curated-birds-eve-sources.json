@@ -1,0 +1,159 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "sparrow-oracle": {
+      "character": "雀",
+      "chunk": "c033",
+      "period": 0,
+      "witnessId": "oracle-0275",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0275.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0275.svg",
+      "gitBlob": "5c17346ce470b1ac8ad78e5c8682ee8cbc01ca28",
+      "sha256": "7a97dfe53b75aeba0314cbaf26fe1fdf521cd053f470dd5923c9069036f1b53b"
+    },
+    "sparrow-bronze": {
+      "character": "雀",
+      "chunk": "c033",
+      "period": 1,
+      "witnessId": "bronze-35_F73A",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9B%80/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sparrow-bronze.svg",
+      "font": "archive/typography/bronze-7.woff2",
+      "fontSha256": "64abe35967bb453d40f4ca2ed5c50411f89ddd5344f04584f2f335300c38446c",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+      "fontGitBlob": "2483de778ef1167cf7ddeb09de680995ba2d0dab",
+      "slot": 0,
+      "glyphName": "uni96C0",
+      "viewBox": [
+        276.0,
+        -810.0,
+        448.0,
+        860.0
+      ],
+      "sha256": "286c7df13909c208bfcf16131a202d17a5abc23ff4875685588f30c84b20a61e"
+    },
+    "sparrow-seal": {
+      "character": "雀",
+      "chunk": "c033",
+      "period": 2,
+      "witnessId": "seal-27_96C0",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9B%80/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sparrow-seal.svg",
+      "font": "archive/typography/seal-4.woff2",
+      "fontSha256": "e08d46e5afe101691f55c5a0fe1d574a8adf876bc2247dfced85934765349465",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+      "fontGitBlob": "f658aab82b68e2a1f86e4d97b842e7bbcbc6699c",
+      "slot": 0,
+      "glyphName": "uni96C0",
+      "viewBox": [
+        213.66666666666666,
+        -808.5,
+        570.5,
+        857.8636363636364
+      ],
+      "sha256": "d84ec4c0f448b15fde94774f7bd8116f3784c992940078c235eb9a649077fec2"
+    },
+    "sparrow-clerical": {
+      "character": "雀",
+      "chunk": "c033",
+      "period": 3,
+      "witnessId": "clerical-91_F46E",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9B%80/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sparrow-clerical.svg",
+      "font": "archive/typography/clerical-10.woff2",
+      "fontSha256": "e21d9ae95b9221fb198300a6834701fa89624277116d3629e91c630a518c08fe",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-10.woff2",
+      "fontGitBlob": "1ce6612d5ac33aa80b9d088392ae925de679ddb4",
+      "slot": 0,
+      "glyphName": "uni96C0",
+      "viewBox": [
+        88.0,
+        -808.5,
+        824.0,
+        858.3
+      ],
+      "sha256": "3889aafcac4eb56f571c2920f20572fd71d7aa8b214e2877faf591489a68f6dd"
+    },
+    "chirping-oracle": {
+      "character": "鳴",
+      "chunk": "c036",
+      "period": 0,
+      "witnessId": "oracle-0299",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0299.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0299.svg",
+      "gitBlob": "87493013f22ec84e092be48f812c4c9a7888fdfc",
+      "sha256": "7f95b51364e64bab641490e27a87287bbbace3a38ecf629c30e39340898ed9f7"
+    },
+    "chirping-bronze": {
+      "character": "鳴",
+      "chunk": "c036",
+      "period": 1,
+      "witnessId": "bronze-31_F67C",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%B3%B4/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/chirping-bronze.svg",
+      "font": "archive/typography/bronze-39.woff2",
+      "fontSha256": "c4625c786767366f5150eacae497f30b79f186fcb4b7833de9d47986a484324a",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-39.woff2",
+      "fontGitBlob": "54741d20efc9aa1b77088d9bbd82fe4ee2e346b2",
+      "slot": 0,
+      "glyphName": "uni9CF4",
+      "viewBox": [
+        295.85714285714283,
+        -810.0,
+        410.14285714285717,
+        858.45
+      ],
+      "sha256": "9738dfc650e0770eaeb888ea7a0d0c49d96978e45d6da56ac8b1d55b832e4f45"
+    },
+    "chirping-seal": {
+      "character": "鳴",
+      "chunk": "c036",
+      "period": 2,
+      "witnessId": "seal-27_9CF4",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%B3%B4/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/chirping-seal.svg",
+      "font": "archive/typography/seal-35.woff2",
+      "fontSha256": "13b46d308e344607ed94a1ed2fa7e659ba06bd16ab787f4217f03e917c6607e8",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-35.woff2",
+      "fontGitBlob": "3cd01e74981f03a7c7758127942a1b4e3f06ce9a",
+      "slot": 0,
+      "glyphName": "uni9CF4",
+      "viewBox": [
+        222.2,
+        -810.0,
+        557.2,
+        860.0
+      ],
+      "sha256": "53884641b0eb385dc085ccf4093f9f00493e027f2fb040ce97f00518534dbdf8"
+    },
+    "chirping-clerical": {
+      "character": "鳴",
+      "chunk": "c036",
+      "period": 3,
+      "witnessId": "clerical-91_F575",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%B3%B4/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/chirping-clerical.svg",
+      "font": "archive/typography/clerical-54.woff2",
+      "fontSha256": "421c8c425a15086326fd83883114537464736f5d23e77f2c3ebbbfef00bfd282",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-54.woff2",
+      "fontGitBlob": "878b71fe93d0aae38c6f680c0af22d7c08d12629",
+      "slot": 0,
+      "glyphName": "uni9CF4",
+      "viewBox": [
+        202.4,
+        -809.6666666666666,
+        595.8857142857144,
+        859.6666666666666
+      ],
+      "sha256": "33baf3ec3ad71f3fae4e00217a24c8c554ed89a0b3e88d5a9ba8fb047d8707f7"
+    }
+  }
+}
