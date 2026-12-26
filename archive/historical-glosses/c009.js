@@ -87,6 +87,18 @@ window.ZimaiHistoricalGlossShards.c009 = {
       }
     }
   ],
+  "尬": [
+    {
+      "text": "古义见“尲尬”一词，指走路姿态不端正。",
+      "source": {
+        "kind": "shuowen",
+        "text": "𡰉𡯗也。",
+        "label": "《说文解字》",
+        "section": "卷十 · 尣部",
+        "url": "https://www.shuowen.org/view/6601"
+      }
+    }
+  ],
   "屰": [
     {
       "text": "不顺、违逆。",

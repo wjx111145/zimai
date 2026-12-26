@@ -15,6 +15,18 @@ window.ZimaiHistoricalGlossShards.c027 = {
       }
     }
   ],
+  "蚓": [
+    {
+      "text": "蚯蚓，一种生活在土里的长条形动物。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【孟子】充仲子之操，則蚓而後可者也。",
+        "label": "《康熙字典》",
+        "section": "申集中·虫部·第1077页第35字",
+        "url": "https://www.kangxizidian.com/kangxi/1077.gif"
+      }
+    }
+  ],
   "蚣": [
     {
       "text": "用于“蜈蚣”，指一种多足的虫。",

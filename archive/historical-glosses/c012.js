@@ -14,5 +14,17 @@ window.ZimaiHistoricalGlossShards.c012 = {
         "url": "https://www.shuowen.org/view/8032"
       }
     }
+  ],
+  "据": [
+    {
+      "text": "古义见“拮据”（据读 jū），表示辛苦地用手操劳。",
+      "source": {
+        "kind": "shuowen",
+        "text": "𢧢挶也。",
+        "label": "《说文解字》",
+        "section": "卷十二 · 手部",
+        "url": "https://www.shuowen.org/view/7897"
+      }
+    }
   ]
 };
