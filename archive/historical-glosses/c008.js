@@ -15,6 +15,18 @@ window.ZimaiHistoricalGlossShards.c008 = {
       }
     }
   ],
+  "壳": [
+    {
+      "text": "指外面的包覆部分；这里“躯壳”指人的肉身。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【馮仲好集序】人之所以有生者，𤢜軀壳也。",
+        "label": "《康熙字典》",
+        "section": "補遺 丑集·士部·第243页第4字",
+        "url": "https://www.kangxizidian.com/kangxi/0243.gif"
+      }
+    }
+  ],
   "奻": [
     {
       "text": "争辩、争讼。",

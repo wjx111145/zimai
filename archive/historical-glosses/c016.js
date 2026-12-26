@@ -3,6 +3,18 @@
 // Independently written plain-language glosses of the cited historical records.
 window.ZimaiHistoricalGlossShards ??= Object.create(null);
 window.ZimaiHistoricalGlossShards.c016 = {
+  "檐": [
+    {
+      "text": "原指屋檐边用来连接屋椽的横木。",
+      "source": {
+        "kind": "shuowen",
+        "text": "㮰也。",
+        "label": "《说文解字》",
+        "section": "卷六 · 木部",
+        "url": "https://www.shuowen.org/view/3629"
+      }
+    }
+  ],
   "欚": [
     {
       "text": "江中航行的一种大船。",

@@ -39,6 +39,18 @@ window.ZimaiHistoricalGlossShards.c006 = {
       }
     }
   ],
+  "叶": [
+    {
+      "text": "古字“叶”通“協”（读 xié），指调和、协调；《汉书》引文写作“旪”。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【前漢·五行志】次四曰旪用五紀。",
+        "label": "《康熙字典》",
+        "section": "丑集上·口部·第174页第1字",
+        "url": "https://www.kangxizidian.com/kangxi/0174.gif"
+      }
+    }
+  ],
   "吕": [
     {
       "text": "文献中的古国名，即吕国。",

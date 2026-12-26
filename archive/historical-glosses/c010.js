@@ -50,5 +50,17 @@ window.ZimaiHistoricalGlossShards.c010 = {
         "url": "https://www.shuowen.org/view/1755"
       }
     }
+  ],
+  "弃": [
+    {
+      "text": "舍去、抛下。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【左傳·襄四年】是弃𨻰也。",
+        "label": "《康熙字典》",
+        "section": "寅集下·廾部·第353页第15字",
+        "url": "https://www.kangxizidian.com/kangxi/0353.gif"
+      }
+    }
   ]
 };
