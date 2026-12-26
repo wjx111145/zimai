@@ -27,6 +27,18 @@ window.ZimaiHistoricalGlossShards.c008 = {
       }
     }
   ],
+  "备": [
+    {
+      "text": "做成、完成。",
+      "source": {
+        "kind": "supplemental",
+        "text": "成也。",
+        "label": "《康熙字典》繁体「備」条",
+        "section": "Unihan 繁体对应「備」·子集中·人部·第113页第21字",
+        "url": "https://www.kangxizidian.com/kangxi/0113.gif"
+      }
+    }
+  ],
   "奻": [
     {
       "text": "争辩、争讼。",

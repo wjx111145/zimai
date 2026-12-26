@@ -1,8 +1,6 @@
 'use strict';
-
-// Independently written plain-language glosses of the cited historical records.
-window.ZimaiHistoricalGlossShards ??= Object.create(null);
-window.ZimaiHistoricalGlossShards.c036 = {
+window.ZimaiHistoricalGlossShards ??= {};
+window.ZimaiHistoricalGlossShards["c036"] = {
   "鴦": [
     {
       "text": "用于“鸳鸯”，指鸳鸯这种水鸟。",
@@ -36,6 +34,30 @@ window.ZimaiHistoricalGlossShards.c036 = {
         "label": "《说文解字》",
         "section": "卷四 · 鳥部",
         "url": "https://www.shuowen.org/view/2462"
+      }
+    }
+  ],
+  "鸿": [
+    {
+      "text": "古书所说的鹄，一种大型水鸟。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】鴻，鵠也。",
+        "label": "《康熙字典》繁体「鴻」条",
+        "section": "Unihan 繁体对应「鴻」·亥集中·鳥部·第1488页第20字",
+        "url": "https://www.kangxizidian.com/kangxi/1488.gif"
+      }
+    }
+  ],
+  "黄": [
+    {
+      "text": "大地的颜色，即黄色。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】地之色也。",
+        "label": "《康熙字典》「黃」条",
+        "section": "规范所用字形对应「黃」·亥集下·黃部·第1516页第3字",
+        "url": "https://www.kangxizidian.com/kangxi/1516.gif"
       }
     }
   ]

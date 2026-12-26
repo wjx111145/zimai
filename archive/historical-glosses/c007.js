@@ -51,6 +51,18 @@ window.ZimaiHistoricalGlossShards.c007 = {
       }
     }
   ],
+  "圣": [
+    {
+      "text": "古代汝水、颍水一带把用力耕作土地称为“圣”。",
+      "source": {
+        "kind": "shuowen",
+        "text": "汝潁之閒謂致力於地曰圣。",
+        "label": "《说文解字》",
+        "section": "卷十三 · 土部",
+        "url": "https://www.shuowen.org/view/9049"
+      }
+    }
+  ],
   "坷": [
     {
       "text": "形容道路坎坷不平；古代也有名为坷亭的地名。",
@@ -60,6 +72,18 @@ window.ZimaiHistoricalGlossShards.c007 = {
         "label": "《说文解字》",
         "section": "卷十三 · 土部",
         "url": "https://www.shuowen.org/view/9074"
+      }
+    }
+  ],
+  "垒": [
+    {
+      "text": "把土坯一层层堆叠起来。",
+      "source": {
+        "kind": "shuowen",
+        "text": "絫墼也。",
+        "label": "《说文解字》",
+        "section": "卷十四 · 厽部",
+        "url": "https://www.shuowen.org/view/9670"
       }
     }
   ]

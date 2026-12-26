@@ -1,8 +1,18 @@
 'use strict';
-
-// Independently written plain-language glosses of the cited historical records.
-window.ZimaiHistoricalGlossShards ??= Object.create(null);
-window.ZimaiHistoricalGlossShards.c006 = {
+window.ZimaiHistoricalGlossShards ??= {};
+window.ZimaiHistoricalGlossShards["c006"] = {
+  "医": [
+    {
+      "text": "用来存放弓弩箭矢的器具。",
+      "source": {
+        "kind": "shuowen",
+        "text": "盛弓弩矢器也。",
+        "label": "《说文解字》",
+        "section": "卷十二 · 匸部",
+        "url": "https://www.shuowen.org/view/8380"
+      }
+    }
+  ],
   "厃": [
     {
       "text": "仰起、向上仰。",
@@ -51,6 +61,18 @@ window.ZimaiHistoricalGlossShards.c006 = {
       }
     }
   ],
+  "号": [
+    {
+      "text": "因疼痛而发出的呼叫声。",
+      "source": {
+        "kind": "shuowen",
+        "text": "痛聲也。",
+        "label": "《说文解字》",
+        "section": "卷五 · 号部",
+        "url": "https://www.shuowen.org/view/3050"
+      }
+    }
+  ],
   "吕": [
     {
       "text": "文献中的古国名，即吕国。",
@@ -84,6 +106,18 @@ window.ZimaiHistoricalGlossShards.c006 = {
         "label": "《康熙字典》",
         "section": "丑集上·口部·第185页第7字",
         "url": "https://www.kangxizidian.com/kangxi/0185.gif"
+      }
+    }
+  ],
+  "叙": [
+    {
+      "text": "次序，事物先后排列的顺序。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】次第也。",
+        "label": "《康熙字典》「敍」条",
+        "section": "规范异体对应「敍」·卯集下·攴部·第470页第32字",
+        "url": "https://www.kangxizidian.com/kangxi/0470.gif"
       }
     }
   ]

@@ -1,8 +1,30 @@
 'use strict';
-
-// Independently written plain-language glosses of the cited historical records.
-window.ZimaiHistoricalGlossShards ??= Object.create(null);
-window.ZimaiHistoricalGlossShards.c022 = {
+window.ZimaiHistoricalGlossShards ??= {};
+window.ZimaiHistoricalGlossShards["c022"] = {
+  "离": [
+    {
+      "text": "古代传说中的山神，形象为兽。",
+      "source": {
+        "kind": "shuowen",
+        "text": "山神，獸也。",
+        "label": "《说文解字》",
+        "section": "卷十四 · 禸部",
+        "url": "https://www.shuowen.org/view/9685"
+      }
+    }
+  ],
+  "秆": [
+    {
+      "text": "谷类作物的茎，尤其指收割后的秸秆。",
+      "source": {
+        "kind": "supplemental",
+        "text": "秆，槀也。",
+        "label": "《康熙字典》",
+        "section": "午集下·禾部·第849页第14字",
+        "url": "https://www.kangxizidian.com/kangxi/0849.gif"
+      }
+    }
+  ],
   "秊": [
     {
       "text": "谷物成熟。",
@@ -60,6 +82,18 @@ window.ZimaiHistoricalGlossShards.c022 = {
         "label": "《说文解字》",
         "section": "卷五 · 竹部",
         "url": "https://www.shuowen.org/view/2934"
+      }
+    }
+  ],
+  "秃": [
+    {
+      "text": "头上没有头发。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】無髮也。",
+        "label": "《康熙字典》「禿」条",
+        "section": "规范所用字形对应「禿」·午集下·禾部·第849页第2字",
+        "url": "https://www.kangxizidian.com/kangxi/0849.gif"
       }
     }
   ]

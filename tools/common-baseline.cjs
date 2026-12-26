@@ -16,7 +16,7 @@ for(const line of read('mapping').split(/\r?\n/)){
 }
 const context=vm.createContext({window:{}});
 const load=f=>vm.runInContext(fs.readFileSync(path.join(__dirname,'..',f),'utf8'),context,{filename:f});
-for(const f of ['archive/index.js','archive/definitions.js','archive/supplemental-definitions.js','archive/historical-glosses/index.js','entries.js','glyphs.js','batch-glyphs.js','batch-nature.js','batch-body.js','batch-objects.js','batch-catalog.js','meaning-scene-catalog.js','catalog-search.js','radicals.js'])load(f);
+for(const f of ['archive/index.js','archive/definitions.js','archive/supplemental-definitions.js','archive/reviewed-supplemental-definitions.js','archive/historical-glosses/index.js','entries.js','glyphs.js','batch-glyphs.js','batch-nature.js','batch-body.js','batch-objects.js','batch-catalog.js','meaning-scene-catalog.js','catalog-search.js','radicals.js'])load(f);
 const w=context.window; const heads=new Map(w.ZimaiArchiveIndex.rows.map(x=>[x[0],x]));
 for(const f of fs.readdirSync(path.join(__dirname,'../archive/modern-definitions')).filter(x=>/^c\d+\.js$/.test(x)))load('archive/modern-definitions/'+f);
 for(const f of w.ZimaiHistoricalGlossIndex.chunks)load('archive/historical-glosses/'+f+'.js');
@@ -24,7 +24,7 @@ const modern=new Set(Object.entries(w.ZimaiModernDefinitions).filter(([h,rows])=
 const gloss=new Set(Object.values(w.ZimaiHistoricalGlossShards).flatMap(s=>Object.entries(s).filter(([h,rows])=>rows.some(r=>r.text?.trim())).map(([h])=>h)));
 const curated=w.ANCIENT_ENTRIES.filter(e=>e.kind!=='material');
 const searchable=new Map();for(const e of curated){for(const h of [e.title,...e.relations.filter(r=>r.type==='繁体').map(r=>r.label),...e.aliases.filter(h=>/^\p{Script=Han}$/u.test(h))]){if(!searchable.has(h))searchable.set(h,new Set());searchable.get(h).add(e);}}
-const candidate=h=>(w.ZimaiArchiveDefinitions[h]||[]).some(r=>!r.section.includes('重文'))||(w.ZimaiArchiveSupplementalDefinitions[h]||[]).some(r=>!r[2].startsWith('字书互见'));
+const candidate=h=>(w.ZimaiArchiveDefinitions[h]||[]).some(r=>!r.section.includes('重文'))||(w.ZimaiReviewedSupplementalDefinitions[h]||w.ZimaiArchiveSupplementalDefinitions[h]||[]).some(r=>!r[2].startsWith('字书互见'));
 const raw=level.map(h=>{
  const alt=[...(mapping.get(h)||[])];const direct=searchable.get(h)||new Set();
  const safeAlt=alt.length===1&&!retained.has(h)?alt.filter(t=>heads.has(t)||searchable.has(t)):[];

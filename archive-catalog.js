@@ -235,11 +235,11 @@ window.ZimaiArchive = (() => {
 
   async function definitions({ title: character, chunk }) {
     const loaded = await Promise.allSettled([
-      script(`archive/modern-definitions/${chunk}.js`), script('archive/definitions.js'), script('archive/supplemental-definitions.js')
+      script(`archive/modern-definitions/${chunk}.js`), script('archive/definitions.js'), script('archive/supplemental-definitions.js'), script('archive/reviewed-supplemental-definitions.js')
     ]);
     const modern = window.ZimaiModernDefinitions?.[character] ?? [];
     const sources = window.ZimaiArchiveDefinitions?.[character] ?? [];
-    const supplement = window.ZimaiArchiveSupplementalDefinitions?.[character] ?? [];
+    const supplement = window.ZimaiReviewedSupplementalDefinitions?.[character] ?? window.ZimaiArchiveSupplementalDefinitions?.[character] ?? [];
     const forms = sources.filter((item) => item.section.includes('重文'));
     const meanings = sources.filter((item) => !item.section.includes('重文'));
     const related = supplement.map(([text, label, section, url]) => ({ text, label, section, url }));

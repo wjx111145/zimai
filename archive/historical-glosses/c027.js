@@ -15,6 +15,18 @@ window.ZimaiHistoricalGlossShards.c027 = {
       }
     }
   ],
+  "虽": [
+    {
+      "text": "表示让步的连词，用来先提出一种情形，再引出另一层意思。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【玉篇】詞兩設也。",
+        "label": "《康熙字典》繁体「雖」条",
+        "section": "Unihan 繁体对应「雖」·戌集中·隹部·第1368页第22字",
+        "url": "https://www.kangxizidian.com/kangxi/1368.gif"
+      }
+    }
+  ],
   "蚓": [
     {
       "text": "蚯蚓，一种生活在土里的长条形动物。",

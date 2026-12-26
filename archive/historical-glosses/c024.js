@@ -27,6 +27,42 @@ window.ZimaiHistoricalGlossShards.c024 = {
       }
     }
   ],
+  "纯": [
+    {
+      "text": "蚕丝。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】絲也。",
+        "label": "《康熙字典》繁体「純」条",
+        "section": "Unihan 繁体对应「純」·未集中·糸部·第917页第6字",
+        "url": "https://www.kangxizidian.com/kangxi/0917.gif"
+      }
+    }
+  ],
+  "纲": [
+    {
+      "text": "提起渔网、牵引网眼的粗绳。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】維紘繩也。",
+        "label": "《康熙字典》繁体「綱」条",
+        "section": "Unihan 繁体对应「綱」·未集中·糸部·第927页第24字",
+        "url": "https://www.kangxizidian.com/kangxi/0927.gif"
+      }
+    }
+  ],
+  "细": [
+    {
+      "text": "微小、细微。",
+      "source": {
+        "kind": "supplemental",
+        "text": "微也。",
+        "label": "《康熙字典》繁体「細」条",
+        "section": "Unihan 繁体对应「細」·未集中·糸部·第919页第36字",
+        "url": "https://www.kangxizidian.com/kangxi/0919.gif"
+      }
+    }
+  ],
   "羍": [
     {
       "text": "幼小的羊。",
