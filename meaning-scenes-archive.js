@@ -622,6 +622,86 @@
     }
   }
 
+  // Subject-only drawings use the same poses as the opening scene.
+  function bambooSprigs(ctx, t, scenery = true) {
+    if (scenery) { backdrop(ctx, '#344b3c'); horizon(ctx); }
+    for (let j = 0; j < 2; j++) {
+      const base = 246 + j * 104, dx = Math.sin(t * 1.9 + j * .8) * 9;
+      shape(ctx, `M${base} 244 Q${base-12} 141 ${base+dx} 55`, null, '#a6b182', 7);
+      for (let i = 0; i < 4; i++) {
+        const y = 93 + i * 35, x = base + dx * (1 - i / 4) - 5;
+        shape(ctx, `M${x-4} ${y} l8 1`, null, '#d5ce96', 2);
+        for (const side of [-1,1]) {
+          const tip = x + side * (38 - i * 4);
+          shape(ctx, `M${x} ${y} Q${tip} ${y-15} ${tip} ${y+23} Q${x+side*10} ${y+17} ${x} ${y} Z`, side < 0 ? '#839c6e' : '#abc096');
+        }
+      }
+    }
+  }
+
+  function wheatStalks(ctx, t, scenery = true) {
+    if (scenery) { backdrop(ctx, '#514938'); horizon(ctx); }
+    for (let j = 0; j < 3; j++) {
+      const base = 240 + j * 60, dx = Math.sin(t * 1.5 + j * .5) * 12;
+      const x = base + dx, y = 65 + Math.abs(j-1) * 24;
+      shape(ctx, `M${base} 251 Q${base-5} 178 ${x} ${y}`, null, '#b8a271', 3);
+      for (let i = 0; i < 7; i++) {
+        const yy = y + i * 10;
+        for (const side of [-1,1]) {
+          const px = x + side * 8;
+          shape(ctx, `M${x} ${yy+10} Q${px+side*10} ${yy} ${px} ${yy-7} Q${x} ${yy-5} ${x} ${yy+10} Z`, '#dfbd7b', '#b18a53', .7);
+          shape(ctx, `M${px} ${yy-7} l${side*5} -12`, null, '#d2bb86', .8);
+        }
+      }
+      shape(ctx, `M${base} 207 Q${base-49} 169 ${base-42} 145 Q${base-12} 159 ${base} 207 Z`, '#9d9f72');
+    }
+  }
+
+  // Historical woodworking-tool still life, purely an illustrative meaning opener.
+  function jin(ctx, t, scenery = true) {
+    if (scenery) {
+      backdrop(ctx, '#394637');
+      horizon(ctx);
+      ellipse(ctx, 308, 262, 112, 12, '#101a1766');
+      shape(ctx, 'M180 247 Q255 232 330 241 L417 260 Q306 270 185 257 Z', '#725239', '#b8ac8478', 1.5);
+      shape(ctx, 'M204 250 Q275 243 333 251', null, '#c9a477', 1.5);
+    }
+    ctx.save();
+    ctx.translate(300, 146);
+    ctx.rotate(-.1 + .18 * ramp(t, .1, 2.8));
+    shape(ctx, 'M8 -104 Q33 -94 27 -65 L6 83 Q3 98 -8 96 L-18 94 Q-22 87 -15 75 L-4 -53 Q1 -78 -7 -88 Z', '#a37a4b', '#c6a375', 2);
+    shape(ctx, 'M-8 -101 Q-32 -103 -60 -83 L-51 -49 Q-26 -59 15 -70 L21 -88 Z', '#8d795b', '#e2b98a', 2);
+    shape(ctx, 'M-53 -79 Q-33 -91 -10 -94', null, '#ead0a5', 1.5);
+    ctx.restore();
+  }
+
+  function pickingFruit(ctx, t, scenery = true) {
+    if (scenery) { backdrop(ctx, '#344b3b'); horizon(ctx); }
+    const y = 130 + Math.sin(t * 2) * 3;
+    shape(ctx, 'M170 270 Q175 176 220 109 Q250 97 300 114', null, '#a28a64', 14);
+    for (let j = 0; j < 6; j++) {
+      ellipse(ctx, 215 + (j%3)*37, 81 + Math.floor(j/3)*31, 27, 17, '#77996e');
+    }
+    ellipse(ctx, 290, y, 15, 17, '#ca9461');
+    const d = 27 * (1 + Math.cos(t * 2));
+    ctx.save(); ctx.translate(d, 0);
+    shape(ctx, 'M463 64 L393 88 Q371 91 348 104 L319 123 Q306 130 303 122 Q298 114 314 101 L341 81 Q356 70 381 63 L441 37 Z', '#d5b995', '#998464', 2);
+    shape(ctx, 'M343 107 Q328 144 305 144 Q290 145 291 137 Q299 129 312 127 L319 122', '#d5b995', '#998464', 2);
+    ctx.restore();
+  }
+
+  function holdingGrain(ctx, t, scenery = true) {
+    if (scenery) { backdrop(ctx, '#454735'); horizon(ctx); }
+    const dx = Math.sin(t * 1.8) * 8;
+    for (let i = -1; i <= 1; i++) {
+      const x = 290 + i*24;
+      shape(ctx, `M300 252 Q${x} 181 ${x+dx} 86`, null, '#b5a16a', 4);
+      for(let j=0;j<6;j++) ellipse(ctx, x+dx+(j%2?7:-7), 82+j*11, 8, 14, '#d6b876');
+    }
+    shape(ctx, 'M470 245 Q423 206 384 181 L339 172 Q323 169 317 184 L311 195 L283 186 Q270 186 270 198 Q271 213 302 224 L349 239 L417 281 Z', '#d5b995','#998464',2);
+    for(let j=0;j<3;j++) shape(ctx, `M322 ${198+j*9} Q306 ${194+j*9} 288 ${195+j*9}`, null, '#a48b6a', 1.4);
+  }
+
   function scene(paint) {
     return { draw: paint, drawSubject: (ctx, t) => paint(ctx, t, false) };
   }
@@ -632,15 +712,28 @@
     u9580: scene(door),
     u518a: scene(bamboo),
     u5f13: scene(bow),
+    bow: scene(bow),
+    jin: scene(jin),
     u53c8: scene(hand),
+    again: scene(hand),
     u72ac: scene(dog),
     u6b62: scene(foot),
+    stop: scene(foot),
     u9e7f: scene(deer),
     u8c61: scene(elephant),
     u9f9c: scene(turtle),
+    dog: scene(dog),
+    deer: scene(deer),
+    elephant: scene(elephant),
+    turtle: scene(turtle),
     field: scene(field),
     gate: scene(door),
     cart: scene(cart),
-    forest: scene(woodland)
+    forest: scene(woodland),
+    bamboo: scene(bambooSprigs),
+    wheat: scene(wheatStalks),
+    coming: scene(wheatStalks),
+    picking: scene(pickingFruit),
+    holding: scene(holdingGrain)
   });
 })();

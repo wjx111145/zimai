@@ -204,6 +204,19 @@
     ctx.restore();
   }
 
+  function tongue(ctx, t, showContext) {
+    if (showContext) backdrop(ctx);
+    const extension = 27 + 22 * Math.sin(t * 1.5);
+    ctx.save();
+    ctx.translate(300, 132);
+    if (showContext) shape(ctx, 'M-127 -9 Q-65 -70 0 -47 Q65 -70 127 -9 Q78 79 0 88 Q-78 79 -127 -9 Z', '#c19478', bone, 2);
+    shape(ctx, 'M-113 -7 Q-62 -53 0 -31 Q62 -53 113 -7 Q70 65 0 71 Q-70 65 -113 -7 Z', '#30251f', copper, 2);
+    shape(ctx, 'M-84 -8 Q0 -35 84 -8 Q66 10 0 13 Q-66 10 -84 -8 Z', bone);
+    shape(ctx, `M-55 18 Q0 0 55 18 Q58 ${62+extension} 30 ${77+extension} Q0 ${94+extension} -30 ${77+extension} Q-58 ${62+extension} -55 18 Z`, '#c17a6b', '#f1c1a6', 2.5);
+    shape(ctx, `M0 14 Q-5 49 0 ${79+extension}`, null, '#91554c', 2.2);
+    ctx.restore();
+  }
+
   function eye(ctx, t, showContext) {
     if (showContext) backdrop(ctx);
     const blink = Math.exp(-((t - 2.72) ** 2) / .017);
@@ -355,6 +368,7 @@
     hand: scene(hand),
     mouth: scene(mouth),
     eye: scene(eye),
+    tongue: scene(tongue),
     ear: scene(ear),
     heart: scene(heart),
     foot: scene(foot),

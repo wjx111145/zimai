@@ -1,0 +1,159 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "bamboo-oracle": {
+      "character": "竹",
+      "chunk": "c022",
+      "period": 0,
+      "witnessId": "oracle-0336",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0336.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0336.svg",
+      "gitBlob": "48fa3a6d61626a35505e9dfd8da83eed673dc0a1",
+      "sha256": "45bb970777dd47f33a66de4a92d941e1455448e35442c3c6b3c603e4e685eb1e"
+    },
+    "bamboo-bronze": {
+      "character": "竹",
+      "chunk": "c022",
+      "period": 1,
+      "witnessId": "bronze-32_E0CD",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%B9/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bamboo-bronze.svg",
+      "font": "archive/typography/bronze-13.woff2",
+      "fontSha256": "00742701400f0059888cc6c8d08f242938b58f2e4ad83581d657cf12a04dabab",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+      "fontGitBlob": "c0fc07216faa28a2c303578092a1098d0f5b27d3",
+      "slot": 0,
+      "glyphName": "uni7AF9",
+      "viewBox": [
+        241.45454545454547,
+        -810.0,
+        518.5454545454545,
+        860.0
+      ],
+      "sha256": "cb5db51e65d41da0d228e0c47b51d880689795a13f9034d236738abdde6650aa"
+    },
+    "bamboo-seal": {
+      "character": "竹",
+      "chunk": "c022",
+      "period": 2,
+      "witnessId": "seal-27_7AF9",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%B9/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bamboo-seal.svg",
+      "font": "archive/typography/seal-6.woff2",
+      "fontSha256": "5fd8af97e649ba4906613819d67607b9c08f60307268573f38351ab56d6a7cc6",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+      "fontGitBlob": "a6ae0eae12fb82eca27903d7cb30d9241a31be92",
+      "slot": 0,
+      "glyphName": "uni7AF9",
+      "viewBox": [
+        235.0,
+        -810.0,
+        530.0,
+        860.0
+      ],
+      "sha256": "bb3509c04be0aedfecaa0ce27655dd9cc47f711bddf899692636fe4cf06e19c0"
+    },
+    "bamboo-clerical": {
+      "character": "竹",
+      "chunk": "c022",
+      "period": 3,
+      "witnessId": "clerical-92_E061",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%B9/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bamboo-clerical.svg",
+      "font": "archive/typography/clerical-18.woff2",
+      "fontSha256": "fb2d5badaab6b0e4197509da3658d1c4137ecd843fd8b297dd5cf41e8f65a774",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-18.woff2",
+      "fontGitBlob": "93659f2e242cb10ee827cb13606aa338df55abeb",
+      "slot": 0,
+      "glyphName": "uni7AF9",
+      "viewBox": [
+        70.33333333333333,
+        -668.0,
+        857.5897435897435,
+        573.7037037037037
+      ],
+      "sha256": "32054cbb1371234c0a2a0ff1f0190a35d17b5bf17c8b1c81b9187a9ec74f6fa1"
+    },
+    "wheat-oracle": {
+      "character": "麥",
+      "chunk": "c036",
+      "period": 0,
+      "witnessId": "oracle-0419",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0419.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0419.svg",
+      "gitBlob": "ba0724532ababfb4a2240586d6379014866bf73f",
+      "sha256": "1bbdcb5cdb9eb82a54c6ea6c124f219bf0a0ff2fd0075244742db07e5ca4862c"
+    },
+    "wheat-bronze": {
+      "character": "麥",
+      "chunk": "c036",
+      "period": 1,
+      "witnessId": "bronze-32_E8E9",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%BA%A5/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/wheat-bronze.svg",
+      "font": "archive/typography/bronze-39.woff2",
+      "fontSha256": "c4625c786767366f5150eacae497f30b79f186fcb4b7833de9d47986a484324a",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-39.woff2",
+      "fontGitBlob": "54741d20efc9aa1b77088d9bbd82fe4ee2e346b2",
+      "slot": 0,
+      "glyphName": "uni9EA5",
+      "viewBox": [
+        209.0,
+        -807.8888888888889,
+        580.4,
+        857.0628019323672
+      ],
+      "sha256": "9070db71e65f5d99e43c5019788e0394fc8131751f413f0f138d3969773d046a"
+    },
+    "wheat-seal": {
+      "character": "麥",
+      "chunk": "c036",
+      "period": 2,
+      "witnessId": "seal-27_9EA5",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%BA%A5/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/wheat-seal.svg",
+      "font": "archive/typography/seal-36.woff2",
+      "fontSha256": "4232e076f365390fdfd98bf7f86d61c4016ee44f15c86eb237aa2e556f8fd3da",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-36.woff2",
+      "fontGitBlob": "bd87713e3ea3b02ac55e7d895df253426599437a",
+      "slot": 0,
+      "glyphName": "uni9EA5",
+      "viewBox": [
+        219.0,
+        -810.0,
+        563.0,
+        860.0
+      ],
+      "sha256": "b57178ca8b7b3f1eed6e6328cb464fb13bffcd92f318a8ac5e9aa997dcc0efb8"
+    },
+    "wheat-clerical": {
+      "character": "麥",
+      "chunk": "c036",
+      "period": 3,
+      "witnessId": "clerical-92_E5B6",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%BA%A5/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/wheat-clerical.svg",
+      "font": "archive/typography/clerical-54.woff2",
+      "fontSha256": "421c8c425a15086326fd83883114537464736f5d23e77f2c3ebbbfef00bfd282",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-54.woff2",
+      "fontGitBlob": "878b71fe93d0aae38c6f680c0af22d7c08d12629",
+      "slot": 0,
+      "glyphName": "uni9EA5",
+      "viewBox": [
+        135.0,
+        -808.1818181818181,
+        730.1111111111111,
+        857.4318181818181
+      ],
+      "sha256": "bab5fc25a7d3819eb6c11a8945a057ff355160d7e4ccd975c2f4d43d9bf214cf"
+    }
+  }
+}

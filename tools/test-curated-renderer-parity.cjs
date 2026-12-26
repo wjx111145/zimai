@@ -18,7 +18,7 @@ for (const file of ['entries.js','glyphs.js','batch-glyphs.js','batch-nature.js'
 vm.runInContext(read('app.js').replace(/\nrenderRoute\(\);\s*$/,'\n'),ctx,{filename:'app.js'});
 const evaluate = expression => vm.runInContext(expression,ctx);
 const results = [];
-for (const id of ['water','mouth','field','gate','cart','forest','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron']) {
+for (const id of ['water','mouth','field','gate','cart','forest','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron','shell','bow','large','spring','earth','stone','foot','stop','again','dog','deer','elephant','turtle','bamboo','wheat','jin','tongue','cloud','evening','snow','coming','picking','holding']) {
   const q = JSON.stringify(id);
   const entry = window.ANCIENT_ENTRIES.find(item => item.id === id);
   assert.ok(entry, `missing canonical route #/entry/${id}`);
@@ -28,7 +28,7 @@ for (const id of ['water','mouth','field','gate','cart','forest','sun','moon','t
   assert.match(openingMarkup,/class="meaning-canvas"/);
   assert.match(openingMarkup,/meaning-scene-source/);
   assert.match(evaluate(`renderStage(getEntry(${q}).frames[0],getEntry(${q}))`),/shape-mark-label/);
-  if (['field','gate','cart','forest','mouth','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron'].includes(id))
+  if (['field','gate','cart','forest','mouth','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron','shell','bow','large','spring','earth','stone','stop','again','dog','deer','elephant','turtle','bamboo','wheat','jin','tongue','cloud','evening','snow','coming','picking','holding'].includes(id))
     assert.match(evaluate(`renderStage(getEntry(${q}).frames[1],getEntry(${q}))`),/glyph-comparison/);
   const lastMarkup = evaluate(`renderStage(getEntry(${q}).frames.at(-1),getEntry(${q}))`);
   assert.match(lastMarkup,/excerpt-line/);
@@ -42,7 +42,7 @@ for (const id of ['water','mouth','field','gate','cart','forest','sun','moon','t
   assert.match(markup,/释义与文例出处/);
   const count = (markup.match(/data-frame-index="\d+"/g)||[]).length;
   assert.equal(count,entry.frames.length+1,`same renderer chapter count for ${id}`);
-  if(!['water','mouth'].includes(id)) assert.equal(count,({sun:8,sheep:7,boat:7})[id]??6);
+  if(!['water','mouth'].includes(id)) assert.equal(count,({sun:8,sheep:7,boat:7,jin:7})[id]??6);
   results.push({id,title:entry.title,chapters:count});
 }
 console.log('PASS actual existing curated renderer (水、口 reference and curated lessons)',results);

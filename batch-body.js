@@ -1,33 +1,5 @@
 window.ANCIENT_BATCH.push(
   {
-    id: "large",
-    witnesses: ["large-oracle", "large-seal"],
-    title: "大",
-    pinyin: "dà",
-    shortGloss: "成年人。引申为大小的「大」。",
-    shape: "古文字画出成人正面站立的样子，两臂分别垂在身侧。由成人比孩童年长、身量高，引申出「大」义。",
-    shapeMarks: { glyph: "large-oracle", ratio: 0.4569, boxes: [
-      { label: "两臂", x: 0, y: 24, w: 100, h: 29 },
-      { label: "两腿", x: 17, y: 54, w: 71, h: 46 }
-    ] },
-    aliases: ["大", "da", "dà", "成人", "大小"],
-    parts: ["大"],
-    relations: [{
-      label: "亣", type: "字书所记异体",
-      note: "《说文解字》「大」条称它为古文，「亣」条称它为籀文。"
-    }],
-    meanings: [
-      { id: "adult", type: "original", label: "本义", gloss: "成年人，与小孩相对。", frame: 0 },
-      { id: "size", type: "extended", label: "引申义", gloss: "形容体量、范围等大。", examples: ["ancient-example"] }
-    ],
-    example: {
-      text: "大鐘八聿",
-      description: "「大」在「大鐘」里形容钟的体量。",
-      citation: "郘钟铭文",
-      url: "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%A4%A7"
-    }
-  },
-  {
     id: "hand",
     witnesses: ["hand-bronze", "hand-seal"],
     title: "手",
@@ -64,26 +36,6 @@ window.ANCIENT_BATCH.push(
       description: "「疾口」表示口部患病，「口」指人的嘴。",
       citation: "《甲骨文合集》13642",
       url: "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8F%A3"
-    }
-  },
-  {
-    id: "foot",
-    witnesses: ["foot-bronze", "foot-seal"],
-    title: "足",
-    pinyin: "zú",
-    shortGloss: "脚。也表示足够。",
-    shape: "甲骨文字形下端的「止」像脚，上连腿部。西周金文有把上部简化成圆形的写法。",
-    shapeMarks: { glyph: "foot-bronze", ratio: 1, boxes: [
-      { label: "上部圆形", x: 25, y: 6, w: 47, h: 23 },
-      { label: "下部止形", x: 27, y: 32, w: 47, h: 62 }
-    ] },
-    aliases: ["足", "止", "zu", "zú", "脚", "脚趾", "足够"],
-    parts: ["足", "止"],
-    example: {
-      text: "則忠敬不足",
-      description: "「不足」指不够。上文说君主不亲近大臣，大臣的忠心和恭敬便会不足。",
-      citation: "《上海博物馆藏战国楚竹书（一）·缁衣》简11",
-      url: "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%B6%B3"
     }
   }
 );

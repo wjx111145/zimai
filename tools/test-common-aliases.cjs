@@ -8,11 +8,17 @@ const w=context.window;
 if(fs.existsSync(path.join(root,'archive/common-search-aliases.js')))load('archive/common-search-aliases.js');
 (async()=>{
  const published=[...(w.ZimaiCommonSearchAliases??[])];
+ const reviewedSelf = '义区风凤办劝双厉归电仪尔乐头礼边对动执权过压岁迁乔伤会壮刘孙戏欢寿远报劳两时旷乱应庐穷补际环势画罗图侠庙郑单浅宝实参挟荣点尝虾蚁响毡选独峦弯娄窃袄昼逊娇热晒罢称笔恋斋递涛宾剧难职萝梦逻矫躯衅盖断渊惧祷弹随隐琼趋联惩蛮属屡摊献楼碍辞粮数滨滩誉稳箩篓';
+ const bySimplified = new Map(published);
+ for (const h of reviewedSelf) assert.ok(bySimplified.has(h), 'reviewed self-listed standardized counterpart: '+h);
+ for (const h of '仅扑优庄灯块声芦还园体佣犹怀构怜适胆蚕烛腊霉') assert.ok(!bySimplified.has(h), 'distinct ancient or unresolved self-listed head: '+h);
+
  // Simulate stale aliases that collide with existing exact and curated entries.
  if(w.ZimaiCommonSearchAliases)w.ZimaiCommonSearchAliases=[...published,['门','億'],['车','億'],['干','億']];
  const compiled=await w.ZimaiArchive.load(w.ANCIENT_ENTRIES);
  const radicals={...compiled.radicalMap,...w.ANCIENT_RADICALS};
  const search=w.AncientCatalogSearch.create(compiled.searchable,w.ANCIENT_GLYPHS,radicals);
+ for(const [q,id] of [['来','coming'],['麦','wheat'],['龟','turtle']]) assert.equal(search.query({q})[0]?.entry.id,id);
  const before=w.AncientCatalogSearch.create(compiled.searchable.map(e=>({...e,lookupAliases:[]})),w.ANCIENT_GLYPHS,radicals);
  let previous=0, modern=0, ancient=0;
  const hits=search.query({q:'亿'});

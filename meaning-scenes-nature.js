@@ -446,6 +446,91 @@
     }
   }
 
+  function spring(ctx, time, subjectOnly = false) {
+    if (!subjectOnly) backdrop(ctx, '#304740');
+    // Rock aperture and continuous moving stream, not an invented historical glyph.
+    ctx.beginPath(); ctx.moveTo(155, 180); ctx.lineTo(193, 90); ctx.lineTo(280, 55);
+    ctx.lineTo(420, 110); ctx.lineTo(444, 180); ctx.closePath();
+    ctx.fillStyle = '#7d8270'; ctx.fill();
+    oval(ctx, 300, 125, 48, 34, -.2, '#1d302b');
+    ctx.beginPath(); ctx.moveTo(275, 137); ctx.bezierCurveTo(256, 175, 305, 203, 254, 262);
+    ctx.lineTo(357, 262); ctx.bezierCurveTo(343, 224, 327, 193, 325, 137);
+    ctx.closePath();ctx.fillStyle = '#8cbbae';ctx.fill();
+    for (let n = 0; n < 4; n++) {
+      const phase = (time * .7 + n / 4) % 1;
+      const y = 149 + phase * 104;
+      line(ctx, [[281 + phase * 3, y], [299 + phase * 6, y + 10]], bone, 2);
+    }
+  }
+
+  function earth(ctx, time, subjectOnly = false) {
+    if (!subjectOnly) backdrop(ctx, '#453d30');
+    const lift = 6 * Math.sin(time * 2);
+    ctx.beginPath(); ctx.moveTo(130, 236); ctx.quadraticCurveTo(220, 228, 245, 156);
+    ctx.quadraticCurveTo(300, 86 + lift, 357, 154); ctx.quadraticCurveTo(402, 231, 470, 236);
+    ctx.closePath(); ctx.fillStyle = '#987754'; ctx.fill();
+    line(ctx, [[110, 242], [490, 242]], copper, 3);
+    for (let n = 0; n < 21; n++) {
+      const x = 250 + (n * 37 % 100), y = 170 + n * 23 % 49;
+      circle(ctx, x, y, 1.2 + n % 3, '#d1ad78');
+    }
+  }
+
+  function stone(ctx, time, subjectOnly = false) {
+    if (!subjectOnly) backdrop(ctx, '#3c4437');
+    ctx.save();ctx.translate(300, 75);ctx.rotate(.045 * Math.sin(time * 4));
+    line(ctx, [[0,-42],[0,15]], '#bcaa86', 3);
+    ctx.beginPath();ctx.moveTo(-100, 34);ctx.lineTo(29, 22);ctx.lineTo(105, 123);
+    ctx.lineTo(50, 156);ctx.lineTo(7, 85);ctx.lineTo(-92, 92);ctx.closePath();ctx.fillStyle='#98a18b';ctx.fill();
+    ctx.strokeStyle = '#d6c6a1';ctx.lineWidth=2;ctx.stroke();
+    oval(ctx, 0, 29, 6, 7, 0, ink);
+    ctx.restore();
+  }
+
+  function cloud(ctx, time, subjectOnly = false) {
+    if (!subjectOnly) {
+      backdrop(ctx, '#425754');
+      ridge(ctx, [[0,235],[105,190],[176,220],[264,171],[335,230],[435,196],[530,218],[600,190]], '#334539', '#9ba78b66');
+    }
+    ctx.save();
+    ctx.translate(300 + 15 * Math.sin(time), 132);
+    const fill = ctx.createLinearGradient(0, -65, 0, 70);
+    fill.addColorStop(0, bone);fill.addColorStop(1, '#a4b6ad');
+    ctx.beginPath();ctx.moveTo(-132, 21);ctx.bezierCurveTo(-142,-25,-90,-36,-66,-22);
+    ctx.bezierCurveTo(-61,-80,12,-85,37,-38);ctx.bezierCurveTo(77,-68,124,-32,110,-5);
+    ctx.bezierCurveTo(169,1,163,60,105,61);ctx.lineTo(-100,61);ctx.bezierCurveTo(-151,61,-159,34,-132,21);
+    ctx.fillStyle=fill;ctx.fill();ctx.restore();
+  }
+
+  function evening(ctx, time, subjectOnly = false) {
+    if (!subjectOnly) {
+      backdrop(ctx, '#5e4942');
+      const glow=ctx.createLinearGradient(0,110,0,284);glow.addColorStop(0,'#5e494200');glow.addColorStop(.55,'#db98627f');glow.addColorStop(1,'#17231e');
+      ctx.fillStyle=glow;ctx.fillRect(0,100,600,200);
+      circle(ctx, 163, 232 + 8 * Math.sin(time), 37, '#e9b98c');
+      ridge(ctx, [[0,241],[90,214],[170,245],[260,219],[360,247],[490,210],[600,241]], '#28342e', '#b8bba775');
+    }
+    ctx.save();ctx.translate(344,104 - 4 * Math.sin(time));ctx.beginPath();ctx.moveTo(18,-55);
+    ctx.bezierCurveTo(-37,-66,-75,-13,-44,29);ctx.bezierCurveTo(-25,56,16,60,38,37);
+    ctx.bezierCurveTo(-18,45,-39,-13,18,-55);ctx.closePath();ctx.fillStyle=bone;ctx.fill();ctx.restore();
+  }
+
+  function snow(ctx, time, subjectOnly = false) {
+    if (!subjectOnly) {
+      backdrop(ctx, '#3c5253');
+      ridge(ctx, [[0,249],[125,219],[247,243],[363,205],[500,235],[600,222]], '#71928e', '#dde6d7');
+      oval(ctx,300,277,260,35,0,'#d4ddd0');
+    }
+    for(let i=0;i<34;i++){
+      const phase=(time*.30 + i*.127)%1;
+      const x=135+(i*97%330)+12*Math.sin(time*1.4+i);
+      const y=34+phase*192;
+      const r=1.5+(i%3)*.8;
+      circle(ctx,x,y,r,bone);
+      if(i%9===0){for(let j=0;j<3;j++){const a=j*Math.PI/3;line(ctx,[[x-r*2*Math.cos(a),y-r*2*Math.sin(a)],[x+r*2*Math.cos(a),y+r*2*Math.sin(a)]],bone,1);}}
+    }
+  }
+
   const scenes = {
     sun: { draw: sun },
     moon: { draw: moon },
@@ -455,7 +540,13 @@
     rain: { draw: rain },
     tree: { draw: tree },
     grain: { draw: grain },
-    water: { draw: water }
+    water: { draw: water },
+    spring: { draw: spring },
+    earth: { draw: earth },
+    stone: { draw: stone },
+    cloud: { draw: cloud },
+    evening: { draw: evening },
+    snow: { draw: snow }
   };
   for (const scene of Object.values(scenes)) {
     scene.drawSubject = (ctx, time) => {
