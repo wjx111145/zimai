@@ -29,7 +29,7 @@ async function setup(id,reduced=false,params=''){
  return {markup,entry,range,toggle,frames,pos,visible,doc,media,advance,complete:()=>onComplete(),running:()=>running,resets:()=>resets};
 }
 (async()=>{
- for(const id of ['water','mouth','field','gate','cart','forest','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron','shell','bow','large','spring','earth','stone','foot','stop','again','dog','deer','elephant','turtle','bamboo','wheat','jin','tongue','cloud','evening','snow','coming','picking','holding']){
+ for(const id of ['water','mouth','field','gate','cart','forest','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron','shell','bow','large','spring','earth','stone','foot','stop','again','dog','deer','elephant','turtle','bamboo','wheat','jin','tongue','cloud','evening','snow','coming','picking','holding','vermilion','bundle','cypress','millet','dawn','stars','heaven','stream','islet','lasting','work','food-vessel','wine-vessel','cloth','jade','broom','brow','body','step','woman','child','mother','father','friend','rest','brightness','timebranch','not-yet','chu','qin','rabbit','tiger','pig','bug','dragon','phoenix','chicken','it','elderBrother','youngerBrother','old','seeing','speech','winter','single-door','dipper','wine-jar','clay-jar','split-wood','ruo','sparrow','chirping']){
  let a=await setup(id);
  assert.equal(a.range.valueAsNumber,0);assert.equal(a.running(),true);
  a.complete();assert.equal(a.range.valueAsNumber,1,id+' initial opener auto advances');

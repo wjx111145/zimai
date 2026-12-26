@@ -361,8 +361,110 @@
     ctx.restore();
   }
 
+  function brow(ctx,t,showContext) {
+    eye(ctx,t,showContext);
+    const lift=8*Math.sin(t*2);
+    shape(ctx,`M185 ${74-lift} Q265 ${34-lift} 375 ${63-lift} Q300 ${50-lift} 189 ${84-lift} Z`,shadow,copper,1.3);
+  }
+  function body(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    ctx.save();ctx.translate(300,153);ctx.rotate(.07*Math.sin(t*2));
+    ellipse(ctx,0,-92,21,29,skin);
+    shape(ctx,'M-17 -59 Q13 -63 30 -38 Q58 0 27 35 L17 85 L-20 85 L-8 35 Q-32 6 -23 -36 Z',bone,ink);
+    ellipse(ctx,27,0,4,4,copper);
+    shape(ctx,'M-17 -47 Q-6 1 27 0',null,skin,11);ctx.restore();
+  }
+  function step(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    for(let i=0;i<2;i++){ctx.save();ctx.translate(252+i*96,180);walkingLeg(ctx,Math.sin(t*5+i*Math.PI)*.42,.25,bone);ctx.restore();}
+  }
+  function woman(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    ctx.save();ctx.translate(300,176+12*settle(t,1.1));
+    ellipse(ctx,-12,-97,24,29,skin);ellipse(ctx,-27,-108,15,23,shadow);
+    shape(ctx,'M-29 -72 Q-1 -81 15 -49 L29 17 L69 44 Q73 59 48 62 L-50 62 Q-62 43 -33 26 L-19 -7 Z',bone,ink);
+    shape(ctx,'M-23 -60 L-9 -21 L30 -7 M7 -62 L22 -35 L-12 -18',null,skin,12);
+    ctx.restore();
+  }
+  function child(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    const spread=.4+.55*settle(t,1.2);
+    frontFigure(ctx,300,179,.64,spread,bone);
+  }
+  function mother(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    woman(ctx,t,false);
+    ctx.save();ctx.translate(324,143-9*settle(t,1));ctx.rotate(-.55);
+    ellipse(ctx,-19,-10,16,16,skin);
+    shape(ctx,'M-1 -22 Q32 -17 40 1 Q31 23 -1 19 Z',copper,ink);ctx.restore();
+  }
+  function father(ctx,t,showContext) {
+    if(showContext)backdrop(ctx);
+    shape(ctx,'M305 25 L320 25 L320 274 L305 274 Z','#99774e',copper);
+    ctx.save();ctx.translate(38,24);ctx.rotate(-.12);hand(ctx,t,false);ctx.restore();
+  }
+  function friend(ctx,t,showContext) {
+    if(showContext)backdrop(ctx);
+    const x=58-18*settle(t,1);
+    ctx.save();ctx.translate(-x,5);ctx.scale(.95,.95);hand(ctx,t,false);ctx.restore();
+    ctx.save();ctx.translate(x,25);ctx.scale(.95,.95);hand(ctx,t,false);ctx.restore();
+  }
+  function rest(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    shape(ctx,'M347 251 L355 45 L370 45 L380 251 Z','#887454',copper);
+    ellipse(ctx,354,62,102,49,'#61765a');
+    ctx.save();ctx.translate(313,192);ctx.rotate(.2);frontFigure(ctx,0,0,.72,.15,bone);ctx.restore();
+  }
+
+  function elderBrother(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    frontFigure(ctx,300,165,.90,.34+.15*Math.sin(t*3),bone);
+    ellipse(ctx,300,88,8,4+2*Math.sin(t*4)**2,ink);
+  }
+  function youngerBrother(ctx,t,showContext) {
+    if(showContext)backdrop(ctx);
+    shape(ctx,'M291 38 L310 38 L310 267 L291 267 Z','#95744d',copper,2);
+    for(let i=0;i<7;i++) {
+      const y=60+i*25;
+      if(i<7*settle(t,.9))shape(ctx,`M285 ${y} Q300 ${y+16} 316 ${y+12}`,null,bone,7);
+    }
+  }
+  function old(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    ctx.save();ctx.translate(310,177);
+    ctx.rotate(-.20-.025*Math.sin(t*2));
+    frontFigure(ctx,-18,0,.79,.22,bone);
+    shape(ctx,'M35 -34 Q48 -37 46 -15 L40 76',null,'#98744c',9);ctx.restore();
+  }
+  function seeing(ctx,t,showContext) {
+    if(showContext)backdrop(ctx,true);
+    woman(ctx,t,false);
+    ctx.save();ctx.translate(150,-15);ctx.scale(.50,.50);eye(ctx,t,false);ctx.restore();
+  }
+  function speech(ctx,t,showContext) {
+    mouth(ctx,t,showContext);
+    for(let i=0;i<3;i++) {
+      const x=418+i*25+8*Math.sin(t*4+i);
+      shape(ctx,`M${x} ${124-i*16} Q${x+12} 150 ${x} ${176+i*16}`,null,copper,3.2);
+    }
+  }
+
   window.ANCIENT_MEANING_SCENES ??= {};
   Object.assign(window.ANCIENT_MEANING_SCENES, {
+    elderBrother: scene(elderBrother),
+    youngerBrother: scene(youngerBrother),
+    old: scene(old),
+    seeing: scene(seeing),
+    speech: scene(speech),
+    brow: scene(brow),
+    body: scene(body),
+    step: scene(step),
+    woman: scene(woman),
+    child: scene(child),
+    mother: scene(mother),
+    father: scene(father),
+    friend: scene(friend),
+    rest: scene(rest),
     person: scene(person),
     large: scene(large),
     hand: scene(hand),
