@@ -6,7 +6,7 @@ for(const f of ['archive/index.js','archive-catalog.js','archive-view.js'])load(
 const w=context.window;
 (async()=>{
  const counterpartHeads='丽师齐纯纲转备细挤虽载钳铅鸿祸雏寝';
- for(const h of '亏与从号圣达极医邮忧垒胶离万慷秆'+counterpartHeads+'币柠'){
+ for(const h of '亏与从号圣达极医邮忧垒胶离万慷秆'+counterpartHeads+'币柠乡内户册污秃饮兑录栅叙举黄'){
   const row=w.ZimaiArchiveIndex.rows.find(r=>r[0]===h);
   assert.ok(row,h);
   const e={id:'u'+h.codePointAt(0).toString(16),title:h,chunk:row[5]};
@@ -19,5 +19,5 @@ const w=context.window;
   if('币柠'.includes(h))assert.match(d.historicalGlosses[0].source.section,/据互见字/);
   if(h==='秆')assert.ok(d.historicalGlosses.some(g=>g.source.text.includes('秆，槀也。')&&g.text.includes('茎')),h+' must explain the head rather than 秉');
  }
- console.log('PASS 35 exact Level 1 archive heads render source-linked historical glosses');
+ console.log('PASS 48 exact Level 1 archive heads render source-linked historical glosses');
 })().catch(e=>{console.error(e);process.exitCode=1;});

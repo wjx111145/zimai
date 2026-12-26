@@ -1,8 +1,6 @@
 'use strict';
-
-// Independently written plain-language glosses of the cited historical records.
-window.ZimaiHistoricalGlossShards ??= Object.create(null);
-window.ZimaiHistoricalGlossShards.c006 = {
+window.ZimaiHistoricalGlossShards ??= {};
+window.ZimaiHistoricalGlossShards["c006"] = {
   "医": [
     {
       "text": "用来存放弓弩箭矢的器具。",
@@ -108,6 +106,18 @@ window.ZimaiHistoricalGlossShards.c006 = {
         "label": "《康熙字典》",
         "section": "丑集上·口部·第185页第7字",
         "url": "https://www.kangxizidian.com/kangxi/0185.gif"
+      }
+    }
+  ],
+  "叙": [
+    {
+      "text": "次序，事物先后排列的顺序。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】次第也。",
+        "label": "《康熙字典》「敍」条",
+        "section": "规范异体对应「敍」·卯集下·攴部·第470页第32字",
+        "url": "https://www.kangxizidian.com/kangxi/0470.gif"
       }
     }
   ]

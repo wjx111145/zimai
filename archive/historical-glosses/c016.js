@@ -1,8 +1,6 @@
 'use strict';
-
-// Independently written plain-language glosses of the cited historical records.
-window.ZimaiHistoricalGlossShards ??= Object.create(null);
-window.ZimaiHistoricalGlossShards.c016 = {
+window.ZimaiHistoricalGlossShards ??= {};
+window.ZimaiHistoricalGlossShards["c016"] = {
   "檐": [
     {
       "text": "原指屋檐边用来连接屋椽的横木。",
@@ -48,6 +46,18 @@ window.ZimaiHistoricalGlossShards.c016 = {
         "label": "《说文解字》",
         "section": "卷十一 · 水部",
         "url": "https://www.shuowen.org/view/7254"
+      }
+    }
+  ],
+  "污": [
+    {
+      "text": "积聚不流动的浑浊水。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】濁水不流也。",
+        "label": "《康熙字典》「汙」条",
+        "section": "规范异体对应「汙」·巳集上·水部·第605页第13字",
+        "url": "https://www.kangxizidian.com/kangxi/0605.gif"
       }
     }
   ]

@@ -1,8 +1,6 @@
 'use strict';
-
-// Independently written plain-language glosses of the cited historical records.
-window.ZimaiHistoricalGlossShards ??= Object.create(null);
-window.ZimaiHistoricalGlossShards.c012 = {
+window.ZimaiHistoricalGlossShards ??= {};
+window.ZimaiHistoricalGlossShards["c012"] = {
   "慷": [
     {
       "text": "用于“慷慨”，形容情绪激昂。",
@@ -48,6 +46,18 @@ window.ZimaiHistoricalGlossShards.c012 = {
         "label": "《说文解字》",
         "section": "卷十二 · 手部",
         "url": "https://www.shuowen.org/view/7897"
+      }
+    }
+  ],
+  "户": [
+    {
+      "text": "单扇的门称为户，两扇的门称为门。",
+      "source": {
+        "kind": "supplemental",
+        "text": "一扉曰戶，兩扉曰門。",
+        "label": "《康熙字典》「戶」条",
+        "section": "规范所用字形对应「戶」·卯集中·户部·第414页第32字",
+        "url": "https://www.kangxizidian.com/kangxi/0414.gif"
       }
     }
   ]

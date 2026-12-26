@@ -1,6 +1,4 @@
 'use strict';
-
-// Index of independently written plain-language historical glosses.
 window.ZimaiHistoricalGlossIndex = {
   "chunks": [
     "c003",

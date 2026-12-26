@@ -1,8 +1,6 @@
 'use strict';
-
-// Independently written plain-language glosses of the cited historical records.
-window.ZimaiHistoricalGlossShards ??= Object.create(null);
-window.ZimaiHistoricalGlossShards.c003 = {
+window.ZimaiHistoricalGlossShards ??= {};
+window.ZimaiHistoricalGlossShards["c003"] = {
   "万": [
     {
       "text": "用于复姓“万俟”。",
@@ -96,6 +94,30 @@ window.ZimaiHistoricalGlossShards.c003 = {
         "label": "《说文解字》",
         "section": "卷十二 · 亾部",
         "url": "https://www.shuowen.org/view/8370"
+      }
+    }
+  ],
+  "乡": [
+    {
+      "text": "旧时的地方行政单位。《广韵》中以一万二千五百户称一乡。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【廣韻】萬二千五百家爲鄕。",
+        "label": "《康熙字典》「鄕」条",
+        "section": "规范繁体「鄉」的异体「鄕」·酉集下·邑部·第1275页第29字",
+        "url": "https://www.kangxizidian.com/kangxi/1275.gif"
+      }
+    }
+  ],
+  "举": [
+    {
+      "text": "两边相对抬举。",
+      "source": {
+        "kind": "supplemental",
+        "text": "舉本字。【說文】對舉也。",
+        "label": "《康熙字典》「擧」条",
+        "section": "规范繁体「舉」的异体「擧」·卯集中·手部·第460页第10字",
+        "url": "https://www.kangxizidian.com/kangxi/0460.gif"
       }
     }
   ]

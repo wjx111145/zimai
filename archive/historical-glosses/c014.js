@@ -1,8 +1,6 @@
 'use strict';
-
-// Independently written plain-language glosses of the cited historical records.
-window.ZimaiHistoricalGlossShards ??= Object.create(null);
-window.ZimaiHistoricalGlossShards.c014 = {
+window.ZimaiHistoricalGlossShards ??= {};
+window.ZimaiHistoricalGlossShards["c014"] = {
   "晵": [
     {
       "text": "雨后白天转晴。",
@@ -84,6 +82,18 @@ window.ZimaiHistoricalGlossShards.c014 = {
         "label": "《康熙字典》「楮」条",
         "section": "据互见字「楮」释义·辰集中·木部·第541页第9字",
         "url": "https://www.kangxizidian.com/kangxi/0541.gif"
+      }
+    }
+  ],
+  "栅": [
+    {
+      "text": "把木材编连起来，做成围栏。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】作柵，編樹木也。",
+        "label": "《康熙字典》「柵」条",
+        "section": "规范异体对应「柵」·辰集中·木部·第521页第7字",
+        "url": "https://www.kangxizidian.com/kangxi/0521.gif"
       }
     }
   ]
