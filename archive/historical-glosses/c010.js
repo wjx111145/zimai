@@ -39,6 +39,30 @@ window.ZimaiHistoricalGlossShards.c010 = {
       }
     }
   ],
+  "币": [
+    {
+      "text": "古书中同“印”，指执政者用来证明身份或权力的印信。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】執政所持信也。",
+        "label": "《康熙字典》「印」条",
+        "section": "据互见字「印」释义·子集下·卩部·第159页第10字",
+        "url": "https://www.kangxizidian.com/kangxi/0159.gif"
+      }
+    }
+  ],
+  "师": [
+    {
+      "text": "古代军队编制单位，一师为二千五百人。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】二千五百人爲師。",
+        "label": "《康熙字典》繁体「師」条",
+        "section": "Unihan 繁体对应「師」·寅集中·巾部·第331页第35字",
+        "url": "https://www.kangxizidian.com/kangxi/0331.gif"
+      }
+    }
+  ],
   "异": [
     {
       "text": "古字“异”指举起。",

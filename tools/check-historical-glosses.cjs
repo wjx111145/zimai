@@ -15,6 +15,7 @@ function checkHistoricalGlosses(site = root) {
   load('archive/index.js');
   load('archive/definitions.js');
   load('archive/supplemental-definitions.js');
+  load('archive/reviewed-supplemental-definitions.js');
   load('archive/historical-glosses/index.js');
   const { window } = context;
   const heads = new Map(window.ZimaiArchiveIndex.rows.map(row => [row[0], row[5]]));
@@ -45,7 +46,7 @@ function checkHistoricalGlosses(site = root) {
       assert.ok(!window.ZimaiModernDefinitions?.[head]?.length, `${label}: official modern definition already exists`);
       const sources = {
         shuowen: (window.ZimaiArchiveDefinitions?.[head] ?? []).filter(row => !row.section.includes('重文')),
-        supplemental: (window.ZimaiArchiveSupplementalDefinitions?.[head] ?? [])
+        supplemental: (window.ZimaiReviewedSupplementalDefinitions?.[head] ?? window.ZimaiArchiveSupplementalDefinitions?.[head] ?? [])
           .map(([text, label, section, url]) => ({ text, label, section, url }))
           .filter(row => !row.section.startsWith('字书互见'))
       };

@@ -18,6 +18,7 @@ const assignments = {
   'archive/index.js': 'window.ZimaiArchiveIndex = ' + JSON.stringify({ rows: Array.from('甲乙丙丁', (head, i) => [head, 1, '', 1, 1, i === 2 ? 'c002' : 'c001']) }) + ';',
   'archive/definitions.js': 'window.ZimaiArchiveDefinitions = ' + JSON.stringify(sourceRows) + ';',
   'archive/supplemental-definitions.js': 'window.ZimaiArchiveSupplementalDefinitions = {};',
+  'archive/reviewed-supplemental-definitions.js': 'window.ZimaiReviewedSupplementalDefinitions = {};',
   'archive/modern-definitions/c001.js': 'window.ZimaiModernDefinitions = ' + JSON.stringify({ '丁': [modernRow] }) + ';',
   'archive/modern-definitions/c002.js': 'window.ZimaiModernDefinitions ??= {};',
   'archive/historical-glosses/index.js': 'window.ZimaiHistoricalGlossIndex = {chunks:["c001"]};',

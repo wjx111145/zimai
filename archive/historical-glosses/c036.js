@@ -38,5 +38,17 @@ window.ZimaiHistoricalGlossShards.c036 = {
         "url": "https://www.shuowen.org/view/2462"
       }
     }
+  ],
+  "鸿": [
+    {
+      "text": "古书所说的鹄，一种大型水鸟。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】鴻，鵠也。",
+        "label": "《康熙字典》繁体「鴻」条",
+        "section": "Unihan 繁体对应「鴻」·亥集中·鳥部·第1488页第20字",
+        "url": "https://www.kangxizidian.com/kangxi/1488.gif"
+      }
+    }
   ]
 };

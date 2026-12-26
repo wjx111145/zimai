@@ -3,6 +3,18 @@
 // Independently written plain-language glosses of the cited historical records.
 window.ZimaiHistoricalGlossShards ??= Object.create(null);
 window.ZimaiHistoricalGlossShards.c006 = {
+  "医": [
+    {
+      "text": "用来存放弓弩箭矢的器具。",
+      "source": {
+        "kind": "shuowen",
+        "text": "盛弓弩矢器也。",
+        "label": "《说文解字》",
+        "section": "卷十二 · 匸部",
+        "url": "https://www.shuowen.org/view/8380"
+      }
+    }
+  ],
   "厃": [
     {
       "text": "仰起、向上仰。",
@@ -48,6 +60,18 @@ window.ZimaiHistoricalGlossShards.c006 = {
         "label": "《康熙字典》",
         "section": "丑集上·口部·第174页第1字",
         "url": "https://www.kangxizidian.com/kangxi/0174.gif"
+      }
+    }
+  ],
+  "号": [
+    {
+      "text": "因疼痛而发出的呼叫声。",
+      "source": {
+        "kind": "shuowen",
+        "text": "痛聲也。",
+        "label": "《说文解字》",
+        "section": "卷五 · 号部",
+        "url": "https://www.shuowen.org/view/3050"
       }
     }
   ],

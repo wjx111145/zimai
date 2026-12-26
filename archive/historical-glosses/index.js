@@ -29,7 +29,10 @@ window.ZimaiHistoricalGlossIndex = {
     "c027",
     "c028",
     "c031",
+    "c033",
+    "c034",
     "c035",
-    "c036"
+    "c036",
+    "c037"
   ]
 };

@@ -27,6 +27,28 @@ window.ZimaiHistoricalGlossShards.c011 = {
       }
     }
   ],
+  "忧": [
+    {
+      "text": "《说文》释为不动。",
+      "source": {
+        "kind": "shuowen",
+        "text": "不動也。",
+        "label": "《说文解字》",
+        "section": "卷十 · 心部",
+        "url": "https://www.shuowen.org/view/6878"
+      }
+    },
+    {
+      "text": "《玉篇》释为内心有所触动。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【玉篇】心動也。",
+        "label": "《康熙字典》",
+        "section": "卯集上·心部·第377页第22字",
+        "url": "https://www.kangxizidian.com/kangxi/0377.gif"
+      }
+    }
+  ],
   "恒": [
     {
       "text": "恒常不变。",

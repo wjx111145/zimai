@@ -51,6 +51,18 @@ window.ZimaiHistoricalGlossShards.c014 = {
       }
     }
   ],
+  "极": [
+    {
+      "text": "放在驴背上用来驮载物品的器具。",
+      "source": {
+        "kind": "shuowen",
+        "text": "驢上負也。",
+        "label": "《说文解字》",
+        "section": "卷六 · 木部",
+        "url": "https://www.shuowen.org/view/3758"
+      }
+    }
+  ],
   "柜": [
     {
       "text": "古字“柜”指一种树木。",
@@ -60,6 +72,18 @@ window.ZimaiHistoricalGlossShards.c014 = {
         "label": "《说文解字》",
         "section": "卷六 · 木部",
         "url": "https://www.shuowen.org/view/3505"
+      }
+    }
+  ],
+  "柠": [
+    {
+      "text": "古书中同“楮”，指构树，又叫楮桑。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】榖也。【陸璣詩疏】幽州人謂之榖桑，或曰楮桑。",
+        "label": "《康熙字典》「楮」条",
+        "section": "据互见字「楮」释义·辰集中·木部·第541页第9字",
+        "url": "https://www.kangxizidian.com/kangxi/0541.gif"
       }
     }
   ]

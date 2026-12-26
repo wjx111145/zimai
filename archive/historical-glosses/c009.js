@@ -63,6 +63,18 @@ window.ZimaiHistoricalGlossShards.c009 = {
       }
     }
   ],
+  "寝": [
+    {
+      "text": "卧下休息、睡觉。",
+      "source": {
+        "kind": "supplemental",
+        "text": "【說文】臥也。",
+        "label": "《康熙字典》繁体「寢」条",
+        "section": "Unihan 繁体对应「寢」·寅集上·宀部·第290页第22字",
+        "url": "https://www.kangxizidian.com/kangxi/0290.gif"
+      }
+    }
+  ],
   "尗": [
     {
       "text": "豆类植物。",
