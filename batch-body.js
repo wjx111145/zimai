@@ -67,69 +67,6 @@ window.ANCIENT_BATCH.push(
     }
   },
   {
-    id: "eye",
-    witnesses: ["eye-oracle", "eye-seal"],
-    title: "目",
-    pinyin: "mù",
-    shortGloss: "眼睛。也可表示观看、察看。",
-    shape: "甲骨文和金文都保留了眼睛的轮廓。金文中已见把眼形竖起的写法，战国文字多沿用竖形。",
-    shapeMarks: { glyph: "eye-oracle", ratio: 0.7742, boxes: [
-      { label: "斜置的眼形", x: 0, y: 0, w: 100, h: 75 },
-      { label: "中间弯笔", x: 50, y: 15, w: 17, h: 39 }
-    ] },
-    aliases: ["目", "mu", "mù", "眼", "眼睛", "眼目", "察看"],
-    parts: ["目"],
-    example: {
-      text: "王其疒目",
-      description: "「疒目」指眼睛有病，卜问的是商王的眼疾。",
-      citation: "《甲骨文合集》165正",
-      url: "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9B%AE"
-    }
-  },
-  {
-    id: "ear",
-    witnesses: ["ear-oracle", "ear-seal"],
-    title: "耳",
-    pinyin: "ěr",
-    shortGloss: "耳朵。古书中也借作句末语气词。",
-    shape: "甲骨文和金文都用线条描出耳朵的形状。",
-    shapeMarks: { glyph: "ear-oracle", ratio: 1, boxes: [
-      { label: "耳廓", x: 24, y: 5, w: 50, h: 91 }
-    ] },
-    aliases: ["耳", "er", "ěr", "耳朵", "听觉"],
-    parts: ["耳"],
-    meanings: [
-      { id: "ear", type: "original", label: "本义", gloss: "耳朵。卜辞以「疾耳」记耳朵有病。", frame: 0 },
-      { id: "particle", type: "loan", label: "假借作语气词", gloss: "放在句末，可表示「罢了」。", examples: ["ancient-example"] }
-    ],
-    example: {
-      text: "前言戲之耳",
-      description: "「耳」在句末相当于「罢了」。孔子说先前的话只是开个玩笑。",
-      citation: "《论语·阳货》「子之武城」章",
-      url: "https://zh.wikisource.org/zh/論語/陽貨第十七"
-    }
-  },
-  {
-    id: "heart",
-    witnesses: ["heart-oracle", "heart-seal"],
-    title: "心",
-    pinyin: "xīn",
-    shortGloss: "心脏。也表示心思、想法。",
-    shape: "甲骨、金文和篆文都取象于心脏。早期金文有的画出瓣膜，春秋以后下方的尾笔逐渐拉长。",
-    shapeMarks: { glyph: "heart-oracle", ratio: 1, boxes: [
-      { label: "心形外廓", x: 18, y: 4, w: 63, h: 92 },
-      { label: "下端尖笔", x: 44, y: 74, w: 20, h: 22 }
-    ] },
-    aliases: ["心", "忄", "⺗", "xin", "xīn", "心脏", "心思"],
-    parts: ["心", "忄", "⺗"],
-    example: {
-      text: "王有心征",
-      description: "「有心」指有某种打算，「有心征」就是有意征伐。",
-      citation: "《甲骨文合集》6928，按通用字释读",
-      url: "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BF%83"
-    }
-  },
-  {
     id: "foot",
     witnesses: ["foot-bronze", "foot-seal"],
     title: "足",

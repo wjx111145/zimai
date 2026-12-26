@@ -1,20 +1,5 @@
 window.ANCIENT_BATCH.push(
   {
-    id: 'mountain',
-    witnesses: ['mountain-oracle', 'mountain-seal'],
-    title: '山',
-    pinyin: 'shān',
-    shortGloss: '山峰、山岭。',
-    shape: '甲骨文画出几座相连的山峰，底部多较平。金文中的两侧山峰有时已不那么明显。',
-    shapeMarks: { glyph: 'mountain-oracle', ratio: 1.0837, boxes: [
-      { label: '中间的山峰', x: 23, y: 17, w: 47, h: 56 },
-      { label: '相连的山脚', x: 2, y: 80, w: 96, h: 18 }
-    ] },
-    aliases: ['shan', 'shān', '山峰', '山岭', '山嶽', '山岳', '陟山'],
-    parts: ['山'],
-    example: { text: '王陟山', description: '「陟山」指登上山冈。', citation: '《甲骨文合集》20271', url: 'https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B1%B1' }
-  },
-  {
     id: 'river',
     witnesses: ['river-oracle', 'river-bronze'],
     title: '川',
@@ -43,21 +28,6 @@ window.ANCIENT_BATCH.push(
     aliases: ['huo', 'huǒ', '火焰', '火灾', '火災', '心宿二', '灬'],
     parts: ['火', '灬'],
     example: { text: '火不延', description: '「延」指延续，「火不延」意为火灾不会持续。', citation: '《甲骨文合集》30774', url: 'https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E7%81%AB' }
-  },
-  {
-    id: 'rain',
-    witnesses: ['rain-oracle', 'rain-seal'],
-    title: '雨',
-    pinyin: 'yǔ · yù',
-    shortGloss: '雨水。作动词时指下雨。',
-    shape: '不少甲骨字例在上面画一条横线表示天空，下方用短笔画下落的雨滴。',
-    shapeMarks: { glyph: 'rain-oracle', ratio: 0.7780, boxes: [
-      { label: '天空横线', x: 10, y: 0, w: 87, h: 12 },
-      { label: '下落的雨滴', x: 1, y: 50, w: 98, h: 49 }
-    ] },
-    aliases: ['yu', 'yǔ', 'yù', '雨滴', '雨水', '下雨', '今日雨'],
-    parts: ['雨'],
-    example: { text: '今日雨', description: '「雨」在「今日雨」里作动词，意思是今天下雨。', citation: '《甲骨文合集》9757', url: 'https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E9%9B%A8' }
   }
 );
 
@@ -481,6 +451,425 @@ window.ANCIENT_ENTRIES.push(
       "label": "邓飞：《一组甲骨卜辞语料中“翌”之意义推论》",
       "url": "https://wxs.swu.edu.cn/info/1024/1413.htm",
       "note": "引录《甲骨文合集》28232。"
+    }
+  ]
+}
+);
+
+// Curated 山、雨 lessons retain original chapter IDs and source examples.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "mountain",
+  "title": "山",
+  "pinyin": "shān",
+  "shortGloss": "山峰、山岭。",
+  "summary": "甲骨文画出几座相连的山峰，底部多较平。金文中的两侧山峰有时已不那么明显。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "山峰、山岭。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "王陟山",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "「陟山」指登上山冈。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "山",
+    "shān",
+    "shan",
+    "山峰",
+    "山岭",
+    "山嶽",
+    "山岳",
+    "陟山"
+  ],
+  "parts": [
+    "山"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》20271",
+    "《甲骨文合集》7860",
+    "西周早期 · 山簋 · 集成3032",
+    "《说文解字》 · 山部",
+    "西漢 · 老子甲後336"
+  ],
+  "witnesses": [
+    "mountain-oracle",
+    "mountain-bronze",
+    "mountain-seal",
+    "mountain-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-mountain-oracle",
+      "title": "甲骨文里的「山」",
+      "phase": "构形",
+      "description": "甲骨文画出几座相连的山峰，底部多较平。金文中的两侧山峰有时已不那么明显。",
+      "glyph": "mountain-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "mountain-oracle",
+        "ratio": 1.0837,
+        "boxes": [
+          {
+            "label": "中间的山峰",
+            "x": 23,
+            "y": 17,
+            "w": 47,
+            "h": 56
+          },
+          {
+            "label": "相连的山脚",
+            "x": 2,
+            "y": 80,
+            "w": 96,
+            "h": 18
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》7860",
+      "sourceIds": [
+        "artifact-mountain-oracle",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-mountain-bronze",
+      "title": "金文里的「山」",
+      "phase": "字形",
+      "description": "观察西周山簋上山形的轮廓，与甲骨文相连的山峰对照。",
+      "glyph": "mountain-bronze",
+      "visual": "character",
+      "compareWith": "mountain-oracle",
+      "compareCaption": "甲骨文与金文字形对照",
+      "evidence": "西周早期 · 山簋 · 集成3032",
+      "sourceIds": [
+        "artifact-mountain-bronze",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-mountain-seal",
+      "title": "小篆里的「山」",
+      "phase": "字形",
+      "description": "《说文》山部的篆形仍可见排列的山峰。",
+      "glyph": "mountain-seal",
+      "visual": "character",
+      "compareWith": "mountain-bronze",
+      "compareCaption": "金文与小篆字形对照",
+      "evidence": "《说文解字》 · 山部",
+      "sourceIds": [
+        "artifact-mountain-seal",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-mountain-clerical",
+      "title": "隶书里的「山」",
+      "phase": "字形",
+      "description": "西汉帛书《老子》甲本中的山字，可见书写笔画与小篆的不同。",
+      "glyph": "mountain-clerical",
+      "visual": "character",
+      "compareWith": "mountain-seal",
+      "compareCaption": "小篆与隶书字形对照",
+      "evidence": "西漢 · 老子甲後336",
+      "sourceIds": [
+        "artifact-mountain-clerical",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「山」",
+      "phase": "字义",
+      "description": "「陟山」指登上山冈。",
+      "display": "王陟山",
+      "visual": "text",
+      "highlightChar": "山",
+      "evidence": "《甲骨文合集》20271",
+      "citations": [
+        {
+          "label": "《甲骨文合集》20271",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "王陟山",
+      "citation": "《甲骨文合集》20271",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "王陟山"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 山",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B1%B1",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》20271",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B1%B1",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-mountain-oracle",
+      "label": "《甲骨文合集》7860",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E51F",
+      "note": "中研院小學堂字形资料 · 佚67 賓組，《甲骨文合集》7860，字形 43.E51F"
+    },
+    {
+      "id": "artifact-mountain-seal",
+      "label": "《说文解字》 · 山部",
+      "url": "https://www.zdic.net/hans/%E5%B1%B1/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 山部，字形 27.5C71"
+    },
+    {
+      "id": "artifact-mountain-bronze",
+      "label": "西周早期 · 山簋 · 集成3032",
+      "url": "https://www.zdic.net/hans/%E5%B1%B1/jinwen",
+      "note": "汉典字形资料 · 西周早期 · 山簋 · 集成3032 · 字形 33_E72F；識印固定版本字体轮廓（bronze-8.woff2，slot 0）"
+    },
+    {
+      "id": "artifact-mountain-clerical",
+      "label": "西漢 · 老子甲後336",
+      "url": "https://www.zdic.net/hans/%E5%B1%B1/lishu",
+      "note": "汉典字形资料 · 西漢 · 老子甲後336 · 字形 93_E540；識印固定版本字体轮廓（clerical-11.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "rain",
+  "title": "雨",
+  "pinyin": "yǔ · yù",
+  "shortGloss": "雨水。作动词时指下雨。",
+  "summary": "不少甲骨字例在上面画一条横线表示天空，下方用短笔画下落的雨滴。",
+  "meanings": [
+    {
+      "sourceId": "form-and-meaning",
+      "frame": 0,
+      "id": "definition",
+      "label": "释义",
+      "gloss": "雨水。作动词时指下雨。"
+    },
+    {
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "今日雨",
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "「雨」在「今日雨」里作动词，意思是今天下雨。",
+      "examples": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "aliases": [
+    "雨",
+    "yǔ · yù",
+    "yu",
+    "yǔ",
+    "yù",
+    "雨滴",
+    "雨水",
+    "下雨",
+    "今日雨"
+  ],
+  "parts": [
+    "雨"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "materialIds": [
+    "《甲骨文合集》9757",
+    "《甲骨文合集》14542",
+    "商代晚期 · 子雨己鼎 · 集成1717",
+    "《说文解字》 · 雨部",
+    "西漢 · 老子甲138"
+  ],
+  "witnesses": [
+    "rain-oracle",
+    "rain-bronze",
+    "rain-seal",
+    "rain-clerical"
+  ],
+  "frames": [
+    {
+      "id": "glyph-rain-oracle",
+      "title": "甲骨文里的「雨」",
+      "phase": "构形",
+      "description": "不少甲骨字例在上面画一条横线表示天空，下方用短笔画下落的雨滴。",
+      "glyph": "rain-oracle",
+      "visual": "character",
+      "shapeMarks": {
+        "glyph": "rain-oracle",
+        "ratio": 0.778,
+        "boxes": [
+          {
+            "label": "天空横线",
+            "x": 10,
+            "y": 0,
+            "w": 87,
+            "h": 12
+          },
+          {
+            "label": "下落的雨滴",
+            "x": 1,
+            "y": 50,
+            "w": 98,
+            "h": 49
+          }
+        ]
+      },
+      "evidence": "《甲骨文合集》14542",
+      "sourceIds": [
+        "artifact-rain-oracle",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-rain-bronze",
+      "title": "金文里的「雨」",
+      "phase": "字形",
+      "description": "观察商代子雨己鼎上的雨形，上部与雨点的布局可与甲骨文对照。",
+      "glyph": "rain-bronze",
+      "visual": "character",
+      "compareWith": "rain-oracle",
+      "compareCaption": "甲骨文与金文字形对照",
+      "evidence": "商代晚期 · 子雨己鼎 · 集成1717",
+      "sourceIds": [
+        "artifact-rain-bronze",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-rain-seal",
+      "title": "小篆里的「雨」",
+      "phase": "字形",
+      "description": "《说文》雨部的篆形把表示天空、云与雨滴的笔画组合起来。",
+      "glyph": "rain-seal",
+      "visual": "character",
+      "compareWith": "rain-bronze",
+      "compareCaption": "金文与小篆字形对照",
+      "evidence": "《说文解字》 · 雨部",
+      "sourceIds": [
+        "artifact-rain-seal",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "glyph-rain-clerical",
+      "title": "隶书里的「雨」",
+      "phase": "字形",
+      "description": "西汉帛书《老子》甲本的雨字，用笔和小篆不同，可以比较外部轮廓及内部短笔。",
+      "glyph": "rain-clerical",
+      "visual": "character",
+      "compareWith": "rain-seal",
+      "compareCaption": "小篆与隶书字形对照",
+      "evidence": "西漢 · 老子甲138",
+      "sourceIds": [
+        "artifact-rain-clerical",
+        "form-and-meaning"
+      ]
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「雨」",
+      "phase": "字义",
+      "description": "「雨」在「今日雨」里作动词，意思是今天下雨。",
+      "display": "今日雨",
+      "visual": "text",
+      "highlightChar": "雨",
+      "evidence": "《甲骨文合集》9757",
+      "citations": [
+        {
+          "label": "《甲骨文合集》9757",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "今日雨",
+      "citation": "《甲骨文合集》9757",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "今日雨"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 雨",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%9B%A8",
+      "note": "形义解说和古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》9757",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E9%9B%A8",
+      "note": "引文或释读参见所链接资料。"
+    },
+    {
+      "id": "artifact-rain-oracle",
+      "label": "《甲骨文合集》14542",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.EA49",
+      "note": "中研院小學堂字形资料 · 乙7285，《甲骨文合集》14542，字形 43.EA49"
+    },
+    {
+      "id": "artifact-rain-seal",
+      "label": "《说文解字》 · 雨部",
+      "url": "https://www.zdic.net/hans/%E9%9B%A8/xiaozhuan",
+      "note": "汉典字形资料 · 《说文解字》 · 雨部，字形 27.96E8"
+    },
+    {
+      "id": "artifact-rain-bronze",
+      "label": "商代晚期 · 子雨己鼎 · 集成1717",
+      "url": "https://www.zdic.net/hans/%E9%9B%A8/jinwen",
+      "note": "汉典字形资料 · 商代晚期 · 子雨己鼎 · 集成1717 · 字形 33_ED61；識印固定版本字体轮廓（bronze-12.woff2，slot 0）"
+    },
+    {
+      "id": "artifact-rain-clerical",
+      "label": "西漢 · 老子甲138",
+      "url": "https://www.zdic.net/hans/%E9%9B%A8/lishu",
+      "note": "汉典字形资料 · 西漢 · 老子甲138 · 字形 93_F2A1；識印固定版本字体轮廓（clerical-16.woff2，slot 0）"
     }
   ]
 }

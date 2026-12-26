@@ -1,0 +1,137 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "bird-bronze": {
+      "character": "鳥",
+      "chunk": "c036",
+      "period": 1,
+      "witnessId": "bronze-31_F674",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%B3%A5/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bird-bronze.svg",
+      "font": "archive/typography/bronze-39.woff2",
+      "fontSha256": "c4625c786767366f5150eacae497f30b79f186fcb4b7833de9d47986a484324a",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-39.woff2",
+      "fontGitBlob": "54741d20efc9aa1b77088d9bbd82fe4ee2e346b2",
+      "slot": 0,
+      "glyphName": "uni9CE5",
+      "viewBox": [
+        133.76470588235293,
+        -810.0,
+        736.2352941176471,
+        860.0
+      ],
+      "sha256": "6a1334b4fdb4024cd48f128142d38893581b6b011089927a923385ee8b43807b"
+    },
+    "bird-clerical": {
+      "character": "鳥",
+      "chunk": "c036",
+      "period": 3,
+      "witnessId": "clerical-91_F522",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%B3%A5/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bird-clerical.svg",
+      "font": "archive/typography/clerical-54.woff2",
+      "fontSha256": "421c8c425a15086326fd83883114537464736f5d23e77f2c3ebbbfef00bfd282",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-54.woff2",
+      "fontGitBlob": "878b71fe93d0aae38c6f680c0af22d7c08d12629",
+      "slot": 0,
+      "glyphName": "uni9CE5",
+      "viewBox": [
+        228.0,
+        -809.3333333333334,
+        541.0952380952381,
+        858.9333333333334
+      ],
+      "sha256": "dc78e529b59e57961b106672e07996052891ac8d893eb1c2328e05f687e92237"
+    },
+    "bird-oracle": {
+      "character": "鳥",
+      "chunk": "c036",
+      "period": 0,
+      "witnessId": "oracle-42_E076",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.E076",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bird-oracle.svg",
+      "gitBlob": "5e84e627b432f2307a6e7c229b54121835da1425",
+      "sha256": "8cedf1efa4044f66fc5d5e9aac81eb861c80708df29cfceb400efbcd7b1a7a0f"
+    },
+    "bird-seal": {
+      "character": "鳥",
+      "chunk": "c036",
+      "period": 2,
+      "witnessId": "seal-27_9CE5",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%B3%A5/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bird-seal.svg",
+      "gitBlob": "a4b4e2dd19246ec3714943edf853c6d7a1b00506",
+      "sha256": "0abab18b0d00876f59e2b4715c40bf6ec95a25e79e7908509fe3c6371eb3f5a6"
+    },
+    "cauldron-bronze": {
+      "character": "鼎",
+      "chunk": "c036",
+      "period": 1,
+      "witnessId": "bronze-32_F181",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%BC%8E/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/cauldron-bronze.svg",
+      "font": "archive/typography/bronze-1.woff2",
+      "fontSha256": "e92fd476d45dd62d9f5d23f3f76b6996b5b55061792c2f896364f6a5dccf9535",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-1.woff2",
+      "fontGitBlob": "5982fddf558cc5199e99d1c25b512cc9b6bba8bf",
+      "slot": 0,
+      "glyphName": "uni9F0E",
+      "viewBox": [
+        113.6,
+        -808.25,
+        773.6857142857143,
+        858.25
+      ],
+      "sha256": "7da1dfbc1d43175befdd62c867d01808b65c48c013a00e053b91e5869d2d5544"
+    },
+    "cauldron-clerical": {
+      "character": "鼎",
+      "chunk": "c036",
+      "period": 3,
+      "witnessId": "clerical-92_EF96",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%BC%8E/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/cauldron-clerical.svg",
+      "font": "archive/typography/clerical-2.woff2",
+      "fontSha256": "c0d714553257417e198217eb00a019745f4e12875ed69890640a3c77289a8064",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-2.woff2",
+      "fontGitBlob": "c2f02edc65830c83a9343f2ba75b64f9b75decbe",
+      "slot": 0,
+      "glyphName": "uni9F0E",
+      "viewBox": [
+        172.85714285714286,
+        -809.6666666666666,
+        652.2857142857142,
+        859.6666666666666
+      ],
+      "sha256": "93ec9d70b0c74df0fb637a9cbc449f6359bcfd890c7a587ef929b319e87038a9"
+    },
+    "cauldron-oracle": {
+      "character": "鼎",
+      "chunk": "c036",
+      "period": 0,
+      "witnessId": "oracle-42_F068",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F068",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/cauldron-oracle.svg",
+      "gitBlob": "75a06414f536f62279bb881c47a06b6c13af0ba7",
+      "sha256": "ae26215bd16732b5f7a65096f984e707e65432d893f4aa45d002106f4a9b7256"
+    },
+    "cauldron-seal": {
+      "character": "鼎",
+      "chunk": "c036",
+      "period": 2,
+      "witnessId": "seal-27_9F0E",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%BC%8E/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/cauldron-seal.svg",
+      "gitBlob": "fca18aaf4c41268c89a62c71e7775a173351499d",
+      "sha256": "ee842ad33e3f21d3560195642ea379c90fc33d274f353048c9fd88e506ec70e7"
+    }
+  }
+}

@@ -29,7 +29,7 @@ async function setup(id,reduced=false,params=''){
  return {markup,entry,range,toggle,frames,pos,visible,doc,media,advance,complete:()=>onComplete(),running:()=>running,resets:()=>resets};
 }
 (async()=>{
- for(const id of ['water','mouth','field','gate','cart','forest','sun','moon','tree','grain','person','ox','horse','sheep']){
+ for(const id of ['water','mouth','field','gate','cart','forest','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron']){
  let a=await setup(id);
  assert.equal(a.range.valueAsNumber,0);assert.equal(a.running(),true);
  a.complete();assert.equal(a.range.valueAsNumber,1,id+' initial opener auto advances');
@@ -47,12 +47,12 @@ async function setup(id,reduced=false,params=''){
  }
  const a=await setup('field',true);assert.equal(a.running(),false);a.frames[2].fire('click');a.advance(60000);assert.equal(a.range.valueAsNumber,2);
  const b=await setup('field',false,'frame=1');assert.equal(b.range.valueAsNumber,2);b.advance(60000);assert.equal(b.range.valueAsNumber,2,'explicit chapter deep link remains paused');
- for(const id of ['sun','moon','tree','grain','person','ox','horse','sheep']){
+ for(const id of ['sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron']){
   for(const [chapter,frame] of [['glyph-'+id+'-oracle',1],['glyph-'+id+'-seal',3],['example-ancient-example',5]]){
    const linked=await setup(id,false,'chapter='+encodeURIComponent(chapter));assert.equal(linked.range.valueAsNumber,frame,id+' legacy chapter '+chapter);
    linked.advance(60000);assert.equal(linked.range.valueAsNumber,frame,'explicit legacy chapter stays paused');
   }
   const link=await setup(id,false,'example=ancient-example');assert.equal(link.range.valueAsNumber,5,id+' legacy example');
  }
- console.log('PASS reduced motion and deep links, including all eight existing lesson routes');
+ console.log('PASS reduced motion and deep links, including legacy lesson routes');
 })().catch(e=>{console.error(e);process.exitCode=1});
