@@ -1,0 +1,93 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "crowned-oracle": {
+      "character": "皇",
+      "chunk": "c020",
+      "period": 0,
+      "witnessId": "oracle-45_F2D9",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%9A%87/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/crowned-oracle.svg",
+      "font": "archive/typography/oracle-3.woff2",
+      "fontSha256": "855f053304b5c16ff2de6e39da983df8cf64eda95ef5a0d3aaa73f0676a38d64",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-3.woff2",
+      "fontGitBlob": "c2a379f0c5dd99d9d70814109d11a59e4872d563",
+      "slot": 0,
+      "glyphName": "uni7687",
+      "viewBox": [
+        204.0,
+        -810.0,
+        590.0,
+        860.0
+      ],
+      "sha256": "b7a62e040dce402ce76a1ceae8f9a6721167fa94c4e913397621895adbeacc62"
+    },
+    "crowned-bronze": {
+      "character": "皇",
+      "chunk": "c020",
+      "period": 1,
+      "witnessId": "bronze-31_E1C9",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%9A%87/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/crowned-bronze.svg",
+      "font": "archive/typography/bronze-3.woff2",
+      "fontSha256": "8b0265ea3d99c7465d3c93cb665f7d692ca844c48944e4ac356cf42c1a1b8f85",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-3.woff2",
+      "fontGitBlob": "9e82755ab8f22765a28eabc09e259784e01300e3",
+      "slot": 0,
+      "glyphName": "uni7687",
+      "viewBox": [
+        269.3333333333333,
+        -807.125,
+        461.6666666666667,
+        857.125
+      ],
+      "sha256": "70363d83758ff0b7653d321129caa2d2431cd8c793ae1ff7f8765ef735900a34"
+    },
+    "crowned-seal": {
+      "character": "皇",
+      "chunk": "c020",
+      "period": 2,
+      "witnessId": "seal-27_7687",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%9A%87/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/crowned-seal.svg",
+      "font": "archive/typography/seal-2.woff2",
+      "fontSha256": "613320ebdb6417cb98b62537ec4a279f906b851de627f2d0dcf8b67b6610906e",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+      "fontGitBlob": "eceb369bf3baf317c00f98f2b8d5fe4f53f22d40",
+      "slot": 0,
+      "glyphName": "uni7687",
+      "viewBox": [
+        226.0,
+        -810.0,
+        546.8,
+        859.3333333333334
+      ],
+      "sha256": "f5c0a183731b578d22f122e1f3e3a679826787bc52a370eb764d4ade4aa701a5"
+    },
+    "crowned-clerical": {
+      "character": "皇",
+      "chunk": "c020",
+      "period": 3,
+      "witnessId": "clerical-91_E17E",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%9A%87/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/crowned-clerical.svg",
+      "font": "archive/typography/clerical-5.woff2",
+      "fontSha256": "d93f2887d5f9705ccdb67be6ab7dd010b954369c32064713b9c46c448a07b08c",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-5.woff2",
+      "fontGitBlob": "69302622f0cc1711f6ab8856afd0be34868382bd",
+      "slot": 1,
+      "glyphName": "glyph00183",
+      "viewBox": [
+        193.875,
+        -809.8,
+        613.125,
+        858.1333333333333
+      ],
+      "sha256": "2864035798d369b13e8f0c679f5f2157a59c9c2b13c2e1b51b434cd7e8e6d5f2"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "minister-oracle": {
+      "character": "臣",
+      "chunk": "c025",
+      "period": 0,
+      "witnessId": "oracle-0219",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0219.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0219.svg",
+      "gitBlob": "3a7fe3148915d8aa3d00eda5a8c571e220fad2b7",
+      "sha256": "a99b07389741a085b83e3d0fffb3594da65f97fa7d10e63f06a57ab8c379a72f"
+    },
+    "minister-bronze": {
+      "character": "臣",
+      "chunk": "c025",
+      "period": 1,
+      "witnessId": "bronze-31_F145",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%87%A3/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/minister-bronze.svg",
+      "font": "archive/typography/bronze-0.woff2",
+      "fontSha256": "4c5a88d8bf3e98d9c493c5a411a0ec23a280cc4a7fc624f46d14b979e394e7ef",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+      "fontGitBlob": "72e5e99296b509807b5bcfd4140a1b5d281562fa",
+      "slot": 0,
+      "glyphName": "uni81E3",
+      "viewBox": [
+        243.97297297297297,
+        -807.5333333333333,
+        511.16988416988414,
+        857.5333333333333
+      ],
+      "sha256": "d0cbd3d73e2d9df72b2a4d36a3ee9e784d2cf174c42725ac2143f7d292c13a57"
+    },
+    "minister-seal": {
+      "character": "臣",
+      "chunk": "c025",
+      "period": 2,
+      "witnessId": "seal-27_81E3",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%87%A3/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/minister-seal.svg",
+      "font": "archive/typography/seal-0.woff2",
+      "fontSha256": "1de1995ab01707f1293b94eea7e5b433a286338cb0bf68b890860f07efe0a2bd",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+      "fontGitBlob": "60581d781993bee063d375618edc488c94b80572",
+      "slot": 0,
+      "glyphName": "uni81E3",
+      "viewBox": [
+        221.33333333333334,
+        -810.0,
+        554.2666666666667,
+        859.4
+      ],
+      "sha256": "2940a0dc04c83b5680f1b3f8aeb0306b5aaff45c529b99d8d99888a9ceddbe99"
+    },
+    "minister-clerical": {
+      "character": "臣",
+      "chunk": "c025",
+      "period": 3,
+      "witnessId": "clerical-91_F1AA",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%87%A3/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/minister-clerical.svg",
+      "font": "archive/typography/clerical-1.woff2",
+      "fontSha256": "d9befbca05d59d7d308241edeba49a1c4c34ac90c49820b8932eaf7d9e5e3475",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-1.woff2",
+      "fontGitBlob": "5e1df935485d501042f1b60fbeba2825dbe856ea",
+      "slot": 1,
+      "glyphName": "glyph00182",
+      "viewBox": [
+        70.33333333333333,
+        -698.3333333333334,
+        859.6666666666666,
+        633.2745098039215
+      ],
+      "sha256": "069f196e8095dd68769d5e8761cd242d77b39625c3b8cffbd6811cc1e557bfbc"
+    }
+  }
+}

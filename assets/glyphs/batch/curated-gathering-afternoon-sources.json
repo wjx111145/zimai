@@ -1,0 +1,82 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "gathering-birds-oracle": {
+      "character": "集",
+      "chunk": "c034",
+      "period": 0,
+      "witnessId": "oracle-0295",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0295.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0295.svg",
+      "gitBlob": "d1b6090ae4b47668dfa9c20f9928951ac162eff1",
+      "sha256": "30d45b98fa54b9d90def95ee23acd006d83a6febd93ade6374e251bdfd6a526f"
+    },
+    "gathering-birds-bronze": {
+      "character": "集",
+      "chunk": "c034",
+      "period": 1,
+      "witnessId": "bronze-31_F66E",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9B%86/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gathering-birds-bronze.svg",
+      "font": "archive/typography/bronze-4.woff2",
+      "fontSha256": "c9a45cd12254396acd1058b37cfcdc0dc4aab34b2203fef80de51a2bdb4591ac",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+      "fontGitBlob": "f53e8a41242268aab893bdd2eb5bd374a8670859",
+      "slot": 0,
+      "glyphName": "uni96C6",
+      "viewBox": [
+        186.5,
+        -808.0,
+        630.5,
+        858.0
+      ],
+      "sha256": "8fd9f061493c2b363808ff3c0adc4fd28b34d36c1511d82c01c66965d17fe240"
+    },
+    "gathering-birds-seal": {
+      "character": "集",
+      "chunk": "c034",
+      "period": 2,
+      "witnessId": "seal-27_F122",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9B%86/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gathering-birds-seal.svg",
+      "font": "archive/typography/seal-2.woff2",
+      "fontSha256": "613320ebdb6417cb98b62537ec4a279f906b851de627f2d0dcf8b67b6610906e",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+      "fontGitBlob": "eceb369bf3baf317c00f98f2b8d5fe4f53f22d40",
+      "slot": 0,
+      "glyphName": "uni96C6",
+      "viewBox": [
+        242.5,
+        -810.0,
+        513.6428571428571,
+        860.0
+      ],
+      "sha256": "608ac72b31a38a10047510d449c428c62e47c74f1854e1c80ce8162a41b01984"
+    },
+    "gathering-birds-clerical": {
+      "character": "集",
+      "chunk": "c034",
+      "period": 3,
+      "witnessId": "clerical-91_F51E",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9B%86/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gathering-birds-clerical.svg",
+      "font": "archive/typography/clerical-5.woff2",
+      "fontSha256": "d93f2887d5f9705ccdb67be6ab7dd010b954369c32064713b9c46c448a07b08c",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-5.woff2",
+      "fontGitBlob": "69302622f0cc1711f6ab8856afd0be34868382bd",
+      "slot": 0,
+      "glyphName": "uni96C6",
+      "viewBox": [
+        70.81818181818181,
+        -719.7857142857143,
+        851.3100233100233,
+        680.0210084033614
+      ],
+      "sha256": "26c294cac79e27cad63268aab2bf3cdae78ffbde689ed6a10b488020555127b5"
+    }
+  }
+}
