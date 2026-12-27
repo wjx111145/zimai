@@ -34,10 +34,24 @@ window.AncientMeaningCatalog = (() => {
     ["brightness", "brightness-oracle", "光明；明亮；天明", "日月同现，天光逐渐明亮", "构形", "form-and-meaning"],
     ["timebranch", "timebranch-oracle", "十二地支第五位；时日", "星移天转，表现时日的流逝", "字义", "form-and-meaning"],
     ["winter", "winter-oracle", "冬季；古亦表示终结", "绳索两端打结，表现结束", "构形", "form-and-meaning"],
+    ["east", "east-oracle", "东方；早期字形或表示囊袋", "装满的布囊两端束紧", "构形", "form-and-meaning"],
+    ["south", "south-oracle", "南方；古文字有乐器说", "悬钟被敲响（乐器说）", "构形", "form-and-meaning"],
+    ["north", "north-oracle", "北方；古时有相背之义", "两人各向一侧转身，背靠背", "构形", "form-and-meaning"],
+    ["summer", "summer-oracle", "夏季；华夏", "人在烈日下仰头（夏字构形说）", "构形", "form-and-meaning"],
+    ["shade", "shade-oracle", "阴天、背阴", "云遮太阳，天色转阴，鸟栖落于枝头", "字义", "weather-research"],
+    ["sunny", "sunny-oracle", "向阳、明亮；山的南面、水的北面", "阳光照亮山的向阳坡", "构形", "form-and-meaning"],
     ['water', 'waterOracle', '水', '水滴落入水面，涟漪向外扩展', '本义', 'cuhk-water']
   ]);
 
   group('meaning-scenes-body.js', [
+    ["take", "take-oracle", "拿取；取得；选取", "从器皿里拿取一条铜材", "文例示意", "ancient-example"],
+    ["prostrate", "prostrate-oracle", "趴伏；俯伏；隐藏", "人伏身贴地，犬也俯卧", "字义", "form-and-meaning"],
+    ["command", "command-oracle", "命令；使、让", "开口发令的人与跪坐聆听的人", "字义", "form-and-meaning"],
+    ["protect", "protect-oracle", "照顾；保护；保持", "成人把孩子背在身上，用手反托护稳", "字义", "form-and-meaning"],
+    ["reverse", "reverse-oracle", "相反；翻转；返回", "手从下方攀上山石突出的一角", "字义", "form-and-meaning"],
+    ["receive", "receive-oracle", "接受；承受。古代也表示交付", "交递一册文书，从一手交到另一手", "文例示意", "ancient-example"],
+    ["sideBySide", "sideBySide-oracle", "并列；比较；亲近", "两个朝向一致的人并列而行", "字义", "form-and-meaning"],
+    ["tiptoe", "tiptoe-oracle", "踮脚而立；企望", "人抬起脚跟，用脚尖站立远望", "字义", "form-and-meaning"],
     ["elderBrother", "elderBrother-oracle", "兄长", "站立的兄长开口说话", "字义", "form-and-meaning"],
     ["youngerBrother", "youngerBrother-oracle", "弟弟；年龄较小的同辈", "木柄上的绳索逐圈缠绕", "构形", "form-and-meaning"],
     ["old", "old-oracle", "年老；老人", "长者拄杖徐行", "字义", "form-and-meaning"],
@@ -78,6 +92,26 @@ window.AncientMeaningCatalog = (() => {
   ]);
 
   group('meaning-scenes-archive.js', [
+    ["minister", "minister-oracle", "臣子；君主的臣属。", "人物张大眼睛，观察眼形并转成竖向构形", "构形", "form-and-meaning"],
+    ["arrow", "arrow-oracle", "箭矢；也用作誓言之义。", "陈列的古代箭矢缓缓转到竖立的轮廓", "构形", "form-and-meaning"],
+    ["ancient-ge", "ancient-ge-oracle", "古代兵器名；后来也用来指战争。", "陈列的古代戈器形，光线掠过横伸的轮廓", "构形", "form-and-meaning"],
+    ["spoon", "spoon-oracle", "古代取食的匙；也用来指匕首。", "手持古代饭匙从盛食器舀取谷物", "字义", "form-and-meaning"],
+    ["axe", "axe-oracle", "斧头；砍伐或劈木的工具。古代也曾用作兵器。", "木工在木块旁挥斧，劈开木料", "构形", "form-and-meaning"],
+    ["fine-silk", "fine-silk-oracle", "细丝；许多与丝线有关的字的部件。", "手将细丝理成一束", "构形", "form-and-meaning"],
+    ["silk", "silk-oracle", "蚕吐出的细丝；也泛指纤细的线。", "两束蚕丝被理顺，垂在一起", "构形", "form-and-meaning"],
+    ["strength", "strength-oracle", "力气；力量；能力。", "农人踏农具入土，借助身体力量撬动泥土", "构形", "form-and-meaning"],
+    ["divination", "divination-oracle", "古时指贞卜；后也指坚守正道。", "卜兆旁陈列鼎器，手检视卜骨裂纹", "构形", "form-and-meaning"],
+    ["show", "show-oracle", "显示、使人知晓；早期也是神事相关字。", "祭祀场景中的木制牌位，人物置奉供器", "构形", "form-and-meaning"],
+
+    ["sacrifice","sacrifice-oracle","向神灵、祖先献祭","双手将祭品放到祖先祭台","构形","cuhk-sacrifice"],
+    ["separate","separate-oracle","分解、离析；后来也指解除、解释","双手将牛角形部件分开","构形","cuhk-separate"],
+    ["beauty","beauty-oracle","美好、好看，也可指美味","人物佩戴羽饰，作为古字构形的一种解释","构形","cuhk-beauty"],
+    ["present-offering","present-offering-oracle","向人或神灵呈献礼物","双手捧礼物呈给对方","字义","cuhk-present-offering"],
+    ["household","household-oracle","家居、家庭，也指一家人","屋下圈养着猪","构形","cuhk-household"],
+    ["beast","beast-oracle","野兽、兽类，古文字也用作狩猎","猎人与身前的猎犬一起入林","构形","cuhk-beast"],
+    ["livestock","livestock-oracle","畜养、饲养；读 chù 时指牲畜","圈栏中拴养的马低头吃草","构形","cuhk-livestock"],
+    ["drive-horse","drive-horse-oracle","驱赶、驱使；古书中多指策马行进","车夫持缰驱动马前进","构形","cuhk-drive-horse"],
+    ["single-bird","single-bird-oracle","一只；单独","手掌托住一只小鸟","构形","cuhk-single-bird"],
     ["single-door", "single-door-oracle", "一扇门；人家、住户。", "屋门开启，露出门后的景物", "字义", "form-and-meaning"],
     ["dipper", "dipper-oracle", "长柄舀器；容量单位；北斗星。", "长柄勺舀起水", "字义", "form-and-meaning"],
     ["wine-jar", "wine-jar-oracle", "古代盛酒器；地支第十位。", "大口酒尊", "字义", "form-and-meaning"],
@@ -123,6 +157,13 @@ window.AncientMeaningCatalog = (() => {
     ["qin","qin-oracle","舂禾","双手持杵舂捣谷物的构形示意","构形","form-and-meaning"],
     ["split-wood","split-wood-oracle","劈柴","斧刃向下劈开木柴","本义","form-and-meaning"],
     ["ruo","ruo-oracle","理发","跪坐人物抬手理顺头发的构形示意","构形","form-and-meaning"],
+    ["fishing-net","fishing-net-oracle","捕鱼","双手提起网兜，网中捕得鱼","本义","form-and-meaning"],
+    ["discard","discard-oracle","丢弃","手倾倒筐中的破碎旧物","字义","form-and-meaning"],
+    ["fodder","fodder-oracle","割草","双手束住草秆并以刈具割取，收成一把草料","本义","form-and-meaning"],
+    ["pear-tree","pear-tree-oracle","杜梨","春风中的杜梨树，枝上盛开白花","字书义","form-and-meaning"],
+    ["wolfberry","wolfberry-oracle","枸杞","细枝窄叶之间垂着枸杞果","字书义","form-and-meaning"],
+    ["jujube","jujube-oracle","枣树","带刺的枝条上挂着圆长枣果，随风轻摆","本义","form-and-meaning"],
+    ["parasol-tree","parasol-tree-oracle","桐树","梧桐高大的树冠与宽大掌裂叶随风轻摆","字义","form-and-meaning"],
     ['holding', 'holding-oracle', '执持', '手伸向禾秆，握住并提起', '构形', 'form-and-meaning']
   ]);
 

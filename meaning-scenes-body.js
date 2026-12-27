@@ -615,8 +615,255 @@
     }
   }
 
+  function transferBook(ctx,x,y,tilt) {
+    ctx.save();ctx.translate(x,y);ctx.rotate(tilt);
+    const pages=ctx.createLinearGradient(-54,-28,53,28);pages.addColorStop(0,'#d5bc86');pages.addColorStop(.5,'#efdbab');pages.addColorStop(1,'#b58a59');
+    shape(ctx,'M-53 -28 L48 -28 L56 -21 L56 29 L-47 32 L-54 23 Z',pages,'#715a3f',1.6);
+    for(let i=0;i<8;i++)shape(ctx,`M${-43+i*12} -26 l2 55`,null,'#9a744f',1.1);
+    shape(ctx,'M-54 -12 Q0 -10 55 -12 M-54 13 Q0 15 55 12',null,'#7d684d',3);
+    shape(ctx,'M-38 -18 l0 -4 M-15 -20 l0 4 M9 -18 l1 -5 M33 -20 l0 4',null,'#7e6345',1.2);
+    ctx.restore();
+  }
+  function lowerTransferHand(ctx,x,y,closed=true) {
+    ctx.save();ctx.translate(x,y);
+    shape(ctx,'M-132 24 L-79 -1 L-59 19 L-66 35 L-128 55 Z','#c8b18a',ink,1.6);
+    shape(ctx,'M-74 4 L-64 -3 L-52 17 L-62 29 Z',copper,ink,1.1);
+    shape(ctx,'M-62 0 Q-54 -6 -40 -4 L-8 -9 Q4 -10 10 0 Q12 12 2 18 L-32 24 Q-46 25 -59 14 Z',skin,'#775b46',1.5);
+    // Two front fingertips support the lower edge, the other fingers stay behind the document.
+    if(closed){shape(ctx,'M-2 -2 Q10 -8 13 0 Q14 6 7 8 L-3 10 M-12 7 Q1 3 6 10 Q7 15 -4 17',null,'#98745d',1.3);}
+    else{shape(ctx,'M-31 -4 Q-9 -13 12 -8 Q19 -4 12 0 L-8 3 Q15 1 17 6 Q19 10 12 12 L-3 14 Q8 14 9 19 Q5 23 -9 24 L-31 23 Z',skin,'#98745d',1.1);}
+    shape(ctx,'M-56 4 Q-39 0 -30 9 M-39 17 L-28 20',null,'#98745d',1.1);
+    ctx.restore();
+  }
+  function upperTransferHand(ctx,x,y,closed=true) {
+    ctx.save();ctx.translate(x,y);ctx.scale(-1,-1);
+    shape(ctx,'M-132 24 L-79 -1 L-59 19 L-66 35 L-128 55 Z','#99a787',ink,1.6);
+    shape(ctx,'M-74 4 L-64 -3 L-52 17 L-62 29 Z','#c1a579',ink,1.1);
+    shape(ctx,'M-62 0 Q-54 -6 -40 -4 L-8 -9 Q4 -10 10 0 Q12 12 2 18 L-32 24 Q-46 25 -59 14 Z','#d2a481','#775b46',1.5);
+    if(closed){shape(ctx,'M-2 -2 Q10 -8 13 0 Q14 6 7 8 L-3 10 M-12 7 Q1 3 6 10 Q7 15 -4 17',null,'#98745d',1.3);}
+    else{shape(ctx,'M-31 -4 Q-9 -13 12 -8 Q19 -4 12 0 L-8 3 Q15 1 17 6 Q19 10 12 12 L-3 14 Q8 14 9 19 Q5 23 -9 24 L-31 23 Z',skin,'#98745d',1.1);}
+    shape(ctx,'M-56 4 Q-39 0 -30 9 M-39 17 L-28 20',null,'#98745d',1.1);
+    ctx.restore();
+  }
+  function receive(ctx,t,showContext) {
+    if(showContext)backdrop(ctx);
+    const q=Math.max(0,Math.min(1,(t-.3)/2.1));
+    const pass=q*q*(3-2*q), release=settle(Math.max(0,t-1.55),1.1);
+    const x=242+106*pass,y=155-10*Math.sin(Math.PI*pass);
+    const lowerX=x-32-59*release,upperX=x+33+108*(1-settle(Math.max(0,t-.30),1.22));
+    lowerTransferHand(ctx,lowerX,y+28,release<.55);
+    upperTransferHand(ctx,upperX,y-26,t>1.20);
+    transferBook(ctx,x,y,.07-.12*pass);
+    // Front contact points are separate from the palm contours so ownership of
+    // a single carried object reads during the hand-over, not as a handshake.
+    if(release<.66){ctx.save();ctx.globalAlpha=Math.min(1,(.66-release)*8);shape(ctx,`M${lowerX-1} ${y+28} q12 -14 23 -13 q8 2 4 8 l-16 10 Z`,skin,'#775b46',1.1);ctx.restore();}
+    if(t>1.10){ctx.save();ctx.globalAlpha=Math.min(1,(t-1.10)*6);shape(ctx,`M${upperX+2} ${y-27} q-19 4 -23 13 q1 7 9 4 l19 -9 Z`,'#d2a481','#775b46',1.1);ctx.restore();}
+  }
+
+  function sideBySide(ctx,t,showContext) {
+    if(showContext){backdrop(ctx,true);shape(ctx,'M112 202 Q288 198 507 205 M106 217 Q287 214 521 221 M124 251 Q290 246 520 252 M122 270 Q292 265 535 272',null,'#a58d6255',1.2);}
+    // The same right-facing orientation and two distinct parallel paths remain
+    // present without decorative context, matching the two person shapes.
+    ctx.save();ctx.translate(510,18);ctx.scale(-.72,.72);person(ctx,t,false);ctx.restore();
+    ctx.save();ctx.translate(590,63);ctx.scale(-.72,.72);person(ctx,t+.12,false);ctx.restore();
+  }
+
+  function tiptoe(ctx,t,showContext) {
+    if(showContext){backdrop(ctx,true);ellipse(ctx,302,251,52,4,'#101c1680');shape(ctx,'M415 218 L456 181 L477 202 L510 164 L551 217',null,'#83947360',1.8);}
+    const rise=settle(t,1.55), lift=14*rise, sway=1.5*Math.sin(t*2);
+    // The toes are the fixed pivot, while heels rise. The lower-leg contour
+    // follows each lifted ankle instead of sliding through the floor.
+    for(const [dx,dy,color] of [[-12,-2,'#a99675'],[4,0,'#d7c3a1']]){
+      const toeX=306+dx,toeY=250+dy,theta=.05+.48*rise;
+      const ax=toeX-31*Math.cos(theta), ay=toeY-31*Math.sin(theta);
+      shape(ctx,`M${284+dx} ${165-lift} l22 -2 Q${ax+13} ${ay-22} ${ax+8} ${ay-7} L${ax-8} ${ay-7} Q${ax-12} ${ay-29} ${284+dx} ${165-lift} Z`,color,ink,1.5);
+      ctx.save();ctx.translate(toeX,toeY);ctx.rotate(theta);
+      shape(ctx,'M-8 -4 Q-20 -9 -29 -15 Q-39 -16 -39 -6 L-41 1 Q-36 7 -13 6 L3 4 Q8 0 2 -3 Z','#655849',ink);
+      shape(ctx,'M-38 1 L1 3',null,'#d7c39f',1.1);ctx.restore();
+    }
+    ctx.save();ctx.translate(287+sway,165-lift);
+    shape(ctx,'M-19 -60 Q-8 -72 14 -61 L22 7 Q1 16 -25 7 L-29 -35 Z',bone,ink,1.6);
+    shape(ctx,'M-25 -20 Q0 -12 19 -21 L20 -13 Q1 -5 -24 -12 Z',copper,ink);
+    shape(ctx,'M-15 -57 L13 -28 M-15 -9 L-17 4 M7 -8 L10 8',null,'#9c8868',1.3);
+    profileHead(ctx,-3,-89,.83);
+    // One arm bends toward the brow to look into the distance.
+    const handY=-48-34*rise;
+    shape(ctx,`M5 -56 Q17 -58 24 -47 L34 ${handY+14} L48 ${handY+2} L42 ${handY-7} L26 ${handY+1} L15 -42 Z`,'#c7b897',ink,1.5);
+    ellipse(ctx,47,handY-1,7,5,skin);
+    ctx.restore();
+  }
+
+  function commandSubject(ctx,t) {
+    ctx.save();ctx.translate(163,-34);ctx.scale(.46,.46);mouth(ctx,t,false);ctx.restore();
+    ctx.save();ctx.translate(30,0);kneelingFigure(ctx,t);ctx.restore();
+  }
+  function command(ctx,t,showContext) {
+    if(!showContext){commandSubject(ctx,t);return;}
+    backdrop(ctx,true);
+    const rise=settle(t,1.2), talk=.6+.35*Math.sin(t*5);
+    const out=Math.max(0,Math.min(1,(t-1.95)/.55)),inValue=Math.max(0,Math.min(1,(t-2.26)/.65));
+    const contextAlpha=1-out*out*(3-2*out),focus=inValue*inValue*(3-2*inValue);
+    if(contextAlpha>0) {
+      ctx.save();ctx.globalAlpha=contextAlpha;ellipse(ctx,169,249,56,4,'#0f191577');ellipse(ctx,419,250,72,4,'#0f191577');
+      // Same figure anatomy as the original person scene, with a distinct
+      // official garment, open speaking mouth and a raised arm.
+      ctx.save();ctx.translate(174,164);
+      walkingLeg(ctx,.08,0,'#a49271');ctx.save();ctx.translate(-13,1);walkingLeg(ctx,-.10,0,'#c6b597');ctx.restore();
+      shape(ctx,'M-20 -62 Q-4 -69 15 -59 L25 11 Q0 21 -27 11 L-28 -35 Z','#b8b99a',ink,1.5);
+      shape(ctx,'M-27 -24 Q1 -17 20 -24 L23 -16 Q0 -9 -26 -16 Z',copper,ink,1.3);
+      shape(ctx,'M-16 -57 Q-4 -37 20 -18 M-20 -11 L-18 8 M5 -10 L9 13',null,'#8e9277',1.4);
+      profileHead(ctx,-4,-92,.9);
+      const dx=25+17*rise;
+      shape(ctx,`M-12 -50 Q-23 -44 -12 -26 L14 -20 L${dx} -37 L${dx-5} -46 L10 -34 L0 -50 Z`,bone,ink,1.3);
+      ellipse(ctx,dx,-41,7,5,skin);
+      ellipse(ctx,14,-81,2.8,1.3+talk*1.7,ink);
+      ctx.restore();
+      ctx.save();ctx.translate(711,0);ctx.scale(-1,1);kneelingFigure(ctx,t);ctx.restore();
+      // Sound arcs emanate from the speaker's real mouth and terminate before the listener.
+      ctx.save();ctx.globalAlpha=.56+.34*talk;
+      for(let i=0;i<3;i++){let x=217+i*17;shape(ctx,`M${x} ${79-i*7} Q${x+11} 94 ${x} ${110+i*7}`,null,copper,1.8);}
+      ctx.restore();ctx.restore();
+    }
+    if(focus>0){ctx.save();ctx.globalAlpha=focus;commandSubject(ctx,t);ctx.restore();}
+  }
+
+  function protect(ctx,t,showContext) {
+    const phase=t*3.5, bob=2*Math.sin(phase), step=.16*Math.sin(phase);
+    if(showContext){backdrop(ctx,true);ellipse(ctx,300,250,94,5,'#0f191566');}
+    ctx.save();ctx.translate(312,164-bob);
+    walkingLeg(ctx,step,.06,'#a89476');ctx.save();ctx.translate(-11,0);walkingLeg(ctx,-step,.12,'#d2bda1');ctx.restore();
+    // Child appears behind the adult's shoulder, in a cloth carrier.
+    shape(ctx,'M-76 -53 Q-73 -72 -54 -72 Q-35 -65 -25 -46 L-33 -15 Q-49 1 -68 -12 L-76 -31 Z','#b6bfa0',ink,1.7);
+    shape(ctx,'M-75 -32 Q-58 -11 -35 -18 M-66 -57 L-50 -32 M-54 -18 L-47 -6',null,'#79856c',1.5);
+    profileHead(ctx,-61,-78,.60);
+    // Adult body naturally occludes the child carrier's front edge.
+    shape(ctx,'M-20 -63 Q-8 -72 12 -61 Q21 -44 27 9 Q0 18 -27 9 L-29 -34 Z',bone,ink,1.6);
+    shape(ctx,'M-27 -23 Q0 -18 23 -25 L24 -15 Q0 -7 -27 -15 Z',copper,ink,1.4);
+    shape(ctx,'M-16 -59 Q-5 -43 13 -26 M-14 -7 L-17 9 M9 -9 L11 13',null,'#9c8a6c',1.3);
+    // Carrier ties visibly follow the shoulder and chest, not a detached infant.
+    shape(ctx,'M-39 -49 Q-13 -64 14 -48 L24 -31 L18 -23 L6 -38 Q-16 -56 -39 -42 Z','#879773',ink,1.2);
+    shape(ctx,'M-53 -19 L-27 -16 L-13 -40',null,'#9cab82',7);
+    profileHead(ctx,-4,-91,.85);
+    const up=2.5*Math.sin(t*3.2);
+    // Caregiver's arm reaches behind and supports the carrier from below.
+    shape(ctx,`M-13 -52 Q-26 -58 -28 -43 L-32 -22 L-52 ${-10+up} L-59 ${-15+up} L-53 ${-23+up} L-41 -27 L-40 -46 Z`,'#c6b99b',ink,1.4);
+    ellipse(ctx,-56,-18+up,8,5,skin);
+    shape(ctx,`M-58 ${-16+up} l7 -2`,null,'#97755e',1);
+    ctx.restore();
+  }
+
+  function reverse(ctx,t,showContext) {
+    if(showContext){backdrop(ctx);shape(ctx,'M81 267 L123 252 L141 257 L180 246 L216 269',null,'#97a17b57',2);}
+    const rock=ctx.createLinearGradient(110,55,310,255);rock.addColorStop(0,'#9d967d');rock.addColorStop(.6,'#756d58');rock.addColorStop(1,'#514f43');
+    // A physical cliff/ledge, not a drawn historical glyph.
+    shape(ctx,'M119 256 L108 135 L151 89 L161 43 L233 33 L286 57 L310 90 L292 112 L328 123 L311 147 L283 150 L274 196 L239 216 L232 255 Z',rock,'#c7b899',1.8);
+    shape(ctx,'M161 43 L186 81 L151 89 M186 81 L232 68 L286 57 M232 68 L253 101 L292 112 M151 89 L184 135 L145 167 L169 212 L119 256 M184 135 L231 119 L253 101 M231 119 L252 162 L283 150 M231 119 L207 183 L239 216 M169 212 L207 183',null,'#575748',1.7);
+    shape(ctx,'M233 34 L286 57 L310 90 L292 112 L328 123',null,'#e7d9b3',2.2);
+    const grip=settle(t,1.25), dx=53*(1-grip),dy=40*(1-grip);
+    ctx.save();ctx.translate(306+dx,133+dy);
+    // Sleeve and hand come diagonally up from below. Fingers bend over the
+    // protruding edge as the wrist reaches it.
+    shape(ctx,'M28 36 L109 82 L130 62 L56 10 L42 10 Z','#b8aa8b',ink,1.5);
+    shape(ctx,'M33 34 L46 8 L58 14 L45 39 Z',copper,ink);
+    shape(ctx,'M43 9 Q34 0 20 -1 L5 -7 Q-10 -15 -18 -8 Q-25 -3 -19 4 L-4 12 Q-16 18 -13 27 Q-11 34 2 31 L28 27 Z',skin,'#775b46',1.6);
+    if(grip>.72){
+      // Fingers curl down over the edge, forming actual contact at the ledge.
+      for(let i=0;i<3;i++)shape(ctx,`M${-19+i*9} -7 q-2 -12 4 -16 q6 -3 8 4 l-1 10 Z`, '#d7af8b','#775b46',1.1);
+    }else{
+      shape(ctx,'M-14 -9 L-28 -16 Q-34 -14 -31 -8 L-20 2 M-8 -9 L-18 -21 Q-24 -22 -25 -17 L-16 -5',skin,'#775b46',1.1);
+    }
+    shape(ctx,'M4 12 Q13 8 23 20 M-6 18 Q1 27 12 24',null,'#a78269',1.1);
+    ctx.restore();
+  }
+
+  function copperPiece(ctx,x,y,angle=0) {
+    ctx.save();ctx.translate(x,y);ctx.rotate(angle);
+    const metal=ctx.createLinearGradient(-24,-13,27,15);metal.addColorStop(0,'#aa8e5b');metal.addColorStop(.45,'#e2c89b');metal.addColorStop(1,'#9a754b');
+    shape(ctx,'M-29 -13 L17 -16 L30 -6 L20 10 L-24 12 L-32 1 Z',metal,'#6d563a',1.5);
+    shape(ctx,'M-32 1 L-24 12 L20 10 L30 -6 L26 4 L20 17 L-24 19 L-32 10 Z','#917247','#6d563a',1.1);
+    shape(ctx,'M-22 -6 L16 -10 M-17 1 L11 -4 M-20 15 L15 13',null,'#f1d4a074',1.4);
+    ctx.restore();
+  }
+  function take(ctx,t,showContext) {
+    if(showContext){
+      backdrop(ctx,true);
+      shape(ctx,'M135 216 L458 216 L483 238 L458 250 L135 250 L112 238 Z','#7b6246',copper,1.4);
+      ellipse(ctx,296,192,139,33,'#9a7f54');
+      ellipse(ctx,296,189,127,25,'#494b36');
+      copperPiece(ctx,216,184,-.18);copperPiece(ctx,276,191,.15);copperPiece(ctx,371,185,-.1);
+    }
+    const approach=settle(t,1.15),lift=settle(Math.max(0,t-1.17),1.55);
+    const itemX=320+82*lift,itemY=181-90*lift;
+    const hx=320+72*(1-approach)+82*lift,hy=164-60*(1-approach)-90*lift;
+    // Arm and palm approach from above/right. Only this single piece moves;
+    // the fingers are painted in front of its edge at the instant of contact.
+    ctx.save();ctx.translate(hx,hy);
+    shape(ctx,'M42 -32 L131 -57 L146 -34 L56 -9 L46 7 Z','#a5ad87',ink,1.5);
+    shape(ctx,'M42 -32 L55 -35 L62 -10 L48 -6 Z',copper,ink);
+    shape(ctx,'M45 -31 Q25 -32 11 -30 L-5 -29 Q-15 -34 -21 -28 Q-26 -20 -13 -16 L3 -12 L23 4 Q39 14 50 -10 Z',skin,'#765842',1.5);
+    shape(ctx,'M-6 -17 L11 -13 M18 -24 Q28 -17 36 -17 M30 -4 L41 -12',null,'#a88163',1.2);
+    ctx.restore();
+    if(showContext || lift>.05)copperPiece(ctx,itemX,itemY,.08-.15*lift);
+    if(!showContext && lift<=.05)copperPiece(ctx,itemX,itemY,.08);
+    ctx.save();ctx.translate(hx,hy);
+    if(approach>.72){
+      shape(ctx,'M7 -17 Q-7 -8 -4 2 Q-2 15 6 16 Q13 15 13 6 L10 -3 L19 -6 Q28 -3 29 4 Q34 16 41 9 L39 -8 L28 -19 Z',skin,'#765842',1.4);
+      shape(ctx,'M4 9 Q8 11 11 8 M35 5 L39 4',null,'#a88163',1.1);
+    }else{
+      shape(ctx,'M9 -20 L-13 -13 Q-21 -10 -17 -3 Q-13 1 -5 -6 L15 -9 M19 -16 L-2 -5 Q-9 1 -3 5 Q2 7 12 -1 L29 -5',skin,'#765842',1.3);
+    }
+    ctx.restore();
+  }
+
+  function poseLimb(ctx,a,b,c,width,color) {
+    const p=`M${a[0]} ${a[1]} Q${b[0]} ${b[1]} ${c[0]} ${c[1]}`;
+    shape(ctx,p,null,ink,width+2.3);shape(ctx,p,null,color,width);
+  }
+  function prostrateDog(ctx,t) {
+    const lower=settle(t,1.45), y=202+16*lower, breath=1.5*Math.sin(t*2.8);
+    // Tail, far paws and body overlap rather than float independently.
+    shape(ctx,`M477 ${y-6} Q502 ${y-19} 514 ${y-5} Q518 ${y+5} 508 ${y+8}`,null,'#a68b66',8);
+    shape(ctx,`M402 ${y+8} Q390 237 370 241 L394 245 L430 240 L452 244 L482 244 Q491 240 478 234 Z`,'#907b59',ink,1.5);
+    shape(ctx,`M397 ${y-5} Q420 ${y-28-breath} 452 ${y-19} Q481 ${y-17} 486 ${y+1} Q493 ${y+19} 469 239 L414 240 Q392 233 388 ${y+8} Z`,'#b89b73',ink,1.6);
+    shape(ctx,`M463 ${y-11} Q446 ${y-1} 457 226 L476 237 Q460 245 446 236 L439 222`, '#c7ad83','#6c5c45',1.2);
+    shape(ctx,`M405 ${y+5} Q387 217 386 234 L365 240 Q359 246 383 246 L409 238 L422 218 Z`,'#cbb38e',ink,1.3);
+    const hy=y+2;
+    shape(ctx,`M398 ${hy-15} Q386 ${hy-28} 374 ${hy-18} L361 ${hy-3} L341 ${hy+2} L344 ${hy+12} Q366 ${hy+19} 389 ${hy+13} Z`,'#cbad86',ink,1.5);
+    shape(ctx,`M381 ${hy-18} L392 ${hy-34} Q405 ${hy-19} 399 ${hy-4} Z`,'#9b795a',ink,1.3);
+    ellipse(ctx,345,hy+4,6,4,ink);ellipse(ctx,370,hy-5,3,3.3,ink);
+    shape(ctx,`M349 ${hy+11} Q361 ${hy+14} 369 ${hy+10} M384 ${hy+8} L392 ${hy+9}`,null,'#80664b',1.1);
+  }
+  function prostrate(ctx,t,showContext) {
+    if(showContext){backdrop(ctx,true);ellipse(ctx,206,251,118,5,'#0f191566');ellipse(ctx,429,250,91,4,'#0f191566');}
+    const b=settle(t,1.55),hx=180-48*b,hy=116+85*b, sx=207-41*b,sy=145+76*b, px=233+31*b,py=190+33*b;
+    // Interpolate landmarks of an actually connected torso, knees and arms.
+    poseLimb(ctx,[px+4,py],[px+17,235],[294,243],19,'#ad9878');
+    poseLimb(ctx,[px-5,py+4],[247+7*b,238],[281,244],21,'#d0be9c');
+    shape(ctx,'M276 241 Q291 236 299 242 L302 248 L277 250 Z','#71604b',ink);
+    shape(ctx,`M${hx+4} ${hy+12} L${sx-8} ${sy-11} L${sx-11} ${sy+2} L${hx+2} ${hy+23} Z`,skin,ink,1.4);
+    shape(ctx,`M${sx-10} ${sy-17} Q${sx+11} ${sy-23} ${px+21} ${py-11} L${px+19} ${py+13} Q${sx+2} ${sy+20} ${sx-19} ${sy+8} Z`,bone,ink,1.8);
+    shape(ctx,`M${px-6} ${py-15} L${px-14} ${py+13} L${px-6} ${py+16} L${px+1} ${py-12} Z`,copper,ink,1);
+    shape(ctx,`M${sx-7} ${sy-12} Q${sx+17} ${sy-6} ${px-14} ${py-5}`,null,'#a08b69',1.2);
+    poseLimb(ctx,[sx-3,sy+3],[sx-8,231],[110-7*b,242],15,'#c3b496');
+    ellipse(ctx,104-7*b,243,12,5,skin);
+    shape(ctx,`M${99-7*b} 241 l-8 1 M${99-7*b} 244 l-7 1`,null,'#92735a',1);
+    poseLimb(ctx,[sx-4,sy+7],[sx-27,235],[130-9*b,246],16,bone);
+    ellipse(ctx,126-9*b,246,13,5,skin);
+    shape(ctx,`M${122-9*b} 244 l-8 1 M${122-9*b} 247 l-7 1`,null,'#92735a',1);
+    ctx.save();ctx.translate(hx,hy);ctx.scale(-1,1);ctx.rotate(-.14*b);profileHead(ctx,0,0,.73);ctx.restore();
+    prostrateDog(ctx,t);
+  }
+
   window.ANCIENT_MEANING_SCENES ??= {};
   Object.assign(window.ANCIENT_MEANING_SCENES, {
+    take: scene(take),
+    prostrate: scene(prostrate),
+    command: scene(command),
+    protect: scene(protect),
+    reverse: scene(reverse),
+    receive: scene(receive),
+    sideBySide: scene(sideBySide),
+    tiptoe: scene(tiptoe),
     elderBrother: scene(elderBrother),
     youngerBrother: scene(youngerBrother),
     old: scene(old),

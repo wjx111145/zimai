@@ -46,7 +46,7 @@ const raw=level.map(h=>{
 const n=f=>raw.filter(f).length;
 const missing=raw.filter(r=>!r.modernMapped&&!r.glossMapped&&!r.curatedMeaning);
 const scenes=curated.filter(e=>w.AncientMeaningCatalog.get(e.id)).map(e=>({id:e.id,title:e.title,frames:e.frames.length,periods:e.periods,sourceCount:e.sources.length,example:!!e.examples?.length,marks:e.frames.some(f=>f.shapeMarks),hasSource:!!w.AncientMeaningCatalog.get(e.id).sourceId}));
-const approvedTemplates=new Set(['water','mouth','field','gate','cart','forest','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron','shell','bow','large','spring','earth','stone','foot','stop','again','dog','deer','elephant','turtle','bamboo','wheat','jin','tongue','cloud','evening','snow','coming','picking','holding','vermilion','bundle','cypress','millet','dawn','stars','heaven','stream','islet','lasting','work','food-vessel','wine-vessel','cloth','jade','broom','brow','body','step','woman','child','mother','father','friend','rest','brightness','timebranch','not-yet','chu','qin','rabbit','tiger','pig','bug','dragon','phoenix','chicken','it','elderBrother','youngerBrother','old','seeing','speech','winter','single-door','dipper','wine-jar','clay-jar','split-wood','ruo','sparrow','chirping']);
+const approvedTemplates=new Set(['water','mouth','field','gate','cart','forest','sun','moon','tree','grain','person','ox','horse','sheep','mountain','rain','eye','ear','heart','boat','bird','cauldron','shell','bow','large','spring','earth','stone','foot','stop','again','dog','deer','elephant','turtle','bamboo','wheat','jin','tongue','cloud','evening','snow','coming','picking','holding','vermilion','bundle','cypress','millet','dawn','stars','heaven','stream','islet','lasting','work','food-vessel','wine-vessel','cloth','jade','broom','brow','body','step','woman','child','mother','father','friend','rest','brightness','timebranch','not-yet','chu','qin','rabbit','tiger','pig','bug','dragon','phoenix','chicken','it','elderBrother','youngerBrother','old','seeing','speech','winter','single-door','dipper','wine-jar','clay-jar','split-wood','ruo','sparrow','chirping','east','south','north','receive','sideBySide','tiptoe','fishing-net','discard','fodder','pear-tree','wolfberry','fine-silk','silk','strength','divination','show','summer','shade','sunny','household','beast','livestock','drive-horse','single-bird','command','protect','reverse','jujube','parasol-tree','arrow','ancient-ge','spoon','axe','minister','take','prostrate','sacrifice','separate','beauty','present-offering']);
 const approvedAnimationHeads=raw.filter(r=>r.curatedIds.some(id=>approvedTemplates.has(id))).map(r=>r.h);
 const result={approvedAnimationCount:approvedTemplates.size,approvedAnimationHeads,hashes:Object.fromEntries(['a','b','mapping'].map(k=>[k,crypto.createHash('sha256').update(read(k)).digest('hex')])), exactHeads:n(r=>r.exact),directModern:n(r=>r.directModern),directGlossOnly:n(r=>!r.directModern&&r.directGloss),directCuratedOnly:n(r=>!r.directModern&&!r.directGloss&&r.directExplanation),directExplained:n(r=>r.directModern||r.directGloss||r.directExplanation),modernExact:n(r=>r.exact&&r.modernExact),glossExact:n(r=>r.exact&&!r.modernExact&&r.glossExact),modernMapped:n(r=>r.modernMapped),glossMappedOnly:n(r=>!r.modernMapped&&r.glossMapped),curatedOnly:n(r=>!r.modernMapped&&!r.glossMapped&&r.curatedMeaning),totalExplained:n(r=>r.modernMapped||r.glossMapped||r.curatedMeaning),mappedHeads:n(r=>r.mapped.some(h=>heads.has(h))),ambiguous:n(r=>r.ambiguous),candidateCount:missing.reduce((s,r)=>s+r.candidates.length,0),candidateHeads:[...new Set(missing.flatMap(r=>r.candidates))],missing,scenes,rows:raw};
 // Report the independent search layer separately; baseline direct counts stay
@@ -66,6 +66,23 @@ if(fs.existsSync(aliasFile)){
  result.searchAliasModern=added.filter(r=>modern.has(aliases.get(r.h))).length;
  result.searchAliasHistorical=added.length-result.searchAliasModern;
  result.directWithSearchAliases=result.directExplained+added.length;
+}
+// Optional modern dictionary-only entries are a separately attributed
+// fallback, not historical headwords or authored glosses. Respect the
+// same priority as the catalog card after new curated entries are added.
+const dictionaryIndex=path.join(__dirname,'../archive/dictionary-only/index.js');
+if(fs.existsSync(dictionaryIndex)){
+ load('archive/dictionary-only/index.js');
+ const aliases=new Map(w.ZimaiCommonSearchAliases??[]);
+ const exactCurated=new Set(curated.flatMap(e=>[e.title,...e.relations.filter(r=>r.type==='繁体').map(r=>r.label)]));
+ const dictionaryEligible=raw.filter(r=>{
+  const entry=w.ZimaiDictionaryIndex?.[r.h];
+  return entry&&!r.exact&&!r.directModern&&!r.directGloss&&!r.directExplanation&&!exactCurated.has(r.h)&&!aliases.has(r.h);
+ });
+ result.dictionaryOnlyAdditional=dictionaryEligible.length;
+ result.dictionaryOnlyExact=dictionaryEligible.filter(r=>w.ZimaiDictionaryIndex[r.h][0]===r.h).length;
+ result.dictionaryOnlyMapped=dictionaryEligible.length-result.dictionaryOnlyExact;
+ result.directWithDictionary=(result.directWithSearchAliases??result.directExplained)+dictionaryEligible.length;
 }
 fs.writeFileSync(path.join(sources,'baseline.json'),JSON.stringify(result,null,2));
 console.log(JSON.stringify({...result,missing:undefined,rows:undefined,scenes:undefined},null,2));
