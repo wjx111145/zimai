@@ -95,6 +95,30 @@ function entryCard(entry, match, lazyImage = false) {
   </a>`;
 }
 
+function dictionaryCard(record) {
+  const label = record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
+  return `<a class="entry-card" href="#/dictionary/${record.id}">
+    <div class="card-art" aria-hidden="true"><span class="glyph-character">${escapeHtml(record.head)}</span></div>
+    <div class="card-copy"><div class="card-title"><h3>${escapeHtml(record.head)}</h3></div>
+      <p>${escapeHtml(label)} · 阅读辞典原文</p></div></a>`;
+}
+
+function dictionaryPage(record, rows) {
+  const sourceUrl = head => 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=' + encodeURIComponent('=' + head);
+  return `<section class="wrap inner" aria-labelledby="dictionary-heading">
+    <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
+    <h1 id="dictionary-heading">${escapeHtml(record.head)}</h1>
+    <p class="inner-desc">${record.reference ? `辞典互见 · 「${escapeHtml(record.head)}」与「${escapeHtml(record.sourceHead)}」的原文` : `辞典释义${record.head === record.sourceHead ? '' : ` · 对应繁体「${escapeHtml(record.sourceHead)}」`}`}</p>
+    <section class="archive-definitions" aria-labelledby="dictionary-definition-heading">
+      <h2 id="dictionary-definition-heading">辞典原文</h2>
+      <ul class="archive-definition-list">${rows.map(row => `<li>
+        <h3>${escapeHtml(row[0])}${row[11] ? ` · ${escapeHtml(row[11])}` : ''}</h3>
+        <p class="archive-modern-text">${escapeHtml(row[15])}</p>
+        <p>${externalLink(sourceUrl(row[0]), '中華民國教育部《重編國語辭典修訂本》')}</p></li>`).join('')}</ul>
+      <p class="inner-desc">版本 2015_20260929 · ${externalLink('https://creativecommons.org/licenses/by-nd/3.0/tw/', 'CC BY-ND 3.0 臺灣')} · ${externalLink('archive/modern-definitions/MOE-usage.pdf', '原版授权说明')}</p>
+    </section></section>`;
+}
+
 function flowIllustration() {
   return `<div class="flow-diagram" role="img" aria-label="水字构形示意，中间是水流，两侧是水滴">
     <span class="flow-line"></span><span class="flow-drop"></span><span class="flow-drop"></span><span class="flow-drop"></span><span class="flow-drop"></span>
@@ -399,10 +423,13 @@ function renderCatalog(params) {
   function updateResults() {
     const q = normalize(input.value);
     const matched = catalogIndex.query({ q: input.value, radical: radical.value, part: part.value, period: period.value });
+    const dictionaryRecord = !radical.value && !part.value && !period.value
+      ? window.ZimaiDictionaryOnly?.lookup(input.value, archive.data, entries) : undefined;
     const heads = matched.filter(({ entry }) => entry.kind !== 'material');
     const recordCount = matched.length - heads.length;
     const found = radical.value ? [radicalGroups.get(radical.value)] : [];
     found.push(`${heads.length} 个字头`);
+    if (dictionaryRecord) found.push('1 个辞典释义入口');
     if (recordCount) found.push(`${recordCount} 条材料记录`);
     count.textContent = found.join(' · ');
     const representative = radical.value && (
@@ -416,14 +443,14 @@ function renderCatalog(params) {
     const visible = matched.slice(start, start + catalogPageSize);
     const materialHits = visible.filter(({ entry }) => entry.kind === 'material');
     const resultCard = ({ entry, match }) => entryCard(entry, match, true);
-    results.innerHTML = visible.filter(({ entry }) => entry.kind !== 'material').map(resultCard).join('');
+    results.innerHTML = (dictionaryRecord && page === 1 ? dictionaryCard(dictionaryRecord) : '') + visible.filter(({ entry }) => entry.kind !== 'material').map(resultCard).join('');
     materials.hidden = materialHits.length === 0;
     materials.querySelector('.material-results').innerHTML = materialHits.map(resultCard).join('');
     pagination.hidden = totalPages === 1;
     previousPage.disabled = page === 1;
     nextPage.disabled = page === totalPages;
     pagePosition.textContent = `第 ${page} 页，共 ${totalPages} 页`;
-    empty.hidden = matched.length !== 0;
+    empty.hidden = matched.length !== 0 || Boolean(dictionaryRecord);
   }
 
   function saveFilters() {
@@ -1001,13 +1028,15 @@ async function renderRoute({ focus = false } = {}) {
     catch (error) { if (!(error instanceof URIError)) throw error; }
   }
   let target = null;
+  let dictionaryHead;
   document.querySelectorAll('[data-nav]').forEach((link) => {
-    const active = link.dataset.nav === (section === 'entry' ? 'catalog' : section || 'home');
+    const active = link.dataset.nav === (section === 'entry' || section === 'dictionary' ? 'catalog' : section || 'home');
     if (active) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
   const archiveRoute = section === 'entry' && !entry && /^u[0-9a-f]{4,6}$/.test(entryId ?? '');
   const unidentifiedRoute = section === 'unidentified';
+  const dictionaryRoute = section === 'dictionary';
   if (section === 'catalog' || archiveRoute || unidentifiedRoute) {
     if (!archive.data) main.innerHTML = '<section class="wrap inner" aria-busy="true"><p role="status">正在载入古汉字材料…</p></section>';
     try { await archive.load(entries); }
@@ -1020,6 +1049,22 @@ async function renderRoute({ focus = false } = {}) {
   else if ((archiveRoute || unidentifiedRoute) && !archive.data) main.innerHTML = archiveError('古汉字材料暂时无法载入');
   else if (unidentifiedRoute) main.innerHTML = window.ZimaiArchiveView.unidentified(archive.data.meta.unidentifiedWitnesses ?? []);
   else if (entry) target = renderEntry(entry, params);
+  else if (dictionaryRoute) {
+    const record = window.ZimaiDictionaryOnly?.fromRoute(id);
+    dictionaryHead = record?.head;
+    if (!record) main.innerHTML = '<section class="wrap inner"><h1>找不到这个辞典条目</h1><a class="text-link" href="#/catalog">回字库查找</a></section>';
+    else {
+      main.innerHTML = '<section class="wrap inner" aria-busy="true"><p role="status">正在载入辞典释义…</p></section>';
+      try {
+        const rows = await window.ZimaiDictionaryOnly.rows(record);
+        if (revision !== routeRevision) return;
+        main.innerHTML = dictionaryPage(record, rows);
+      } catch {
+        if (revision !== routeRevision) return;
+        main.innerHTML = archiveError('辞典释义暂时无法载入');
+      }
+    }
+  }
   else if (archiveEntry) {
     if (!main.querySelector('[aria-busy]')) main.innerHTML = '<section class="wrap inner" aria-busy="true"><p role="status">正在载入这个字的材料…</p></section>';
     try {
@@ -1045,7 +1090,7 @@ async function renderRoute({ focus = false } = {}) {
   else if (section === 'entry') {
     main.innerHTML = '<section class="wrap inner"><h1>找不到这个字条</h1><p class="inner-desc"><a class="text-link" href="#/catalog">回字库查找</a></p></section>';
   } else renderHome();
-  document.title = entry || archiveEntry ? `${(entry || archiveEntry).title} · 字脉` : siteTitle;
+  document.title = entry || archiveEntry || dictionaryHead ? `${(entry || archiveEntry)?.title ?? dictionaryHead} · 字脉` : siteTitle;
   if (target) {
     revealEntryPart(target);
     return;
