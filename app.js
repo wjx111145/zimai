@@ -96,7 +96,7 @@ function entryCard(entry, match, lazyImage = false) {
 }
 
 function dictionaryCard(record) {
-  const label = record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
+  const label = record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
   return `<a class="entry-card" href="#/dictionary/${record.id}">
     <div class="card-art" aria-hidden="true"><span class="glyph-character">${escapeHtml(record.head)}</span></div>
     <div class="card-copy"><div class="card-title"><h3>${escapeHtml(record.head)}</h3></div>
@@ -104,17 +104,17 @@ function dictionaryCard(record) {
 }
 
 function dictionaryPage(record, rows) {
-  const sourceUrl = 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=' + encodeURIComponent('=' + record.sourceHead);
+  const sourceUrl = head => 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=' + encodeURIComponent('=' + head);
   return `<section class="wrap inner" aria-labelledby="dictionary-heading">
     <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
     <h1 id="dictionary-heading">${escapeHtml(record.head)}</h1>
-    <p class="inner-desc">辞典释义${record.head === record.sourceHead ? '' : ` · 对应繁体「${escapeHtml(record.sourceHead)}」`}</p>
+    <p class="inner-desc">${record.reference ? `辞典互见 · 「${escapeHtml(record.head)}」与「${escapeHtml(record.sourceHead)}」的原文` : `辞典释义${record.head === record.sourceHead ? '' : ` · 对应繁体「${escapeHtml(record.sourceHead)}」`}`}</p>
     <section class="archive-definitions" aria-labelledby="dictionary-definition-heading">
       <h2 id="dictionary-definition-heading">辞典原文</h2>
       <ul class="archive-definition-list">${rows.map(row => `<li>
         <h3>${escapeHtml(row[0])}${row[11] ? ` · ${escapeHtml(row[11])}` : ''}</h3>
         <p class="archive-modern-text">${escapeHtml(row[15])}</p>
-        <p>${externalLink(sourceUrl, '中華民國教育部《重編國語辭典修訂本》')}</p></li>`).join('')}</ul>
+        <p>${externalLink(sourceUrl(row[0]), '中華民國教育部《重編國語辭典修訂本》')}</p></li>`).join('')}</ul>
       <p class="inner-desc">版本 2015_20260929 · ${externalLink('https://creativecommons.org/licenses/by-nd/3.0/tw/', 'CC BY-ND 3.0 臺灣')} · ${externalLink('archive/modern-definitions/MOE-usage.pdf', '原版授权说明')}</p>
     </section></section>`;
 }

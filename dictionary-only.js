@@ -8,6 +8,8 @@ window.ZimaiDictionaryOnly = (() => {
     if (!/^\p{Script=Han}$/u.test(head)) return;
     const item = window.ZimaiDictionaryIndex?.[head];
     if (item) return { head, sourceHead: item[0], chunk: item[1], id: idFor(head) };
+    const xref = window.ZimaiDictionaryXrefIndex?.[head];
+    if (xref) return { head, sourceHead: xref[0], chunk: xref[1], id: idFor(head), reference: true };
   }
   function lookup(query, catalog, curated) {
     const head = String(query ?? '').trim();
@@ -28,17 +30,17 @@ window.ZimaiDictionaryOnly = (() => {
   }
   async function rows(record) {
     const chunk = record.chunk;
-    if (!/^d[0-9a-f]{2}$/u.test(chunk)) throw new Error('Invalid dictionary chunk');
+    if (!(record.reference ? /^x[0-9a-f]{2}$/u : /^d[0-9a-f]{2}$/u).test(chunk)) throw new Error('Invalid dictionary chunk');
     if (!requests.has(chunk)) requests.set(chunk, new Promise((resolve, reject) => {
       const tag = document.createElement('script');
-      tag.src = 'archive/dictionary-only/' + chunk + '.js';
+      tag.src = (record.reference ? 'archive/dictionary-xref/' : 'archive/dictionary-only/') + chunk + '.js';
       tag.onload = resolve;
       tag.onerror = () => { requests.delete(chunk); tag.remove(); reject(new Error('Dictionary data load failed')); };
       document.head.append(tag);
     }));
     await requests.get(chunk);
-    const found = window.ZimaiDictionaryRows?.[chunk]?.[record.sourceHead];
-    if (!found?.length || found.some(r => r[0] !== record.sourceHead || typeof r[15] !== 'string' || !r[15].trim())) {
+    const found = record.reference ? window.ZimaiDictionaryXrefRows?.[chunk]?.[record.head] : window.ZimaiDictionaryRows?.[chunk]?.[record.sourceHead];
+    if (!found?.length || (record.reference && found.length < 2) || found.some((r,i) => r[0] !== (record.reference && i === 0 ? record.head : record.sourceHead) || typeof r[15] !== 'string' || !r[15].trim())) {
       requests.delete(chunk);
       throw new Error('Missing source row');
     }
