@@ -1,0 +1,82 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "gui-vessel-oracle": {
+      "character": "簋",
+      "chunk": "c023",
+      "period": 0,
+      "witnessId": "oracle-0224",
+      "sourceUrl": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0224.svg",
+      "license": "CC-BY-4.0",
+      "image": "archive/illustrations/jgw-1203/0224.svg",
+      "gitBlob": "d4ab00e9d98e727a9a5ccc855027150e8441866c",
+      "sha256": "c87afe2a0eb7b812392661f078877383565c8a1cad6cd0e7cffea1e68159ece9"
+    },
+    "gui-vessel-bronze": {
+      "character": "簋",
+      "chunk": "c023",
+      "period": 1,
+      "witnessId": "bronze-32_E0E6",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%B0%8B/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gui-vessel-bronze.svg",
+      "font": "archive/typography/bronze-17.woff2",
+      "fontSha256": "211d1fab2da7c3ae8d59e2a0b80a888f23f09b7703cad04e6b62a62dc94a47bf",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-17.woff2",
+      "fontGitBlob": "7910bf2b54dd3bc7c147d4b41c2ce0259c1efab0",
+      "slot": 0,
+      "glyphName": "uni7C0B",
+      "viewBox": [
+        73.47368421052632,
+        -777.0,
+        856.5263157894736,
+        792.5714285714286
+      ],
+      "sha256": "0e96c56ad9375fc231b24f2b8278477ff4c1e32340ba35f7ce8b93d5fa1bd99f"
+    },
+    "gui-vessel-seal": {
+      "character": "簋",
+      "chunk": "c023",
+      "period": 2,
+      "witnessId": "seal-27_7C0B",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%B0%8B/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gui-vessel-seal.svg",
+      "font": "archive/typography/seal-11.woff2",
+      "fontSha256": "d63a697bbb6d9452f2cb56be3643a5c07bea8847ea0857bfc98d458f1fb932e0",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-11.woff2",
+      "fontGitBlob": "9d25768dd4b31782859e801507d1c3e7d3048973",
+      "slot": 0,
+      "glyphName": "uni7C0B",
+      "viewBox": [
+        228.0,
+        -808.0,
+        541.0,
+        858.0
+      ],
+      "sha256": "3b1815776d643a4c19f08e33e9159a9a38857a4b811330fb2f3dda415d6321f0"
+    },
+    "gui-vessel-clerical": {
+      "character": "簋",
+      "chunk": "c023",
+      "period": 3,
+      "witnessId": "clerical-92_E0D8",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%B0%8B/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gui-vessel-clerical.svg",
+      "font": "archive/typography/clerical-25.woff2",
+      "fontSha256": "45c8d3134924712d6aa8d7e21fc064be04888e7a7fb93ad03737126e18370ec8",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-25.woff2",
+      "fontGitBlob": "a62d963e9569b8eec1099e8d5f459f2a36e93bbd",
+      "slot": 0,
+      "glyphName": "uni7C0B",
+      "viewBox": [
+        73.2,
+        -733.6363636363636,
+        854.9428571428571,
+        707.6363636363636
+      ],
+      "sha256": "7ec69b6dc489440168b8eb04c942de6e7c631b8ee1b96b5418e414766764a99c"
+    }
+  }
+}

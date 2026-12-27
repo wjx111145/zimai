@@ -854,8 +854,359 @@
     prostrateDog(ctx,t);
   }
 
+  function crossedLeg(ctx,hip,knee,foot,color,shade) {
+    const [hx,hy]=hip,[kx,ky]=knee,[fx,fy]=foot;
+    shape(ctx,`M${hx-10} ${hy} Q${kx-9} ${ky-7} ${kx-8} ${ky+9} L${fx-8} ${fy-9} L${fx+8} ${fy-10} Q${kx+9} ${ky+8} ${kx+12} ${ky} L${hx+13} ${hy} Z`,color,ink,1.6);
+    shape(ctx,`M${fx-8} ${fy-12} Q${fx-1} ${fy-14} ${fx+8} ${fy-11} L${fx+20} ${fy-4} Q${fx+22} ${fy+2} ${fx+12} ${fy+3} L${fx-10} ${fy+1} Z`,shade,ink,1.2);
+    shape(ctx,`M${hx-5} ${hy+7} Q${kx} ${ky} ${fx-3} ${fy-15}`,null,'#aa926e',1.15);
+  }
+  function crossLegs(ctx,t,showContext) {
+    const f=settle(t,1.75), sway=1.4*Math.sin(t*2);
+    if(showContext){backdrop(ctx,true);ellipse(ctx,302,250,65,5,'#0d1a144d');}
+    const hipY=164;
+    const l=260+70*f,r=331-57*f;
+    crossedLeg(ctx,[285,hipY],[278+40*f,211],[l,247],'#aa9578','#71644e');
+    crossedLeg(ctx,[315,hipY],[322-45*f,210],[r,247],'#d3c1a1','#8a765a');
+    ctx.save();ctx.beginPath();ctx.rect(0,0,600,180);ctx.clip();frontFigure(ctx,300+sway,166,1,.4+.72*f,bone);ctx.restore();
+  }
+  function flank(ctx,t,showContext) {
+    if(showContext){backdrop(ctx,true);ellipse(ctx,300,250,143,4,'#101c1680');}
+    const meet=settle(t,1.4), sway=Math.sin(t*2)*1.1;
+    const left=192+12*meet,right=408-12*meet;
+    // The left and right companions approach and support the central figure.
+    // Each inner hand has its own continuous shoulder-to-hand contour.
+    frontFigure(ctx,left,183,.80,[.10,.35+1.08*meet],'#aeb997');
+    frontFigure(ctx,right,183,.80,[.35+1.08*meet,.10],'#d0b59a');
+    frontFigure(ctx,300+sway,166,1.03,[.11,.11],bone);
+    if(meet>.76){
+      // The central robe occludes the inner arms; repaint only their grasp points.
+      const a=Math.min(1,(meet-.76)*4.2);
+      ctx.save();ctx.globalAlpha=a;
+      shape(ctx,'M258 131 Q266 125 271 128 L277 137 Q273 142 268 140 L258 138 Z',skin,ink,1.15);
+      shape(ctx,'M342 131 Q334 125 329 128 L323 137 Q327 142 332 140 L342 138 Z',skin,ink,1.15);
+      shape(ctx,'M264 132 L270 136 M336 132 L330 136',null,'#99755c',1);
+      ctx.restore();
+    }
+  }
+  function sprintFootprint(ctx,x,y,opacity) {
+    ctx.save();ctx.globalAlpha*=opacity;
+    // A horizontal impression has a distinct heel, sole, ball and five toes.
+    ctx.translate(x,y);
+    const print='#c6ad87';
+    ellipse(ctx,-11,0,5.2,3.6,print);
+    shape(ctx,'M-9 -3 Q-2 -2 2 -4 Q8 -7 11 -3 Q13 1 8 4 Q3 6 -1 2 Q-6 1 -9 3 Z',print);
+    for(let i=0;i<5;i++)ellipse(ctx,11+(i===0?4:3-i*.4),-4+i*2,1.85-i*.13,1.35-i*.09,print);
+    ctx.restore();
+  }
+  function sprintLeg(ctx,hipX,hipY,bodyX,t,offset,color,far) {
+    const cycle=.8, pace=74, stride=pace*cycle, stance=.58;
+    const phase=((t/cycle+offset)%1+1)%1;
+    let relativeX, rise=0;
+    if(phase<stance){
+      // Foot location is fixed in world space during contact:
+      // d(bodyX)/dt equals stride/cycle while d(relativeX)/dt is its negative.
+      relativeX=stride*(.31-phase);
+    }else{
+      const swing=(phase-stance)/(1-stance);
+      relativeX=stride*(.31-stance)+stride*stance*(swing*swing*(3-2*swing));
+      rise=29*Math.sin(Math.PI*swing);
+    }
+    const floor=251+(far?-2:0), toeX=bodyX+relativeX+11, soleY=floor-rise;
+    const ax=toeX-15,ay=soleY-11;
+    const dx=ax-hipX,dy=ay-hipY,dist=Math.max(1,Math.hypot(dx,dy));
+    const bend=Math.sqrt(Math.max(0,42*42-Math.min(84,dist)**2*.25));
+    const kx=(hipX+ax)*.5+dy/dist*bend,ky=(hipY+ay)*.5-dx/dist*bend;
+    // Real knee/ankle linkage, with distinct thigh and calf garments.
+    shape(ctx,`M${hipX-9} ${hipY-3} Q${kx-10} ${ky-9} ${kx-9} ${ky+9} L${kx+9} ${ky+12} Q${kx+15} ${ky+2} ${hipX+10} ${hipY-2} Z`,color,ink,1.5);
+    shape(ctx,`M${kx-9} ${ky+6} Q${ax-8} ${ay-15} ${ax-8} ${ay+2} L${ax+7} ${ay+3} Q${ax+13} ${ay-17} ${kx+9} ${ky+8} Z`,far?'#a79270':'#d9c7a6',ink,1.4);
+    shape(ctx,`M${kx-4} ${ky+9} L${ax-3} ${ay-4}`,null,'#9b8766',1.1);
+    // The complete sole lies horizontally on the contact plane.
+    shape(ctx,`M${ax-8} ${ay-7} Q${ax+1} ${ay-11} ${ax+8} ${ay-2} L${toeX+4} ${soleY-6} Q${toeX+8} ${soleY-2} ${toeX+3} ${soleY} L${ax-10} ${soleY} Z`,'#655849',ink,1.3);
+    shape(ctx,`M${ax-8} ${soleY-2} L${toeX+3} ${soleY-2}`,null,'#c8ae84',1);
+  }
+  function sprint(ctx,t,showContext) {
+    const cycle=.8,pace=74,stride=pace*cycle,phase=t/cycle*Math.PI*2;
+    const x=166+pace*t,bob=2+3*Math.sin(phase*2)**2,hipY=170-bob;
+    if(showContext){backdrop(ctx,true);ellipse(ctx,x,251,50,5,'#101c1680');}
+    // Landing times determine absolute imprint locations; the older footprints
+    // never move with the runner. Keep the latest three completed footfalls.
+    let tracks=[];
+    for(let k=0;k<12;k++)for(const offset of [0,.5]){
+      const land=(k-offset)*cycle;
+      if(land<=t-.18 && land>=-.8){
+        const toe=166+pace*land+stride*.31+11;
+        if(toe<x-13&&toe>37)tracks.push({toe,land,offset});
+      }
+    }
+    tracks.sort((a,b)=>a.land-b.land);
+    for(const p of tracks.slice(-3))sprintFootprint(ctx,p.toe-12,251+(p.offset?6:-5),.64);
+    sprintLeg(ctx,x-7,hipY,x,t,.5,'#a99270',true);
+    sprintLeg(ctx,x+1,hipY,x,t,0,'#d5c4a4',false);
+    ctx.save();ctx.translate(x,hipY);ctx.rotate(.18);
+    walkingArm(ctx,.85*Math.sin(phase),'#9d886b',-12);
+    shape(ctx,'M-9 -68 L7 -67 L11 -56 L-15 -55 Z',skin,ink);
+    shape(ctx,'M-18 -62 Q-4 -68 12 -57 Q20 -35 23 10 Q-2 18 -25 8 Q-23 -23 -25 -41 Z',bone,ink);
+    shape(ctx,'M-22 -24 Q-1 -18 19 -25 L20 -18 Q3 -11 -23 -17 Z',copper,ink,1);
+    shape(ctx,'M7 -56 Q0 -44 9 -24 M-13 -15 Q-14 1 -18 6 M10 -14 Q14 -3 15 11',null,'#99886d',1.3);
+    ctx.save();ctx.translate(7,-51);ctx.rotate(-.9*Math.sin(phase));
+    shape(ctx,'M-8 -8 Q0 -14 9 -8 L12 23 L35 9 L41 17 L19 34 Q8 39 0 30 L-7 15 Z',bone,ink,1.4);
+    ellipse(ctx,39,14,7,6,skin);shape(ctx,'M35 13 L41 16',null,'#96745d',1);ctx.restore();
+    profileHead(ctx,-3,-92,.82);
+    ctx.restore();
+  }
+
+  function extend(ctx,t,showContext) {
+    if(showContext){
+      backdrop(ctx);shape(ctx,'M30 200 Q117 108 190 140 Q270 62 349 125 Q434 40 554 122 L600 190 L600 300 L0 300 Z','#485c49');
+      shape(ctx,'M59 209 Q138 119 190 147 Q263 88 338 143 Q411 78 528 142',null,'#7c8e6b60',1.8);
+    }
+    // Curving, continuous road in the hills narrows towards the far end.
+    const road=ctx.createLinearGradient(0,280,450,115);road.addColorStop(0,'#ad9873');road.addColorStop(1,'#847557');
+    shape(ctx,'M95 286 Q81 243 166 221 Q270 195 235 170 Q212 150 278 139 Q344 128 402 96 L427 100 Q364 150 292 156 Q264 163 298 187 Q353 226 245 242 Q180 252 203 286 Q150 299 95 286 Z',road,'#c8b38a',1.5);
+    shape(ctx,'M141 286 Q138 251 202 237 Q309 215 269 179 Q245 157 283 148 Q354 137 414 98',null,'#eed5a76c',1.1);
+    const r=Math.min(1,t/3.35),q=settle(t,3.35);
+    let x,y,sc;
+    if(q<.45){const u=q/.45;x=146+98*u;y=276-45*u;sc=.68-.12*u;}
+    else if(q<.76){const u=(q-.45)/.31;x=244+20*Math.sin(Math.PI*u);y=231-52*u;sc=.56-.17*u;}
+    else{const u=(q-.76)/.24;x=244+111*u;y=179-48*u;sc=.46-.06*u;}
+    // Maintain the same walking cycle, with decreasing scale as the road recedes.
+    const tt=t%2.12;
+    const internal=404-tt*38;
+    ctx.save();ctx.translate(x+internal*sc,y-246*sc);ctx.scale(-sc,sc);person(ctx,tt,false);ctx.restore();
+  }
+  function peril(ctx,t,showContext) {
+    if(showContext){backdrop(ctx);shape(ctx,'M354 221 L414 161 L454 202 L512 147 L581 221 L600 239 L600 300 L354 300 Z','#475747');shape(ctx,'M365 229 L430 186 L457 215 L514 170 L580 231',null,'#80917670',2);}
+    const rock=ctx.createLinearGradient(75,115,350,295);rock.addColorStop(0,'#a79b7f');rock.addColorStop(1,'#545044');
+    shape(ctx,'M39 169 L104 143 L161 147 L222 131 L315 142 L354 151 L342 188 L312 197 L292 237 L277 252 L261 300 L39 300 Z',rock,'#c8b79a',1.6);
+    shape(ctx,'M104 143 L134 194 L108 212 L132 246 L99 299 M161 147 L180 182 L222 169 L222 131 M180 182 L194 231 L229 238 L261 299 M222 169 L284 176 L315 142 M284 176 L262 207 L292 237 M312 197 L287 191',null,'#665d4f',1.65);
+    shape(ctx,'M42 169 L104 143 L161 147 L222 131 L315 142 L354 151',null,'#ded0a8',2);
+    const approach=settle(t,1.1), recoil=settle(Math.max(0,t-1.6),.8);
+    const x=268+44*approach-12*recoil, floor=145+(x-268)*.12;
+    if(showContext)ellipse(ctx,x,floor+4,25,3,'#26322c66');
+    ctx.save();ctx.translate(x,floor-48);ctx.rotate(.12*approach-.18*recoil);
+    ctx.scale(.62,.62);
+    walkingLeg(ctx,.06+.08*Math.sin(t*4)*(1-approach),.04,'#ac9875');ctx.save();ctx.translate(-9,0);walkingLeg(ctx,-.12,.04,'#d3c2a1');ctx.restore();
+    shape(ctx,'M-18 -62 Q-4 -69 12 -57 Q20 -35 23 10 Q-2 18 -25 8 Q-23 -23 -25 -41 Z',bone,ink,1.5);
+    shape(ctx,'M-22 -24 Q-1 -18 19 -25 L20 -18 Q3 -11 -23 -17 Z',copper,ink,1);
+    ctx.save();ctx.translate(-2,-88);ctx.rotate(.18*approach-.08*recoil);profileHead(ctx,0,0,.84);ctx.restore();
+    const ay=-56-13*approach+20*recoil;
+    shape(ctx,`M-6 -55 Q-15 -47 -8 -26 L17 -14 L29 ${ay+11} L23 ${ay+3} L12 -28 L1 -44 Z`,'#c6b593',ink,1.5);
+    ellipse(ctx,27,ay+8,7,5,skin);
+    ctx.restore();
+    // A very clear visible drop, without an invented fall.
+    if(showContext)shape(ctx,'M339 190 L326 219 L302 255',null,'#191f1b80',1.6);
+  }
+  function groupBow(ctx,x,y,bow,color,detail=0) {
+    ctx.save();ctx.translate(x,y);ctx.scale(.79,.79);
+    walkingLeg(ctx,.04,0,'#ad9576');ctx.save();ctx.translate(-11,0);walkingLeg(ctx,-.08,0,'#cdb89a');ctx.restore();
+    ctx.save();ctx.rotate(.46*bow);
+    shape(ctx,'M-21 -64 Q-6 -71 13 -57 L25 10 Q0 19 -28 10 L-28 -34 Z',color,ink,1.6);
+    shape(ctx,'M-25 -23 Q0 -16 22 -23 L23 -15 Q0 -8 -26 -15 Z',copper,ink,1.2);
+    shape(ctx,'M-17 -58 Q-2 -42 16 -28 M-12 -8 L-16 7',null,'#948869',1.2);
+    profileHead(ctx,-3,-92,.85);
+    if(detail)shape(ctx,'M-22 -111 Q-5 -123 13 -110 L16 -104 Q-3 -110 -22 -103 Z',detail,ink,1.1);
+    // Both hands remain joined as the torso bends in the greeting.
+    shape(ctx,'M-13 -51 Q-27 -46 -13 -31 L17 -23 L40 -33 L34 -42 L16 -37 L2 -45 Z',bone,ink,1.5);
+    ellipse(ctx,39,-37,7.8,5.8,skin);ellipse(ctx,32,-40,6.4,4.7,skin);
+    shape(ctx,'M34 -38 L42 -35',null,'#8f7053',1);
+    ctx.restore();ctx.restore();
+  }
+  function allTogether(ctx,t,showContext) {
+    if(showContext){backdrop(ctx,true);ellipse(ctx,268,249,172,5,'#101c164d');}
+    const rise=settle(t,.85),bow=rise*(.72+.22*Math.sin(t*2.4));
+    // Three distinct guests bow together in response to the host; the group
+    // action, not a speculative original character form, illustrates "all".
+    groupBow(ctx,133,183,bow,'#b8b99d','#987b50');
+    groupBow(ctx,247,183,bow,'#dfceb0');
+    groupBow(ctx,361,183,bow,'#bda58d','#b4a078');
+    if(showContext){
+      ctx.save();ctx.translate(950,0);ctx.scale(-1,1);groupBow(ctx,463,183,.12,'#9aab8a');ctx.restore();
+    }
+  }
+
+  function woodFigure(ctx,x,y,rotation) {
+    ctx.save();ctx.translate(x,y);ctx.rotate(rotation);
+    const wood=ctx.createLinearGradient(-18,-80,28,82);wood.addColorStop(0,'#b99365');wood.addColorStop(.5,'#debb8d');wood.addColorStop(1,'#966f4b');
+    shape(ctx,'M-13 8 L-17 38 L-28 76 L-9 80 L7 47 L13 16 L19 41 L23 79 L40 80 L36 42 L27 7 Z',wood,'#7c563b',1.5);
+    shape(ctx,'M-13 -53 Q0 -65 13 -56 L25 -23 L42 -5 Q46 2 40 7 L34 7 L14 -11 L9 13 Q-8 17 -23 8 L-19 -29 Z',wood,'#7c563b',1.6);
+    shape(ctx,'M-7 -78 Q-9 -96 6 -99 Q22 -100 26 -84 L26 -77 L34 -69 L25 -66 Q24 -53 12 -53 L1 -59 L-6 -68 Z',wood,'#7c563b',1.6);
+    shape(ctx,'M14 -83 L23 -83 M16 -61 L23 -63 M-2 -72 Q-7 -79 -3 -83 M-10 -47 Q4 -34 13 -13 M-11 -5 L13 -2 M-14 26 L-16 52 M26 24 L29 57',null,'#876445',1.5);
+    shape(ctx,'M-1 -92 Q12 -96 22 -89 M-2 -43 Q9 -36 12 -22 M-18 62 L-24 75 M24 68 L35 76',null,'#f0d3a38c',1.8);
+    ctx.restore();
+  }
+  function transformFigure(ctx,t,showContext) {
+    if(showContext){
+      backdrop(ctx,true);shape(ctx,'M149 247 L450 247 L474 257 L450 269 L149 269 L127 257 Z','#937451',copper,1.5);
+      shape(ctx,'M149 254 L450 254 M172 261 L426 261',null,'#bda17b80',1.2);
+    }
+    const turn=Math.PI*settle(Math.max(0,t-.25),1.8);
+    const y=165-18*Math.sin(turn*.5);
+    woodFigure(ctx,238,167,0);
+    // The small model—not a real ancient scene—is turned in the hand.
+    woodFigure(ctx,365,y,turn);
+    if(showContext){
+      ctx.save();ctx.translate(365,y);
+      shape(ctx,'M37 -28 L132 -57 L148 -34 L50 -5 L41 12 Z','#b4a788',ink,1.5);
+      shape(ctx,'M39 -27 L52 -32 L62 -7 L48 -4 Z',copper,ink);
+      shape(ctx,'M44 -22 Q30 -29 17 -16 L2 -9 Q-7 -3 2 5 L16 4 Q20 23 32 26 L45 17 Z',skin,'#775b46',1.5);
+      shape(ctx,'M6 -8 L18 -7 M20 6 Q24 14 32 16',null,'#9e795b',1.2);
+      ctx.restore();
+    }
+  }
+
+  function toddler(ctx,x,y,t) {
+    const stride=.24*Math.sin(t*5.2),lift=Math.max(0,Math.sin(t*5.2))*5;
+    ctx.save();ctx.translate(x,y-lift);
+    // First small steps: feet remain broad and anatomically linked to the legs.
+    for(let k of [-1,1]){
+      ctx.save();ctx.translate(k*13,17);ctx.rotate(stride*k);
+      shape(ctx,'M-9 -4 Q0 -8 9 -4 L9 29 Q13 35 17 35 Q20 42 11 43 L-9 41 Q-14 37 -9 31 Z',skin,ink,1.2);
+      ctx.restore();
+    }
+    shape(ctx,'M-12 -28 Q1 -35 13 -28 L24 -11 Q29 4 22 24 Q0 31 -23 24 Q-29 6 -24 -11 Z',bone,ink,1.6);
+    shape(ctx,'M-10 -28 Q0 -17 13 -28 M-16 15 Q0 22 18 14',null,'#a39173',1.2);
+    // Child's left hand connects to caregiver's hand at the same location.
+    shape(ctx,'M-17 -17 Q-27 -26 -39 -21 L-50 -32 Q-54 -36 -58 -31 Q-61 -26 -54 -19 L-39 -8 L-23 -7 Z',skin,ink,1.4);
+    shape(ctx,'M19 -17 Q36 -22 46 -34 Q53 -41 58 -36 Q62 -31 53 -24 L33 -11 L23 -6 Z',skin,ink,1.4);
+    ellipse(ctx,-4,-52,27,31,skin);
+    shape(ctx,'M-29 -49 Q-36 -74 -13 -81 Q11 -87 23 -69 L23 -57 Q12 -68 2 -67 Q-10 -57 -28 -58 Z',shadow,ink,1.2);
+    ellipse(ctx,-15,-51,2.6,3.2,ink);ellipse(ctx,5,-51,2.6,3.2,ink);
+    shape(ctx,'M-9 -39 Q-1 -35 6 -39 M-6 -49 L-8 -43 L-4 -43',null,'#8d6951',1.2);
+    ctx.restore();
+  }
+  function nurture(ctx,t,showContext) {
+    if(showContext){backdrop(ctx,true);ellipse(ctx,296,250,116,5,'#0f191566');}
+    const pace=settle(t,2.1), childX=357+17*pace, childY=190;
+    // Caregiver kneels on the floor and extends both hands to steady a toddler.
+    ctx.save();ctx.translate(233,210);
+    shape(ctx,'M-12 7 Q4 17 36 8 Q58 10 73 23 L71 33 L17 35 Q-8 33 -20 19 Z','#b5a286',ink,1.5);
+    shape(ctx,'M-13 23 Q-27 22 -32 29 Q-37 37 -21 40 L14 39 L21 33 Z','#8a7659',ink,1.2);
+    shape(ctx,'M-16 -65 Q0 -75 21 -48 L36 -2 Q58 6 59 20 Q35 35 7 27 Q-14 24 -24 12 L-22 -34 Z',bone,ink,1.6);
+    shape(ctx,'M-21 -10 Q5 -1 26 -10 L30 -3 Q7 10 -19 -3 Z',copper,ink,1.2);
+    profileHead(ctx,-9,-92,.88);
+    const handX=childX-233-54, handY=childY-210-30-5*Math.max(0,Math.sin(t*5.2));
+    shape(ctx,`M-13 -53 Q-26 -47 -13 -30 L24 -25 L${handX} ${handY+3} L${handX-4} ${handY-7} L28 -38 L3 -49 Z`,'#d5c6a7',ink,1.5);
+    ellipse(ctx,handX,handY-2,7.5,5.3,skin);
+    shape(ctx,`M${handX-6} ${handY-5} l7 3`,null,'#96715a',1);
+    ctx.restore();
+    toddler(ctx,childX,childY,t);
+  }
+
+  function catchWalker(ctx,x,phase,color,reach=0) {
+    const stride=.46*(1-reach),bob=4*Math.abs(Math.sin(phase))*(1-reach);
+    ctx.save();ctx.translate(x,164-bob);
+    walkingLeg(ctx,-stride*Math.sin(phase),.65*Math.max(0,Math.cos(phase))*(1-reach),'#a99270');
+    walkingArm(ctx,.45*Math.sin(phase)*(1-reach),'#a19172');
+    walkingLeg(ctx,stride*Math.sin(phase),.65*Math.max(0,-Math.cos(phase))*(1-reach),'#d5c4a4');
+    shape(ctx,'M-18 -62 Q-4 -68 12 -57 Q20 -35 23 10 Q-2 18 -25 8 Q-23 -23 -25 -41 Z',color,ink,1.6);
+    shape(ctx,'M-22 -24 Q-1 -18 19 -25 L20 -18 Q3 -11 -23 -17 Z',copper,ink,1.2);
+    shape(ctx,'M7 -56 Q0 -44 9 -24 M-13 -15 L-18 6 M8 -13 L12 10',null,'#99886d',1.3);
+    profileHead(ctx,-2,-90,.85);
+    if(reach>.04){
+      const hx=11+38*reach,hy=-18-33*reach;
+      shape(ctx,`M-12 -58 Q-23 -51 -10 -38 L12 -26 L${hx} ${hy+3} L${hx-3} ${hy-7} L17 -39 L1 -56 Z`,bone,ink,1.5);
+      ellipse(ctx,hx,hy-2,7.5,5.6,skin);shape(ctx,`M${hx-3} ${hy} l6 -2`,null,'#98745b',1);
+    }else walkingArm(ctx,-.47*Math.sin(phase),color,-3);
+    ctx.restore();
+  }
+  function catchUp(ctx,t,showContext) {
+    if(showContext){backdrop(ctx,true);shape(ctx,'M105 258 Q313 251 506 257',null,'#c5a67d33',1.2);}
+    const pursuit=settle(t,3.1), touch=settle(Math.max(0,t-1.75),1.3);
+    const aheadX=294+88*pursuit, behindX=129+189*pursuit;
+    if(showContext){ellipse(ctx,aheadX,251,45,4,'#0f191555');ellipse(ctx,behindX,251,45,4,'#0f191555');}
+    catchWalker(ctx,aheadX,t*5.1,'#adbb9a',0);
+    catchWalker(ctx,behindX,t*8.4,bone,touch);
+  }
+
+  function supportLift(ctx,t,showContext) {
+    const lift=settle(Math.max(0,t-.30),1.55),adultY=178-14*lift,childY=198-44*lift;
+    if(showContext){backdrop(ctx,true);ellipse(ctx,300,250,79,4,'#0f191566');}
+    // Adult's knees extend as the small person is lifted.  Draw the body first.
+    crossedLeg(ctx,[281,adultY],[271,218],[273,247],'#a99375','#71644e');
+    crossedLeg(ctx,[320,adultY],[328,218],[330,247],'#d4c1a1','#807058');
+    ctx.save();ctx.translate(300,adultY);
+    shape(ctx,'M-9 -82 L9 -82 L13 -69 L-13 -69 Z',skin,ink);
+    shape(ctx,'M-15 -73 Q-29 -71 -35 -61 L-27 2 L-29 15 Q0 21 29 15 L27 2 L35 -61 Q26 -71 15 -73 L0 -57 Z',bone,ink,1.8);
+    shape(ctx,'M-29 -14 Q0 -6 28 -14 L29 -5 Q0 3 -28 -5 Z',copper,ink);
+    shape(ctx,'M-13 -69 L13 -35 M-20 -4 L-16 11 M15 -4 L19 12',null,'#aa9677',1.4);
+    shape(ctx,'M-17 -100 Q-16 -120 0 -122 Q16 -122 18 -102 L17 -91 Q14 -78 1 -76 Q-13 -78 -17 -91 Z',skin,ink);
+    shape(ctx,'M-17 -98 Q-21 -108 -15 -118 Q-7 -125 4 -124 Q16 -124 18 -113 L18 -99 Q15 -113 10 -113 Q4 -109 -9 -110 Z',shadow,ink);
+    shape(ctx,'M-10 -100 L-5 -100 M5 -100 L10 -100 M-3 -85 Q1 -83 4 -85',null,ink,1.15);
+    ctx.restore();
+    // Child is moved independently of the caregiver, its upper body supported.
+    ctx.save();ctx.translate(300-300*.63,childY-162*.63);ctx.scale(.63,.63);child(ctx,t,false);ctx.restore();
+    for(const side of [-1,1]){
+      const sy=adultY-62,hy=childY-12,hx=300+side*26,ex=300+side*(47+10*(1-lift)),ey=(sy+hy)/2+19;
+      shape(ctx,`M${300+side*25} ${sy-8} Q${ex} ${ey-20} ${ex} ${ey} Q${ex} ${ey+13} ${hx} ${hy+6} L${hx-side*4} ${hy-5} Q${ex-side*14} ${ey} ${ex-side*13} ${ey-5} L${300+side*16} ${sy+5} Z`,'#c6b89a',ink,1.5);
+      ellipse(ctx,hx,hy,8,6,skin);
+      shape(ctx,`M${hx-side*2} ${hy-3} l${side*6} 3 M${hx-side*2} ${hy} l${side*5} 3`,null,'#a27e61',1);
+    }
+  }
+
+  function airFeather(ctx,x,y,angle) {
+    ctx.save();ctx.translate(x,y);ctx.rotate(angle);
+    shape(ctx,'M-3 34 Q-13 22 -14 13 L-10 13 L-16 -1 L-11 0 L-15 -14 L-11 -15 L-12 -28 Q-9 -44 5 -63 Q14 -48 15 -36 L12 -26 L17 -27 L18 -13 L14 -10 L18 -11 Q17 5 11 15 L15 14 Q6 28 -3 34 Z','#e6d4b1','#bba382',1.2);
+    shape(ctx,'M-6 49 Q-1 4 5 -60',null,'#9d8362',1.8);
+    for(let i=0;i<13;i++){const py=-45+i*5.3,xx=4-i*.47;shape(ctx,`M${xx} ${py+9} L${xx-12} ${py-1} M${xx} ${py+8} L${xx+12} ${py-1}`,null,'#af967390',.8);}
+    ctx.restore();
+  }
+  function blowAir(ctx,t,showContext) {
+    const air=settle(Math.max(0,t-.42),1.8), puff=.55+.4*Math.sin(t*7);
+    if(showContext)backdrop(ctx);
+    // Full profile with a clear pursed mouth, not a separate face icon.
+    ctx.save();ctx.translate(179,132);ctx.scale(1.7,1.7);
+    shape(ctx,'M-24 19 Q-7 24 12 22 L26 78 L-27 78 Z','#bdab8a',ink,1.6);
+    profileHead(ctx,0,-3,1.4);
+    shape(ctx,`M28 9 Q32 ${6-puff} 35 8 Q36 11 32 12 L28 11 Z`,skin,'#8c6953',1.1);
+    ctx.restore();
+    if(showContext){
+      // The feather starts in an open palm.
+      lowerTransferHand(ctx,317,219,false);
+    }
+    const fx=324+127*air,fy=174-71*air;
+    airFeather(ctx,fx,fy,-.25-.88*air+.18*Math.sin(t*3));
+    if(showContext&&air>.04){
+      ctx.save();ctx.globalAlpha=.40+.32*puff;
+      for(let i=0;i<3;i++){
+        const x=243+i*26+8*Math.sin(t*5+i), y=146-i*12;
+        shape(ctx,`M${x} ${y} Q${x+18} ${y-11} ${x+42} ${y-3}`,null,copper,1.6);
+      }
+      ctx.restore();
+    }
+  }
+
+  function crossroads(ctx,t,showContext) {
+    if(showContext){backdrop(ctx);shape(ctx,'M17 196 L583 196 L600 300 L0 300 Z','#41543f');}
+    // Four actual roadway arms and the central meeting place, not a generic cross icon.
+    const road=ctx.createLinearGradient(80,267,520,91);road.addColorStop(0,'#b29b76');road.addColorStop(1,'#8b785b');
+    shape(ctx,'M59 238 L112 274 L337 176 L533 113 L505 91 L285 146 Z',road,'#c5b28d',1.7);
+    shape(ctx,'M76 109 L116 91 L344 151 L546 238 L492 272 L270 182 Z',road,'#c5b28d',1.7);
+    // Joined junction interior uses the same color to keep the roads continuous.
+    shape(ctx,'M243 147 L297 133 L359 151 L341 177 L289 196 L247 179 Z','#a28d6c');
+    shape(ctx,'M90 255 L255 181 M346 147 L518 103 M99 102 L251 148 M346 179 L520 253',null,'#e1cd9f83',1.2);
+    if(showContext){
+      shape(ctx,'M47 130 l9 -12 M129 130 l11 -14 M480 210 l8 -13 M553 220 l6 -12 M199 245 l9 -10 M414 116 l10 -10',null,'#81966c',1.5);
+    }
+    const meet=settle(t,2.45), ax=164+100*meet,ay=218-43*meet,bx=447-105*meet,by=211-37*meet;
+    const tt=Math.min(t,3.35), internal=404-(Math.min(tt,2.12)+1.08*(Math.min(1,Math.max(0,(tt-2.12)/1.08))-Math.min(1,Math.max(0,(tt-2.12)/1.08))**2/2))*38;
+    ctx.save();ctx.translate(ax+internal*.60,ay-246*.60);ctx.scale(-.60,.60);person(ctx,t,false);ctx.restore();
+    ctx.save();ctx.translate(bx-internal*.60,by-246*.60);ctx.scale(.60,.60);person(ctx,t,false);ctx.restore();
+  }
+
   window.ANCIENT_MEANING_SCENES ??= {};
   Object.assign(window.ANCIENT_MEANING_SCENES, {
+    supportLift: scene(supportLift),
+    blowAir: scene(blowAir),
+    crossroads: scene(crossroads),
+    transformFigure: scene(transformFigure),
+    nurture: scene(nurture),
+    catchUp: scene(catchUp),
+    extend: scene(extend),
+    peril: scene(peril),
+    allTogether: scene(allTogether),
+    crossLegs: scene(crossLegs),
+    flank: scene(flank),
+    sprint: scene(sprint),
     take: scene(take),
     prostrate: scene(prostrate),
     command: scene(command),
