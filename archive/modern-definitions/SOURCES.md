@@ -21,3 +21,19 @@ python tools/import-modern-definitions.py --source <辞典原始ZIP> --guide <�
 今释分片沿用字头档案索引里的分片编号。页面打开某个字头时读取其对应的释义文件。
 
 输入文件 SHA-256 分别为 `65a24fff76d0fbfa078541f39761bb9f302bdf7ad6bb48be4ce1052d1b49f609`（`dict_revised_2015_20260929.zip`）和 `0854656a196d3f2583f1e931c3cb4f2d0d7821dacb2d6b80ee5fc9d0563b86b9`（`reviseddict_10312.pdf`）。
+
+## 一级规范字的独立辞典入口
+
+当单字在真实档案及精选字条没有精确入口、没有已核验简繁检索入口时，查字结果提供单独的「辞典释义」卡，阅读本辞典原文，不显示书体、摹本或古义动画。直接链接使用 `#/dictionary/<Unicode 十六进制>`，与 `#/entry/` 历史档案和精选阅读器分离。不参与部首、部件或书体筛选，不替换既有字头或原始释义；后续入库的真实字头、精选及检索别名优先。原辞典页面链接、版本、完整釋義、读音与许可随页展示。生成数据保留选录的完整 A–R 列，未翻译、删改词义或以辞典条目充当独立古义释读。
+
+复用现有辞典源读取及互见/私用字形排除规则。原输入 ZIP 的 SHA256 与本页原版本完全相同；一级字表及规范附表采用 [覆盖基线的固定输入](../../tools/common-baseline.md)，Unihan_Variants.txt 来自 Unicode 17.0.0，SHA256 3f23cd71872633f3350875d25bd388e83b60fa71807634c9a600ec26f38a68ab。优先原词典精确字头，只有规范附表与 Unihan 正反唯一对应、无多义/原义保留且对应繁体未在历史档案中时，才提供单独繁体原文入口，并明确显示对应字。没有把多个繁体合并为一个古义。
+
+外部输入目录准备既有基线 `a.txt/b.txt/mapping.txt`、上述 `Unihan_Variants.txt` 与固定原辞典 ZIP（命名 `dict.zip`）后：
+
+```sh
+python tools/build-dictionary-only.py SOURCE_DIRECTORY
+python tools/build-dictionary-only.py SOURCE_DIRECTORY --check
+node tools/test-dictionary-only.cjs
+```
+
+生成器与回归验收基线 main e83f940ffae8：新增独立辞典入口 613 个一级字（476 个原辞典精确字头、137 个单一对应繁体），703 条完整辞典原始列，分16个懒加载分片。原释义可查询覆盖 2668/3500，另加613个独立辞典入口，合计 3281/3500（93.74%），不改变历史档案覆盖、古义释读或动画数量。统计为本地真实检索卡及原文深链接测试通过的数据，不是公开上线数字。
