@@ -739,7 +739,10 @@ function renderEntry(entry, params) {
   const validWitness = entryGlyphKeys(entry).includes(witness);
   const requested = params.get('frame');
   const chapterFrame = entry.frames.findIndex((frame) => frame.id === params.get('chapter'));
-  const sourceFrame = selectedExample?.frame ?? (chapterFrame >= 0 ? chapterFrame : /^\d+$/.test(requested || '') ? Number(requested) : null);
+  const numericFrame = /^\d+$/.test(requested || '') ? Number(requested) : null;
+  const legacyFrameId = numericFrame === null ? undefined : entry.legacyFrameIds?.[numericFrame];
+  const legacyFrame = legacyFrameId ? entry.frames.findIndex((frame) => frame.id === legacyFrameId) : -1;
+  const sourceFrame = selectedExample?.frame ?? (chapterFrame >= 0 ? chapterFrame : legacyFrame >= 0 ? legacyFrame : numericFrame);
   const frameIndex = Number.isInteger(sourceFrame) && sourceFrame >= 0 && sourceFrame < entry.frames.length
     ? sourceFrame + Number(Boolean(opening)) : null;
   const visuals = window.AncientMotion.createDeck(stage, frames.map((frame) => renderStage(frame, entry, 'stage')), 'frame');

@@ -1,0 +1,222 @@
+{
+  "records": {
+    "fish-oracle": {
+      "character": "魚",
+      "period": 0,
+      "witnessId": "oracle-43_EB02",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.EB02",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/fish-oracle.svg",
+      "sha256": "545656ed61d552689bb8a1d2ff27fde074994e3196ab4a571835dbdb544ac238"
+    },
+    "fish-bronze": {
+      "character": "魚",
+      "period": 1,
+      "witnessId": "bronze-33_EDCD",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EDCD",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/fish-bronze.svg",
+      "sha256": "c220d651d4a3700b283746b4023a7c5736330344acb1e77e7d7fe50d8af80715"
+    },
+    "fish-clerical": {
+      "character": "魚",
+      "period": 3,
+      "witnessId": "clerical-93_F2EC",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F2EC",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/fish-clerical.svg",
+      "sha256": "ea1a006d262d82fc675936b1dd8afdeccb60f962d8fe0160969ed22dc55c80d2",
+      "font": "archive/typography/clerical-53.woff2",
+      "slot": 0,
+      "fontSha256": "48614c9114835f24602feaf1700a86da5d9387581e2dd7cf617ddaead6a53ca9"
+    },
+    "fish-seal": {
+      "character": "魚",
+      "period": 2,
+      "sourceId": "27.9B5A",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.9B5A",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/fish-seal.png",
+      "sha256": "75049e80e32b209deb5933cd2996b4166644d2f722201aad28922c111cc9afa8"
+    },
+    "garment-oracle": {
+      "character": "衣",
+      "period": 0,
+      "witnessId": "oracle-42_F693",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%A1%A3/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/garment-oracle.svg",
+      "sha256": "127a2220c7b82c83670017798f0ea0617351a5b80397a484c1d32e443d8c4b42",
+      "font": "archive/typography/oracle-11.woff2",
+      "slot": 1,
+      "fontSha256": "2ef3b4c8eb529cd9be07cfe926c6cb34452b66c96b2d489e4a7ce615b0968b05"
+    },
+    "garment-bronze": {
+      "character": "衣",
+      "period": 1,
+      "witnessId": "bronze-33_E132",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E132",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/garment-bronze.svg",
+      "sha256": "449a278e71a1c0f31fd14d5a2218806ed7e1887435ab38377405771ca3f5e14e",
+      "font": "archive/typography/bronze-11.woff2",
+      "slot": 0,
+      "fontSha256": "3783cf6b6837f82688797b9b5133fd88bf1e773cf7d99e570dc4bb93a8e6d047"
+    },
+    "garment-clerical": {
+      "character": "衣",
+      "period": 3,
+      "witnessId": "clerical-93_E0D7",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E0D7",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/garment-clerical.svg",
+      "sha256": "bb9375fa2dcedecb36614929e3035d04c632a559f126a4a00ad35717a3f1ba7a",
+      "font": "archive/typography/clerical-15.woff2",
+      "slot": 0,
+      "fontSha256": "862b7fa8a83146540f49f1fec24611789600203f4f4a066e78e3473b7bef8bb3"
+    },
+    "garment-seal": {
+      "character": "衣",
+      "period": 2,
+      "sourceId": "27.8863",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.8863",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/garment-seal.png",
+      "sha256": "0f456ebd1d8120c2f027e9580782a71ad97f9e20467f0047fbf27d55ccf19851"
+    },
+    "utility-knife-oracle": {
+      "character": "刀",
+      "period": 0,
+      "witnessId": "oracle-42_E238",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%88%80/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/utility-knife-oracle.svg",
+      "sha256": "0e819cf6c54d89371fd2fd7702bb05277b8308a30ee0245b0e840850ce14cec7",
+      "font": "archive/typography/oracle-1.woff2",
+      "slot": 1,
+      "fontSha256": "f93a603612d293c82469c333b1262dd08bbc1c0bb1e7f62418fa489327c29384"
+    },
+    "utility-knife-bronze": {
+      "character": "刀",
+      "period": 1,
+      "witnessId": "bronze-34_EEB1",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=34.EEB1",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/utility-knife-bronze.svg",
+      "sha256": "bf4efe89c42e09c18aebc89b3f62a8d2779d53ed4f4078b29b5f160a3b48b541",
+      "font": "archive/typography/bronze-1.woff2",
+      "slot": 0,
+      "fontSha256": "e92fd476d45dd62d9f5d23f3f76b6996b5b55061792c2f896364f6a5dccf9535"
+    },
+    "utility-knife-clerical": {
+      "character": "刀",
+      "period": 3,
+      "witnessId": "clerical-91_F7A6",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F7A6",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/utility-knife-clerical.svg",
+      "sha256": "d8fc73862cb9dcc4f658e11bd775b715c4b56ed7b126762d910909c87d354b7d",
+      "font": "archive/typography/clerical-2.woff2",
+      "slot": 0,
+      "fontSha256": "c0d714553257417e198217eb00a019745f4e12875ed69890640a3c77289a8064"
+    },
+    "utility-knife-seal": {
+      "character": "刀",
+      "period": 2,
+      "sourceId": "27.5200",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5200",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/utility-knife-seal.png",
+      "sha256": "ac343699cdb1d26fbf6bb858dea7fa7dce0e280c0a38470f23d5b07155b9cf2b"
+    },
+    "slip-book-oracle": {
+      "character": "冊",
+      "period": 0,
+      "witnessId": "oracle-41_EB5E",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.EB5E",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/slip-book-oracle.svg",
+      "sha256": "ea4e0e7f84539a0c1a75db769caad52ba898c6a4e1b6ae2828f0ec928ef1c300",
+      "font": "archive/typography/oracle-19.woff2",
+      "slot": 0,
+      "fontSha256": "fd985b1a83a96c070c3f978639e84dca6b91d7ae9c19b40fd5a8f6c4059e41d6"
+    },
+    "slip-book-bronze": {
+      "character": "冊",
+      "period": 1,
+      "witnessId": "bronze-31_EA82",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.EA82",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/slip-book-bronze.svg",
+      "sha256": "06f7f18140ef68961574d0256436cf52e90a9263b668cd0912aa61bdecf33853",
+      "font": "archive/typography/bronze-21.woff2",
+      "slot": 0,
+      "fontSha256": "8ecca0c95b378c08984c3f9b147f29e77e9f94e7d0b67cad38e5ee66b8710892"
+    },
+    "slip-book-clerical": {
+      "character": "冊",
+      "period": 3,
+      "witnessId": "clerical-91_EC03",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EC03",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/slip-book-clerical.svg",
+      "sha256": "e8fcb79dbcb83582810684bf2c5c64b682ce285afb4b64e80e26a9ca427af6c1",
+      "font": "archive/typography/clerical-29.woff2",
+      "slot": 0,
+      "fontSha256": "e52f4a22baaa775935ce463c4daa8ae5503bc50090e7f9b0f5bff8b61c9461bb"
+    },
+    "slip-book-seal": {
+      "character": "冊",
+      "period": 2,
+      "sourceId": "27.518A",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.518A",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/slip-book-seal.png",
+      "sha256": "b0f26af2a9f9e2199a4ad6c53884fa7b5653958f422a7f7c9db65acf6dc4479d"
+    },
+    "river-oracle": {
+      "character": "川",
+      "period": 0,
+      "witnessId": "oracle-43_E99A",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E99A",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/river-oracle.svg",
+      "sha256": "ac9b28b048ba5be3609d5c259b3bd493cd6013c1e2e166ab841dd270cc5dc025"
+    },
+    "river-bronze": {
+      "character": "川",
+      "period": 1,
+      "witnessId": "bronze-33_EC98",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EC98",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/river-bronze.svg",
+      "sha256": "d1d6bb7c33ae56b5605e7559011ce489c1a052760057ab6eaa1e5e9b2aece366"
+    },
+    "river-clerical": {
+      "character": "川",
+      "period": 3,
+      "witnessId": "clerical-93_F21B",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F21B",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/river-clerical.svg",
+      "sha256": "628cb5316d35f4b06bcfd057e4003268ff59aa153fc4187e93e3a4e29c3d6330",
+      "font": "archive/typography/clerical-1.woff2",
+      "slot": 0,
+      "fontSha256": "d9befbca05d59d7d308241edeba49a1c4c34ac90c49820b8932eaf7d9e5e3475"
+    },
+    "river-seal": {
+      "character": "川",
+      "period": 2,
+      "sourceId": "27.5DDD",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5DDD",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/river-seal.png",
+      "sha256": "b307612e53ef4e657d5eb36c6bb1aa95aa46b96d9f3fedb0d385a0ab379416f4"
+    }
+  }
+}

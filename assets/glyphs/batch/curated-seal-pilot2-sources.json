@@ -1,0 +1,96 @@
+{
+  "records": {
+    "harvest-year-oracle": {
+      "character": "年",
+      "period": 0,
+      "witnessId": "oracle-42_F0F2",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B9%B4/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/harvest-year-oracle.svg",
+      "sha256": "14b072948687a998787b8d37e3cc2c7ead6d79a317b6380c0dce5474470b2419",
+      "font": "archive/typography/oracle-6.woff2",
+      "slot": 1,
+      "fontSha256": "d0c9dcb647cfd099ae13b8170aa4d25f04bf5ea57d37ded2281e472ca606908f"
+    },
+    "harvest-year-bronze": {
+      "character": "年",
+      "period": 1,
+      "witnessId": "bronze-37_E1DD",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=37.E1DD",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/harvest-year-bronze.svg",
+      "sha256": "7a04239496c54d42f7d3759e5d6b1906cf9581207dd7fd490bfddd57a7f13ac0",
+      "font": "archive/typography/bronze-6.woff2",
+      "slot": 0,
+      "fontSha256": "0b3d081565642ead659d2f325c38c03129a846114dfb1ef7feccfc72c48d7640"
+    },
+    "harvest-year-clerical": {
+      "character": "年",
+      "period": 3,
+      "witnessId": "clerical-92_F06D",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.F06D",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/harvest-year-clerical.svg",
+      "sha256": "77aa621d121cecd3384bcb8d8ccc8b8421134616fc077876920c07afb183679e",
+      "font": "archive/typography/clerical-9.woff2",
+      "slot": 2,
+      "fontSha256": "c74b00645d3115d9da7ac40d625311261eed6486acfddb38ef341dcfec146a00"
+    },
+    "harvest-year-seal": {
+      "character": "年",
+      "period": 2,
+      "sourceId": "27.5E74",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5E74",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/harvest-year-seal.png",
+      "sha256": "01ffc8f3ba071e999fb6abc0f84b875efbe8f87f286fd193eeaec5bcfa07b1e8"
+    },
+    "go-forth-oracle": {
+      "character": "之",
+      "period": 0,
+      "witnessId": "oracle-42_EBA6",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B9%8B/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/go-forth-oracle.svg",
+      "sha256": "b1564c4d98c326b1584290af4d5c409bbda2b08bd223dce6d1791baf17a1a913",
+      "font": "archive/typography/oracle-12.woff2",
+      "slot": 1,
+      "fontSha256": "b6e5028e73f0ac7d2a196a7472fb92e298446636675dd307cff5b396ca344873"
+    },
+    "go-forth-bronze": {
+      "character": "之",
+      "period": 1,
+      "witnessId": "bronze-32_EB34",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.EB34",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/go-forth-bronze.svg",
+      "sha256": "d925680227a5ead286b2cb572893ff6a87425ff9d336eec711bed981c0be7d23",
+      "font": "archive/typography/bronze-13.woff2",
+      "slot": 0,
+      "fontSha256": "00742701400f0059888cc6c8d08f242938b58f2e4ad83581d657cf12a04dabab"
+    },
+    "go-forth-clerical": {
+      "character": "之",
+      "period": 3,
+      "witnessId": "clerical-92_E9BA",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.E9BA",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/go-forth-clerical.svg",
+      "sha256": "af8832c2fd8918e97855eae4c5233e4b566b3cb40bc7fc11ce2a4a0c083d89bc",
+      "font": "archive/typography/clerical-17.woff2",
+      "slot": 1,
+      "fontSha256": "72c46de3abdd044b5e4325c1a81f1ae77902fe8127cc756ec1ded066554792ea"
+    },
+    "go-forth-seal": {
+      "character": "之",
+      "period": 2,
+      "sourceId": "27.4E4B",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.4E4B",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/go-forth-seal.png",
+      "sha256": "ca6291e67de236f120db620b5fd6ba8eed8b5bf3c0821c110a98f6befbb56d75"
+    }
+  }
+}

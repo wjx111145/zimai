@@ -11818,3 +11818,4601 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END GENERATED CURATED EVE27 PLACES THIRD GLYPHS
+
+// BEGIN GENERATED CURATED PEOPLE 28 A GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "leadFirst-oracle": {
+    "image": "assets/glyphs/batch/leadFirst-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲218 · 合22315",
+    "source": "汉典字形资料 · 甲218 · 合22315 · 字形 42_F7FA；識印固定版本字体轮廓（oracle-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%85%88/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-10.woff2",
+    "alt": "甲218 · 合22315中的「先」甲骨文字形",
+    "witnessId": "oracle-42_F7FA"
+  },
+  "leadFirst-bronze": {
+    "image": "assets/glyphs/batch/leadFirst-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 令鼎 · 集成2803",
+    "source": "汉典字形资料 · 西周早期 · 令鼎 · 集成2803 · 字形 33_E439；識印固定版本字体轮廓（bronze-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%85%88/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "西周早期 · 令鼎 · 集成2803中的「先」金文字形",
+    "witnessId": "bronze-33_E439"
+  },
+  "leadFirst-seal": {
+    "image": "assets/glyphs/batch/leadFirst-seal.svg",
+    "period": "小篆",
+    "label": "說文‧先部",
+    "source": "汉典字形资料 · 說文‧先部 · 字形 27_5148；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%85%88/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧先部中的「先」小篆字形",
+    "witnessId": "seal-27_5148"
+  },
+  "leadFirst-clerical": {
+    "image": "assets/glyphs/batch/leadFirst-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 春秋事語7",
+    "source": "汉典字形资料 · 西漢 · 春秋事語7 · 字形 93_E2BF；識印固定版本字体轮廓（clerical-14.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%85%88/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-14.woff2",
+    "alt": "西漢 · 春秋事語7中的「先」隶书字形",
+    "witnessId": "clerical-93_E2BF"
+  },
+  "roomEcho-oracle": {
+    "image": "assets/glyphs/batch/roomEcho-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲506 無名組 · 合28965",
+    "source": "汉典字形资料 · 甲506 無名組 · 合28965 · 字形 42_F1DE；識印固定版本字体轮廓（oracle-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%90%91/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-10.woff2",
+    "alt": "甲506 無名組 · 合28965中的「向」甲骨文字形",
+    "witnessId": "oracle-42_F1DE"
+  },
+  "roomEcho-bronze": {
+    "image": "assets/glyphs/batch/roomEcho-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 向簋 · 集成3572",
+    "source": "汉典字形资料 · 西周早期 · 向簋 · 集成3572 · 字形 32_F3CE；識印固定版本字体轮廓（bronze-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%91/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "西周早期 · 向簋 · 集成3572中的「向」金文字形",
+    "witnessId": "bronze-32_F3CE"
+  },
+  "roomEcho-seal": {
+    "image": "assets/glyphs/batch/roomEcho-seal.svg",
+    "period": "小篆",
+    "label": "說文‧宀部",
+    "source": "汉典字形资料 · 說文‧宀部 · 字形 27_5411；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%91/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧宀部中的「向」小篆字形",
+    "witnessId": "seal-27_5411"
+  },
+  "roomEcho-clerical": {
+    "image": "assets/glyphs/batch/roomEcho-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子乙前76上",
+    "source": "汉典字形资料 · 西漢 · 老子乙前76上 · 字形 92_F1C4；識印固定版本字体轮廓（clerical-14.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%91/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-14.woff2",
+    "alt": "西漢 · 老子乙前76上中的「向」隶书字形",
+    "witnessId": "clerical-92_F1C4"
+  },
+  "grandchildLine-oracle": {
+    "image": "assets/glyphs/batch/grandchildLine-oracle.svg",
+    "period": "甲骨文",
+    "label": "後2.14.7 賓組 · 合10554",
+    "source": "汉典字形资料 · 後2.14.7 賓組 · 合10554 · 字形 43_F0E6；識印固定版本字体轮廓（oracle-21.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%AD%AB/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-21.woff2",
+    "alt": "後2.14.7 賓組 · 合10554中的「孫」甲骨文字形",
+    "witnessId": "oracle-43_F0E6"
+  },
+  "grandchildLine-bronze": {
+    "image": "assets/glyphs/batch/grandchildLine-bronze.svg",
+    "period": "金文",
+    "label": "春秋中期 · 𦅫鎛 · 集成271",
+    "source": "汉典字形资料 · 春秋中期 · 𦅫鎛 · 集成271 · 字形 33_F64D；識印固定版本字体轮廓（bronze-23.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%AD%AB/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-23.woff2",
+    "alt": "春秋中期 · 𦅫鎛 · 集成271中的「孫」金文字形",
+    "witnessId": "bronze-33_F64D"
+  },
+  "grandchildLine-seal": {
+    "image": "assets/glyphs/batch/grandchildLine-seal.svg",
+    "period": "小篆",
+    "label": "說文‧系部",
+    "source": "汉典字形资料 · 說文‧系部 · 字形 27_5B6B；識印固定版本字体轮廓（seal-18.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AD%AB/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-18.woff2",
+    "alt": "說文‧系部中的「孫」小篆字形",
+    "witnessId": "seal-27_5B6B"
+  },
+  "grandchildLine-clerical": {
+    "image": "assets/glyphs/batch/grandchildLine-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 縱橫家書8",
+    "source": "汉典字形资料 · 西漢 · 縱橫家書8 · 字形 94_E17A；識印固定版本字体轮廓（clerical-31.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AD%AB/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-31.woff2",
+    "alt": "西漢 · 縱橫家書8中的「孫」隶书字形",
+    "witnessId": "clerical-94_E17A"
+  },
+  "guardHouse-oracle": {
+    "image": "assets/glyphs/batch/guardHouse-oracle.svg",
+    "period": "甲骨文",
+    "label": "京都2330 歷組 · 合33407",
+    "source": "汉典字形资料 · 京都2330 歷組 · 合33407 · 字形 45_F5D7；識印固定版本字体轮廓（oracle-8.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AE%88/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-8.woff2",
+    "alt": "京都2330 歷組 · 合33407中的「守」甲骨文字形",
+    "witnessId": "oracle-45_F5D7"
+  },
+  "guardHouse-bronze": {
+    "image": "assets/glyphs/batch/guardHouse-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 大鼎 · 集成2807",
+    "source": "汉典字形资料 · 西周中期 · 大鼎 · 集成2807 · 字形 32_F546；識印固定版本字体轮廓（bronze-8.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%AE%88/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-8.woff2",
+    "alt": "西周中期 · 大鼎 · 集成2807中的「守」金文字形",
+    "witnessId": "bronze-32_F546"
+  },
+  "guardHouse-seal": {
+    "image": "assets/glyphs/batch/guardHouse-seal.svg",
+    "period": "小篆",
+    "label": "說文‧宀部",
+    "source": "汉典字形资料 · 說文‧宀部 · 字形 27_5B88；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AE%88/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧宀部中的「守」小篆字形",
+    "witnessId": "seal-27_5B88"
+  },
+  "guardHouse-clerical": {
+    "image": "assets/glyphs/batch/guardHouse-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 袁安碑",
+    "source": "汉典字形资料 · 東漢 · 袁安碑 · 字形 92_F28C；識印固定版本字体轮廓（clerical-12.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%AE%88/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-12.woff2",
+    "alt": "東漢 · 袁安碑中的「守」隶书字形",
+    "witnessId": "clerical-92_F28C"
+  },
+  "tenDayCycle-oracle": {
+    "image": "assets/glyphs/batch/tenDayCycle-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙7795 賓組 · 合6834",
+    "source": "汉典字形资料 · 乙7795 賓組 · 合6834 · 字形 43_E142；識印固定版本字体轮廓（oracle-10.woff2，slot 4）",
+    "url": "https://www.zdic.net/hans/%E6%97%AC/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-10.woff2",
+    "alt": "乙7795 賓組 · 合6834中的「旬」甲骨文字形",
+    "witnessId": "oracle-43_E142"
+  },
+  "tenDayCycle-bronze": {
+    "image": "assets/glyphs/batch/tenDayCycle-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 新邑鼎 · 集成2682",
+    "source": "汉典字形资料 · 西周早期 · 新邑鼎 · 集成2682 · 字形 33_E6D8；識印固定版本字体轮廓（bronze-11.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%97%AC/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-11.woff2",
+    "alt": "西周早期 · 新邑鼎 · 集成2682中的「旬」金文字形",
+    "witnessId": "bronze-33_E6D8"
+  },
+  "tenDayCycle-seal": {
+    "image": "assets/glyphs/batch/tenDayCycle-seal.svg",
+    "period": "小篆",
+    "label": "說文‧勹部",
+    "source": "汉典字形资料 · 說文‧勹部 · 字形 27_65EC；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%97%AC/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧勹部中的「旬」小篆字形",
+    "witnessId": "seal-27_65EC"
+  },
+  "tenDayCycle-clerical": {
+    "image": "assets/glyphs/batch/tenDayCycle-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 縱橫家書239",
+    "source": "汉典字形资料 · 西漢 · 縱橫家書239 · 字形 93_E4DE；識印固定版本字体轮廓（clerical-15.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%97%AC/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-15.woff2",
+    "alt": "西漢 · 縱橫家書239中的「旬」隶书字形",
+    "witnessId": "clerical-93_E4DE"
+  }
+});
+// END GENERATED CURATED PEOPLE 28 A GLYPHS
+
+// BEGIN GENERATED CURATED SEAL PILOT GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "fish-oracle": {
+    "image": "assets/glyphs/batch/fish-oracle.svg",
+    "period": "甲骨文",
+    "label": "京津1510 賓組 · 合10480",
+    "source": "中研院小學堂字形资料 · 京津1510 賓組 · 合10480 · 字形 43_EB02",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.EB02",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/9667.svg",
+    "alt": "京津1510 賓組 · 合10480「魚」字形",
+    "witnessId": "oracle-43_EB02"
+  },
+  "fish-bronze": {
+    "image": "assets/glyphs/batch/fish-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 伯魚父壺 · 集成9599",
+    "source": "中研院小學堂字形资料 · 西周晚期 · 伯魚父壺 · 集成9599 · 字形 33_EDCD",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EDCD",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/bronze/8498.svg",
+    "alt": "西周晚期 · 伯魚父壺 · 集成9599「魚」字形",
+    "witnessId": "bronze-33_EDCD"
+  },
+  "fish-clerical": {
+    "image": "assets/glyphs/batch/fish-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 一號墓竹簡12",
+    "source": "中研院小學堂字形资料 · 西漢 · 一號墓竹簡12 · 字形 93_F2EC；識印固定版本字体轮廓（clerical-53.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F2EC",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-53.woff2",
+    "alt": "西漢 · 一號墓竹簡12「魚」字形",
+    "witnessId": "clerical-93_F2EC"
+  },
+  "fish-seal": {
+    "image": "assets/glyphs/batch/fish-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》 · 魚部",
+    "source": "中研院小學堂 · 《说文解字》 · 魚部，字形 27.9B5A（原始透明 PNG）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.9B5A",
+    "license": "CC0 1.0",
+    "assetSource": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.9B5A",
+    "alt": "《说文解字》 · 魚部「魚」字形",
+    "externalSourceId": "27.9B5A"
+  },
+  "garment-oracle": {
+    "image": "assets/glyphs/batch/garment-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲337 黃組 · 合35428",
+    "source": "中研院小學堂字形资料 · 甲337 黃組 · 合35428 · 字形 42_F693；識印固定版本字体轮廓（oracle-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E8%A1%A3/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "甲337 黃組 · 合35428「衣」字形",
+    "witnessId": "oracle-42_F693"
+  },
+  "garment-bronze": {
+    "image": "assets/glyphs/batch/garment-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837",
+    "source": "中研院小學堂字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 33_E132；識印固定版本字体轮廓（bronze-11.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E132",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-11.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837「衣」字形",
+    "witnessId": "bronze-33_E132"
+  },
+  "garment-clerical": {
+    "image": "assets/glyphs/batch/garment-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 一號墓木牌",
+    "source": "中研院小學堂字形资料 · 西漢 · 一號墓木牌 · 字形 93_E0D7；識印固定版本字体轮廓（clerical-15.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E0D7",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-15.woff2",
+    "alt": "西漢 · 一號墓木牌「衣」字形",
+    "witnessId": "clerical-93_E0D7"
+  },
+  "garment-seal": {
+    "image": "assets/glyphs/batch/garment-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》 · 衣部",
+    "source": "中研院小學堂 · 《说文解字》 · 衣部，字形 27.8863（原始透明 PNG）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.8863",
+    "license": "CC0 1.0",
+    "assetSource": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.8863",
+    "alt": "《说文解字》 · 衣部「衣」字形",
+    "externalSourceId": "27.8863"
+  },
+  "utility-knife-oracle": {
+    "image": "assets/glyphs/batch/utility-knife-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3085 子組 · 合22474",
+    "source": "中研院小學堂字形资料 · 甲3085 子組 · 合22474 · 字形 42_E238；識印固定版本字体轮廓（oracle-1.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%88%80/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-1.woff2",
+    "alt": "甲3085 子組 · 合22474「刀」字形",
+    "witnessId": "oracle-42_E238"
+  },
+  "utility-knife-bronze": {
+    "image": "assets/glyphs/batch/utility-knife-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 子刀父辛方鼎 · 集成1882",
+    "source": "中研院小學堂字形资料 · 商代晚期 · 子刀父辛方鼎 · 集成1882 · 字形 34_EEB1；識印固定版本字体轮廓（bronze-1.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=34.EEB1",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-1.woff2",
+    "alt": "商代晚期 · 子刀父辛方鼎 · 集成1882「刀」字形",
+    "witnessId": "bronze-34_EEB1"
+  },
+  "utility-knife-clerical": {
+    "image": "assets/glyphs/batch/utility-knife-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 一號墓竹簡234",
+    "source": "中研院小學堂字形资料 · 西漢 · 一號墓竹簡234 · 字形 91_F7A6；識印固定版本字体轮廓（clerical-2.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F7A6",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-2.woff2",
+    "alt": "西漢 · 一號墓竹簡234「刀」字形",
+    "witnessId": "clerical-91_F7A6"
+  },
+  "utility-knife-seal": {
+    "image": "assets/glyphs/batch/utility-knife-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》 · 刀部",
+    "source": "中研院小學堂 · 《说文解字》 · 刀部，字形 27.5200（原始透明 PNG）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5200",
+    "license": "CC0 1.0",
+    "assetSource": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5200",
+    "alt": "《说文解字》 · 刀部「刀」字形",
+    "externalSourceId": "27.5200"
+  },
+  "slip-book-oracle": {
+    "image": "assets/glyphs/batch/slip-book-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙145 𠂤組 · 合20338",
+    "source": "中研院小學堂字形资料 · 乙145 𠂤組 · 合20338 · 字形 41_EB5E；識印固定版本字体轮廓（oracle-19.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.EB5E",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-19.woff2",
+    "alt": "乙145 𠂤組 · 合20338「冊」字形",
+    "witnessId": "oracle-41_EB5E"
+  },
+  "slip-book-bronze": {
+    "image": "assets/glyphs/batch/slip-book-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 作冊大方鼎 · 集成2759",
+    "source": "中研院小學堂字形资料 · 西周早期 · 作冊大方鼎 · 集成2759 · 字形 31_EA82；識印固定版本字体轮廓（bronze-21.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.EA82",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-21.woff2",
+    "alt": "西周早期 · 作冊大方鼎 · 集成2759「冊」字形",
+    "witnessId": "bronze-31_EA82"
+  },
+  "slip-book-clerical": {
+    "image": "assets/glyphs/batch/slip-book-clerical.svg",
+    "period": "隶书",
+    "label": "曹魏 · 魏王基殘碑",
+    "source": "中研院小學堂字形资料 · 曹魏 · 魏王基殘碑 · 字形 91_EC03；識印固定版本字体轮廓（clerical-29.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EC03",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-29.woff2",
+    "alt": "曹魏 · 魏王基殘碑「冊」字形",
+    "witnessId": "clerical-91_EC03"
+  },
+  "slip-book-seal": {
+    "image": "assets/glyphs/batch/slip-book-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》 · 冊部",
+    "source": "中研院小學堂 · 《说文解字》 · 冊部，字形 27.518A（原始透明 PNG）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.518A",
+    "license": "CC0 1.0",
+    "assetSource": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.518A",
+    "alt": "《说文解字》 · 冊部「冊」字形",
+    "externalSourceId": "27.518A"
+  },
+  "river-oracle": {
+    "image": "assets/glyphs/batch/river-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙1948 · 合21840",
+    "source": "中研院小學堂字形资料 · 乙1948 · 合21840 · 字形 43_E99A",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=43.E99A",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/oracle/3767.svg",
+    "alt": "乙1948 · 合21840「川」字形",
+    "witnessId": "oracle-43_E99A"
+  },
+  "river-bronze": {
+    "image": "assets/glyphs/batch/river-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 啟卣 · 集成5410",
+    "source": "中研院小學堂字形资料 · 西周早期 · 啟卣 · 集成5410 · 字形 33_EC98",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EC98",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs-svg/blob/main/glyphs/bronze/3122.svg",
+    "alt": "西周早期 · 啟卣 · 集成5410「川」字形",
+    "witnessId": "bronze-33_EC98"
+  },
+  "river-clerical": {
+    "image": "assets/glyphs/batch/river-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫臏109",
+    "source": "中研院小學堂字形资料 · 西漢 · 孫臏109 · 字形 93_F21B；識印固定版本字体轮廓（clerical-1.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F21B",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-1.woff2",
+    "alt": "西漢 · 孫臏109「川」字形",
+    "witnessId": "clerical-93_F21B"
+  },
+  "river-seal": {
+    "image": "assets/glyphs/batch/river-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》 · 川部",
+    "source": "中研院小學堂 · 《说文解字》 · 川部，字形 27.5DDD（原始透明 PNG）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5DDD",
+    "license": "CC0 1.0",
+    "assetSource": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5DDD",
+    "alt": "《说文解字》 · 川部「川」字形",
+    "externalSourceId": "27.5DDD"
+  }
+});
+// END GENERATED CURATED SEAL PILOT GLYPHS
+
+// BEGIN GENERATED CURATED ACTIONS 28 A GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "toMeal-oracle": {
+    "image": "assets/glyphs/batch/toMeal-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲717 · 合34058",
+    "source": "汉典字形资料 · 甲717 · 合34058 · 字形 42_E6C6；識印固定版本字体轮廓（oracle-19.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8D%BD/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-19.woff2",
+    "alt": "甲717 · 合34058中的「卽」甲骨文字形",
+    "witnessId": "oracle-42_E6C6"
+  },
+  "toMeal-bronze": {
+    "image": "assets/glyphs/batch/toMeal-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 頌鼎 · 集成2829",
+    "source": "汉典字形资料 · 西周晚期 · 頌鼎 · 集成2829 · 字形 32_E630；識印固定版本字体轮廓（bronze-21.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%8D%BD/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-21.woff2",
+    "alt": "西周晚期 · 頌鼎 · 集成2829中的「卽」金文字形",
+    "witnessId": "bronze-32_E630"
+  },
+  "toMeal-seal": {
+    "image": "assets/glyphs/batch/toMeal-seal.svg",
+    "period": "小篆",
+    "label": "說文‧皀部",
+    "source": "汉典字形资料 · 說文‧皀部 · 字形 27_5373；識印固定版本字体轮廓（seal-16.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8D%BD/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-16.woff2",
+    "alt": "說文‧皀部中的「卽」小篆字形",
+    "witnessId": "seal-27_5373"
+  },
+  "toMeal-clerical": {
+    "image": "assets/glyphs/batch/toMeal-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲38",
+    "source": "汉典字形资料 · 西漢 · 老子甲38 · 字形 92_E3C6；識印固定版本字体轮廓（clerical-29.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8D%BD/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-29.woff2",
+    "alt": "西漢 · 老子甲38中的「卽」隶书字形",
+    "witnessId": "clerical-92_E3C6"
+  },
+  "finishedMeal-oracle": {
+    "image": "assets/glyphs/batch/finishedMeal-oracle.svg",
+    "period": "甲骨文",
+    "label": "前7.18.1 賓組 · 合163",
+    "source": "汉典字形资料 · 前7.18.1 賓組 · 合163 · 字形 42_E6F2；識印固定版本字体轮廓（oracle-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%97%A2/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "前7.18.1 賓組 · 合163中的「既」甲骨文字形",
+    "witnessId": "oracle-42_E6F2"
+  },
+  "finishedMeal-bronze": {
+    "image": "assets/glyphs/batch/finishedMeal-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 二祀弋其卣 · 集成5412",
+    "source": "汉典字形资料 · 商代晚期 · 二祀弋其卣 · 集成5412 · 字形 32_E63C；識印固定版本字体轮廓（bronze-4.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.E63C",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+    "alt": "商代晚期 · 二祀弋其卣 · 集成5412中的「既」金文字形",
+    "witnessId": "bronze-32_E63C"
+  },
+  "finishedMeal-seal": {
+    "image": "assets/glyphs/batch/finishedMeal-seal.svg",
+    "period": "小篆",
+    "label": "說文‧皀部",
+    "source": "汉典字形资料 · 說文‧皀部 · 字形 27_65E2；識印固定版本字体轮廓（seal-20.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%97%A3/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-20.woff2",
+    "alt": "說文‧皀部中的「旣」小篆字形",
+    "witnessId": "seal-27_65E2"
+  },
+  "finishedMeal-clerical": {
+    "image": "assets/glyphs/batch/finishedMeal-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 孔宙碑",
+    "source": "汉典字形资料 · 東漢 · 孔宙碑 · 字形 92_E3DB；識印固定版本字体轮廓（clerical-5.woff2，slot 3）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.E3DB",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-5.woff2",
+    "alt": "東漢 · 孔宙碑中的「既」隶书字形",
+    "witnessId": "clerical-92_E3DB"
+  },
+  "grainHarvest-oracle": {
+    "image": "assets/glyphs/batch/grainHarvest-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1647 何組 · 合29687",
+    "source": "汉典字形资料 · 甲1647 何組 · 合29687 · 字形 42_E244；識印固定版本字体轮廓（oracle-5.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%88%A9/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-5.woff2",
+    "alt": "甲1647 何組 · 合29687中的「利」甲骨文字形",
+    "witnessId": "oracle-42_E244"
+  },
+  "grainHarvest-bronze": {
+    "image": "assets/glyphs/batch/grainHarvest-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 利簋 · 集成3580",
+    "source": "汉典字形资料 · 西周早期 · 利簋 · 集成3580 · 字形 31_F836；識印固定版本字体轮廓（bronze-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%88%A9/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-5.woff2",
+    "alt": "西周早期 · 利簋 · 集成3580中的「利」金文字形",
+    "witnessId": "bronze-31_F836"
+  },
+  "grainHarvest-seal": {
+    "image": "assets/glyphs/batch/grainHarvest-seal.svg",
+    "period": "小篆",
+    "label": "說文‧刀部",
+    "source": "汉典字形资料 · 說文‧刀部 · 字形 27_5229；識印固定版本字体轮廓（seal-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%88%A9/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+    "alt": "說文‧刀部中的「利」小篆字形",
+    "witnessId": "seal-27_5229"
+  },
+  "grainHarvest-clerical": {
+    "image": "assets/glyphs/batch/grainHarvest-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 石門頌",
+    "source": "汉典字形资料 · 東漢 · 石門頌 · 字形 91_F7B7；識印固定版本字体轮廓（clerical-7.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%88%A9/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-7.woff2",
+    "alt": "東漢 · 石門頌中的「利」隶书字形",
+    "witnessId": "clerical-91_F7B7"
+  },
+  "enterInside-oracle": {
+    "image": "assets/glyphs/batch/enterInside-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵49.2 · 合5187",
+    "source": "汉典字形资料 · 鐵49.2 · 合5187 · 字形 42_E7C4；識印固定版本字体轮廓（oracle-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%85%A5/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-7.woff2",
+    "alt": "鐵49.2 · 合5187中的「入」甲骨文字形",
+    "witnessId": "oracle-42_E7C4"
+  },
+  "enterInside-bronze": {
+    "image": "assets/glyphs/batch/enterInside-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 頌鼎 · 集成2829",
+    "source": "汉典字形资料 · 西周晚期 · 頌鼎 · 集成2829 · 字形 32_E73D；識印固定版本字体轮廓（bronze-8.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%85%A5/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-8.woff2",
+    "alt": "西周晚期 · 頌鼎 · 集成2829中的「入」金文字形",
+    "witnessId": "bronze-32_E73D"
+  },
+  "enterInside-seal": {
+    "image": "assets/glyphs/batch/enterInside-seal.svg",
+    "period": "小篆",
+    "label": "說文‧入部",
+    "source": "汉典字形资料 · 說文‧入部 · 字形 27_5165；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%85%A5/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧入部中的「入」小篆字形",
+    "witnessId": "seal-27_5165"
+  },
+  "enterInside-clerical": {
+    "image": "assets/glyphs/batch/enterInside-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 袁博殘碑",
+    "source": "汉典字形资料 · 東漢 · 袁博殘碑 · 字形 92_E49A；識印固定版本字体轮廓（clerical-11.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%85%A5/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-11.woff2",
+    "alt": "東漢 · 袁博殘碑中的「入」隶书字形",
+    "witnessId": "clerical-92_E49A"
+  },
+  "ritualHandwash-oracle": {
+    "image": "assets/glyphs/batch/ritualHandwash-oracle.svg",
+    "period": "甲骨文",
+    "label": "拾13.13 · 合18538",
+    "source": "汉典字形资料 · 拾13.13 · 合18538 · 字形 42_E627；識印固定版本字体轮廓（oracle-16.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%9B%A5/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-16.woff2",
+    "alt": "拾13.13 · 合18538中的「盥」甲骨文字形",
+    "witnessId": "oracle-42_E627"
+  },
+  "ritualHandwash-bronze": {
+    "image": "assets/glyphs/batch/ritualHandwash-bronze.svg",
+    "period": "金文",
+    "label": "春秋早期 · 鄧伯吉射盤 · 集成10121",
+    "source": "汉典字形资料 · 春秋早期 · 鄧伯吉射盤 · 集成10121 · 字形 32_E5B3；識印固定版本字体轮廓（bronze-17.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%9B%A5/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-17.woff2",
+    "alt": "春秋早期 · 鄧伯吉射盤 · 集成10121中的「盥」金文字形",
+    "witnessId": "bronze-32_E5B3"
+  },
+  "ritualHandwash-seal": {
+    "image": "assets/glyphs/batch/ritualHandwash-seal.svg",
+    "period": "小篆",
+    "label": "說文‧皿部",
+    "source": "汉典字形资料 · 說文‧皿部 · 字形 27_76E5；識印固定版本字体轮廓（seal-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%9B%A5/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-10.woff2",
+    "alt": "說文‧皿部中的「盥」小篆字形",
+    "witnessId": "seal-27_76E5"
+  },
+  "ritualHandwash-clerical": {
+    "image": "assets/glyphs/batch/ritualHandwash-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 武威簡.燕禮17",
+    "source": "汉典字形资料 · 西漢 · 武威簡.燕禮17 · 字形 92_E364；識印固定版本字体轮廓（clerical-24.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%9B%A5/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-24.woff2",
+    "alt": "西漢 · 武威簡.燕禮17中的「盥」隶书字形",
+    "witnessId": "clerical-92_E364"
+  }
+});
+// END GENERATED CURATED ACTIONS 28 A GLYPHS
+
+// BEGIN GENERATED CURATED REMAINING28 A GLYPHS (tools/export-curated-remaining28-a.py)
+Object.assign(window.ANCIENT_GLYPHS, {
+  "music-strings-oracle": {
+    "image": "assets/glyphs/batch/music-strings-oracle.svg",
+    "period": "甲骨文",
+    "label": "後1.10.5 歷組 · 合33153 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 後1.10.5 歷組 · 合33153 · 字形 42_EAAB；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-23.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E6%A8%82/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-23.woff2",
+    "alt": "後1.10.5 歷組 · 合33153 中「樂」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-42_EAAB"
+  },
+  "music-strings-bronze": {
+    "image": "assets/glyphs/batch/music-strings-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 樂作旅鼎 · 集成1969 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周中期 · 樂作旅鼎 · 集成1969 · 字形 32_E9C2；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-27.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%A8%82/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-27.woff2",
+    "alt": "西周中期 · 樂作旅鼎 · 集成1969 中「樂」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-32_E9C2"
+  },
+  "music-strings-seal": {
+    "image": "assets/glyphs/batch/music-strings-seal.svg",
+    "period": "小篆",
+    "label": "說文‧木部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧木部 · 字形 27_6A02；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-21.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%A8%82/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-21.woff2",
+    "alt": "說文‧木部 中「樂」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_6A02"
+  },
+  "music-strings-clerical": {
+    "image": "assets/glyphs/batch/music-strings-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫臏16 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西漢 · 孫臏16 · 字形 92_E8B8；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-36.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%A8%82/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-36.woff2",
+    "alt": "西漢 · 孫臏16 中「樂」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-92_E8B8"
+  },
+  "offerings-variety-oracle": {
+    "image": "assets/glyphs/batch/offerings-variety-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲241 𠂤組 · 合20276 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 甲241 𠂤組 · 合20276 · 字形 41_EB28；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%93%81/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-6.woff2",
+    "alt": "甲241 𠂤組 · 合20276 中「品」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-41_EB28"
+  },
+  "offerings-variety-bronze": {
+    "image": "assets/glyphs/batch/offerings-variety-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 尹姞鬲 · 集成755 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周中期 · 尹姞鬲 · 集成755 · 字形 31_EA4B；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%93%81/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+    "alt": "西周中期 · 尹姞鬲 · 集成755 中「品」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-31_EA4B"
+  },
+  "offerings-variety-seal": {
+    "image": "assets/glyphs/batch/offerings-variety-seal.svg",
+    "period": "小篆",
+    "label": "說文‧品部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧品部 · 字形 27_54C1；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%93%81/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧品部 中「品」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_54C1"
+  },
+  "offerings-variety-clerical": {
+    "image": "assets/glyphs/batch/offerings-variety-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 華山廟碑 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 東漢 · 華山廟碑 · 字形 91_EBFE；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%93%81/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-9.woff2",
+    "alt": "東漢 · 華山廟碑 中「品」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-91_EBFE"
+  },
+  "blessing-offering-oracle": {
+    "image": "archive/illustrations/jgw-1203/0015.svg",
+    "period": "甲骨文",
+    "label": "档案归字摹本 · JGW 0015",
+    "source": "Qing-sheng Li、Yu-lin Bian，《Oracle Bone Glyphs: Parametric Vector Dataset》v0.3（DOI:10.5281/zenodo.22467946）· 数据集归字「福」，编号 0015；原始 SVG 未改动",
+    "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0015.svg",
+    "license": "CC BY 4.0",
+    "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0015.svg",
+    "alt": "JGW 0015 数据集归字「福」的甲骨文摹本",
+    "witnessId": "oracle-0015"
+  },
+  "blessing-offering-bronze": {
+    "image": "assets/glyphs/batch/blessing-offering-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 士父鐘 · 集成145 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周晚期 · 士父鐘 · 集成145 · 字形 31_E0A9；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%A6%8F/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "西周晚期 · 士父鐘 · 集成145 中「福」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-31_E0A9"
+  },
+  "blessing-offering-seal": {
+    "image": "assets/glyphs/batch/blessing-offering-seal.svg",
+    "period": "小篆",
+    "label": "說文‧示部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧示部 · 字形 27_798F；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%A6%8F/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧示部 中「福」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_798F"
+  },
+  "blessing-offering-clerical": {
+    "image": "assets/glyphs/batch/blessing-offering-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 禮器碑 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 東漢 · 禮器碑 · 字形 91_E0D9；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-3.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%A6%8F/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-3.woff2",
+    "alt": "東漢 · 禮器碑 中「福」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-91_E0D9"
+  },
+  "ritual-ghost-oracle": {
+    "image": "assets/glyphs/batch/ritual-ghost-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3343 賓組 · 合8592 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 甲3343 賓組 · 合8592 · 字形 43_E19D；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-3.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E9%AC%BC/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-3.woff2",
+    "alt": "甲3343 賓組 · 合8592 中「鬼」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-43_E19D"
+  },
+  "ritual-ghost-bronze": {
+    "image": "assets/glyphs/batch/ritual-ghost-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 鬼作父丙壺 · 集成9584 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周中期 · 鬼作父丙壺 · 集成9584 · 字形 33_E712；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%AC%BC/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-3.woff2",
+    "alt": "西周中期 · 鬼作父丙壺 · 集成9584 中「鬼」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-33_E712"
+  },
+  "ritual-ghost-seal": {
+    "image": "assets/glyphs/batch/ritual-ghost-seal.svg",
+    "period": "小篆",
+    "label": "說文‧鬼部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧鬼部 · 字形 27_9B3C；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%AC%BC/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧鬼部 中「鬼」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_9B3C"
+  },
+  "ritual-ghost-clerical": {
+    "image": "assets/glyphs/batch/ritual-ghost-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 曹全碑 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 東漢 · 曹全碑 · 字形 93_E507；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-4.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E9%AC%BC/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-4.woff2",
+    "alt": "東漢 · 曹全碑 中「鬼」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-93_E507"
+  }
+});
+// END GENERATED CURATED REMAINING28 A GLYPHS
+
+// BEGIN GENERATED CURATED RELATIONS 28-A
+Object.assign(window.ANCIENT_GLYPHS, {
+  "repeat-bowing-oracle": {
+    "image": "assets/glyphs/batch/repeat-bowing-oracle.svg",
+    "period": "甲骨文",
+    "label": "前7.1.3 賓組 · 合7660",
+    "source": "汉典字形资料 · 前7.1.3 賓組 · 合7660 · 字形 42_E10D；識印固定版本字体轮廓（oracle-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%86%8D/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-12.woff2",
+    "alt": "前7.1.3 賓組 · 合7660中的「再」甲骨文字形",
+    "witnessId": "oracle-42_E10D"
+  },
+  "repeat-bowing-bronze": {
+    "image": "assets/glyphs/batch/repeat-bowing-bronze.svg",
+    "period": "金文",
+    "label": "戰國中期 · 陳璋方壺 · 集成9703",
+    "source": "汉典字形资料 · 戰國中期 · 陳璋方壺 · 集成9703 · 字形 31_F6B5；識印固定版本字体轮廓（bronze-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%86%8D/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "戰國中期 · 陳璋方壺 · 集成9703中的「再」金文字形",
+    "witnessId": "bronze-31_F6B5"
+  },
+  "repeat-bowing-seal": {
+    "image": "assets/glyphs/batch/repeat-bowing-seal.svg",
+    "period": "小篆",
+    "label": "說文‧冓部",
+    "source": "汉典字形资料 · 說文‧冓部 · 字形 27_518D；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%86%8D/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧冓部中的「再」小篆字形",
+    "witnessId": "seal-27_518D"
+  },
+  "repeat-bowing-clerical": {
+    "image": "assets/glyphs/batch/repeat-bowing-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫子190",
+    "source": "汉典字形资料 · 西漢 · 孫子190 · 字形 91_F5C2；識印固定版本字体轮廓（clerical-16.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%86%8D/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "西漢 · 孫子190中的「再」隶书字形",
+    "witnessId": "clerical-91_F5C2"
+  },
+  "being-present-oracle": {
+    "image": "assets/glyphs/batch/being-present-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲214 𠂤組 · 合20593",
+    "source": "汉典字形资料 · 甲214 𠂤組 · 合20593 · 字形 43_F2B7；識印固定版本字体轮廓（oracle-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%9C%A8/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-12.woff2",
+    "alt": "甲214 𠂤組 · 合20593中的「在」甲骨文字形",
+    "witnessId": "oracle-43_F2B7"
+  },
+  "being-present-bronze": {
+    "image": "assets/glyphs/batch/being-present-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837",
+    "source": "汉典字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 34_E037；識印固定版本字体轮廓（bronze-12.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%9C%A8/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837中的「在」金文字形",
+    "witnessId": "bronze-34_E037"
+  },
+  "being-present-seal": {
+    "image": "assets/glyphs/batch/being-present-seal.svg",
+    "period": "小篆",
+    "label": "說文‧土部",
+    "source": "汉典字形资料 · 說文‧土部 · 字形 27_5728；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%9C%A8/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧土部中的「在」小篆字形",
+    "witnessId": "seal-27_5728"
+  },
+  "being-present-clerical": {
+    "image": "assets/glyphs/batch/being-present-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲135",
+    "source": "汉典字形资料 · 西漢 · 老子甲135 · 字形 94_E53A；識印固定版本字体轮廓（clerical-17.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%9C%A8/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-17.woff2",
+    "alt": "西漢 · 老子甲135中的「在」隶书字形",
+    "witnessId": "clerical-94_E53A"
+  },
+  "holding-meat-oracle": {
+    "image": "assets/glyphs/batch/holding-meat-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1222 · 合16951",
+    "source": "汉典字形资料 · 甲1222 · 合16951 · 字形 42_EED0；識印固定版本字体轮廓（oracle-11.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E6%9C%89/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "甲1222 · 合16951中的「有」甲骨文字形",
+    "witnessId": "oracle-42_EED0"
+  },
+  "holding-meat-bronze": {
+    "image": "assets/glyphs/batch/holding-meat-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 𡩝鼎 · 集成2740",
+    "source": "汉典字形资料 · 西周早期 · 𡩝鼎 · 集成2740 · 字形 32_F091；識印固定版本字体轮廓（bronze-12.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9C%89/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "西周早期 · 𡩝鼎 · 集成2740中的「有」金文字形",
+    "witnessId": "bronze-32_F091"
+  },
+  "holding-meat-seal": {
+    "image": "assets/glyphs/batch/holding-meat-seal.svg",
+    "period": "小篆",
+    "label": "說文‧有部",
+    "source": "汉典字形资料 · 說文‧有部 · 字形 27_6709；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9C%89/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧有部中的「有」小篆字形",
+    "witnessId": "seal-27_6709"
+  },
+  "holding-meat-clerical": {
+    "image": "assets/glyphs/batch/holding-meat-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲25",
+    "source": "汉典字形资料 · 西漢 · 老子甲25 · 字形 92_EED6；識印固定版本字体轮廓（clerical-16.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%9C%89/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "西漢 · 老子甲25中的「有」隶书字形",
+    "witnessId": "clerical-92_EED6"
+  },
+  "bent-vessel-oracle": {
+    "image": "assets/glyphs/batch/bent-vessel-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲 合1022甲 賓間 · 合1022",
+    "source": "汉典字形资料 · 甲 合1022甲 賓間 · 合1022 · 字形 44_E292；識印固定版本字体轮廓（oracle-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%9B%B2/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-7.woff2",
+    "alt": "甲 合1022甲 賓間 · 合1022中的「曲」甲骨文字形",
+    "witnessId": "oracle-44_E292"
+  },
+  "bent-vessel-bronze": {
+    "image": "assets/glyphs/batch/bent-vessel-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 曲父丁爵 · 集成8501",
+    "source": "汉典字形资料 · 商代晚期 · 曲父丁爵 · 集成8501 · 字形 33_F5DD；識印固定版本字体轮廓（bronze-7.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9B%B2/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+    "alt": "商代晚期 · 曲父丁爵 · 集成8501中的「曲」金文字形",
+    "witnessId": "bronze-33_F5DD"
+  },
+  "bent-vessel-seal": {
+    "image": "assets/glyphs/batch/bent-vessel-seal.svg",
+    "period": "小篆",
+    "label": "說文‧曲部",
+    "source": "汉典字形资料 · 說文‧曲部 · 字形 27_66F2；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9B%B2/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧曲部中的「曲」小篆字形",
+    "witnessId": "seal-27_66F2"
+  },
+  "bent-vessel-clerical": {
+    "image": "assets/glyphs/batch/bent-vessel-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲136",
+    "source": "汉典字形资料 · 西漢 · 老子甲136 · 字形 94_E0D2；識印固定版本字体轮廓（clerical-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9B%B2/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-10.woff2",
+    "alt": "西漢 · 老子甲136中的「曲」隶书字形",
+    "witnessId": "clerical-94_E0D2"
+  },
+  "woven-mesh-oracle": {
+    "image": "assets/glyphs/batch/woven-mesh-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3112 𠂤賓間 · 合10514",
+    "source": "汉典字形资料 · 甲3112 𠂤賓間 · 合10514 · 字形 42_F3C4；識印固定版本字体轮廓（oracle-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%BD%91/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "甲3112 𠂤賓間 · 合10514中的「网」甲骨文字形",
+    "witnessId": "oracle-42_F3C4"
+  },
+  "woven-mesh-bronze": {
+    "image": "assets/glyphs/batch/woven-mesh-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 戈a77甗 · 集成797",
+    "source": "汉典字形资料 · 西周早期 · 戈a77甗 · 集成797 · 字形 32_F693；識印固定版本字体轮廓（bronze-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%BD%91/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "西周早期 · 戈a77甗 · 集成797中的「网」金文字形",
+    "witnessId": "bronze-32_F693"
+  },
+  "woven-mesh-seal": {
+    "image": "assets/glyphs/batch/woven-mesh-seal.svg",
+    "period": "小篆",
+    "label": "說文‧网部",
+    "source": "汉典字形资料 · 說文‧网部 · 字形 27_7F51；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%BD%91/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧网部中的「网」小篆字形",
+    "witnessId": "seal-27_7F51"
+  },
+  "woven-mesh-clerical": {
+    "image": "assets/glyphs/batch/woven-mesh-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 曹全碑",
+    "source": "汉典字形资料 · 東漢 · 曹全碑 · 字形 92_F46E；識印固定版本字体轮廓（clerical-13.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%BD%91/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "東漢 · 曹全碑中的「网」隶书字形",
+    "witnessId": "clerical-92_F46E"
+  },
+  "shouldering-load-oracle": {
+    "image": "assets/glyphs/batch/shouldering-load-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2389 · 合27238",
+    "source": "汉典字形资料 · 甲2389 · 合27238 · 字形 42_E3DD；識印固定版本字体轮廓（oracle-3.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BD%95/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-3.woff2",
+    "alt": "甲2389 · 合27238中的「何」甲骨文字形",
+    "witnessId": "oracle-42_E3DD"
+  },
+  "shouldering-load-bronze": {
+    "image": "assets/glyphs/batch/shouldering-load-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 𣄰尊 · 集成6014",
+    "source": "汉典字形资料 · 西周早期 · 𣄰尊 · 集成6014 · 字形 32_F7B8；識印固定版本字体轮廓（bronze-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%95/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-3.woff2",
+    "alt": "西周早期 · 𣄰尊 · 集成6014中的「何」金文字形",
+    "witnessId": "bronze-32_F7B8"
+  },
+  "shouldering-load-seal": {
+    "image": "assets/glyphs/batch/shouldering-load-seal.svg",
+    "period": "小篆",
+    "label": "說文‧人部",
+    "source": "汉典字形资料 · 說文‧人部 · 字形 27_4F55；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%95/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧人部中的「何」小篆字形",
+    "witnessId": "seal-27_4F55"
+  },
+  "shouldering-load-clerical": {
+    "image": "assets/glyphs/batch/shouldering-load-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲128",
+    "source": "汉典字形资料 · 西漢 · 老子甲128 · 字形 92_F5EC；識印固定版本字体轮廓（clerical-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%95/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-4.woff2",
+    "alt": "西漢 · 老子甲128中的「何」隶书字形",
+    "witnessId": "clerical-92_F5EC"
+  }
+});
+// END GENERATED CURATED RELATIONS 28-A
+
+// BEGIN GENERATED CURATED SYMBOLS 28 A GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "between-people-oracle": {
+    "image": "assets/glyphs/batch/between-people-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵80.2 · 合2096",
+    "source": "汉典字形资料 · 鐵80.2 · 合2096 · 字形 41_E3A8；識印固定版本字体轮廓（oracle-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BB%8B/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "鐵80.2 · 合2096中的「介」甲骨文字形",
+    "witnessId": "oracle-41_E3A8"
+  },
+  "between-people-bronze": {
+    "image": "assets/glyphs/batch/between-people-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 師𩛥鼎 · 集成2830",
+    "source": "汉典字形资料 · 西周中期 · 師𩛥鼎 · 集成2830 · 字形 33_E660；識印固定版本字体轮廓（bronze-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BB%8B/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+    "alt": "西周中期 · 師𩛥鼎 · 集成2830中的「介」金文字形",
+    "witnessId": "bronze-33_E660"
+  },
+  "between-people-seal": {
+    "image": "assets/glyphs/batch/between-people-seal.svg",
+    "period": "小篆",
+    "label": "說文‧八部",
+    "source": "汉典字形资料 · 說文‧八部 · 字形 27_4ECB；識印固定版本字体轮廓（seal-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BB%8B/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+    "alt": "說文‧八部中的「介」小篆字形",
+    "witnessId": "seal-27_4ECB"
+  },
+  "between-people-clerical": {
+    "image": "assets/glyphs/batch/between-people-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲91",
+    "source": "汉典字形资料 · 西漢 · 老子甲91 · 字形 91_E603；識印固定版本字体轮廓（clerical-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BB%8B/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-6.woff2",
+    "alt": "西漢 · 老子甲91中的「介」隶书字形",
+    "witnessId": "clerical-91_E603"
+  },
+  "clay-urn-oracle": {
+    "image": "assets/glyphs/batch/clay-urn-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2546 何組 · 合30961",
+    "source": "汉典字形资料 · 甲2546 何組 · 合30961 · 字形 41_E3C1；識印固定版本字体轮廓（oracle-2.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%85%AC/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "甲2546 何組 · 合30961中的「公」甲骨文字形",
+    "witnessId": "oracle-41_E3C1"
+  },
+  "clay-urn-bronze": {
+    "image": "assets/glyphs/batch/clay-urn-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 䧹公方鼎 · 集成2150",
+    "source": "汉典字形资料 · 西周早期 · 䧹公方鼎 · 集成2150 · 字形 31_E407；識印固定版本字体轮廓（bronze-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%85%AC/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "西周早期 · 䧹公方鼎 · 集成2150中的「公」金文字形",
+    "witnessId": "bronze-31_E407"
+  },
+  "clay-urn-seal": {
+    "image": "assets/glyphs/batch/clay-urn-seal.svg",
+    "period": "小篆",
+    "label": "說文‧八部",
+    "source": "汉典字形资料 · 說文‧八部 · 字形 27_516C；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%85%AC/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧八部中的「公」小篆字形",
+    "witnessId": "seal-27_516C"
+  },
+  "clay-urn-clerical": {
+    "image": "assets/glyphs/batch/clay-urn-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 流沙簡.簡牘2.15",
+    "source": "汉典字形资料 · 西漢 · 流沙簡.簡牘2.15 · 字形 91_E60D；識印固定版本字体轮廓（clerical-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%85%AC/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-4.woff2",
+    "alt": "西漢 · 流沙簡.簡牘2.15中的「公」隶书字形",
+    "witnessId": "clerical-91_E60D"
+  },
+  "prohibit-oracle": {
+    "image": "assets/glyphs/batch/prohibit-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲640 · 合28591",
+    "source": "汉典字形资料 · 甲640 · 合28591 · 字形 43_E213；識印固定版本字体轮廓（oracle-9.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%8B%BF/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "甲640 · 合28591中的「勿」甲骨文字形",
+    "witnessId": "oracle-43_E213"
+  },
+  "prohibit-bronze": {
+    "image": "assets/glyphs/batch/prohibit-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837",
+    "source": "汉典字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 33_E7C8；識印固定版本字体轮廓（bronze-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8B%BF/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837中的「勿」金文字形",
+    "witnessId": "bronze-33_E7C8"
+  },
+  "prohibit-seal": {
+    "image": "assets/glyphs/batch/prohibit-seal.svg",
+    "period": "小篆",
+    "label": "說文‧勿部",
+    "source": "汉典字形资料 · 說文‧勿部 · 字形 27_52FF；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8B%BF/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧勿部中的「勿」小篆字形",
+    "witnessId": "seal-27_52FF"
+  },
+  "prohibit-clerical": {
+    "image": "assets/glyphs/batch/prohibit-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲153",
+    "source": "汉典字形资料 · 西漢 · 老子甲153 · 字形 93_E6E7；識印固定版本字体轮廓（clerical-14.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8B%BF/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-14.woff2",
+    "alt": "西漢 · 老子甲153中的「勿」隶书字形",
+    "witnessId": "clerical-93_E6E7"
+  },
+  "square-vessel-oracle": {
+    "image": "assets/glyphs/batch/square-vessel-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1269 何組 · 合28088",
+    "source": "汉典字形资料 · 甲1269 何組 · 合28088 · 字形 42_F739；識印固定版本字体轮廓（oracle-2.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%96%B9/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "甲1269 何組 · 合28088中的「方」甲骨文字形",
+    "witnessId": "oracle-42_F739"
+  },
+  "square-vessel-bronze": {
+    "image": "assets/glyphs/batch/square-vessel-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 作冊般甗 · 集成944",
+    "source": "汉典字形资料 · 商代晚期 · 作冊般甗 · 集成944 · 字形 33_E3E1；識印固定版本字体轮廓（bronze-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%96%B9/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "商代晚期 · 作冊般甗 · 集成944中的「方」金文字形",
+    "witnessId": "bronze-33_E3E1"
+  },
+  "square-vessel-seal": {
+    "image": "assets/glyphs/batch/square-vessel-seal.svg",
+    "period": "小篆",
+    "label": "說文‧方部",
+    "source": "汉典字形资料 · 說文‧方部 · 字形 27_65B9；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%96%B9/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧方部中的「方」小篆字形",
+    "witnessId": "seal-27_65B9"
+  },
+  "square-vessel-clerical": {
+    "image": "assets/glyphs/batch/square-vessel-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 春秋事語88",
+    "source": "汉典字形资料 · 西漢 · 春秋事語88 · 字形 93_E281；識印固定版本字体轮廓（clerical-3.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%96%B9/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-3.woff2",
+    "alt": "西漢 · 春秋事語88中的「方」隶书字形",
+    "witnessId": "clerical-93_E281"
+  },
+  "old-solid-oracle": {
+    "image": "assets/glyphs/batch/old-solid-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1394 賓組 · 合15430",
+    "source": "汉典字形资料 · 甲1394 賓組 · 合15430 · 字形 41_EBFA；識印固定版本字体轮廓（oracle-2.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%8F%A4/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "甲1394 賓組 · 合15430中的「古」甲骨文字形",
+    "witnessId": "oracle-41_EBFA"
+  },
+  "old-solid-bronze": {
+    "image": "assets/glyphs/batch/old-solid-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 𤼈鐘 · 集成251",
+    "source": "汉典字形资料 · 西周中期 · 𤼈鐘 · 集成251 · 字形 31_EB16；識印固定版本字体轮廓（bronze-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%A4/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-3.woff2",
+    "alt": "西周中期 · 𤼈鐘 · 集成251中的「古」金文字形",
+    "witnessId": "bronze-31_EB16"
+  },
+  "old-solid-seal": {
+    "image": "assets/glyphs/batch/old-solid-seal.svg",
+    "period": "小篆",
+    "label": "說文‧古部",
+    "source": "汉典字形资料 · 說文‧古部 · 字形 27_53E4；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%A4/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧古部中的「古」小篆字形",
+    "witnessId": "seal-27_53E4"
+  },
+  "old-solid-clerical": {
+    "image": "assets/glyphs/batch/old-solid-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲52",
+    "source": "汉典字形资料 · 西漢 · 老子甲52 · 字形 91_EC56；識印固定版本字体轮廓（clerical-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%8F%A4/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-4.woff2",
+    "alt": "西漢 · 老子甲52中的「古」隶书字形",
+    "witnessId": "clerical-91_EC56"
+  },
+  "head-armor-oracle": {
+    "image": "assets/glyphs/batch/head-armor-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲632 · 合28581",
+    "source": "汉典字形资料 · 甲632 · 合28581 · 字形 43_F5FF；識印固定版本字体轮廓（oracle-4.woff2，slot 7）",
+    "url": "https://www.zdic.net/hans/%E7%94%B2/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "甲632 · 合28581中的「甲」甲骨文字形",
+    "witnessId": "oracle-43_F5FF"
+  },
+  "head-armor-bronze": {
+    "image": "assets/glyphs/batch/head-armor-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 甲簋 · 集成2911",
+    "source": "汉典字形资料 · 西周早期 · 甲簋 · 集成2911 · 字形 34_E613；識印固定版本字体轮廓（bronze-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%94%B2/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+    "alt": "西周早期 · 甲簋 · 集成2911中的「甲」金文字形",
+    "witnessId": "bronze-34_E613"
+  },
+  "head-armor-seal": {
+    "image": "assets/glyphs/batch/head-armor-seal.svg",
+    "period": "小篆",
+    "label": "說文‧甲部",
+    "source": "汉典字形资料 · 說文‧甲部 · 字形 27_7532；識印固定版本字体轮廓（seal-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%94%B2/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+    "alt": "說文‧甲部中的「甲」小篆字形",
+    "witnessId": "seal-27_7532"
+  },
+  "head-armor-clerical": {
+    "image": "assets/glyphs/batch/head-armor-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲26",
+    "source": "汉典字形资料 · 西漢 · 老子甲26 · 字形 94_EC07；識印固定版本字体轮廓（clerical-5.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%94%B2/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-5.woff2",
+    "alt": "西漢 · 老子甲26中的「甲」隶书字形",
+    "witnessId": "clerical-94_EC07"
+  },
+  "white-horse-oracle": {
+    "image": "assets/glyphs/batch/white-horse-oracle.svg",
+    "period": "甲骨文",
+    "label": "京津4200 無名組 · 合29546",
+    "source": "汉典字形资料 · 京津4200 無名組 · 合29546 · 字形 42_F45C；識印固定版本字体轮廓（oracle-0.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%99%BD/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-0.woff2",
+    "alt": "京津4200 無名組 · 合29546中的「白」甲骨文字形",
+    "witnessId": "oracle-42_F45C"
+  },
+  "white-horse-bronze": {
+    "image": "assets/glyphs/batch/white-horse-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 作冊大方鼎 · 集成2758",
+    "source": "汉典字形资料 · 西周早期 · 作冊大方鼎 · 集成2758 · 字形 32_F6DF；識印固定版本字体轮廓（bronze-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%99%BD/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "西周早期 · 作冊大方鼎 · 集成2758中的「白」金文字形",
+    "witnessId": "bronze-32_F6DF"
+  },
+  "white-horse-seal": {
+    "image": "assets/glyphs/batch/white-horse-seal.svg",
+    "period": "小篆",
+    "label": "說文‧白部",
+    "source": "汉典字形资料 · 說文‧白部 · 字形 27_767D；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%99%BD/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧白部中的「白」小篆字形",
+    "witnessId": "seal-27_767D"
+  },
+  "white-horse-clerical": {
+    "image": "assets/glyphs/batch/white-horse-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲148",
+    "source": "汉典字形资料 · 西漢 · 老子甲148 · 字形 92_F543；識印固定版本字体轮廓（clerical-0.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%99%BD/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-0.woff2",
+    "alt": "西漢 · 老子甲148中的「白」隶书字形",
+    "witnessId": "clerical-92_F543"
+  },
+  "govern-office-oracle": {
+    "image": "assets/glyphs/batch/govern-office-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲264 𠂤組 · 合20098",
+    "source": "汉典字形资料 · 甲264 𠂤組 · 合20098 · 字形 43_E06A；識印固定版本字体轮廓（oracle-8.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%8F%B8/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-8.woff2",
+    "alt": "甲264 𠂤組 · 合20098中的「司」甲骨文字形",
+    "witnessId": "oracle-43_E06A"
+  },
+  "govern-office-bronze": {
+    "image": "assets/glyphs/batch/govern-office-bronze.svg",
+    "period": "金文",
+    "label": "戰國晚期 · 廿七年大梁司寇鼎 · 集成2609",
+    "source": "汉典字形资料 · 戰國晚期 · 廿七年大梁司寇鼎 · 集成2609 · 字形 33_E603；識印固定版本字体轮廓（bronze-9.woff2，slot 4）",
+    "url": "https://www.zdic.net/hans/%E5%8F%B8/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+    "alt": "戰國晚期 · 廿七年大梁司寇鼎 · 集成2609中的「司」金文字形",
+    "witnessId": "bronze-33_E603"
+  },
+  "govern-office-seal": {
+    "image": "assets/glyphs/batch/govern-office-seal.svg",
+    "period": "小篆",
+    "label": "說文‧司部",
+    "source": "汉典字形资料 · 說文‧司部 · 字形 27_53F8；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%B8/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧司部中的「司」小篆字形",
+    "witnessId": "seal-27_53F8"
+  },
+  "govern-office-clerical": {
+    "image": "assets/glyphs/batch/govern-office-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲81",
+    "source": "汉典字形资料 · 西漢 · 老子甲81 · 字形 93_E46E；識印固定版本字体轮廓（clerical-12.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%B8/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-12.woff2",
+    "alt": "西漢 · 老子甲81中的「司」隶书字形",
+    "witnessId": "clerical-93_E46E"
+  },
+  "village-folk-oracle": {
+    "image": "assets/glyphs/batch/village-folk-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙455 𠂤賓間 · 合20231",
+    "source": "汉典字形资料 · 乙455 𠂤賓間 · 合20231 · 字形 41_F43F；識印固定版本字体轮廓（oracle-6.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E6%B0%91/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-6.woff2",
+    "alt": "乙455 𠂤賓間 · 合20231中的「民」甲骨文字形",
+    "witnessId": "oracle-41_F43F"
+  },
+  "village-folk-bronze": {
+    "image": "assets/glyphs/batch/village-folk-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837",
+    "source": "汉典字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 33_F27D；識印固定版本字体轮廓（bronze-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%B0%91/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837中的「民」金文字形",
+    "witnessId": "bronze-33_F27D"
+  },
+  "village-folk-seal": {
+    "image": "assets/glyphs/batch/village-folk-seal.svg",
+    "period": "小篆",
+    "label": "說文‧民部",
+    "source": "汉典字形资料 · 說文‧民部 · 字形 27_6C11；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%B0%91/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧民部中的「民」小篆字形",
+    "witnessId": "seal-27_6C11"
+  },
+  "village-folk-clerical": {
+    "image": "assets/glyphs/batch/village-folk-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫子23",
+    "source": "汉典字形资料 · 西漢 · 孫子23 · 字形 93_F7F0；識印固定版本字体轮廓（clerical-8.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%B0%91/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-8.woff2",
+    "alt": "西漢 · 孫子23中的「民」隶书字形",
+    "witnessId": "clerical-93_F7F0"
+  },
+  "call-person-oracle": {
+    "image": "assets/glyphs/batch/call-person-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲810 歷組 · 合33016",
+    "source": "汉典字形资料 · 甲810 歷組 · 合33016 · 字形 41_E53A；識印固定版本字体轮廓（oracle-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%8F%AC/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-12.woff2",
+    "alt": "甲810 歷組 · 合33016中的「召」甲骨文字形",
+    "witnessId": "oracle-41_E53A"
+  },
+  "call-person-bronze": {
+    "image": "assets/glyphs/batch/call-person-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 召卣 · 集成4868",
+    "source": "汉典字形资料 · 商代晚期 · 召卣 · 集成4868 · 字形 31_E525；識印固定版本字体轮廓（bronze-13.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%AC/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+    "alt": "商代晚期 · 召卣 · 集成4868中的「召」金文字形",
+    "witnessId": "bronze-31_E525"
+  },
+  "call-person-seal": {
+    "image": "assets/glyphs/batch/call-person-seal.svg",
+    "period": "小篆",
+    "label": "說文‧口部",
+    "source": "汉典字形资料 · 說文‧口部 · 字形 27_53EC；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%AC/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧口部中的「召」小篆字形",
+    "witnessId": "seal-27_53EC"
+  },
+  "call-person-clerical": {
+    "image": "assets/glyphs/batch/call-person-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫子186",
+    "source": "汉典字形资料 · 西漢 · 孫子186 · 字形 91_E731；識印固定版本字体轮廓（clerical-17.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%AC/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-17.woff2",
+    "alt": "西漢 · 孫子186中的「召」隶书字形",
+    "witnessId": "clerical-91_E731"
+  },
+  "good-fortune-oracle": {
+    "image": "assets/glyphs/batch/good-fortune-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵159.1 · 合16329",
+    "source": "汉典字形资料 · 鐵159.1 · 合16329 · 字形 41_E58A；識印固定版本字体轮廓（oracle-3.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%90%89/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-3.woff2",
+    "alt": "鐵159.1 · 合16329中的「吉」甲骨文字形",
+    "witnessId": "oracle-41_E58A"
+  },
+  "good-fortune-bronze": {
+    "image": "assets/glyphs/batch/good-fortune-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 旂鼎 · 集成2670",
+    "source": "汉典字形资料 · 西周早期 · 旂鼎 · 集成2670 · 字形 31_E5CE；識印固定版本字体轮廓（bronze-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%89/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+    "alt": "西周早期 · 旂鼎 · 集成2670中的「吉」金文字形",
+    "witnessId": "bronze-31_E5CE"
+  },
+  "good-fortune-seal": {
+    "image": "assets/glyphs/batch/good-fortune-seal.svg",
+    "period": "小篆",
+    "label": "說文‧口部",
+    "source": "汉典字形资料 · 說文‧口部 · 字形 27_5409；識印固定版本字体轮廓（seal-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%89/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+    "alt": "說文‧口部中的「吉」小篆字形",
+    "witnessId": "seal-27_5409"
+  },
+  "good-fortune-clerical": {
+    "image": "assets/glyphs/batch/good-fortune-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲157",
+    "source": "汉典字形资料 · 西漢 · 老子甲157 · 字形 91_E76F；識印固定版本字体轮廓（clerical-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%89/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-5.woff2",
+    "alt": "西漢 · 老子甲157中的「吉」隶书字形",
+    "witnessId": "clerical-91_E76F"
+  },
+  "cross-chamber-oracle": {
+    "image": "assets/glyphs/batch/cross-chamber-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2464 何組 · 合26953",
+    "source": "汉典字形资料 · 甲2464 何組 · 合26953 · 字形 43_F525；識印固定版本字体轮廓（oracle-18.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BA%9E/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-18.woff2",
+    "alt": "甲2464 何組 · 合26953中的「亞」甲骨文字形",
+    "witnessId": "oracle-43_F525"
+  },
+  "cross-chamber-bronze": {
+    "image": "assets/glyphs/batch/cross-chamber-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 亞豚作父乙鼎 · 集成2315",
+    "source": "汉典字形资料 · 西周早期 · 亞豚作父乙鼎 · 集成2315 · 字形 34_E4A6；識印固定版本字体轮廓（bronze-20.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BA%9E/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-20.woff2",
+    "alt": "西周早期 · 亞豚作父乙鼎 · 集成2315中的「亞」金文字形",
+    "witnessId": "bronze-34_E4A6"
+  },
+  "cross-chamber-seal": {
+    "image": "assets/glyphs/batch/cross-chamber-seal.svg",
+    "period": "小篆",
+    "label": "說文‧亞部",
+    "source": "汉典字形资料 · 說文‧亞部 · 字形 27_4E9E；識印固定版本字体轮廓（seal-15.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BA%9E/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-15.woff2",
+    "alt": "說文‧亞部中的「亞」小篆字形",
+    "witnessId": "seal-27_4E9E"
+  },
+  "cross-chamber-clerical": {
+    "image": "assets/glyphs/batch/cross-chamber-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子乙219上",
+    "source": "汉典字形资料 · 西漢 · 老子乙219上 · 字形 94_EB71；識印固定版本字体轮廓（clerical-28.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BA%9E/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-28.woff2",
+    "alt": "西漢 · 老子乙219上中的「亞」隶书字形",
+    "witnessId": "clerical-94_EB71"
+  }
+});
+// END GENERATED CURATED SYMBOLS 28 A GLYPHS
+
+// BEGIN GENERATED CURATED SEAL PILOT2 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "harvest-year-oracle": {
+    "image": "assets/glyphs/batch/harvest-year-oracle.svg",
+    "period": "甲骨文",
+    "label": "佚54 · 合9710",
+    "source": "中研院小學堂字形资料 · 佚54 · 合9710 · 字形 42_F0F2；識印固定版本字体轮廓（oracle-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%B9%B4/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-6.woff2",
+    "alt": "佚54 · 合9710「年」字形",
+    "witnessId": "oracle-42_F0F2"
+  },
+  "harvest-year-bronze": {
+    "image": "assets/glyphs/batch/harvest-year-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 㚖簋 · 集成3909",
+    "source": "中研院小學堂字形资料 · 西周早期 · 㚖簋 · 集成3909 · 字形 37_E1DD；識印固定版本字体轮廓（bronze-6.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=37.E1DD",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+    "alt": "西周早期 · 㚖簋 · 集成3909「年」字形",
+    "witnessId": "bronze-37_E1DD"
+  },
+  "harvest-year-clerical": {
+    "image": "assets/glyphs/batch/harvest-year-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 右糟鍾",
+    "source": "中研院小學堂字形资料 · 西漢 · 右糟鍾 · 字形 92_F06D；識印固定版本字体轮廓（clerical-9.woff2，slot 2）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.F06D",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-9.woff2",
+    "alt": "西漢 · 右糟鍾「年」字形",
+    "witnessId": "clerical-92_F06D"
+  },
+  "harvest-year-seal": {
+    "image": "assets/glyphs/batch/harvest-year-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》 · 禾部",
+    "source": "中研院小學堂 · 《说文解字》 · 禾部，字形 27.5E74（原始透明 PNG）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5E74",
+    "license": "CC0 1.0",
+    "assetSource": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.5E74",
+    "alt": "《说文解字》 · 禾部「年」字形",
+    "externalSourceId": "27.5E74"
+  },
+  "go-forth-oracle": {
+    "image": "assets/glyphs/batch/go-forth-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲170 賓組 · 合11599",
+    "source": "中研院小學堂字形资料 · 甲170 賓組 · 合11599 · 字形 42_EBA6；識印固定版本字体轮廓（oracle-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%B9%8B/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-12.woff2",
+    "alt": "甲170 賓組 · 合11599「之」字形",
+    "witnessId": "oracle-42_EBA6"
+  },
+  "go-forth-bronze": {
+    "image": "assets/glyphs/batch/go-forth-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 君夫簋蓋 · 集成4178",
+    "source": "中研院小學堂字形资料 · 西周中期 · 君夫簋蓋 · 集成4178 · 字形 32_EB34；識印固定版本字体轮廓（bronze-13.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.EB34",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+    "alt": "西周中期 · 君夫簋蓋 · 集成4178「之」字形",
+    "witnessId": "bronze-32_EB34"
+  },
+  "go-forth-clerical": {
+    "image": "assets/glyphs/batch/go-forth-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫子2",
+    "source": "中研院小學堂字形资料 · 西漢 · 孫子2 · 字形 92_E9BA；識印固定版本字体轮廓（clerical-17.woff2，slot 1）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.E9BA",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-17.woff2",
+    "alt": "西漢 · 孫子2「之」字形",
+    "witnessId": "clerical-92_E9BA"
+  },
+  "go-forth-seal": {
+    "image": "assets/glyphs/batch/go-forth-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》 · 之部",
+    "source": "中研院小學堂 · 《说文解字》 · 之部，字形 27.4E4B（原始透明 PNG）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.4E4B",
+    "license": "CC0 1.0",
+    "assetSource": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.4E4B",
+    "alt": "《说文解字》 · 之部「之」字形",
+    "externalSourceId": "27.4E4B"
+  }
+});
+// END GENERATED CURATED SEAL PILOT2 GLYPHS
+
+// BEGIN GENERATED CURATED PEOPLE 28 B GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "listenVoices-oracle": {
+    "image": "assets/glyphs/batch/listenVoices-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙5522 賓組 · 合7768",
+    "source": "汉典字形资料 · 乙5522 賓組 · 合7768 · 字形 43_EC25；識印固定版本字体轮廓（oracle-26.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E8%81%BD/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-26.woff2",
+    "alt": "乙5522 賓組 · 合7768中的「聽」甲骨文字形",
+    "witnessId": "oracle-43_EC25"
+  },
+  "listenVoices-bronze": {
+    "image": "assets/glyphs/batch/listenVoices-bronze.svg",
+    "period": "金文",
+    "label": "春秋晚期 · 洹子孟姜壺 · 集成9729",
+    "source": "汉典字形资料 · 春秋晚期 · 洹子孟姜壺 · 集成9729 · 字形 33_EEF5；識印固定版本字体轮廓（bronze-31.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%81%BD/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-31.woff2",
+    "alt": "春秋晚期 · 洹子孟姜壺 · 集成9729中的「聽」金文字形",
+    "witnessId": "bronze-33_EEF5"
+  },
+  "listenVoices-seal": {
+    "image": "assets/glyphs/batch/listenVoices-seal.svg",
+    "period": "小篆",
+    "label": "說文‧耳部",
+    "source": "汉典字形资料 · 說文‧耳部 · 字形 27_807D；識印固定版本字体轮廓（seal-27.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%81%BD/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-27.woff2",
+    "alt": "說文‧耳部中的「聽」小篆字形",
+    "witnessId": "seal-27_807D"
+  },
+  "listenVoices-clerical": {
+    "image": "assets/glyphs/batch/listenVoices-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫臏32",
+    "source": "汉典字形资料 · 西漢 · 孫臏32 · 字形 93_F4EA；識印固定版本字体轮廓（clerical-43.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E8%81%BD/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-43.woff2",
+    "alt": "西漢 · 孫臏32中的「聽」隶书字形",
+    "witnessId": "clerical-93_F4EA"
+  },
+  "inspectPottery-oracle": {
+    "image": "assets/glyphs/batch/inspectPottery-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2040 賓組 · 合13712",
+    "source": "汉典字形资料 · 甲2040 賓組 · 合13712 · 字形 42_F822；識印固定版本字体轮廓（oracle-27.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E8%A6%96/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-27.woff2",
+    "alt": "甲2040 賓組 · 合13712中的「視」甲骨文字形",
+    "witnessId": "oracle-42_F822"
+  },
+  "inspectPottery-bronze": {
+    "image": "assets/glyphs/batch/inspectPottery-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 𣄰尊 · 集成6014",
+    "source": "汉典字形资料 · 西周早期 · 𣄰尊 · 集成6014 · 字形 33_E467；識印固定版本字体轮廓（bronze-33.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E8%A6%96/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-33.woff2",
+    "alt": "西周早期 · 𣄰尊 · 集成6014中的「視」金文字形",
+    "witnessId": "bronze-33_E467"
+  },
+  "inspectPottery-seal": {
+    "image": "assets/glyphs/batch/inspectPottery-seal.svg",
+    "period": "小篆",
+    "label": "說文‧見部",
+    "source": "汉典字形资料 · 說文‧見部 · 字形 27_8996；識印固定版本字体轮廓（seal-29.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%A6%96/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-29.woff2",
+    "alt": "說文‧見部中的「視」小篆字形",
+    "witnessId": "seal-27_8996"
+  },
+  "inspectPottery-clerical": {
+    "image": "assets/glyphs/batch/inspectPottery-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 史晨碑",
+    "source": "汉典字形资料 · 東漢 · 史晨碑 · 字形 93_E2D8；識印固定版本字体轮廓（clerical-45.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E8%A6%96/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-45.woff2",
+    "alt": "東漢 · 史晨碑中的「視」隶书字形",
+    "witnessId": "clerical-93_E2D8"
+  },
+  "bindHairWife-oracle": {
+    "image": "assets/glyphs/batch/bindHairWife-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙1916 賓組 · 合938",
+    "source": "汉典字形资料 · 乙1916 賓組 · 合938 · 字形 41_F1E3；識印固定版本字体轮廓（oracle-6.woff2，slot 5）",
+    "url": "https://www.zdic.net/hans/%E5%A6%BB/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-6.woff2",
+    "alt": "乙1916 賓組 · 合938中的「妻」甲骨文字形",
+    "witnessId": "oracle-41_F1E3"
+  },
+  "bindHairWife-bronze": {
+    "image": "assets/glyphs/batch/bindHairWife-bronze.svg",
+    "period": "金文",
+    "label": "春秋早期 · 鑄叔皮父簋 · 集成4127",
+    "source": "汉典字形资料 · 春秋早期 · 鑄叔皮父簋 · 集成4127 · 字形 33_F11C；識印固定版本字体轮廓（bronze-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A6%BB/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+    "alt": "春秋早期 · 鑄叔皮父簋 · 集成4127中的「妻」金文字形",
+    "witnessId": "bronze-33_F11C"
+  },
+  "bindHairWife-seal": {
+    "image": "assets/glyphs/batch/bindHairWife-seal.svg",
+    "period": "小篆",
+    "label": "說文‧女部",
+    "source": "汉典字形资料 · 說文‧女部 · 字形 27_59BB；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A6%BB/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧女部中的「妻」小篆字形",
+    "witnessId": "seal-27_59BB"
+  },
+  "bindHairWife-clerical": {
+    "image": "assets/glyphs/batch/bindHairWife-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 武梁祠畫象題字",
+    "source": "汉典字形资料 · 東漢 · 武梁祠畫象題字 · 字形 93_F702；識印固定版本字体轮廓（clerical-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A6%BB/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-10.woff2",
+    "alt": "東漢 · 武梁祠畫象題字中的「妻」隶书字形",
+    "witnessId": "clerical-93_F702"
+  },
+  "appointRuler-oracle": {
+    "image": "assets/glyphs/batch/appointRuler-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵12.4 · 合1950",
+    "source": "汉典字形资料 · 鐵12.4 · 合1950 · 字形 41_E539；識印固定版本字体轮廓（oracle-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%91%BD/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-6.woff2",
+    "alt": "鐵12.4 · 合1950中的「命」甲骨文字形",
+    "witnessId": "oracle-41_E539"
+  },
+  "appointRuler-bronze": {
+    "image": "assets/glyphs/batch/appointRuler-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 命作寶彝甗 · 集成852",
+    "source": "汉典字形资料 · 西周早期 · 命作寶彝甗 · 集成852 · 字形 31_E4EE；識印固定版本字体轮廓（bronze-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%91%BD/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+    "alt": "西周早期 · 命作寶彝甗 · 集成852中的「命」金文字形",
+    "witnessId": "bronze-31_E4EE"
+  },
+  "appointRuler-seal": {
+    "image": "assets/glyphs/batch/appointRuler-seal.svg",
+    "period": "小篆",
+    "label": "說文‧口部",
+    "source": "汉典字形资料 · 說文‧口部 · 字形 27_547D；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%91%BD/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧口部中的「命」小篆字形",
+    "witnessId": "seal-27_547D"
+  },
+  "appointRuler-clerical": {
+    "image": "assets/glyphs/batch/appointRuler-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 天文雜占2.5",
+    "source": "汉典字形资料 · 西漢 · 天文雜占2.5 · 字形 91_E726；識印固定版本字体轮廓（clerical-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%91%BD/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-9.woff2",
+    "alt": "西漢 · 天文雜占2.5中的「命」隶书字形",
+    "witnessId": "clerical-91_E726"
+  },
+  "answerThenGo-oracle": {
+    "image": "assets/glyphs/batch/answerThenGo-oracle.svg",
+    "period": "甲骨文",
+    "label": "佚108 · 合20255",
+    "source": "汉典字形资料 · 佚108 · 合20255 · 字形 43_ED87；識印固定版本字体轮廓（oracle-7.woff2，slot 4）",
+    "url": "https://www.zdic.net/hans/%E5%A6%82/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-7.woff2",
+    "alt": "佚108 · 合20255中的「如」甲骨文字形",
+    "witnessId": "oracle-43_ED87"
+  },
+  "answerThenGo-bronze": {
+    "image": "assets/glyphs/batch/answerThenGo-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 白火尊 · 集成5979",
+    "source": "汉典字形资料 · 西周早期 · 白火尊 · 集成5979 · 字形 33_F213；識印固定版本字体轮廓（bronze-8.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A6%82/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-8.woff2",
+    "alt": "西周早期 · 白火尊 · 集成5979中的「如」金文字形",
+    "witnessId": "bronze-33_F213"
+  },
+  "answerThenGo-seal": {
+    "image": "assets/glyphs/batch/answerThenGo-seal.svg",
+    "period": "小篆",
+    "label": "說文‧女部",
+    "source": "汉典字形资料 · 說文‧女部 · 字形 27_5982；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A6%82/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧女部中的「如」小篆字形",
+    "witnessId": "seal-27_5982"
+  },
+  "answerThenGo-clerical": {
+    "image": "assets/glyphs/batch/answerThenGo-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 魯峻碑",
+    "source": "汉典字形资料 · 東漢 · 魯峻碑 · 字形 93_F78D；識印固定版本字体轮廓（clerical-11.woff2，slot 4）",
+    "url": "https://www.zdic.net/hans/%E5%A6%82/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-11.woff2",
+    "alt": "東漢 · 魯峻碑中的「如」隶书字形",
+    "witnessId": "clerical-93_F78D"
+  },
+  "carryResponsibility-oracle": {
+    "image": "assets/glyphs/batch/carryResponsibility-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲889 何組 · 合27746",
+    "source": "汉典字形资料 · 甲889 何組 · 合27746 · 字形 42_F4F6；識印固定版本字体轮廓（oracle-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BB%BB/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-7.woff2",
+    "alt": "甲889 何組 · 合27746中的「任」甲骨文字形",
+    "witnessId": "oracle-42_F4F6"
+  },
+  "carryResponsibility-bronze": {
+    "image": "assets/glyphs/batch/carryResponsibility-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 作任氏簋 · 集成3455",
+    "source": "汉典字形资料 · 西周早期 · 作任氏簋 · 集成3455 · 字形 32_F7F9；識印固定版本字体轮廓（bronze-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BB%BB/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+    "alt": "西周早期 · 作任氏簋 · 集成3455中的「任」金文字形",
+    "witnessId": "bronze-32_F7F9"
+  },
+  "carryResponsibility-seal": {
+    "image": "assets/glyphs/batch/carryResponsibility-seal.svg",
+    "period": "小篆",
+    "label": "說文‧人部",
+    "source": "汉典字形资料 · 說文‧人部 · 字形 27_4EFB；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BB%BB/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧人部中的「任」小篆字形",
+    "witnessId": "seal-27_4EFB"
+  },
+  "carryResponsibility-clerical": {
+    "image": "assets/glyphs/batch/carryResponsibility-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 西狹頌",
+    "source": "汉典字形资料 · 東漢 · 西狹頌 · 字形 92_F6D7；識印固定版本字体轮廓（clerical-10.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E4%BB%BB/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-10.woff2",
+    "alt": "東漢 · 西狹頌中的「任」隶书字形",
+    "witnessId": "clerical-92_F6D7"
+  }
+});
+// END GENERATED CURATED PEOPLE 28 B GLYPHS
+
+// BEGIN GENERATED CURATED REMAINING28 B GLYPHS (tools/export-curated-remaining28-b.py)
+Object.assign(window.ANCIENT_GLYPHS, {
+  "distant-gaze-oracle": {
+    "image": "assets/glyphs/batch/distant-gaze-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3122 · 合7223 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 甲3122 · 合7223 · 字形 42_F668；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9C%9B/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "甲3122 · 合7223 中「望」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-42_F668"
+  },
+  "distant-gaze-bronze": {
+    "image": "assets/glyphs/batch/distant-gaze-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 走馬休盤 · 集成10170 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周中期 · 走馬休盤 · 集成10170 · 字形 33_F52A；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%9C%9B/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "西周中期 · 走馬休盤 · 集成10170 中「望」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-33_F52A"
+  },
+  "distant-gaze-seal": {
+    "image": "assets/glyphs/batch/distant-gaze-seal.svg",
+    "period": "小篆",
+    "label": "說文‧亡部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧亡部 · 字形 27_671B；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9C%9B/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧亡部 中「望」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_671B"
+  },
+  "distant-gaze-clerical": {
+    "image": "assets/glyphs/batch/distant-gaze-clerical.svg",
+    "period": "隶书",
+    "label": "西晉 · 晉太公呂望表 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西晉 · 晉太公呂望表 · 字形 94_E08C；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-13.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E6%9C%9B/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "西晉 · 晉太公呂望表 中「望」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-94_E08C"
+  },
+  "household-steward-oracle": {
+    "image": "assets/glyphs/batch/household-steward-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙8688 黃組 · 合35501 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 乙8688 黃組 · 合35501 · 字形 42_F205；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%AE%B0/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-12.woff2",
+    "alt": "乙8688 黃組 · 合35501 中「宰」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-42_F205"
+  },
+  "household-steward-bronze": {
+    "image": "assets/glyphs/batch/household-steward-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 宰甫卣 · 集成5395 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 商代晚期 · 宰甫卣 · 集成5395 · 字形 32_F52A；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-12.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AE%B0/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "商代晚期 · 宰甫卣 · 集成5395 中「宰」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-32_F52A"
+  },
+  "household-steward-seal": {
+    "image": "assets/glyphs/batch/household-steward-seal.svg",
+    "period": "小篆",
+    "label": "說文‧宀部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧宀部 · 字形 27_5BB0；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AE%B0/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧宀部 中「宰」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_5BB0"
+  },
+  "household-steward-clerical": {
+    "image": "assets/glyphs/batch/household-steward-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲29 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西漢 · 老子甲29 · 字形 92_F272；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-16.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AE%B0/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "西漢 · 老子甲29 中「宰」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-92_F272"
+  },
+  "pouring-wine-oracle": {
+    "image": "assets/glyphs/batch/pouring-wine-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2121 賓組 · 合9560 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 甲2121 賓組 · 合9560 · 字形 44_E15A；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E9%85%92/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "甲2121 賓組 · 合9560 中「酒」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-44_E15A"
+  },
+  "pouring-wine-bronze": {
+    "image": "assets/glyphs/batch/pouring-wine-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 毛公鼎 · 集成2841 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周晚期 · 毛公鼎 · 集成2841 · 字形 34_EA7B；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-4.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E9%85%92/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+    "alt": "西周晚期 · 毛公鼎 · 集成2841 中「酒」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-34_EA7B"
+  },
+  "pouring-wine-seal": {
+    "image": "assets/glyphs/batch/pouring-wine-seal.svg",
+    "period": "小篆",
+    "label": "說文‧酉部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧酉部 · 字形 27_9152；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%85%92/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+    "alt": "說文‧酉部 中「酒」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_9152"
+  },
+  "pouring-wine-clerical": {
+    "image": "assets/glyphs/batch/pouring-wine-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 一號墓漆杯190 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西漢 · 一號墓漆杯190 · 字形 94_EDD6；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%85%92/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-6.woff2",
+    "alt": "西漢 · 一號墓漆杯190 中「酒」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-94_EDD6"
+  },
+  "spring-rite-oracle": {
+    "image": "archive/illustrations/jgw-1203/0021.svg",
+    "period": "甲骨文",
+    "label": "档案归字摹本 · JGW 0021",
+    "source": "Qing-sheng Li、Yu-lin Bian，《Oracle Bone Glyphs: Parametric Vector Dataset》v0.3（DOI:10.5281/zenodo.22467946）· 数据集归字「祠」，编号 0021；原始 SVG 未改动",
+    "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0021.svg",
+    "license": "CC BY 4.0",
+    "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/0021.svg",
+    "alt": "JGW 0021 数据集归字「祠」的甲骨文摹本",
+    "witnessId": "oracle-0021"
+  },
+  "spring-rite-bronze": {
+    "image": "assets/glyphs/batch/spring-rite-bronze.svg",
+    "period": "金文",
+    "label": "春秋晚期 · 趙孟庎壺 · 集成9678 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 春秋晚期 · 趙孟庎壺 · 集成9678 · 字形 31_E11C；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-17.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%A5%A0/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-17.woff2",
+    "alt": "春秋晚期 · 趙孟庎壺 · 集成9678 中「祠」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-31_E11C"
+  },
+  "spring-rite-seal": {
+    "image": "assets/glyphs/batch/spring-rite-seal.svg",
+    "period": "小篆",
+    "label": "說文‧示部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧示部 · 字形 27_7960；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%A5%A0/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-10.woff2",
+    "alt": "說文‧示部 中「祠」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_7960"
+  },
+  "spring-rite-clerical": {
+    "image": "assets/glyphs/batch/spring-rite-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 韓仁銘 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 東漢 · 韓仁銘 · 字形 91_E11E；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-24.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%A5%A0/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-24.woff2",
+    "alt": "東漢 · 韓仁銘 中「祠」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-91_E11E"
+  }
+});
+// END GENERATED CURATED REMAINING28 B GLYPHS
+
+// BEGIN GENERATED CURATED ACTIONS 28 B GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "journeyGoal-oracle": {
+    "image": "assets/glyphs/batch/journeyGoal-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲193 子組 · 合22336",
+    "source": "汉典字形资料 · 甲193 子組 · 合22336 · 字形 41_E84A；識印固定版本字体轮廓（oracle-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%AD%A3/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-12.woff2",
+    "alt": "甲193 子組 · 合22336中的「正」甲骨文字形",
+    "witnessId": "oracle-41_E84A"
+  },
+  "journeyGoal-bronze": {
+    "image": "assets/glyphs/batch/journeyGoal-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837",
+    "source": "汉典字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 31_E75B；識印固定版本字体轮廓（bronze-13.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%AD%A3/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837中的「正」金文字形",
+    "witnessId": "bronze-31_E75B"
+  },
+  "journeyGoal-seal": {
+    "image": "assets/glyphs/batch/journeyGoal-seal.svg",
+    "period": "小篆",
+    "label": "說文‧正部",
+    "source": "汉典字形资料 · 說文‧正部 · 字形 27_6B63；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%AD%A3/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧正部中的「正」小篆字形",
+    "witnessId": "seal-27_6B63"
+  },
+  "journeyGoal-clerical": {
+    "image": "assets/glyphs/batch/journeyGoal-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲106",
+    "source": "汉典字形资料 · 西漢 · 老子甲106 · 字形 91_E89D；識印固定版本字体轮廓（clerical-17.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%AD%A3/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-17.woff2",
+    "alt": "西漢 · 老子甲106中的「正」隶书字形",
+    "witnessId": "clerical-91_E89D"
+  },
+  "reachShelter-oracle": {
+    "image": "assets/glyphs/batch/reachShelter-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲256 𠂤組 · 合20985",
+    "source": "汉典字形资料 · 甲256 𠂤組 · 合20985 · 字形 41_E603；識印固定版本字体轮廓（oracle-2.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%90%84/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "甲256 𠂤組 · 合20985中的「各」甲骨文字形",
+    "witnessId": "oracle-41_E603"
+  },
+  "reachShelter-bronze": {
+    "image": "assets/glyphs/batch/reachShelter-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 厚趠方鼎 · 集成2730",
+    "source": "汉典字形资料 · 西周早期 · 厚趠方鼎 · 集成2730 · 字形 31_E652；識印固定版本字体轮廓（bronze-2.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%90%84/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "西周早期 · 厚趠方鼎 · 集成2730中的「各」金文字形",
+    "witnessId": "bronze-31_E652"
+  },
+  "reachShelter-seal": {
+    "image": "assets/glyphs/batch/reachShelter-seal.svg",
+    "period": "小篆",
+    "label": "說文‧口部",
+    "source": "汉典字形资料 · 說文‧口部 · 字形 27_5404；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%84/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧口部中的「各」小篆字形",
+    "witnessId": "seal-27_5404"
+  },
+  "reachShelter-clerical": {
+    "image": "assets/glyphs/batch/reachShelter-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲後306",
+    "source": "汉典字形资料 · 西漢 · 老子甲後306 · 字形 91_E7A0；識印固定版本字体轮廓（clerical-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%84/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-4.woff2",
+    "alt": "西漢 · 老子甲後306中的「各」隶书字形",
+    "witnessId": "clerical-91_E7A0"
+  },
+  "sewByLamplight-oracle": {
+    "image": "assets/glyphs/batch/sewByLamplight-oracle.svg",
+    "period": "甲骨文",
+    "label": "前6.34.4 · 合24316",
+    "source": "汉典字形资料 · 前6.34.4 · 合24316 · 字形 45_EC2B；識印固定版本字体轮廓（oracle-19.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8B%9E/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-19.woff2",
+    "alt": "前6.34.4 · 合24316中的「勞」甲骨文字形",
+    "witnessId": "oracle-45_EC2B"
+  },
+  "sewByLamplight-bronze": {
+    "image": "assets/glyphs/batch/sewByLamplight-bronze.svg",
+    "period": "金文",
+    "label": "春秋晚期 · 叔尸鐘 · 集成283",
+    "source": "汉典字形资料 · 春秋晚期 · 叔尸鐘 · 集成283 · 字形 39_E398；識印固定版本字体轮廓（bronze-21.woff2，slot 2）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=39.E398",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-21.woff2",
+    "alt": "春秋晚期 · 叔尸鐘 · 集成283中的「勞」金文字形",
+    "witnessId": "bronze-39_E398"
+  },
+  "sewByLamplight-seal": {
+    "image": "assets/glyphs/batch/sewByLamplight-seal.svg",
+    "period": "小篆",
+    "label": "說文‧力部",
+    "source": "汉典字形资料 · 說文‧力部 · 字形 27_52DE；識印固定版本字体轮廓（seal-16.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8B%9E/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-16.woff2",
+    "alt": "說文‧力部中的「勞」小篆字形",
+    "witnessId": "seal-27_52DE"
+  },
+  "sewByLamplight-clerical": {
+    "image": "assets/glyphs/batch/sewByLamplight-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲後385",
+    "source": "汉典字形资料 · 西漢 · 老子甲後385 · 字形 94_E738；識印固定版本字体轮廓（clerical-29.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8B%9E/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-29.woff2",
+    "alt": "西漢 · 老子甲後385中的「勞」隶书字形",
+    "witnessId": "clerical-94_E738"
+  },
+  "searchMetal-oracle": {
+    "image": "assets/glyphs/batch/searchMetal-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲143 賓組 · 合16962",
+    "source": "汉典字形资料 · 甲143 賓組 · 合16962 · 字形 41_F149；識印固定版本字体轮廓（oracle-7.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%B1%82/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-7.woff2",
+    "alt": "甲143 賓組 · 合16962中的「求」甲骨文字形",
+    "witnessId": "oracle-41_F149"
+  },
+  "searchMetal-bronze": {
+    "image": "assets/glyphs/batch/searchMetal-bronze.svg",
+    "period": "金文",
+    "label": "春秋晚期 · 邾君鐘 · 集成50",
+    "source": "汉典字形资料 · 春秋晚期 · 邾君鐘 · 集成50 · 字形 33_E16E；識印固定版本字体轮廓（bronze-7.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E6%B1%82/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+    "alt": "春秋晚期 · 邾君鐘 · 集成50中的「求」金文字形",
+    "witnessId": "bronze-33_E16E"
+  },
+  "searchMetal-seal": {
+    "image": "assets/glyphs/batch/searchMetal-seal.svg",
+    "period": "小篆",
+    "label": "說文‧裘部",
+    "source": "汉典字形资料 · 說文‧裘部 · 字形 27_88D8；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%B1%82/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧裘部中的「求」小篆字形",
+    "witnessId": "seal-27_88D8"
+  },
+  "searchMetal-clerical": {
+    "image": "assets/glyphs/batch/searchMetal-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 熹.論語.先進",
+    "source": "汉典字形资料 · 東漢 · 熹.論語.先進 · 字形 93_E1B8；識印固定版本字体轮廓（clerical-10.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E6%B1%82/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-10.woff2",
+    "alt": "東漢 · 熹.論語.先進中的「求」隶书字形",
+    "witnessId": "clerical-93_E1B8"
+  },
+  "rainPrayer-oracle": {
+    "image": "assets/glyphs/batch/rainPrayer-oracle.svg",
+    "period": "甲骨文",
+    "label": "戩47.9 · 合28118",
+    "source": "汉典字形资料 · 戩47.9 · 合28118 · 字形 41_E15D；識印固定版本字体轮廓（oracle-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%A5%88/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-6.woff2",
+    "alt": "戩47.9 · 合28118中的「祈」甲骨文字形",
+    "witnessId": "oracle-41_E15D"
+  },
+  "rainPrayer-bronze": {
+    "image": "assets/glyphs/batch/rainPrayer-bronze.svg",
+    "period": "金文",
+    "label": "春秋中期 · 𦅫鎛 · 集成271",
+    "source": "汉典字形资料 · 春秋中期 · 𦅫鎛 · 集成271 · 字形 31_E148；識印固定版本字体轮廓（bronze-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%A5%88/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+    "alt": "春秋中期 · 𦅫鎛 · 集成271中的「祈」金文字形",
+    "witnessId": "bronze-31_E148"
+  },
+  "rainPrayer-seal": {
+    "image": "assets/glyphs/batch/rainPrayer-seal.svg",
+    "period": "小篆",
+    "label": "說文‧示部",
+    "source": "汉典字形资料 · 說文‧示部 · 字形 27_7948；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%A5%88/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧示部中的「祈」小篆字形",
+    "witnessId": "seal-27_7948"
+  },
+  "rainPrayer-clerical": {
+    "image": "assets/glyphs/batch/rainPrayer-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 史晨碑",
+    "source": "汉典字形资料 · 東漢 · 史晨碑 · 字形 91_E128；識印固定版本字体轮廓（clerical-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%A5%88/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-10.woff2",
+    "alt": "東漢 · 史晨碑中的「祈」隶书字形",
+    "witnessId": "clerical-91_E128"
+  }
+});
+// END GENERATED CURATED ACTIONS 28 B GLYPHS
+
+// BEGIN GENERATED CURATED RELATIONS 28-B
+Object.assign(window.ANCIENT_GLYPHS, {
+  "wrapped-person-oracle": {
+    "image": "assets/glyphs/batch/wrapped-person-oracle.svg",
+    "period": "甲骨文",
+    "label": "餘15.3 賓組 · 合5651",
+    "source": "汉典字形资料 · 餘15.3 賓組 · 合5651 · 字形 43_E581；識印固定版本字体轮廓（oracle-11.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%9B%A0/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "餘15.3 賓組 · 合5651中的「因」甲骨文字形",
+    "witnessId": "oracle-43_E581"
+  },
+  "wrapped-person-bronze": {
+    "image": "assets/glyphs/batch/wrapped-person-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 蟎鼎 · 集成2765",
+    "source": "汉典字形资料 · 西周中期 · 蟎鼎 · 集成2765 · 字形 32_EC8D；識印固定版本字体轮廓（bronze-12.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%9B%A0/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "西周中期 · 蟎鼎 · 集成2765中的「因」金文字形",
+    "witnessId": "bronze-32_EC8D"
+  },
+  "wrapped-person-seal": {
+    "image": "assets/glyphs/batch/wrapped-person-seal.svg",
+    "period": "小篆",
+    "label": "說文‧囗部",
+    "source": "汉典字形资料 · 說文‧囗部 · 字形 27_56E0；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%9B%A0/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧囗部中的「因」小篆字形",
+    "witnessId": "seal-27_56E0"
+  },
+  "wrapped-person-clerical": {
+    "image": "assets/glyphs/batch/wrapped-person-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲後401",
+    "source": "汉典字形资料 · 西漢 · 老子甲後401 · 字形 92_EAA8；識印固定版本字体轮廓（clerical-16.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%9B%A0/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "西漢 · 老子甲後401中的「因」隶书字形",
+    "witnessId": "clerical-92_EAA8"
+  },
+  "stopping-here-oracle": {
+    "image": "assets/glyphs/batch/stopping-here-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1496 · 合31189",
+    "source": "汉典字形资料 · 甲1496 · 合31189 · 字形 41_E83F；識印固定版本字体轮廓（oracle-1.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%AD%A4/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-1.woff2",
+    "alt": "甲1496 · 合31189中的「此」甲骨文字形",
+    "witnessId": "oracle-41_E83F"
+  },
+  "stopping-here-bronze": {
+    "image": "assets/glyphs/batch/stopping-here-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 此鼎 · 集成2821",
+    "source": "汉典字形资料 · 西周晚期 · 此鼎 · 集成2821 · 字形 31_E74D；識印固定版本字体轮廓（bronze-1.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%AD%A4/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-1.woff2",
+    "alt": "西周晚期 · 此鼎 · 集成2821中的「此」金文字形",
+    "witnessId": "bronze-31_E74D"
+  },
+  "stopping-here-seal": {
+    "image": "assets/glyphs/batch/stopping-here-seal.svg",
+    "period": "小篆",
+    "label": "說文‧此部",
+    "source": "汉典字形资料 · 說文‧此部 · 字形 27_6B64；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%AD%A4/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧此部中的「此」小篆字形",
+    "witnessId": "seal-27_6B64"
+  },
+  "stopping-here-clerical": {
+    "image": "assets/glyphs/batch/stopping-here-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲52",
+    "source": "汉典字形资料 · 西漢 · 老子甲52 · 字形 91_E88F；識印固定版本字体轮廓（clerical-1.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%AD%A4/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-1.woff2",
+    "alt": "西漢 · 老子甲52中的「此」隶书字形",
+    "witnessId": "clerical-91_E88F"
+  },
+  "arrive-landmark-oracle": {
+    "image": "assets/glyphs/batch/arrive-landmark-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1611 · 合28140",
+    "source": "汉典字形资料 · 甲1611 · 合28140 · 字形 43_EB8A；識印固定版本字体轮廓（oracle-12.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E8%87%B3/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-12.woff2",
+    "alt": "甲1611 · 合28140中的「至」甲骨文字形",
+    "witnessId": "oracle-43_EB8A"
+  },
+  "arrive-landmark-bronze": {
+    "image": "assets/glyphs/batch/arrive-landmark-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 令鼎 · 集成2803",
+    "source": "汉典字形资料 · 西周早期 · 令鼎 · 集成2803 · 字形 33_EE65；識印固定版本字体轮廓（bronze-13.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%87%B3/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+    "alt": "西周早期 · 令鼎 · 集成2803中的「至」金文字形",
+    "witnessId": "bronze-33_EE65"
+  },
+  "arrive-landmark-seal": {
+    "image": "assets/glyphs/batch/arrive-landmark-seal.svg",
+    "period": "小篆",
+    "label": "說文‧至部",
+    "source": "汉典字形资料 · 說文‧至部 · 字形 27_81F3；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%87%B3/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧至部中的「至」小篆字形",
+    "witnessId": "seal-27_81F3"
+  },
+  "arrive-landmark-clerical": {
+    "image": "assets/glyphs/batch/arrive-landmark-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲37",
+    "source": "汉典字形资料 · 西漢 · 老子甲37 · 字形 93_F398；識印固定版本字体轮廓（clerical-17.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%87%B3/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-17.woff2",
+    "alt": "西漢 · 老子甲37中的「至」隶书字形",
+    "witnessId": "clerical-93_F398"
+  },
+  "equal-measures-oracle": {
+    "image": "assets/glyphs/batch/equal-measures-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3916 何組 · 合30439",
+    "source": "汉典字形资料 · 甲3916 何組 · 合30439 · 字形 42_F38F；識印固定版本字体轮廓（oracle-9.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%90%8C/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "甲3916 何組 · 合30439中的「同」甲骨文字形",
+    "witnessId": "oracle-42_F38F"
+  },
+  "equal-measures-bronze": {
+    "image": "assets/glyphs/batch/equal-measures-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 小臣宅簋 · 集成4201",
+    "source": "汉典字形资料 · 西周早期 · 小臣宅簋 · 集成4201 · 字形 32_F669；識印固定版本字体轮廓（bronze-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%8C/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+    "alt": "西周早期 · 小臣宅簋 · 集成4201中的「同」金文字形",
+    "witnessId": "bronze-32_F669"
+  },
+  "equal-measures-seal": {
+    "image": "assets/glyphs/batch/equal-measures-seal.svg",
+    "period": "小篆",
+    "label": "說文‧𠔼部",
+    "source": "汉典字形资料 · 說文‧𠔼部 · 字形 27_540C；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%8C/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧𠔼部中的「同」小篆字形",
+    "witnessId": "seal-27_540C"
+  },
+  "equal-measures-clerical": {
+    "image": "assets/glyphs/batch/equal-measures-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 武威簡.有司21",
+    "source": "汉典字形资料 · 西漢 · 武威簡.有司21 · 字形 92_F442；識印固定版本字体轮廓（clerical-13.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%8C/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "西漢 · 武威簡.有司21中的「同」隶书字形",
+    "witnessId": "clerical-92_F442"
+  },
+  "hairpin-woman-oracle": {
+    "image": "assets/glyphs/batch/hairpin-woman-oracle.svg",
+    "period": "甲骨文",
+    "label": "粹340 · 合27633",
+    "source": "汉典字形资料 · 粹340 · 合27633 · 字形 41_E295；識印固定版本字体轮廓（oracle-5.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%AF%8F/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-5.woff2",
+    "alt": "粹340 · 合27633中的「每」甲骨文字形",
+    "witnessId": "oracle-41_E295"
+  },
+  "hairpin-woman-bronze": {
+    "image": "assets/glyphs/batch/hairpin-woman-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 曶鼎 · 集成2838",
+    "source": "汉典字形资料 · 西周中期 · 曶鼎 · 集成2838 · 字形 31_E2DA；識印固定版本字体轮廓（bronze-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%AF%8F/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+    "alt": "西周中期 · 曶鼎 · 集成2838中的「每」金文字形",
+    "witnessId": "bronze-31_E2DA"
+  },
+  "hairpin-woman-seal": {
+    "image": "assets/glyphs/batch/hairpin-woman-seal.svg",
+    "period": "小篆",
+    "label": "說文‧屮部",
+    "source": "汉典字形资料 · 說文‧屮部 · 字形 27_6BCF；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%AF%8F/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧屮部中的「每」小篆字形",
+    "witnessId": "seal-27_6BCF"
+  },
+  "hairpin-woman-clerical": {
+    "image": "assets/glyphs/batch/hairpin-woman-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 碩人鏡",
+    "source": "汉典字形资料 · 東漢 · 碩人鏡 · 字形 91_E289；識印固定版本字体轮廓（clerical-8.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%AF%8F/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-8.woff2",
+    "alt": "東漢 · 碩人鏡中的「每」隶书字形",
+    "witnessId": "clerical-91_E289"
+  },
+  "eldest-brother-oracle": {
+    "image": "assets/glyphs/batch/eldest-brother-oracle.svg",
+    "period": "甲骨文",
+    "label": "後2.4.11 賓組 · 合3397",
+    "source": "汉典字形资料 · 後2.4.11 賓組 · 合3397 · 字形 42_F49B；識印固定版本字体轮廓（oracle-0.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BC%AF/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-0.woff2",
+    "alt": "後2.4.11 賓組 · 合3397中的「伯」甲骨文字形",
+    "witnessId": "oracle-42_F49B"
+  },
+  "eldest-brother-bronze": {
+    "image": "assets/glyphs/batch/eldest-brother-bronze.svg",
+    "period": "金文",
+    "label": "春秋早期 · 魯伯愈父鬲 · 集成694",
+    "source": "汉典字形资料 · 春秋早期 · 魯伯愈父鬲 · 集成694 · 字形 32_F793；識印固定版本字体轮廓（bronze-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BC%AF/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "春秋早期 · 魯伯愈父鬲 · 集成694中的「伯」金文字形",
+    "witnessId": "bronze-32_F793"
+  },
+  "eldest-brother-seal": {
+    "image": "assets/glyphs/batch/eldest-brother-seal.svg",
+    "period": "小篆",
+    "label": "說文‧人部",
+    "source": "汉典字形资料 · 說文‧人部 · 字形 27_4F2F；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BC%AF/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧人部中的「伯」小篆字形",
+    "witnessId": "seal-27_4F2F"
+  },
+  "eldest-brother-clerical": {
+    "image": "assets/glyphs/batch/eldest-brother-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 禮器碑陰",
+    "source": "汉典字形资料 · 東漢 · 禮器碑陰 · 字形 92_F5A7；識印固定版本字体轮廓（clerical-0.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E4%BC%AF/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-0.woff2",
+    "alt": "東漢 · 禮器碑陰中的「伯」隶书字形",
+    "witnessId": "clerical-92_F5A7"
+  }
+});
+// END GENERATED CURATED RELATIONS 28-B
+
+// BEGIN GENERATED CURATED PEOPLE 28 C GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "sleeveRitual-oracle": {
+    "image": "assets/glyphs/batch/sleeveRitual-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲216 · 合21074",
+    "source": "汉典字形资料 · 甲216 · 合21074 · 字形 42_E328；識印固定版本字体轮廓（oracle-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%B7%AB/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "甲216 · 合21074中的「巫」甲骨文字形",
+    "witnessId": "oracle-42_E328"
+  },
+  "sleeveRitual-bronze": {
+    "image": "assets/glyphs/batch/sleeveRitual-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 齊巫姜簋 · 集成3893",
+    "source": "汉典字形资料 · 西周晚期 · 齊巫姜簋 · 集成3893 · 字形 32_E2A3；識印固定版本字体轮廓（bronze-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%B7%AB/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "西周晚期 · 齊巫姜簋 · 集成3893中的「巫」金文字形",
+    "witnessId": "bronze-32_E2A3"
+  },
+  "sleeveRitual-seal": {
+    "image": "assets/glyphs/batch/sleeveRitual-seal.svg",
+    "period": "小篆",
+    "label": "說文‧巫部",
+    "source": "汉典字形资料 · 說文‧巫部 · 字形 27_5DEB；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%B7%AB/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧巫部中的「巫」小篆字形",
+    "witnessId": "seal-27_5DEB"
+  },
+  "sleeveRitual-clerical": {
+    "image": "assets/glyphs/batch/sleeveRitual-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 熹.易.巽",
+    "source": "汉典字形资料 · 東漢 · 熹.易.巽 · 字形 92_E1B0；識印固定版本字体轮廓（clerical-13.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%B7%AB/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "東漢 · 熹.易.巽中的「巫」隶书字形",
+    "witnessId": "clerical-92_E1B0"
+  },
+  "middleFrame-oracle": {
+    "image": "assets/glyphs/batch/middleFrame-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3512 賓組 · 合10067",
+    "source": "汉典字形资料 · 甲3512 賓組 · 合10067 · 字形 45_E003；識印固定版本字体轮廓（oracle-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A4%AE/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-10.woff2",
+    "alt": "甲3512 賓組 · 合10067中的「央」甲骨文字形",
+    "witnessId": "oracle-45_E003"
+  },
+  "middleFrame-bronze": {
+    "image": "assets/glyphs/batch/middleFrame-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 央作寶簋 · 集成3370",
+    "source": "汉典字形资料 · 西周早期 · 央作寶簋 · 集成3370 · 字形 32_E81C；識印固定版本字体轮廓（bronze-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A4%AE/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-11.woff2",
+    "alt": "西周早期 · 央作寶簋 · 集成3370中的「央」金文字形",
+    "witnessId": "bronze-32_E81C"
+  },
+  "middleFrame-seal": {
+    "image": "assets/glyphs/batch/middleFrame-seal.svg",
+    "period": "小篆",
+    "label": "說文‧冂部",
+    "source": "汉典字形资料 · 說文‧冂部 · 字形 27_592E；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A4%AE/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧冂部中的「央」小篆字形",
+    "witnessId": "seal-27_592E"
+  },
+  "middleFrame-clerical": {
+    "image": "assets/glyphs/batch/middleFrame-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 熹.春秋.僖十七年",
+    "source": "汉典字形资料 · 東漢 · 熹.春秋.僖十七年 · 字形 92_E54D；識印固定版本字体轮廓（clerical-15.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E5%A4%AE/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-15.woff2",
+    "alt": "東漢 · 熹.春秋.僖十七年中的「央」隶书字形",
+    "witnessId": "clerical-92_E54D"
+  },
+  "familyName-oracle": {
+    "image": "assets/glyphs/batch/familyName-oracle.svg",
+    "period": "甲骨文",
+    "label": "佚445 𠂤賓間 · 合14027",
+    "source": "汉典字形资料 · 佚445 𠂤賓間 · 合14027 · 字形 43_EC8C；識印固定版本字体轮廓（oracle-10.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E5%A7%93/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-10.woff2",
+    "alt": "佚445 𠂤賓間 · 合14027中的「姓」甲骨文字形",
+    "witnessId": "oracle-43_EC8C"
+  },
+  "familyName-bronze": {
+    "image": "assets/glyphs/batch/familyName-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 兮甲盤 · 集成10174",
+    "source": "汉典字形资料 · 西周晚期 · 兮甲盤 · 集成10174 · 字形 33_F04F；識印固定版本字体轮廓（bronze-11.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A7%93/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-11.woff2",
+    "alt": "西周晚期 · 兮甲盤 · 集成10174中的「姓」金文字形",
+    "witnessId": "bronze-33_F04F"
+  },
+  "familyName-seal": {
+    "image": "assets/glyphs/batch/familyName-seal.svg",
+    "period": "小篆",
+    "label": "說文‧女部",
+    "source": "汉典字形资料 · 說文‧女部 · 字形 27_59D3；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A7%93/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧女部中的「姓」小篆字形",
+    "witnessId": "seal-27_59D3"
+  },
+  "familyName-clerical": {
+    "image": "assets/glyphs/batch/familyName-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 史晨碑",
+    "source": "汉典字形资料 · 東漢 · 史晨碑 · 字形 93_F6E0；識印固定版本字体轮廓（clerical-14.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%A7%93/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-14.woff2",
+    "alt": "東漢 · 史晨碑中的「姓」隶书字形",
+    "witnessId": "clerical-93_F6E0"
+  },
+  "hornedAdornment-oracle": {
+    "image": "assets/glyphs/batch/hornedAdornment-oracle.svg",
+    "period": "甲骨文",
+    "label": "河303 歷組 · 合32160",
+    "source": "汉典字形资料 · 河303 歷組 · 合32160 · 字形 43_EC8D；識印固定版本字体轮廓（oracle-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A7%9C/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "河303 歷組 · 合32160中的「姜」甲骨文字形",
+    "witnessId": "oracle-43_EC8D"
+  },
+  "hornedAdornment-bronze": {
+    "image": "assets/glyphs/batch/hornedAdornment-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 同姜鬲 · 集成522",
+    "source": "汉典字形资料 · 西周晚期 · 同姜鬲 · 集成522 · 字形 33_F066；識印固定版本字体轮廓（bronze-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A7%9C/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+    "alt": "西周晚期 · 同姜鬲 · 集成522中的「姜」金文字形",
+    "witnessId": "bronze-33_F066"
+  },
+  "hornedAdornment-seal": {
+    "image": "assets/glyphs/batch/hornedAdornment-seal.svg",
+    "period": "小篆",
+    "label": "說文‧女部",
+    "source": "汉典字形资料 · 說文‧女部 · 字形 27_59DC；識印固定版本字体轮廓（seal-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A7%9C/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+    "alt": "說文‧女部中的「姜」小篆字形",
+    "witnessId": "seal-27_59DC"
+  },
+  "hornedAdornment-clerical": {
+    "image": "assets/glyphs/batch/hornedAdornment-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 馬姜墓記",
+    "source": "汉典字形资料 · 東漢 · 馬姜墓記 · 字形 93_F6E2；識印固定版本字体轮廓（clerical-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A7%9C/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-6.woff2",
+    "alt": "東漢 · 馬姜墓記中的「姜」隶书字形",
+    "witnessId": "clerical-93_F6E2"
+  },
+  "littleSister-oracle": {
+    "image": "assets/glyphs/batch/littleSister-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲209 賓組 · 合20348",
+    "source": "汉典字形资料 · 甲209 賓組 · 合20348 · 字形 43_ECF2；識印固定版本字体轮廓（oracle-5.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A6%B9/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-5.woff2",
+    "alt": "甲209 賓組 · 合20348中的「妹」甲骨文字形",
+    "witnessId": "oracle-43_ECF2"
+  },
+  "littleSister-bronze": {
+    "image": "assets/glyphs/batch/littleSister-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837",
+    "source": "汉典字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 33_F1BE；識印固定版本字体轮廓（bronze-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A6%B9/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837中的「妹」金文字形",
+    "witnessId": "bronze-33_F1BE"
+  },
+  "littleSister-seal": {
+    "image": "assets/glyphs/batch/littleSister-seal.svg",
+    "period": "小篆",
+    "label": "說文‧女部",
+    "source": "汉典字形资料 · 說文‧女部 · 字形 27_59B9；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A6%B9/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧女部中的「妹」小篆字形",
+    "witnessId": "seal-27_59B9"
+  },
+  "littleSister-clerical": {
+    "image": "assets/glyphs/batch/littleSister-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 碩人鏡",
+    "source": "汉典字形资料 · 東漢 · 碩人鏡 · 字形 93_F73A；識印固定版本字体轮廓（clerical-8.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%A6%B9/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-8.woff2",
+    "alt": "東漢 · 碩人鏡中的「妹」隶书字形",
+    "witnessId": "clerical-93_F73A"
+  }
+});
+// END GENERATED CURATED PEOPLE 28 C GLYPHS
+
+// BEGIN GENERATED CURATED REMAINING28 C GLYPHS (tools/export-curated-remaining28-c.py)
+Object.assign(window.ANCIENT_GLYPHS, {
+  "jade-rites-oracle": {
+    "image": "assets/glyphs/batch/jade-rites-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1933 無名組 · 合31047 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 甲1933 無名組 · 合31047 · 字形 42_E569；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-25.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%A6%AE/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-25.woff2",
+    "alt": "甲1933 無名組 · 合31047 中「禮」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-42_E569"
+  },
+  "jade-rites-bronze": {
+    "image": "assets/glyphs/batch/jade-rites-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 天亡簋 · 集成4261 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周早期 · 天亡簋 · 集成4261 · 字形 32_E473；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-30.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%A6%AE/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-30.woff2",
+    "alt": "西周早期 · 天亡簋 · 集成4261 中「禮」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-32_E473"
+  },
+  "jade-rites-seal": {
+    "image": "assets/glyphs/batch/jade-rites-seal.svg",
+    "period": "小篆",
+    "label": "說文‧示部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧示部 · 字形 27_79AE；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-25.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%A6%AE/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-25.woff2",
+    "alt": "說文‧示部 中「禮」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_79AE"
+  },
+  "jade-rites-clerical": {
+    "image": "assets/glyphs/batch/jade-rites-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 禮器碑 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 東漢 · 禮器碑 · 字形 91_E0A5；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-40.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%A6%AE/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-40.woff2",
+    "alt": "東漢 · 禮器碑 中「禮」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-91_E0A5"
+  },
+  "lid-union-oracle": {
+    "image": "assets/glyphs/batch/lid-union-oracle.svg",
+    "period": "甲骨文",
+    "label": "正 合1030正 賓組 · 合1030 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 正 合1030正 賓組 · 合1030 · 字形 44_E25C；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-22.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%9C%83/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-22.woff2",
+    "alt": "正 合1030正 賓組 · 合1030 中「會」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-44_E25C"
+  },
+  "lid-union-bronze": {
+    "image": "assets/glyphs/batch/lid-union-bronze.svg",
+    "period": "金文",
+    "label": "戰國早期 · 𠫑羌鐘 · 集成161 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 戰國早期 · 𠫑羌鐘 · 集成161 · 字形 32_E726；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-26.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9C%83/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-26.woff2",
+    "alt": "戰國早期 · 𠫑羌鐘 · 集成161 中「會」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-32_E726"
+  },
+  "lid-union-seal": {
+    "image": "assets/glyphs/batch/lid-union-seal.svg",
+    "period": "小篆",
+    "label": "說文‧會部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧會部 · 字形 27_6703；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-21.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%9C%83/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-21.woff2",
+    "alt": "說文‧會部 中「會」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_6703"
+  },
+  "lid-union-clerical": {
+    "image": "assets/glyphs/batch/lid-union-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 史晨碑 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 東漢 · 史晨碑 · 字形 92_E488；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-35.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%9C%83/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-35.woff2",
+    "alt": "東漢 · 史晨碑 中「會」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-92_E488"
+  },
+  "household-peace-oracle": {
+    "image": "assets/glyphs/batch/household-peace-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2722 黃組 · 合36478 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 甲2722 黃組 · 合36478 · 字形 42_E415；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-21.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%AF%A7/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-21.woff2",
+    "alt": "甲2722 黃組 · 合36478 中「寧」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-42_E415"
+  },
+  "household-peace-bronze": {
+    "image": "assets/glyphs/batch/household-peace-bronze.svg",
+    "period": "金文",
+    "label": "戰國晚期 · 中山王昔鼎 · 集成2840 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 戰國晚期 · 中山王昔鼎 · 集成2840 · 字形 32_E371；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-23.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%AF%A7/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-23.woff2",
+    "alt": "戰國晚期 · 中山王昔鼎 · 集成2840 中「寧」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-32_E371"
+  },
+  "household-peace-seal": {
+    "image": "assets/glyphs/batch/household-peace-seal.svg",
+    "period": "小篆",
+    "label": "說文‧丂部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧丂部 · 字形 27_5BE7；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-18.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AF%A7/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-18.woff2",
+    "alt": "說文‧丂部 中「寧」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_5BE7"
+  },
+  "household-peace-clerical": {
+    "image": "assets/glyphs/batch/household-peace-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲5 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西漢 · 老子甲5 · 字形 92_E210；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-31.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%AF%A7/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-31.woff2",
+    "alt": "西漢 · 老子甲5 中「寧」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-92_E210"
+  },
+  "abundant-tone-oracle": {
+    "image": "assets/glyphs/batch/abundant-tone-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙8697 子組 · 合22288 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 乙8697 子組 · 合22288 · 字形 42_E57B；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-27.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E8%B1%90/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-27.woff2",
+    "alt": "乙8697 子組 · 合22288 中「豐」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-42_E57B"
+  },
+  "abundant-tone-bronze": {
+    "image": "assets/glyphs/batch/abundant-tone-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 𤼈鐘 · 集成246 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周中期 · 𤼈鐘 · 集成246 · 字形 32_E47A；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-34.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E8%B1%90/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-34.woff2",
+    "alt": "西周中期 · 𤼈鐘 · 集成246 中「豐」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-32_E47A"
+  },
+  "abundant-tone-seal": {
+    "image": "assets/glyphs/batch/abundant-tone-seal.svg",
+    "period": "小篆",
+    "label": "說文‧豐部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧豐部 · 字形 27_8C50；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-30.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E8%B1%90/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-30.woff2",
+    "alt": "說文‧豐部 中「豐」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_8C50"
+  },
+  "abundant-tone-clerical": {
+    "image": "assets/glyphs/batch/abundant-tone-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 曹全碑 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 東漢 · 曹全碑 · 字形 92_E2D3；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-47.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E8%B1%90/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-47.woff2",
+    "alt": "東漢 · 曹全碑 中「豐」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-92_E2D3"
+  }
+});
+// END GENERATED CURATED REMAINING28 C GLYPHS
+
+// BEGIN GENERATED CURATED SYMBOLS 28 B GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "permission-gate-oracle": {
+    "image": "assets/glyphs/batch/permission-gate-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1518 · 合31960",
+    "source": "汉典字形资料 · 甲1518 · 合31960 · 字形 42_E437；識印固定版本字体轮廓（oracle-4.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E5%8F%AF/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "甲1518 · 合31960中的「可」甲骨文字形",
+    "witnessId": "oracle-42_E437"
+  },
+  "permission-gate-bronze": {
+    "image": "assets/glyphs/batch/permission-gate-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 師𠭰簋 · 集成4324",
+    "source": "汉典字形资料 · 西周晚期 · 師𠭰簋 · 集成4324 · 字形 32_E374；識印固定版本字体轮廓（bronze-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%AF/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-5.woff2",
+    "alt": "西周晚期 · 師𠭰簋 · 集成4324中的「可」金文字形",
+    "witnessId": "bronze-32_E374"
+  },
+  "permission-gate-seal": {
+    "image": "assets/glyphs/batch/permission-gate-seal.svg",
+    "period": "小篆",
+    "label": "說文‧可部",
+    "source": "汉典字形资料 · 說文‧可部 · 字形 27_53EF；識印固定版本字体轮廓（seal-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%AF/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+    "alt": "說文‧可部中的「可」小篆字形",
+    "witnessId": "seal-27_53EF"
+  },
+  "permission-gate-clerical": {
+    "image": "assets/glyphs/batch/permission-gate-clerical.svg",
+    "period": "隶书",
+    "label": "秦 · 泰山刻石",
+    "source": "汉典字形资料 · 秦 · 泰山刻石 · 字形 92_E21E；識印固定版本字体轮廓（clerical-7.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8F%AF/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-7.woff2",
+    "alt": "秦 · 泰山刻石中的「可」隶书字形",
+    "witnessId": "clerical-92_E21E"
+  },
+  "earth-stake-oracle": {
+    "image": "assets/glyphs/batch/earth-stake-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲214 𠂤組 · 合20593",
+    "source": "汉典字形资料 · 甲214 𠂤組 · 合20593 · 字形 42_EB7D；識印固定版本字体轮廓（oracle-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%89%8D/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-0.woff2",
+    "alt": "甲214 𠂤組 · 合20593中的「才」甲骨文字形",
+    "witnessId": "oracle-42_EB7D"
+  },
+  "earth-stake-bronze": {
+    "image": "assets/glyphs/batch/earth-stake-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 旂鼎 · 集成2670",
+    "source": "汉典字形资料 · 西周早期 · 旂鼎 · 集成2670 · 字形 32_EAEF；識印固定版本字体轮廓（bronze-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%89%8D/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "西周早期 · 旂鼎 · 集成2670中的「才」金文字形",
+    "witnessId": "bronze-32_EAEF"
+  },
+  "earth-stake-seal": {
+    "image": "assets/glyphs/batch/earth-stake-seal.svg",
+    "period": "小篆",
+    "label": "說文‧才部",
+    "source": "汉典字形资料 · 說文‧才部 · 字形 27_624D；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%89%8D/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧才部中的「才」小篆字形",
+    "witnessId": "seal-27_624D"
+  },
+  "earth-stake-clerical": {
+    "image": "assets/glyphs/batch/earth-stake-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲138",
+    "source": "汉典字形资料 · 西漢 · 老子甲138 · 字形 92_E9A3；識印固定版本字体轮廓（clerical-1.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%89%8D/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-1.woff2",
+    "alt": "西漢 · 老子甲138中的「才」隶书字形",
+    "witnessId": "clerical-92_E9A3"
+  },
+  "ancient-handle-oracle": {
+    "image": "assets/glyphs/batch/ancient-handle-oracle.svg",
+    "period": "甲骨文",
+    "label": "後2.6.1 出組 · 合23602",
+    "source": "汉典字形资料 · 後2.6.1 出組 · 合23602 · 字形 42_F666；識印固定版本字体轮廓（oracle-0.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%BF%85/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-0.woff2",
+    "alt": "後2.6.1 出組 · 合23602中的「必」甲骨文字形",
+    "witnessId": "oracle-42_F666"
+  },
+  "ancient-handle-bronze": {
+    "image": "assets/glyphs/batch/ancient-handle-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 南宮乎鐘 · 集成181",
+    "source": "汉典字形资料 · 西周晚期 · 南宮乎鐘 · 集成181 · 字形 31_E430；識印固定版本字体轮廓（bronze-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BF%85/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "西周晚期 · 南宮乎鐘 · 集成181中的「必」金文字形",
+    "witnessId": "bronze-31_E430"
+  },
+  "ancient-handle-seal": {
+    "image": "assets/glyphs/batch/ancient-handle-seal.svg",
+    "period": "小篆",
+    "label": "說文‧八部",
+    "source": "汉典字形资料 · 說文‧八部 · 字形 27_5FC5；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BF%85/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧八部中的「必」小篆字形",
+    "witnessId": "seal-27_5FC5"
+  },
+  "ancient-handle-clerical": {
+    "image": "assets/glyphs/batch/ancient-handle-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲166",
+    "source": "汉典字形资料 · 西漢 · 老子甲166 · 字形 91_E61E；識印固定版本字体轮廓（clerical-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BF%85/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-0.woff2",
+    "alt": "西漢 · 老子甲166中的「必」隶书字形",
+    "witnessId": "clerical-91_E61E"
+  },
+  "adult-hairpin-oracle": {
+    "image": "assets/glyphs/batch/adult-hairpin-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙1874 賓組 · 合940",
+    "source": "汉典字形资料 · 乙1874 賓組 · 合940 · 字形 43_E769；識印固定版本字体轮廓（oracle-2.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A4%AB/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "乙1874 賓組 · 合940中的「夫」甲骨文字形",
+    "witnessId": "oracle-43_E769"
+  },
+  "adult-hairpin-bronze": {
+    "image": "assets/glyphs/batch/adult-hairpin-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837",
+    "source": "汉典字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 33_EAFA；識印固定版本字体轮廓（bronze-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A4%AB/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837中的「夫」金文字形",
+    "witnessId": "bronze-33_EAFA"
+  },
+  "adult-hairpin-seal": {
+    "image": "assets/glyphs/batch/adult-hairpin-seal.svg",
+    "period": "小篆",
+    "label": "說文‧夫部",
+    "source": "汉典字形资料 · 說文‧夫部 · 字形 27_592B；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A4%AB/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧夫部中的「夫」小篆字形",
+    "witnessId": "seal-27_592B"
+  },
+  "adult-hairpin-clerical": {
+    "image": "assets/glyphs/batch/adult-hairpin-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 竟寧雁足鐙",
+    "source": "汉典字形资料 · 西漢 · 竟寧雁足鐙 · 字形 93_EBDE；識印固定版本字体轮廓（clerical-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A4%AB/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-3.woff2",
+    "alt": "西漢 · 竟寧雁足鐙中的「夫」隶书字形",
+    "witnessId": "clerical-93_EBDE"
+  },
+  "seedling-plot-oracle": {
+    "image": "assets/glyphs/batch/seedling-plot-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵141.3 · 合20716",
+    "source": "汉典字形资料 · 鐵141.3 · 合20716 · 字形 45_F15A；識印固定版本字体轮廓（oracle-2.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%94%AB/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "鐵141.3 · 合20716中的「甫」甲骨文字形",
+    "witnessId": "oracle-45_F15A"
+  },
+  "seedling-plot-bronze": {
+    "image": "assets/glyphs/batch/seedling-plot-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 𩵦甫人盤 · 集成10080",
+    "source": "汉典字形资料 · 西周晚期 · 𩵦甫人盤 · 集成10080 · 字形 31_F355；識印固定版本字体轮廓（bronze-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%94%AB/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "西周晚期 · 𩵦甫人盤 · 集成10080中的「甫」金文字形",
+    "witnessId": "bronze-31_F355"
+  },
+  "seedling-plot-seal": {
+    "image": "assets/glyphs/batch/seedling-plot-seal.svg",
+    "period": "小篆",
+    "label": "說文‧用部",
+    "source": "汉典字形资料 · 說文‧用部 · 字形 27_752B；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%94%AB/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧用部中的「甫」小篆字形",
+    "witnessId": "seal-27_752B"
+  },
+  "seedling-plot-clerical": {
+    "image": "assets/glyphs/batch/seedling-plot-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 禮器碑陰",
+    "source": "汉典字形资料 · 東漢 · 禮器碑陰 · 字形 91_F34F；識印固定版本字体轮廓（clerical-3.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%94%AB/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-3.woff2",
+    "alt": "東漢 · 禮器碑陰中的「甫」隶书字形",
+    "witnessId": "clerical-91_F34F"
+  },
+  "cannot-restore-oracle": {
+    "image": "assets/glyphs/batch/cannot-restore-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵103.2 · 合6329",
+    "source": "汉典字形资料 · 鐵103.2 · 合6329 · 字形 43_EE67；識印固定版本字体轮廓（oracle-2.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%BC%97/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "鐵103.2 · 合6329中的「弗」甲骨文字形",
+    "witnessId": "oracle-43_EE67"
+  },
+  "cannot-restore-bronze": {
+    "image": "assets/glyphs/batch/cannot-restore-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 𤼈鐘 · 集成247",
+    "source": "汉典字形资料 · 西周中期 · 𤼈鐘 · 集成247 · 字形 33_F29A；識印固定版本字体轮廓（bronze-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BC%97/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "西周中期 · 𤼈鐘 · 集成247中的「弗」金文字形",
+    "witnessId": "bronze-33_F29A"
+  },
+  "cannot-restore-seal": {
+    "image": "assets/glyphs/batch/cannot-restore-seal.svg",
+    "period": "小篆",
+    "label": "說文‧丿部",
+    "source": "汉典字形资料 · 說文‧丿部 · 字形 27_5F17；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BC%97/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧丿部中的「弗」小篆字形",
+    "witnessId": "seal-27_5F17"
+  },
+  "cannot-restore-clerical": {
+    "image": "assets/glyphs/batch/cannot-restore-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲後185",
+    "source": "汉典字形资料 · 西漢 · 老子甲後185 · 字形 93_F801；識印固定版本字体轮廓（clerical-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BC%97/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-3.woff2",
+    "alt": "西漢 · 老子甲後185中的「弗」隶书字形",
+    "witnessId": "clerical-93_F801"
+  },
+  "flower-calyx-oracle": {
+    "image": "assets/glyphs/batch/flower-calyx-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1565 何組 · 合29263",
+    "source": "汉典字形资料 · 甲1565 何組 · 合29263 · 字形 43_EB5C；識印固定版本字体轮廓（oracle-0.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%B8%8D/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-0.woff2",
+    "alt": "甲1565 何組 · 合29263中的「不」甲骨文字形",
+    "witnessId": "oracle-43_EB5C"
+  },
+  "flower-calyx-bronze": {
+    "image": "assets/glyphs/batch/flower-calyx-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 史獸鼎 · 集成2778",
+    "source": "汉典字形资料 · 西周早期 · 史獸鼎 · 集成2778 · 字形 33_EE20；識印固定版本字体轮廓（bronze-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%B8%8D/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "西周早期 · 史獸鼎 · 集成2778中的「不」金文字形",
+    "witnessId": "bronze-33_EE20"
+  },
+  "flower-calyx-seal": {
+    "image": "assets/glyphs/batch/flower-calyx-seal.svg",
+    "period": "小篆",
+    "label": "說文‧不部",
+    "source": "汉典字形资料 · 說文‧不部 · 字形 27_4E0D；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%B8%8D/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧不部中的「不」小篆字形",
+    "witnessId": "seal-27_4E0D"
+  },
+  "flower-calyx-clerical": {
+    "image": "assets/glyphs/batch/flower-calyx-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲37",
+    "source": "汉典字形资料 · 西漢 · 老子甲37 · 字形 93_F384；識印固定版本字体轮廓（clerical-1.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%B8%8D/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-1.woff2",
+    "alt": "西漢 · 老子甲37中的「不」隶书字形",
+    "witnessId": "clerical-93_F384"
+  },
+  "square-town-oracle": {
+    "image": "assets/glyphs/batch/square-town-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵114.1 · 合11448",
+    "source": "汉典字形资料 · 鐵114.1 · 合11448 · 字形 43_F675；識印固定版本字体轮廓（oracle-1.woff2，slot 5）",
+    "url": "https://www.zdic.net/hans/%E4%B8%81/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-1.woff2",
+    "alt": "鐵114.1 · 合11448中的「丁」甲骨文字形",
+    "witnessId": "oracle-43_F675"
+  },
+  "square-town-bronze": {
+    "image": "assets/glyphs/batch/square-town-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 斿皿婦方鼎 · 集成2368",
+    "source": "汉典字形资料 · 商代晚期 · 斿皿婦方鼎 · 集成2368 · 字形 34_E66E；識印固定版本字体轮廓（bronze-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%B8%81/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-1.woff2",
+    "alt": "商代晚期 · 斿皿婦方鼎 · 集成2368中的「丁」金文字形",
+    "witnessId": "bronze-34_E66E"
+  },
+  "square-town-seal": {
+    "image": "assets/glyphs/batch/square-town-seal.svg",
+    "period": "小篆",
+    "label": "說文‧丁部",
+    "source": "汉典字形资料 · 說文‧丁部 · 字形 27_4E01；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%B8%81/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧丁部中的「丁」小篆字形",
+    "witnessId": "seal-27_4E01"
+  },
+  "square-town-clerical": {
+    "image": "assets/glyphs/batch/square-town-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 武威簡.少牢1",
+    "source": "汉典字形资料 · 西漢 · 武威簡.少牢1 · 字形 94_EC45；識印固定版本字体轮廓（clerical-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%B8%81/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-2.woff2",
+    "alt": "西漢 · 武威簡.少牢1中的「丁」隶书字形",
+    "witnessId": "clerical-94_EC45"
+  }
+});
+// END GENERATED CURATED SYMBOLS 28 B GLYPHS
+
+// BEGIN GENERATED CURATED RELATIONS 28-C
+Object.assign(window.ANCIENT_GLYPHS, {
+  "self-reference-oracle": {
+    "image": "assets/glyphs/batch/self-reference-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2267 · 合25902",
+    "source": "汉典字形资料 · 甲2267 · 合25902 · 字形 43_EFA3；識印固定版本字体轮廓（oracle-9.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E6%88%91/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "甲2267 · 合25902中的「我」甲骨文字形",
+    "witnessId": "oracle-43_EFA3"
+  },
+  "self-reference-bronze": {
+    "image": "assets/glyphs/batch/self-reference-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 善鼎 · 集成2820",
+    "source": "汉典字形资料 · 西周中期 · 善鼎 · 集成2820 · 字形 33_F43F；識印固定版本字体轮廓（bronze-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%88%91/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "西周中期 · 善鼎 · 集成2820中的「我」金文字形",
+    "witnessId": "bronze-33_F43F"
+  },
+  "self-reference-seal": {
+    "image": "assets/glyphs/batch/self-reference-seal.svg",
+    "period": "小篆",
+    "label": "說文‧我部",
+    "source": "汉典字形资料 · 說文‧我部 · 字形 27_6211；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%88%91/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧我部中的「我」小篆字形",
+    "witnessId": "seal-27_6211"
+  },
+  "self-reference-clerical": {
+    "image": "assets/glyphs/batch/self-reference-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲31",
+    "source": "汉典字形资料 · 西漢 · 老子甲31 · 字形 94_E045；識印固定版本字体轮廓（clerical-13.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%88%91/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "西漢 · 老子甲31中的「我」隶书字形",
+    "witnessId": "clerical-94_E045"
+  },
+  "refuse-offer-oracle": {
+    "image": "assets/glyphs/batch/refuse-offer-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲1565 何組 · 合29263",
+    "source": "汉典字形资料 · 甲1565 何組 · 合29263 · 字形 43_EB5C；識印固定版本字体轮廓（oracle-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%A6/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "甲1565 何組 · 合29263中的「否」甲骨文字形",
+    "witnessId": "oracle-43_EB5C"
+  },
+  "refuse-offer-bronze": {
+    "image": "assets/glyphs/batch/refuse-offer-bronze.svg",
+    "period": "金文",
+    "label": "春秋中期 · 晉公盆 · 集成10342",
+    "source": "汉典字形资料 · 春秋中期 · 晉公盆 · 集成10342 · 字形 33_EE56；識印固定版本字体轮廓（bronze-2.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%90%A6/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "春秋中期 · 晉公盆 · 集成10342中的「否」金文字形",
+    "witnessId": "bronze-33_EE56"
+  },
+  "refuse-offer-seal": {
+    "image": "assets/glyphs/batch/refuse-offer-seal.svg",
+    "period": "小篆",
+    "label": "說文‧不部",
+    "source": "汉典字形资料 · 說文‧不部 · 字形 27_5426；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%A6/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧不部中的「否」小篆字形",
+    "witnessId": "seal-27_5426"
+  },
+  "refuse-offer-clerical": {
+    "image": "assets/glyphs/batch/refuse-offer-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 熹.詩.匏有苦葉",
+    "source": "汉典字形资料 · 東漢 · 熹.詩.匏有苦葉 · 字形 91_E7AA；識印固定版本字体轮廓（clerical-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%90%A6/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-3.woff2",
+    "alt": "東漢 · 熹.詩.匏有苦葉中的「否」隶书字形",
+    "witnessId": "clerical-91_E7AA"
+  },
+  "make-vessel-oracle": {
+    "image": "assets/glyphs/batch/make-vessel-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵81.3 賓組 · 合6923",
+    "source": "汉典字形资料 · 鐵81.3 賓組 · 合6923 · 字形 42_F4F1；識印固定版本字体轮廓（oracle-13.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BD%9C/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-13.woff2",
+    "alt": "鐵81.3 賓組 · 合6923中的「作」甲骨文字形",
+    "witnessId": "oracle-42_F4F1"
+  },
+  "make-vessel-bronze": {
+    "image": "assets/glyphs/batch/make-vessel-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 頌鼎 · 集成2829",
+    "source": "汉典字形资料 · 西周晚期 · 頌鼎 · 集成2829 · 字形 32_F7DF；識印固定版本字体轮廓（bronze-13.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%9C/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+    "alt": "西周晚期 · 頌鼎 · 集成2829中的「作」金文字形",
+    "witnessId": "bronze-32_F7DF"
+  },
+  "make-vessel-seal": {
+    "image": "assets/glyphs/batch/make-vessel-seal.svg",
+    "period": "小篆",
+    "label": "說文‧人部",
+    "source": "汉典字形资料 · 說文‧人部 · 字形 27_4F5C；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%9C/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧人部中的「作」小篆字形",
+    "witnessId": "seal-27_4F5C"
+  },
+  "make-vessel-clerical": {
+    "image": "assets/glyphs/batch/make-vessel-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲54",
+    "source": "汉典字形资料 · 西漢 · 老子甲54 · 字形 92_F67F；識印固定版本字体轮廓（clerical-18.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%9C/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-18.woff2",
+    "alt": "西漢 · 老子甲54中的「作」隶书字形",
+    "witnessId": "clerical-92_F67F"
+  },
+  "bull-mu-oracle": {
+    "image": "assets/glyphs/batch/bull-mu-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲636 歷無名間 · 合27340",
+    "source": "汉典字形资料 · 甲636 歷無名間 · 合27340 · 字形 41_E434；識印固定版本字体轮廓（oracle-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%89%A1/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-6.woff2",
+    "alt": "甲636 歷無名間 · 合27340中的「牡」甲骨文字形",
+    "witnessId": "oracle-41_E434"
+  },
+  "bull-mu-bronze": {
+    "image": "assets/glyphs/batch/bull-mu-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 剌鼎 · 集成2776",
+    "source": "汉典字形资料 · 西周中期 · 剌鼎 · 集成2776 · 字形 31_E481；識印固定版本字体轮廓（bronze-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%89%A1/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+    "alt": "西周中期 · 剌鼎 · 集成2776中的「牡」金文字形",
+    "witnessId": "bronze-31_E481"
+  },
+  "bull-mu-seal": {
+    "image": "assets/glyphs/batch/bull-mu-seal.svg",
+    "period": "小篆",
+    "label": "說文‧牛部",
+    "source": "汉典字形资料 · 說文‧牛部 · 字形 27_7261；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%89%A1/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧牛部中的「牡」小篆字形",
+    "witnessId": "seal-27_7261"
+  },
+  "bull-mu-clerical": {
+    "image": "assets/glyphs/batch/bull-mu-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 熹.詩.車攻",
+    "source": "汉典字形资料 · 東漢 · 熹.詩.車攻 · 字形 91_E664；識印固定版本字体轮廓（clerical-9.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%89%A1/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-9.woff2",
+    "alt": "東漢 · 熹.詩.車攻中的「牡」隶书字形",
+    "witnessId": "clerical-91_E664"
+  }
+});
+// END GENERATED CURATED RELATIONS 28-C
+
+// BEGIN GENERATED CURATED ACTIONS 28 C GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "inviteArrival-oracle": {
+    "image": "assets/glyphs/batch/inviteArrival-oracle.svg",
+    "period": "甲骨文",
+    "label": "後2.29.18 賓組 · 合15109",
+    "source": "汉典字形资料 · 後2.29.18 賓組 · 合15109 · 字形 41_E980；識印固定版本字体轮廓（oracle-8.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.E980",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-8.woff2",
+    "alt": "後2.29.18 賓組 · 合15109中的「速」甲骨文字形",
+    "witnessId": "oracle-41_E980"
+  },
+  "inviteArrival-bronze": {
+    "image": "assets/glyphs/batch/inviteArrival-bronze.svg",
+    "period": "金文",
+    "label": "春秋早期 · 叔家父簠 · 集成4615",
+    "source": "汉典字形资料 · 春秋早期 · 叔家父簠 · 集成4615 · 字形 31_E82D；識印固定版本字体轮廓（bronze-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%80%9F/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+    "alt": "春秋早期 · 叔家父簠 · 集成4615中的「速」金文字形",
+    "witnessId": "bronze-31_E82D"
+  },
+  "inviteArrival-seal": {
+    "image": "assets/glyphs/batch/inviteArrival-seal.svg",
+    "period": "小篆",
+    "label": "說文‧辵部",
+    "source": "汉典字形资料 · 說文‧辵部 · 字形 27_901F；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%80%9F/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧辵部中的「速」小篆字形",
+    "witnessId": "seal-27_901F"
+  },
+  "inviteArrival-clerical": {
+    "image": "assets/glyphs/batch/inviteArrival-clerical.svg",
+    "period": "隶书",
+    "label": "秦 · 睡虎地簡4.3",
+    "source": "汉典字形资料 · 秦 · 睡虎地簡4.3 · 字形 91_E941；識印固定版本字体轮廓（clerical-12.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E9%80%9F/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-12.woff2",
+    "alt": "秦 · 睡虎地簡4.3中的「速」隶书字形",
+    "witnessId": "clerical-91_E941"
+  },
+  "returnHome-oracle": {
+    "image": "assets/glyphs/batch/returnHome-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵145.1 𠂤組 · 合20315",
+    "source": "汉典字形资料 · 鐵145.1 𠂤組 · 合20315 · 字形 41_E9B5；識印固定版本字体轮廓（oracle-21.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%BE%A9/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-21.woff2",
+    "alt": "鐵145.1 𠂤組 · 合20315中的「復」甲骨文字形",
+    "witnessId": "oracle-41_E9B5"
+  },
+  "returnHome-bronze": {
+    "image": "assets/glyphs/batch/returnHome-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 小臣言簋 · 集成4238",
+    "source": "汉典字形资料 · 西周早期 · 小臣言簋 · 集成4238 · 字形 31_E941；識印固定版本字体轮廓（bronze-25.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BE%A9/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-25.woff2",
+    "alt": "西周早期 · 小臣言簋 · 集成4238中的「復」金文字形",
+    "witnessId": "bronze-31_E941"
+  },
+  "returnHome-seal": {
+    "image": "assets/glyphs/batch/returnHome-seal.svg",
+    "period": "小篆",
+    "label": "說文‧彳部",
+    "source": "汉典字形资料 · 說文‧彳部 · 字形 27_5FA9；識印固定版本字体轮廓（seal-19.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BE%A9/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-19.woff2",
+    "alt": "說文‧彳部中的「復」小篆字形",
+    "witnessId": "seal-27_5FA9"
+  },
+  "returnHome-clerical": {
+    "image": "assets/glyphs/batch/returnHome-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 馬王堆易9",
+    "source": "汉典字形资料 · 西漢 · 馬王堆易9 · 字形 91_EA86；識印固定版本字体轮廓（clerical-32.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%BE%A9/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-32.woff2",
+    "alt": "西漢 · 馬王堆易9中的「復」隶书字形",
+    "witnessId": "clerical-91_EA86"
+  },
+  "officeRecords-oracle": {
+    "image": "assets/glyphs/batch/officeRecords-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙2766 · 合5489",
+    "source": "汉典字形资料 · 乙2766 · 合5489 · 字形 41_F067；識印固定版本字体轮廓（oracle-8.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BA%8B/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-8.woff2",
+    "alt": "乙2766 · 合5489中的「事」甲骨文字形",
+    "witnessId": "oracle-41_F067"
+  },
+  "officeRecords-bronze": {
+    "image": "assets/glyphs/batch/officeRecords-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 伯矩鼎 · 集成2456",
+    "source": "汉典字形资料 · 西周早期 · 伯矩鼎 · 集成2456 · 字形 31_F0B4；識印固定版本字体轮廓（bronze-8.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BA%8B/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-8.woff2",
+    "alt": "西周早期 · 伯矩鼎 · 集成2456中的「事」金文字形",
+    "witnessId": "bronze-31_F0B4"
+  },
+  "officeRecords-seal": {
+    "image": "assets/glyphs/batch/officeRecords-seal.svg",
+    "period": "小篆",
+    "label": "說文‧史部",
+    "source": "汉典字形资料 · 說文‧史部 · 字形 27_4E8B；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BA%8B/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧史部中的「事」小篆字形",
+    "witnessId": "seal-27_4E8B"
+  },
+  "officeRecords-clerical": {
+    "image": "assets/glyphs/batch/officeRecords-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲30",
+    "source": "汉典字形资料 · 西漢 · 老子甲30 · 字形 91_F147；識印固定版本字体轮廓（clerical-11.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BA%8B/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-11.woff2",
+    "alt": "西漢 · 老子甲30中的「事」隶书字形",
+    "witnessId": "clerical-91_F147"
+  },
+  "divertWater-oracle": {
+    "image": "assets/glyphs/batch/divertWater-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵159.1 · 合16329",
+    "source": "汉典字形资料 · 鐵159.1 · 合16329 · 字形 43_F093；識印固定版本字体轮廓（oracle-11.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BC%95/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "鐵159.1 · 合16329中的「引」甲骨文字形",
+    "witnessId": "oracle-43_F093"
+  },
+  "divertWater-bronze": {
+    "image": "assets/glyphs/batch/divertWater-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 毛公旅方鼎 · 集成2724",
+    "source": "汉典字形资料 · 西周早期 · 毛公旅方鼎 · 集成2724 · 字形 33_F5FF；識印固定版本字体轮廓（bronze-12.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BC%95/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "西周早期 · 毛公旅方鼎 · 集成2724中的「引」金文字形",
+    "witnessId": "bronze-33_F5FF"
+  },
+  "divertWater-seal": {
+    "image": "assets/glyphs/batch/divertWater-seal.svg",
+    "period": "小篆",
+    "label": "說文‧弓部",
+    "source": "汉典字形资料 · 說文‧弓部 · 字形 27_5F15；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BC%95/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧弓部中的「引」小篆字形",
+    "witnessId": "seal-27_5F15"
+  },
+  "divertWater-clerical": {
+    "image": "assets/glyphs/batch/divertWater-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子乙前1下",
+    "source": "汉典字形资料 · 西漢 · 老子乙前1下 · 字形 94_E132；識印固定版本字体轮廓（clerical-16.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%BC%95/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "西漢 · 老子乙前1下中的「引」隶书字形",
+    "witnessId": "clerical-94_E132"
+  }
+});
+// END GENERATED CURATED ACTIONS 28 C GLYPHS
+
+// BEGIN GENERATED CURATED SYMBOLS 28 C GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "royal-emblem-oracle": {
+    "image": "assets/glyphs/batch/royal-emblem-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙3217 · 合1780",
+    "source": "汉典字形资料 · 乙3217 · 合1780 · 字形 41_E1ED；識印固定版本字体轮廓（oracle-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%8E%8B/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "乙3217 · 合1780中的「王」甲骨文字形",
+    "witnessId": "oracle-41_E1ED"
+  },
+  "royal-emblem-bronze": {
+    "image": "assets/glyphs/batch/royal-emblem-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 成王方鼎 · 集成1734",
+    "source": "汉典字形资料 · 西周早期 · 成王方鼎 · 集成1734 · 字形 31_E180；識印固定版本字体轮廓（bronze-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%8E%8B/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+    "alt": "西周早期 · 成王方鼎 · 集成1734中的「王」金文字形",
+    "witnessId": "bronze-31_E180"
+  },
+  "royal-emblem-seal": {
+    "image": "assets/glyphs/batch/royal-emblem-seal.svg",
+    "period": "小篆",
+    "label": "說文‧王部",
+    "source": "汉典字形资料 · 說文‧王部 · 字形 27_738B；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%8E%8B/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧王部中的「王」小篆字形",
+    "witnessId": "seal-27_738B"
+  },
+  "royal-emblem-clerical": {
+    "image": "assets/glyphs/batch/royal-emblem-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 流沙簡.屯戍17.2",
+    "source": "汉典字形资料 · 西漢 · 流沙簡.屯戍17.2 · 字形 91_E16D；識印固定版本字体轮廓（clerical-13.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%8E%8B/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "西漢 · 流沙簡.屯戍17.2中的「王」隶书字形",
+    "witnessId": "clerical-91_E16D"
+  },
+  "rice-pestle-oracle": {
+    "image": "assets/glyphs/batch/rice-pestle-oracle.svg",
+    "period": "甲骨文",
+    "label": "鐵77.1 · 合17681",
+    "source": "汉典字形资料 · 鐵77.1 · 合17681 · 字形 44_E0AB；識印固定版本字体轮廓（oracle-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8D%88/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "鐵77.1 · 合17681中的「午」甲骨文字形",
+    "witnessId": "oracle-44_E0AB"
+  },
+  "rice-pestle-bronze": {
+    "image": "assets/glyphs/batch/rice-pestle-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 戌嗣子鼎 · 集成2708",
+    "source": "汉典字形资料 · 商代晚期 · 戌嗣子鼎 · 集成2708 · 字形 34_EA0C；識印固定版本字体轮廓（bronze-10.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8D%88/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "商代晚期 · 戌嗣子鼎 · 集成2708中的「午」金文字形",
+    "witnessId": "bronze-34_EA0C"
+  },
+  "rice-pestle-seal": {
+    "image": "assets/glyphs/batch/rice-pestle-seal.svg",
+    "period": "小篆",
+    "label": "說文‧午部",
+    "source": "汉典字形资料 · 說文‧午部 · 字形 27_5348；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8D%88/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧午部中的「午」小篆字形",
+    "witnessId": "seal-27_5348"
+  },
+  "rice-pestle-clerical": {
+    "image": "assets/glyphs/batch/rice-pestle-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 熹.春秋.昭廿一年",
+    "source": "汉典字形资料 · 東漢 · 熹.春秋.昭廿一年 · 字形 94_ED9B；識印固定版本字体轮廓（clerical-14.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%8D%88/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-14.woff2",
+    "alt": "東漢 · 熹.春秋.昭廿一年中的「午」隶书字形",
+    "witnessId": "clerical-94_ED9B"
+  },
+  "top-food-stand-oracle": {
+    "image": "assets/glyphs/batch/top-food-stand-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲249 · 合21106",
+    "source": "汉典字形资料 · 甲249 · 合21106 · 字形 43_F3B6；識印固定版本字体轮廓（oracle-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%B8%94/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-7.woff2",
+    "alt": "甲249 · 合21106中的「且」甲骨文字形",
+    "witnessId": "oracle-43_F3B6"
+  },
+  "top-food-stand-bronze": {
+    "image": "assets/glyphs/batch/top-food-stand-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 且戊鼎 · 集成1253",
+    "source": "汉典字形资料 · 商代晚期 · 且戊鼎 · 集成1253 · 字形 34_E2F4；識印固定版本字体轮廓（bronze-7.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%B8%94/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+    "alt": "商代晚期 · 且戊鼎 · 集成1253中的「且」金文字形",
+    "witnessId": "bronze-34_E2F4"
+  },
+  "top-food-stand-seal": {
+    "image": "assets/glyphs/batch/top-food-stand-seal.svg",
+    "period": "小篆",
+    "label": "說文‧且部",
+    "source": "汉典字形资料 · 說文‧且部 · 字形 27_4E14；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%B8%94/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧且部中的「且」小篆字形",
+    "witnessId": "seal-27_4E14"
+  },
+  "top-food-stand-clerical": {
+    "image": "assets/glyphs/batch/top-food-stand-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 武威醫簡80甲",
+    "source": "汉典字形资料 · 東漢 · 武威醫簡80甲 · 字形 94_E901；識印固定版本字体轮廓（clerical-10.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%B8%94/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-10.woff2",
+    "alt": "東漢 · 武威醫簡80甲中的「且」隶书字形",
+    "witnessId": "clerical-94_E901"
+  },
+  "four-rods-oracle": {
+    "image": "assets/glyphs/batch/four-rods-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲318 · 合37774",
+    "source": "汉典字形资料 · 甲318 · 合37774 · 字形 43_F509；識印固定版本字体轮廓（oracle-8.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%9B%9B/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-8.woff2",
+    "alt": "甲318 · 合37774中的「四」甲骨文字形",
+    "witnessId": "oracle-43_F509"
+  },
+  "four-rods-bronze": {
+    "image": "assets/glyphs/batch/four-rods-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 新邑鼎 · 集成2682",
+    "source": "汉典字形资料 · 西周早期 · 新邑鼎 · 集成2682 · 字形 34_E47B；識印固定版本字体轮廓（bronze-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%9B%9B/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+    "alt": "西周早期 · 新邑鼎 · 集成2682中的「四」金文字形",
+    "witnessId": "bronze-34_E47B"
+  },
+  "four-rods-seal": {
+    "image": "assets/glyphs/batch/four-rods-seal.svg",
+    "period": "小篆",
+    "label": "說文‧四部",
+    "source": "汉典字形资料 · 說文‧四部 · 字形 27_56DB；識印固定版本字体轮廓（seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%9B%9B/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧四部中的「四」小篆字形",
+    "witnessId": "seal-27_56DB"
+  },
+  "four-rods-clerical": {
+    "image": "assets/glyphs/batch/four-rods-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲52",
+    "source": "汉典字形资料 · 西漢 · 老子甲52 · 字形 94_EB58；識印固定版本字体轮廓（clerical-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%9B%9B/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-12.woff2",
+    "alt": "西漢 · 老子甲52中的「四」隶书字形",
+    "witnessId": "clerical-94_EB58"
+  }
+});
+// END GENERATED CURATED SYMBOLS 28 C GLYPHS
+
+// BEGIN GENERATED CURATED ACTIONS 28 D GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "branchBreak-oracle": {
+    "image": "assets/glyphs/batch/branchBreak-oracle.svg",
+    "period": "甲骨文",
+    "label": "前4.8.6 賓組 · 合7923",
+    "source": "汉典字形资料 · 前4.8.6 賓組 · 合7923 · 字形 41_E307；識印固定版本字体轮廓（oracle-12.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%8A%98/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-12.woff2",
+    "alt": "前4.8.6 賓組 · 合7923中的「折」甲骨文字形",
+    "witnessId": "oracle-41_E307"
+  },
+  "branchBreak-bronze": {
+    "image": "assets/glyphs/batch/branchBreak-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 小盂鼎 · 集成2839",
+    "source": "汉典字形资料 · 西周早期 · 小盂鼎 · 集成2839 · 字形 31_E321；識印固定版本字体轮廓（bronze-13.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%8A%98/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-13.woff2",
+    "alt": "西周早期 · 小盂鼎 · 集成2839中的「折」金文字形",
+    "witnessId": "bronze-31_E321"
+  },
+  "branchBreak-seal": {
+    "image": "archive/illustrations/cc0/seal-xiaoxuetang-27_6298.png",
+    "period": "小篆",
+    "label": "說文篆文 · 中央研究院小學堂",
+    "source": "中央研究院小學堂 · 說文篆文 · 字形 27.6298；原始 PNG 未改动",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.6298",
+    "license": "CC0 1.0",
+    "assetSource": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.6298",
+    "alt": "說文篆文中的「折」小篆字形",
+    "witnessId": "seal-27_6298"
+  },
+  "branchBreak-clerical": {
+    "image": "assets/glyphs/batch/branchBreak-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 武威醫簡86乙",
+    "source": "汉典字形资料 · 東漢 · 武威醫簡86乙 · 字形 91_E4AF；識印固定版本字体轮廓（clerical-17.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%8A%98/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-17.woff2",
+    "alt": "東漢 · 武威醫簡86乙中的「折」隶书字形",
+    "witnessId": "clerical-91_E4AF"
+  }
+});
+// END GENERATED CURATED ACTIONS 28 D GLYPHS
+
+// BEGIN GENERATED CURATED PEOPLE 28 D GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "handledService-oracle": {
+    "image": "archive/illustrations/jgw-1203/1075.svg",
+    "period": "甲骨文",
+    "label": "档案归字摹本 · JGW 1075",
+    "source": "Qing-sheng Li、Yu-lin Bian，《Oracle Bone Glyphs: Parametric Vector Dataset》v0.3（DOI:10.5281/zenodo.22467946）· 数据集归字「卑」，编号 1075；原始 SVG 未改动",
+    "url": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/1075.svg",
+    "license": "CC BY 4.0",
+    "assetSource": "https://github.com/aylqs2025/oracle-bone-jgw-1203/blob/v0.3/data/svg_polyline/1075.svg",
+    "alt": "JGW 1075 数据集归字「卑」的甲骨文摹本",
+    "witnessId": "oracle-1075"
+  },
+  "handledService-bronze": {
+    "image": "assets/glyphs/batch/handledService-bronze.svg",
+    "period": "金文",
+    "label": "戰國晚期 · 中山王昔鼎 · 集成2840",
+    "source": "汉典字形资料 · 戰國晚期 · 中山王昔鼎 · 集成2840 · 字形 31_F04A；識印固定版本字体轮廓（bronze-0.woff2，slot 4）",
+    "url": "https://www.zdic.net/hans/%E5%8D%91/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "戰國晚期 · 中山王昔鼎 · 集成2840中的「卑」金文字形",
+    "witnessId": "bronze-31_F04A"
+  },
+  "handledService-seal": {
+    "image": "assets/glyphs/batch/handledService-seal.svg",
+    "period": "小篆",
+    "label": "說文‧𠂇部",
+    "source": "汉典字形资料 · 說文‧𠂇部 · 字形 27_5351；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8D%91/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧𠂇部中的「卑」小篆字形",
+    "witnessId": "seal-27_5351"
+  },
+  "handledService-clerical": {
+    "image": "assets/glyphs/batch/handledService-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子乙248上",
+    "source": "汉典字形资料 · 西漢 · 老子乙248上 · 字形 91_F132；識印固定版本字体轮廓（clerical-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%8D%91/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-0.woff2",
+    "alt": "西漢 · 老子乙248上中的「卑」隶书字形",
+    "witnessId": "clerical-91_F132"
+  },
+  "levelMeasure-oracle": {
+    "image": "assets/glyphs/batch/levelMeasure-oracle.svg",
+    "period": "甲骨文",
+    "label": "合17027 賓組 · 合17027",
+    "source": "汉典字形资料 · 合17027 賓組 · 合17027 · 字形 44_E2D0；識印固定版本字体轮廓（oracle-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%A4%B7/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "合17027 賓組 · 合17027中的「夷」甲骨文字形",
+    "witnessId": "oracle-44_E2D0"
+  },
+  "levelMeasure-bronze": {
+    "image": "assets/glyphs/batch/levelMeasure-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 兮甲盤 · 集成10174",
+    "source": "汉典字形资料 · 西周晚期 · 兮甲盤 · 集成10174 · 字形 33_EA07；識印固定版本字体轮廓（bronze-11.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A4%B7/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-11.woff2",
+    "alt": "西周晚期 · 兮甲盤 · 集成10174中的「夷」金文字形",
+    "witnessId": "bronze-33_EA07"
+  },
+  "levelMeasure-seal": {
+    "image": "assets/glyphs/batch/levelMeasure-seal.svg",
+    "period": "小篆",
+    "label": "說文‧大部",
+    "source": "汉典字形资料 · 說文‧大部 · 字形 27_5937；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A4%B7/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧大部中的「夷」小篆字形",
+    "witnessId": "seal-27_5937"
+  },
+  "levelMeasure-clerical": {
+    "image": "assets/glyphs/batch/levelMeasure-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲116",
+    "source": "汉典字形资料 · 西漢 · 老子甲116 · 字形 93_EB0C；識印固定版本字体轮廓（clerical-15.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%A4%B7/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-15.woff2",
+    "alt": "西漢 · 老子甲116中的「夷」隶书字形",
+    "witnessId": "clerical-93_EB0C"
+  },
+  "ministerYi-oracle": {
+    "image": "assets/glyphs/batch/ministerYi-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲564 歷組 · 合32793",
+    "source": "汉典字形资料 · 甲564 歷組 · 合32793 · 字形 42_F49C；識印固定版本字体轮廓（oracle-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BC%8A/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "甲564 歷組 · 合32793中的「伊」甲骨文字形",
+    "witnessId": "oracle-42_F49C"
+  },
+  "ministerYi-bronze": {
+    "image": "assets/glyphs/batch/ministerYi-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 伊簋 · 集成4287",
+    "source": "汉典字形资料 · 西周晚期 · 伊簋 · 集成4287 · 字形 32_F796；識印固定版本字体轮廓（bronze-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BC%8A/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-11.woff2",
+    "alt": "西周晚期 · 伊簋 · 集成4287中的「伊」金文字形",
+    "witnessId": "bronze-32_F796"
+  },
+  "ministerYi-seal": {
+    "image": "assets/glyphs/batch/ministerYi-seal.svg",
+    "period": "小篆",
+    "label": "說文‧人部",
+    "source": "汉典字形资料 · 說文‧人部 · 字形 27_4F0A；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BC%8A/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧人部中的「伊」小篆字形",
+    "witnessId": "seal-27_4F0A"
+  },
+  "ministerYi-clerical": {
+    "image": "assets/glyphs/batch/ministerYi-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 衡方碑",
+    "source": "汉典字形资料 · 東漢 · 衡方碑 · 字形 92_F5B3；識印固定版本字体轮廓（clerical-15.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E4%BC%8A/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-15.woff2",
+    "alt": "東漢 · 衡方碑中的「伊」隶书字形",
+    "witnessId": "clerical-92_F5B3"
+  },
+  "simpleHut-oracle": {
+    "image": "assets/glyphs/batch/simpleHut-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲270 · 合19910",
+    "source": "汉典字形资料 · 甲270 · 合19910 · 字形 41_E3D6；識印固定版本字体轮廓（oracle-11.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%99/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "甲270 · 合19910中的「余」甲骨文字形",
+    "witnessId": "oracle-41_E3D6"
+  },
+  "simpleHut-bronze": {
+    "image": "assets/glyphs/batch/simpleHut-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 令鼎 · 集成2803",
+    "source": "汉典字形资料 · 西周早期 · 令鼎 · 集成2803 · 字形 31_E437；識印固定版本字体轮廓（bronze-12.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%99/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "西周早期 · 令鼎 · 集成2803中的「余」金文字形",
+    "witnessId": "bronze-31_E437"
+  },
+  "simpleHut-seal": {
+    "image": "assets/glyphs/batch/simpleHut-seal.svg",
+    "period": "小篆",
+    "label": "說文‧八部",
+    "source": "汉典字形资料 · 說文‧八部 · 字形 27_4F59；識印固定版本字体轮廓（seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%99/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧八部中的「余」小篆字形",
+    "witnessId": "seal-27_4F59"
+  },
+  "simpleHut-clerical": {
+    "image": "assets/glyphs/batch/simpleHut-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲121",
+    "source": "汉典字形资料 · 西漢 · 老子甲121 · 字形 91_E62E；識印固定版本字体轮廓（clerical-16.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E4%BD%99/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "西漢 · 老子甲121中的「余」隶书字形",
+    "witnessId": "clerical-91_E62E"
+  }
+});
+// END GENERATED CURATED PEOPLE 28 D GLYPHS
+
+// BEGIN GENERATED CURATED REMAINING28 D GLYPHS (tools/export-curated-remaining28-d.py)
+Object.assign(window.ANCIENT_GLYPHS, {
+  "basin-water-oracle": {
+    "image": "assets/glyphs/batch/basin-water-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲357 無名組 · 合29098 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 甲357 無名組 · 合29098 · 字形 42_E5EA；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%9B%82/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "甲357 無名組 · 合29098 中「盂」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-42_E5EA"
+  },
+  "basin-water-bronze": {
+    "image": "assets/glyphs/batch/basin-water-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 32_E505；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-12.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%9B%82/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837 中「盂」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-32_E505"
+  },
+  "basin-water-seal": {
+    "image": "assets/glyphs/batch/basin-water-seal.svg",
+    "period": "小篆",
+    "label": "說文‧皿部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧皿部 · 字形 27_76C2；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-6.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%9B%82/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+    "alt": "說文‧皿部 中「盂」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_76C2"
+  },
+  "basin-water-clerical": {
+    "image": "assets/glyphs/batch/basin-water-clerical.svg",
+    "period": "隶书",
+    "label": "漢印徵 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 漢印徵 · 字形 92_E312；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-16.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%9B%82/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "漢印徵 中「盂」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-92_E312"
+  },
+  "shang-star-oracle": {
+    "image": "assets/glyphs/batch/shang-star-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2416 黃組 · 合36511 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 甲2416 黃組 · 合36511 · 字形 41_EBD1；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，oracle-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%95%86/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-7.woff2",
+    "alt": "甲2416 黃組 · 合36511 中「商」的甲骨文字形，由已核验字体轮廓导出",
+    "witnessId": "oracle-41_EBD1"
+  },
+  "shang-star-bronze": {
+    "image": "assets/glyphs/batch/shang-star-bronze.svg",
+    "period": "金文",
+    "label": "戰國早期 · 曾侯乙鐘 · 集成286 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 戰國早期 · 曾侯乙鐘 · 集成286 · 字形 31_EAE8；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，bronze-8.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%95%86/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-8.woff2",
+    "alt": "戰國早期 · 曾侯乙鐘 · 集成286 中「商」的金文字形，由已核验字体轮廓导出",
+    "witnessId": "bronze-31_EAE8"
+  },
+  "shang-star-seal": {
+    "image": "assets/glyphs/batch/shang-star-seal.svg",
+    "period": "小篆",
+    "label": "說文‧㕯部 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 說文‧㕯部 · 字形 27_5546；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，seal-4.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%95%86/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+    "alt": "說文‧㕯部 中「商」的小篆字形，由已核验字体轮廓导出",
+    "witnessId": "seal-27_5546"
+  },
+  "shang-star-clerical": {
+    "image": "assets/glyphs/batch/shang-star-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 縱橫家書55 · 由已核验字体轮廓导出",
+    "source": "档案材料 · 西漢 · 縱橫家書55 · 字形 91_EC30；由已核验字体轮廓导出（識印固定版本 ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9，clerical-11.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%95%86/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-11.woff2",
+    "alt": "西漢 · 縱橫家書55 中「商」的隶书字形，由已核验字体轮廓导出",
+    "witnessId": "clerical-91_EC30"
+  }
+});
+// END GENERATED CURATED REMAINING28 D GLYPHS
+
+// BEGIN GENERATED CURATED RELATIONS 28-D
+Object.assign(window.ANCIENT_GLYPHS, {
+  "morning-call-oracle": {
+    "image": "assets/glyphs/batch/morning-call-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲185 𠂤組 · 合19924",
+    "source": "汉典字形资料 · 甲185 𠂤組 · 合19924 · 字形 42_EE00；識印固定版本字体轮廓（oracle-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%98%8C/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-0.woff2",
+    "alt": "甲185 𠂤組 · 合19924中的「昌」甲骨文字形",
+    "witnessId": "oracle-42_EE00"
+  },
+  "morning-call-bronze": {
+    "image": "assets/glyphs/batch/morning-call-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 卲作寶彝器 · 集成10543",
+    "source": "汉典字形资料 · 西周早期 · 卲作寶彝器 · 集成10543 · 字形 36_F4D1；識印固定版本字体轮廓（bronze-0.woff2，slot 1）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=36.F4D1",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "西周早期 · 卲作寶彝器 · 集成10543中的「昌」金文字形",
+    "witnessId": "bronze-36_F4D1"
+  },
+  "morning-call-seal": {
+    "image": "assets/glyphs/batch/morning-call-seal.svg",
+    "period": "小篆",
+    "label": "說文‧日部",
+    "source": "汉典字形资料 · 說文‧日部 · 字形 27_660C；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%98%8C/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧日部中的「昌」小篆字形",
+    "witnessId": "seal-27_660C"
+  },
+  "morning-call-clerical": {
+    "image": "assets/glyphs/batch/morning-call-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子乙前9下",
+    "source": "汉典字形资料 · 西漢 · 老子乙前9下 · 字形 92_EDA4；識印固定版本字体轮廓（clerical-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%98%8C/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-1.woff2",
+    "alt": "西漢 · 老子乙前9下中的「昌」隶书字形",
+    "witnessId": "clerical-92_EDA4"
+  },
+  "grant-cowries-oracle": {
+    "image": "assets/glyphs/batch/grant-cowries-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3364 · 合20263",
+    "source": "汉典字形资料 · 甲3364 · 合20263 · 字形 43_E340；識印固定版本字体轮廓（oracle-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%98%93/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "甲3364 · 合20263中的「易」甲骨文字形",
+    "witnessId": "oracle-43_E340"
+  },
+  "grant-cowries-bronze": {
+    "image": "assets/glyphs/batch/grant-cowries-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 伯矩鬲 · 集成689",
+    "source": "汉典字形资料 · 西周早期 · 伯矩鬲 · 集成689 · 字形 33_E82B；識印固定版本字体轮廓（bronze-11.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%98%93/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-11.woff2",
+    "alt": "西周早期 · 伯矩鬲 · 集成689中的「易」金文字形",
+    "witnessId": "bronze-33_E82B"
+  },
+  "grant-cowries-seal": {
+    "image": "assets/glyphs/batch/grant-cowries-seal.svg",
+    "period": "小篆",
+    "label": "說文‧易部",
+    "source": "汉典字形资料 · 說文‧易部 · 字形 27_6613；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%98%93/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧易部中的「易」小篆字形",
+    "witnessId": "seal-27_6613"
+  },
+  "grant-cowries-clerical": {
+    "image": "assets/glyphs/batch/grant-cowries-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲54",
+    "source": "汉典字形资料 · 西漢 · 老子甲54 · 字形 93_E739；識印固定版本字体轮廓（clerical-15.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%98%93/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-15.woff2",
+    "alt": "西漢 · 老子甲54中的「易」隶书字形",
+    "witnessId": "clerical-93_E739"
+  },
+  "prepare-tripod-oracle": {
+    "image": "assets/glyphs/batch/prepare-tripod-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3365 𠂤歷間 · 合22153",
+    "source": "汉典字形资料 · 甲3365 𠂤歷間 · 合22153 · 字形 41_ED24；識印固定版本字体轮廓（oracle-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%85%B7/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "甲3365 𠂤歷間 · 合22153中的「具」甲骨文字形",
+    "witnessId": "oracle-41_ED24"
+  },
+  "prepare-tripod-bronze": {
+    "image": "assets/glyphs/batch/prepare-tripod-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 叔具鼎 · 集成2341",
+    "source": "汉典字形资料 · 西周早期 · 叔具鼎 · 集成2341 · 字形 31_ED5D；識印固定版本字体轮廓（bronze-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%85%B7/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+    "alt": "西周早期 · 叔具鼎 · 集成2341中的「具」金文字形",
+    "witnessId": "bronze-31_ED5D"
+  },
+  "prepare-tripod-seal": {
+    "image": "assets/glyphs/batch/prepare-tripod-seal.svg",
+    "period": "小篆",
+    "label": "說文‧廾部",
+    "source": "汉典字形资料 · 說文‧廾部 · 字形 27_5177；識印固定版本字体轮廓（seal-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%85%B7/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-2.woff2",
+    "alt": "說文‧廾部中的「具」小篆字形",
+    "witnessId": "seal-27_5177"
+  },
+  "prepare-tripod-clerical": {
+    "image": "assets/glyphs/batch/prepare-tripod-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子乙前5上",
+    "source": "汉典字形资料 · 西漢 · 老子乙前5上 · 字形 91_EF89；識印固定版本字体轮廓（clerical-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%85%B7/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-6.woff2",
+    "alt": "西漢 · 老子乙前5上中的「具」隶书字形",
+    "witnessId": "clerical-91_EF89"
+  }
+});
+// END GENERATED CURATED RELATIONS 28-D
+
+// BEGIN GENERATED CURATED SEAL PRINT GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "feather-oracle": {
+    "image": "assets/glyphs/batch/feather-oracle.svg",
+    "period": "甲骨文",
+    "label": "佚199 歷組 · 合32148",
+    "source": "中研院小學堂字形资料 · 佚199 歷組 · 合32148 · 字形 41_F5BB；識印固定版本字体轮廓（oracle-11.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%BE%BD/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+    "alt": "佚199 歷組 · 合32148「羽」字形",
+    "witnessId": "oracle-41_F5BB"
+  },
+  "feather-bronze": {
+    "image": "assets/glyphs/batch/feather-bronze.svg",
+    "period": "金文",
+    "label": "戰國早期 · 曾侯乙鐘 · 集成287",
+    "source": "中研院小學堂字形资料 · 戰國早期 · 曾侯乙鐘 · 集成287 · 字形 31_F544；識印固定版本字体轮廓（bronze-12.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.F544",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+    "alt": "戰國早期 · 曾侯乙鐘 · 集成287「羽」字形",
+    "witnessId": "bronze-31_F544"
+  },
+  "feather-clerical": {
+    "image": "assets/glyphs/batch/feather-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 相馬經18下",
+    "source": "中研院小學堂字形资料 · 西漢 · 相馬經18下 · 字形 91_F42D；識印固定版本字体轮廓（clerical-16.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F42D",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+    "alt": "西漢 · 相馬經18下「羽」字形",
+    "witnessId": "clerical-91_F42D"
+  },
+  "feather-seal": {
+    "image": "assets/glyphs/batch/feather-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》卷四上·羽部 · 宋元重修本第2册 PDF 第25页",
+    "source": "中国国家图书馆善本09588 · 《说文解字》卷四上·羽部 · 宋元重修本第2册 PDF 第25页；据原墨像素分离，原裁片存档",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+    "license": "Public domain",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf#page=25",
+    "alt": "《说文解字》卷四上·羽部 · 宋元重修本第2册 PDF 第25页「羽」正篆字形",
+    "externalSourceId": "NLC09588-2-25-羽"
+  },
+  "well-oracle": {
+    "image": "assets/glyphs/batch/well-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲308 · 合6346",
+    "source": "中研院小學堂字形资料 · 甲308 · 合6346 · 字形 42_E6AF；識印固定版本字体轮廓（oracle-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E4%BA%95/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "甲308 · 合6346「井」字形",
+    "witnessId": "oracle-42_E6AF"
+  },
+  "well-bronze": {
+    "image": "assets/glyphs/batch/well-bronze.svg",
+    "period": "金文",
+    "label": "商代晚期 · 邐方鼎 · 集成2709",
+    "source": "中研院小學堂字形资料 · 商代晚期 · 邐方鼎 · 集成2709 · 字形 32_E5FD；識印固定版本字体轮廓（bronze-4.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.E5FD",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-4.woff2",
+    "alt": "商代晚期 · 邐方鼎 · 集成2709「井」字形",
+    "witnessId": "bronze-32_E5FD"
+  },
+  "well-clerical": {
+    "image": "assets/glyphs/batch/well-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫子75",
+    "source": "中研院小學堂字形资料 · 西漢 · 孫子75 · 字形 92_E3B6；識印固定版本字体轮廓（clerical-6.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.E3B6",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-6.woff2",
+    "alt": "西漢 · 孫子75「井」字形",
+    "witnessId": "clerical-92_E3B6"
+  },
+  "well-seal": {
+    "image": "assets/glyphs/batch/well-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》卷五下·井部 · 宋元重修本第3册 PDF 第12页",
+    "source": "中国国家图书馆善本09588 · 《说文解字》卷五下·井部 · 宋元重修本第3册 PDF 第12页；据原墨像素分离，原裁片存档",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83621_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC3%E5%86%8A.pdf",
+    "license": "Public domain",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC892-008432440-83621_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC3%E5%86%8A.pdf#page=12",
+    "alt": "《说文解字》卷五下·井部 · 宋元重修本第3册 PDF 第12页「井」正篆字形",
+    "externalSourceId": "NLC09588-3-12-井"
+  },
+  "cattle-pen-oracle": {
+    "image": "assets/glyphs/batch/cattle-pen-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲392 歷組 · 合33314",
+    "source": "中研院小學堂字形资料 · 甲392 歷組 · 合33314 · 字形 41_E48C；識印固定版本字体轮廓（oracle-5.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%89%A2/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-5.woff2",
+    "alt": "甲392 歷組 · 合33314「牢」字形",
+    "witnessId": "oracle-41_E48C"
+  },
+  "cattle-pen-bronze": {
+    "image": "assets/glyphs/batch/cattle-pen-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 貉子卣 · 集成5409",
+    "source": "中研院小學堂字形资料 · 西周早期 · 貉子卣 · 集成5409 · 字形 31_E489；識印固定版本字体轮廓（bronze-5.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.E489",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-5.woff2",
+    "alt": "西周早期 · 貉子卣 · 集成5409「牢」字形",
+    "witnessId": "bronze-31_E489"
+  },
+  "cattle-pen-clerical": {
+    "image": "assets/glyphs/batch/cattle-pen-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 武威簡.少牢1",
+    "source": "中研院小學堂字形资料 · 西漢 · 武威簡.少牢1 · 字形 91_E68B；識印固定版本字体轮廓（clerical-7.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.E68B",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-7.woff2",
+    "alt": "西漢 · 武威簡.少牢1「牢」字形",
+    "witnessId": "clerical-91_E68B"
+  },
+  "cattle-pen-seal": {
+    "image": "assets/glyphs/batch/cattle-pen-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》卷二上·牛部 · 宋元重修本第1册 PDF 第28页",
+    "source": "中国国家图书馆善本09588 · 《说文解字》卷二上·牛部 · 宋元重修本第1册 PDF 第28页；据原墨像素分离，原裁片存档",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf",
+    "license": "Public domain",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d4/NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf#page=28",
+    "alt": "《说文解字》卷二上·牛部 · 宋元重修本第1册 PDF 第28页「牢」正篆字形",
+    "externalSourceId": "NLC09588-1-28-牢"
+  }
+});
+// END GENERATED CURATED SEAL PRINT GLYPHS
