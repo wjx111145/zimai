@@ -1,0 +1,142 @@
+{
+  "records": {
+    "sealextra-using-oracle": {
+      "character": "以",
+      "period": 0,
+      "witnessId": "oracle-44_E09E",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=44.E09E",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-using-oracle.svg",
+      "sha256": "ce269a695d0a77d2848eeae916cd13d78d1c3176f62c3d4dd5a73dcc7a89ce7c",
+      "font": "archive/typography/oracle-11.woff2",
+      "slot": 0,
+      "fontSha256": "2ef3b4c8eb529cd9be07cfe926c6cb34452b66c96b2d489e4a7ce615b0968b05"
+    },
+    "sealextra-using-bronze": {
+      "character": "以",
+      "period": 1,
+      "witnessId": "bronze-34_E9E2",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=34.E9E2",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-using-bronze.svg",
+      "sha256": "d5703083bcc968fbf7b8cf0081055dd88538ab04e5356e5fa1184c054c873597",
+      "font": "archive/typography/bronze-11.woff2",
+      "slot": 0,
+      "fontSha256": "3783cf6b6837f82688797b9b5133fd88bf1e773cf7d99e570dc4bb93a8e6d047"
+    },
+    "sealextra-using-clerical": {
+      "character": "以",
+      "period": 3,
+      "witnessId": "clerical-94_ED8B",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=94.ED8B",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-using-clerical.svg",
+      "sha256": "2fbfba75966e24dbed1772bb914186435d5b31a84b1bd6197b8f2043694d49d1",
+      "font": "archive/typography/clerical-15.woff2",
+      "slot": 1,
+      "fontSha256": "862b7fa8a83146540f49f1fec24611789600203f4f4a066e78e3473b7bef8bb3"
+    },
+    "sealextra-using-seal": {
+      "character": "以",
+      "period": 2,
+      "sourceId": "27.4EE5",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.4EE5",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/sealextra-using-seal.png",
+      "sha256": "58daf1708286f4037c1e54cbbd631adaa4cf41438c182d75d60e5797a983977b"
+    },
+    "sealextra-nai-oracle": {
+      "character": "乃",
+      "period": 0,
+      "witnessId": "oracle-42_E3A0",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B9%83/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-nai-oracle.svg",
+      "sha256": "a4587820e2d7465b7e4671d68372b7a7f96059f83bfdc0e15c54ee53eee21572",
+      "font": "archive/typography/oracle-6.woff2",
+      "slot": 1,
+      "fontSha256": "d0c9dcb647cfd099ae13b8170aa4d25f04bf5ea57d37ded2281e472ca606908f"
+    },
+    "sealextra-nai-bronze": {
+      "character": "乃",
+      "period": 1,
+      "witnessId": "bronze-32_E319",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.E319",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-nai-bronze.svg",
+      "sha256": "d1281cab1f87af492d0a6ff22ff7b7de6707a2ea29c03f00e32a903191127b43",
+      "font": "archive/typography/bronze-6.woff2",
+      "slot": 0,
+      "fontSha256": "0b3d081565642ead659d2f325c38c03129a846114dfb1ef7feccfc72c48d7640"
+    },
+    "sealextra-nai-clerical": {
+      "character": "乃",
+      "period": 3,
+      "witnessId": "clerical-92_E1FA",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.E1FA",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-nai-clerical.svg",
+      "sha256": "0fbc35fcebce93747dcc8456d33d422e9dacb26d2d61efb7d653a8e8e837c500",
+      "font": "archive/typography/clerical-9.woff2",
+      "slot": 1,
+      "fontSha256": "c74b00645d3115d9da7ac40d625311261eed6486acfddb38ef341dcfec146a00"
+    },
+    "sealextra-nai-seal": {
+      "character": "乃",
+      "period": 2,
+      "sourceId": "27.4E43",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.4E43",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/sealextra-nai-seal.png",
+      "sha256": "76e5f2f37f69b0b5c0eeb994784eadbeba0bf206772873c8dd59adca53e11360"
+    },
+    "sealextra-mao-oracle": {
+      "character": "卯",
+      "period": 0,
+      "witnessId": "oracle-43_F841",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%8D%AF/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-mao-oracle.svg",
+      "sha256": "608127d8c064611a567b6f62fc50798bf6926b1b5ecf762d7220706d30b2dcf0",
+      "font": "archive/typography/oracle-5.woff2",
+      "slot": 2,
+      "fontSha256": "07fa721359d667c86aa4fdff7632b4f932ede8c6e2843249bce95ea88e66c960"
+    },
+    "sealextra-mao-bronze": {
+      "character": "卯",
+      "period": 1,
+      "witnessId": "bronze-39_F291",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=39.F291",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-mao-bronze.svg",
+      "sha256": "bcd58ed7e9f15186a5ddf91b1727699665810cd784f15205c2a7a0dec5303bcd",
+      "font": "archive/typography/bronze-6.woff2",
+      "slot": 2,
+      "fontSha256": "0b3d081565642ead659d2f325c38c03129a846114dfb1ef7feccfc72c48d7640"
+    },
+    "sealextra-mao-clerical": {
+      "character": "卯",
+      "period": 3,
+      "witnessId": "clerical-94_ED51",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=94.ED51",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-mao-clerical.svg",
+      "sha256": "05ccf13bf3a5d3fffa1192fa2a44b0b5b80cb8c2804eafb53da2160cd1553493",
+      "font": "archive/typography/clerical-8.woff2",
+      "slot": 0,
+      "fontSha256": "20a60bab62d9899ad86cbaf8196f2d2b3aacafae1c0da86b6ff6cd48579efc2d"
+    },
+    "sealextra-mao-seal": {
+      "character": "卯",
+      "period": 2,
+      "sourceId": "27.536F",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=27.536F",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://xiaoxue.iis.sinica.edu.tw/License/License",
+      "image": "assets/glyphs/batch/sealextra-mao-seal.png",
+      "sha256": "cd7d5bd9e7eeb8afb65e63a52d4e704543386a4feeaaa36a46865a4d22605be5"
+    }
+  }
+}

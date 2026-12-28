@@ -1,20 +1,5 @@
 window.ANCIENT_BATCH.push(
   {
-    id: 'river',
-    witnesses: ['river-oracle', 'river-bronze'],
-    title: '川',
-    pinyin: 'chuān',
-    shortGloss: '河流。',
-    shape: '早期字形画出水流经过河道的样子，后来中间表示水流的笔画逐渐简成一线。',
-    shapeMarks: { glyph: 'river-oracle', ratio: 0.5223, boxes: [
-      { label: '中间的水线', x: 34, y: 7, w: 30, h: 91 },
-      { label: '右侧长线', x: 64, y: 1, w: 35, h: 42 }
-    ] },
-    aliases: ['chuan', 'chuān', '河流', '河川', '川上', '巛'],
-    parts: ['川'],
-    example: { text: '子在川上曰', description: '「川」指河，「在川上」就是在河边。', citation: '《论语·子罕》「子在川上曰」章', url: 'https://zh.wikisource.org/zh/論語/子罕第九' }
-  },
-  {
     id: 'fire',
     witnesses: ['fire-oracle', 'fire-seal'],
     title: '火',

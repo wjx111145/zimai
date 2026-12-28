@@ -1,0 +1,181 @@
+{
+  "atlasCommit": "ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9",
+  "records": {
+    "basin-water-oracle": {
+      "character": "盂",
+      "chunk": "c021",
+      "period": 0,
+      "witnessId": "oracle-42_E5EA",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%9B%82/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/basin-water-oracle.svg",
+      "font": "archive/typography/oracle-11.woff2",
+      "fontSha256": "2ef3b4c8eb529cd9be07cfe926c6cb34452b66c96b2d489e4a7ce615b0968b05",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-11.woff2",
+      "fontGitBlob": "09a653b4e86aa3a1936a2c2ba56f0ef01f0d56c2",
+      "slot": 1,
+      "glyphName": "glyph00264",
+      "viewBox": [
+        321.0,
+        -809.3076923076923,
+        360.0,
+        858.8076923076923
+      ],
+      "sha256": "49a3d3a45d5c0dcbf6c93b9e85df02fe269d2c2233dda3f389914343cb60e123"
+    },
+    "basin-water-bronze": {
+      "character": "盂",
+      "chunk": "c021",
+      "period": 1,
+      "witnessId": "bronze-32_E505",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%9B%82/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/basin-water-bronze.svg",
+      "font": "archive/typography/bronze-12.woff2",
+      "fontSha256": "1c6a62ccbae5da7d4135ffef714bc6e86c2687bc7478db11e20b583c5ce3a803",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-12.woff2",
+      "fontGitBlob": "2d3ad096684e79880038a8e10f59f51508796e39",
+      "slot": 0,
+      "glyphName": "uni76C2",
+      "viewBox": [
+        186.40740740740742,
+        -809.0,
+        629.5925925925926,
+        858.0
+      ],
+      "sha256": "a73b41c4f0a339485f604f767ce1afbc03690ff8b681af1366db6eb7fa9e990a"
+    },
+    "basin-water-seal": {
+      "character": "盂",
+      "chunk": "c021",
+      "period": 2,
+      "witnessId": "seal-27_76C2",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%9B%82/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/basin-water-seal.svg",
+      "font": "archive/typography/seal-6.woff2",
+      "fontSha256": "5fd8af97e649ba4906613819d67607b9c08f60307268573f38351ab56d6a7cc6",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-6.woff2",
+      "fontGitBlob": "a6ae0eae12fb82eca27903d7cb30d9241a31be92",
+      "slot": 0,
+      "glyphName": "uni76C2",
+      "viewBox": [
+        170.55,
+        -810.0,
+        658.575,
+        860.0
+      ],
+      "sha256": "8b844f080a6e087f832fb398a81db211428aea10823c4d9d6db4c5d7b917440d"
+    },
+    "basin-water-clerical": {
+      "character": "盂",
+      "chunk": "c021",
+      "period": 3,
+      "witnessId": "clerical-92_E312",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%9B%82/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/basin-water-clerical.svg",
+      "font": "archive/typography/clerical-16.woff2",
+      "fontSha256": "8c828895cdb5208366b4041a3b04b2807d068cf24cbd4c52d221bf34261f0390",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-16.woff2",
+      "fontGitBlob": "29ebbfbf23b98168dd615eeb5372f856a3e20b91",
+      "slot": 0,
+      "glyphName": "uni76C2",
+      "viewBox": [
+        294.6666666666667,
+        -808.5,
+        409.6969696969697,
+        856.6428571428571
+      ],
+      "sha256": "42e53032b870de48bfc102e3dab093ab0919024e7fec9d7ebecbc2ce06927b30"
+    },
+    "shang-star-oracle": {
+      "character": "商",
+      "chunk": "c006",
+      "period": 0,
+      "witnessId": "oracle-41_EBD1",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%95%86/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/shang-star-oracle.svg",
+      "font": "archive/typography/oracle-7.woff2",
+      "fontSha256": "072fe1190ac6a4c25e219654e34b6d1de3c4c4e8f7f85ef34c020bf0622800e7",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-7.woff2",
+      "fontGitBlob": "5f3e16184838504db6da72323ab7cb6a1636412c",
+      "slot": 1,
+      "glyphName": "glyph00099",
+      "viewBox": [
+        284.0,
+        -808.6666666666666,
+        430.1428571428571,
+        856.8095238095237
+      ],
+      "sha256": "30a0cd5471eaaa20d57c133d2bc9d661c0b40c7de9e5772d54aee69f28ff2a90"
+    },
+    "shang-star-bronze": {
+      "character": "商",
+      "chunk": "c006",
+      "period": 1,
+      "witnessId": "bronze-31_EAE8",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%95%86/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/shang-star-bronze.svg",
+      "font": "archive/typography/bronze-8.woff2",
+      "fontSha256": "db17ef9b0593431de3fe0eaab3069cae94b672d8b2bb63d9c5ce32b841803ede",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-8.woff2",
+      "fontGitBlob": "739e234454ab1a30d81af9ac34ebb34d8b8cfe62",
+      "slot": 1,
+      "glyphName": "glyph00077",
+      "viewBox": [
+        396.0,
+        -809.25,
+        208.0,
+        859.25
+      ],
+      "sha256": "757293785f0cb2f3f178938f31a90ec083915b212e9027979de1dbd9432cd2f4"
+    },
+    "shang-star-seal": {
+      "character": "商",
+      "chunk": "c006",
+      "period": 2,
+      "witnessId": "seal-27_5546",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%95%86/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/shang-star-seal.svg",
+      "font": "archive/typography/seal-4.woff2",
+      "fontSha256": "e08d46e5afe101691f55c5a0fe1d574a8adf876bc2247dfced85934765349465",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-4.woff2",
+      "fontGitBlob": "f658aab82b68e2a1f86e4d97b842e7bbcbc6699c",
+      "slot": 0,
+      "glyphName": "uni5546",
+      "viewBox": [
+        222.11111111111111,
+        -810.0,
+        556.2777777777778,
+        859.0555555555555
+      ],
+      "sha256": "a81f7986d01c269b95a810b422a346f633bff6953a82970f814c27e37321abb8"
+    },
+    "shang-star-clerical": {
+      "character": "商",
+      "chunk": "c006",
+      "period": 3,
+      "witnessId": "clerical-91_EC30",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%95%86/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/shang-star-clerical.svg",
+      "font": "archive/typography/clerical-11.woff2",
+      "fontSha256": "9e5df3f78f84279b2575811c4dc66386e9018dcf2ce74f7ff15af642bde99018",
+      "fontUrl": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-11.woff2",
+      "fontGitBlob": "f1bc05b56fa0bd230299c7de3ae5576380971eb0",
+      "slot": 0,
+      "glyphName": "uni5546",
+      "viewBox": [
+        74.3076923076923,
+        -809.6666666666666,
+        850.8741258741259,
+        859.6666666666666
+      ],
+      "sha256": "3b8ad623fa82333fdf16f25a2bfb9d6728996224c1a2f5467c392d3a72ab1161"
+    }
+  }
+}

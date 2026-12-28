@@ -4166,12 +4166,831 @@
     });
   }
 
+  // Four scenes model concrete ritual objects and the recorded word senses.
+  function rem28Music(ctx,t,scenery=true) {
+    if(scenery){backdrop(ctx,'#4f4738');shape(ctx,'M0 249 Q300 222 600 249 V300 H0Z','#302c23');ellipse(ctx,300,263,228,15,'#1c201991');}
+    // Seated performer behind a visible, long, strung wooden soundboard.
+    const skin='#d5af87',plucking=Math.sin(t*6),fret=Math.sin(t*1.9)*19;
+    shape(ctx,'M162 224 Q190 191 237 197 L299 229 L350 225 Q366 241 359 251 H155Q144 241 162 224Z','#776e53','#c4aa82',1.8);
+    shape(ctx,'M228 115 Q253 100 282 109 Q303 127 311 178 L297 205 H199 L195 165 Q194 131 228 115Z','#8b9b78','#d4c39c',2);
+    shape(ctx,'M230 114 L254 140 L278 111 M254 140 V197 M210 181 L296 181',null,'#d5c7a0',1.8);
+    r27head(ctx,255,82,t,false);
+    // Wooden top and rounded sound chest; both ends visible.
+    shape(ctx,'M104 171 L442 158 L511 198 Q491 226 455 231 L115 250 L83 211Z','#90663d','#ddb47b',2);
+    shape(ctx,'M104 171 L442 158 L511 198 L115 234 L83 211Z','#bf9259','#e6ca95',2);
+    shape(ctx,'M115 234 L511 198 Q506 215 480 222 L116 249Z','#8b613b','#bd9360',1.6);
+    shape(ctx,'M95 210 L109 185 L121 188 L118 227 M447 163 L455 202 L469 200 L458 167',null,'#eed5a3',4);
+    const stringY=i=>184+i*6;
+    for(let i=0;i<7;i++){
+      const yy=stringY(i);const bend=i===3?plucking*3.2:0;
+      shape(ctx,`M110 ${yy+5} Q289 ${yy-7+bend} 457 ${yy-17}`,null,'#f2deb1',1.5);
+      ellipse(ctx,110,yy+5,2,2,'#67503b');ellipse(ctx,457,yy-17,2,2,'#71513b');
+    }
+    const hx=363,hy=stringY(3)-10+plucking*4;
+    r27line(ctx,[[279,140],[332,151],[hx-8,hy-4]],14,'#9ca987');
+    r27hand(ctx,hx-8,hy-1,.35,true,skin);
+    const px=192+fret,py=stringY(2)+4;
+    r27line(ctx,[[217,139],[183,157],[px-7,py-9]],14,'#7c9272');
+    r27hand(ctx,px-8,py-3,.55,true,skin);
+    if(scenery&&plucking>.4){ctx.save();ctx.globalAlpha=.35*(plucking-.4);shape(ctx,'M346 139 q-12 -11 0 -23 M359 134 q-11 -15 5 -25',null,'#f1d5a4',1.8);ctx.restore();}
+  }
+
+  function rem28OfferingBowl(ctx,x,y,type,s=1) {
+    ctx.save();ctx.translate(x,y);ctx.scale(s,s);
+    shape(ctx,'M-40 0 Q-34 27 0 31 Q34 27 40 0Z','#ad8758','#e5c99b',1.8);
+    ellipse(ctx,0,0,41,13,'#c59d68');ellipse(ctx,0,-1,35,9,'#6f5f44');
+    if(type==='grain'){
+      for(let i=0;i<35;i++){const a=i*2.39996,r=Math.sqrt((i+.5)/35);ellipse(ctx,Math.cos(a)*32*r,Math.sin(a)*7*r-2,2.8,1.9,i%2?'#e4c68a':'#ad8954');}
+    } else if(type==='fruit'){
+      for(let i=0;i<6;i++){const xx=-24+i*10,yy=-3-(i%2)*6;ellipse(ctx,xx,yy,7.5,7,'#b77d59');shape(ctx,`M${xx} ${yy-5} q2 -5 5 -5`,null,'#e6bc86',1.3);}
+    } else {
+      for(let i=0;i<3;i++){const xx=-17+i*17;shape(ctx,`M${xx-9} -4 q1 -12 12 -8 q10 2 10 10 q-1 7 -16 8Z`,'#7d986d','#c0c28c',1.3);}
+    }
+    shape(ctx,'M-30 15 Q0 28 30 15 M-18 29 H18',null,'#dabb88',1.2);
+    ctx.restore();
+  }
+  function rem28Variety(ctx,t,scenery=true) {
+    if(scenery){backdrop(ctx,'#4b4938');ellipse(ctx,300,263,216,14,'#1b261c88');}
+    shape(ctx,'M113 117 L446 112 L491 236 L111 252 L72 225Z','#9f7f4e','#e1c493',1.9);
+    shape(ctx,'M111 252 L491 236 L485 248 L110 267 L72 240 V225Z','#775e3e','#b49a6a',1.4);
+    shape(ctx,'M109 267 H128 L125 282 H111Z M459 249 H477 V268 H459Z','#8d7248','#b99c69',1.2);
+    rem28OfferingBowl(ctx,296,142,'grain',1.08);
+    rem28OfferingBowl(ctx,197,213,'fruit',1.2);
+    const place=ramp(t,.2,2.6),x=477-86*place,y=140+68*place;
+    rem28OfferingBowl(ctx,x,y,'greens',1.18);
+    const release=ramp(t,2.5,3.3),hx=x+42+release*57,hy=y+5-release*29;
+    shape(ctx,`M598 ${hy-37} L${hx+5} ${hy-14} L${hx+2} ${hy+13} L598 ${hy+4}Z`,'#9ca68a','#d3c5a2',1.7);
+    r27hand(ctx,hx,hy,Math.PI,false);
+  }
+
+  function rem28Jar(ctx,x,y,angle=0){
+    ctx.save();ctx.translate(x,y);ctx.rotate(angle);
+    const bronze=ctx.createLinearGradient(-47,0,47,0);bronze.addColorStop(0,'#576b55');bronze.addColorStop(.42,'#a9b596');bronze.addColorStop(.73,'#889778');bronze.addColorStop(1,'#4f6551');
+    shape(ctx,'M-24 -46 Q-22 -22 -34 -13 Q-60 8 -42 41 Q-32 59 0 62 Q35 59 44 40 Q60 8 34 -13 Q23 -25 24 -46Z',bronze,'#dbc297',2);
+    ellipse(ctx,0,-46,25,8,'#c7b491');ellipse(ctx,0,-46,20,5,'#5a664f');
+    shape(ctx,'M-20 -32 H20 M-37 -10 Q0 0 37 -10 M-42 20 Q0 35 42 20 M-33 47 Q0 57 33 47',null,'#c9b58d',1.5);
+    for(let i=-3;i<=3;i++)shape(ctx,`M${i*10} 5 l5 5 -5 5 -5 -5 Z`,null,'#c9bb97',1);
+    ctx.restore();
+  }
+  function rem28Blessing(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#544832');horizon(ctx);ellipse(ctx,300,267,211,11,'#19231b88');}
+    // Stand before the ritual table holding a vessel in both hands; the
+    // vessel is placed on the table to express praying for blessings.
+    r27altar(ctx,415,238,1.05);
+    // Separate offering table in front of the spirit tablet, supporting the vessel.
+    shape(ctx,'M290 205 H398 L413 216 H279Z','#bf9e6e','#e5c895',1.5);
+    shape(ctx,'M279 216 H413 V226 H279Z M289 226 H302 L300 259 H287Z M390 226 H403 L405 259 H392Z','#97764d','#d2b17d',1.5);
+    const place=ramp(t,.15,2.25),release=ramp(t,2.3,3.2);
+    const xx=261+place*85,yy=151-place*8;
+    shape(ctx,'M112 228 Q127 215 164 218 Q205 214 224 244 L217 256 H121 Q103 248 112 228Z','#776e55','#b6a47e',1.6);
+    shape(ctx,'M160 246 Q181 242 211 246 L229 254 Q224 261 197 261 H166Z','#b5a17b','#d7c5a1',1.25);
+    shape(ctx,'M136 113 Q165 101 191 113 L218 208 L204 245 H119 L105 198 Q106 139 136 113Z','#8d9a80','#d1c5a0',2);
+    shape(ctx,'M141 118 L163 142 L186 116 M164 143 L161 218 M119 203 H207',null,'#d6c5a2',1.6);
+    r27head(ctx,163,84,t,false);
+    for(const [x,y,coat] of [[139,143,'#8b9a80'],[189,146,'#a3ad8e']]) {
+      const hx=xx-45-release*69,hy=yy+25+release*25;
+      r27line(ctx,[[x,y],[x+21,185],[hx-4,hy]],14,coat);
+    }
+    rem28Jar(ctx,xx,yy);
+    const hx=xx-44-release*70,hy=yy+22+release*25;
+    r27hand(ctx,hx,hy,.1,false);r27hand(ctx,hx+2,hy+16,.0,false,'#c5a17c');
+  }
+  function rem28Ghost(ctx,t,scenery=true) {
+    if(scenery){backdrop(ctx,'#46594d');ellipse(ctx,300,266,109,13,'#16221e99');
+      for(let i=0;i<5;i++){ctx.save();ctx.globalAlpha=.16;shape(ctx,`M${118+i*75} ${252-i%2*14}q25 -8 40 0 t40 0`,null,'#d8d7b3',2);ctx.restore();}
+    }
+    // A large-headed kneeling figure illustrates the ancient 'ghost'
+    // graphic, not a representation of a particular supernatural event.
+    const float=Math.sin(t*1.8)*3,rise=4*ramp(t,.15,2.9);
+    ctx.save();ctx.translate(302,141+float-rise);
+    shape(ctx,'M-13 7 L13 7 L17 36 L-16 36Z','#a4b69e','#d7dfbd',1.8);
+    shape(ctx,'M-15 34 Q6 25 26 37 L34 82 L8 103 L-15 89 L-34 58Z','#8fa78f','#d7dfbc',2);
+    shape(ctx,'M-14 81 Q7 76 37 91 Q50 111 40 122 H-26 Q-48 119 -33 107 L-11 102Z','#77937e','#d9dfbf',1.9);
+    shape(ctx,'M6 104 Q22 101 34 110 L55 124 H6Z','#b3c0a4','#dce3c7',1.6);
+    r27line(ctx,[[-24,46],[-46,67],[-23,75]],13,'#95b19a');
+    r27line(ctx,[[19,44],[39,55],[47,75]],14,'#a7bea4');
+    // The disproportionately large, divided head follows the form, with
+    // facial features making the eye/head distinct from the kneeling body.
+    shape(ctx,'M-51 -51 Q-53 -76 -29 -87 Q0 -98 31 -86 Q57 -77 56 -51 L51 -16 Q40 12 0 14 Q-39 11 -50 -15Z','#a1b69d','#e5e7c8',2.1);
+    shape(ctx,'M-45 -46 Q0 -59 49 -45 M-41 -17 Q0 -30 45 -18 M0 -86 L3 -14',null,'#788f77',2.0);
+    ellipse(ctx,-23,-42,8,5,'#3b5144');ellipse(ctx,24,-42,8,5,'#3b5144');
+    shape(ctx,'M-8 -10 Q0 -16 10 -10',null,'#506c58',2.5);
+    ctx.restore();
+  }
+
+  // 2026-12-28 sourced relation and everyday-life openers. Object contact
+  // points follow the same motion for the scene and morph-ready subject.
+  function rel28Repeat(ctx,t,scenery=true) {
+    const a=ramp(t,.20,.92)-ramp(t,1.50,1.82), b=ramp(t,2.05,2.72)-ramp(t,3.38,3.75), bow=Math.max(0,a+b);
+    if(scenery){backdrop(ctx,'#4c4738');horizon(ctx);ellipse(ctx,286,258,169,10,'#12231a99');}
+    r27altar(ctx,414,249,.94);
+    // Both knees remain on the woven mat while the hips stay in position.
+    shape(ctx,'M124 247 L294 247 L326 262 H96Z','#977a50','#d8b78b',1.6);
+    for(let i=0;i<12;i++)shape(ctx,`M${110+i*17} 260 l13 -11`,null,'#c2a377',1.15);
+    shape(ctx,'M191 201 Q214 189 235 205 Q262 225 250 241 Q216 250 177 244 L156 247 143 239 Q155 231 188 231Z','#95865f','#cfb98b',1.6);
+    shape(ctx,'M154 235 Q167 229 181 234 L205 240 Q191 250 153 248 Q140 245 145 240Z','#bbad90','#e0caa5',1.2);
+    ctx.save();ctx.translate(221,211);ctx.rotate(bow*1.10);
+    shape(ctx,'M-19 -77 Q2 -87 20 -74 L29 -9 Q8 9 -22 0 L-32 -37Z','#a1ad86','#dac9a3',1.8);
+    shape(ctx,'M-15 -77 L1 -58 L18 -74 M1 -57 L-7 -3 M-25 -21 L25 -17',null,'#dfcfae',1.5);
+    r27head(ctx,0,-101);
+    ctx.restore();
+    const hx=253+bow*51,hy=166+bow*74;
+    r27line(ctx,[[224+bow*28,136+bow*36],[244+bow*33,162+bow*38],[hx,hy]],13,'#9ba583');
+    r27line(ctx,[[206+bow*26,143+bow*45],[220+bow*38,174+bow*36],[hx-8,hy+3]],11,'#778868');
+    r27hand(ctx,hx-5,hy,bow*.45,false);r27hand(ctx,hx+3,hy-5,bow*.35,false,'#d5b28e');
+    // Two independently appearing counters make the repeated action
+    // distinguishable from a single long bow, without numeric text.
+    for(let i=0;i<2;i++){
+      const q=ramp(t,i===0?1.70:2.90,i===0?1.85:3.27);
+      const x=335+i*30;
+      if(scenery)ellipse(ctx,x,273,9,5,'#6d6450');
+      if(q>.015){ctx.save();ctx.globalAlpha=q;ellipse(ctx,x,273,9,5,'#e2cb96');ellipse(ctx,x-2,271,5.5,1.5,'#f1dfb0');ctx.restore();}
+    }
+  }
+
+  function rel28Present(ctx,t,scenery=true) {
+    const p=ramp(t,.13,2.9),dx=92+p*137;
+    if(scenery){backdrop(ctx,'#414d3a');horizon(ctx);ellipse(ctx,305,258,218,10,'#12231a88');}
+    // A courtyard and shelter identify a place, as the traveller approaches
+    // a person who remains there throughout the scene (在/存在义).
+    shape(ctx,'M249 110 L365 43 L483 109 L457 115 L364 67 L269 119Z','#a47d53','#dfc39c',2.2);
+    for(let i=0;i<8;i++)shape(ctx,`M${266+i*26} ${113-Math.min(i,7-i)*13} l-8 9`,null,'#d0a97d',1.3);
+    shape(ctx,'M272 119 H288 V242 H272Z M448 115 H464 V242 H448Z','#916e4c','#d5bb8d',1.8);
+    shape(ctx,'M288 125 H448 V236 H288Z','#53604a','#9a9c73',1.6);
+    shape(ctx,'M322 154 H412 V239 H322Z','#304337','#a0916d',1.5);
+    shape(ctx,'M261 242 H477 L487 253 H250Z','#ad9875','#dfc8a5',1.8);
+    ellipse(ctx,374,247,30,5,'#d8c49588');
+    // The resident stays on a stool just inside the shelter. Hands rest on
+    // a book board on their lap; the passer-by stays on the separate path.
+    shape(ctx,'M344 206 H387 L392 213 H338Z M343 213 H352 V242 H343Z M381 213 H390 V242 H381Z','#b48d5f','#d8b88b',1.5);
+    shape(ctx,'M362 188 Q377 183 383 194 L390 216 L377 219 L355 203 L343 240 H331 L335 230 L341 202Z','#b39d77','#d9c39c',1.5);
+    shape(ctx,'M337 229 L344 237 L327 243 H317 Q314 239 321 236Z M375 215 L387 215 L387 241 L373 244 Q365 242 369 237Z','#b6ad93','#d9caa9',1.3);
+    shape(ctx,'M354 151 Q365 147 375 155 L381 190 Q367 207 349 195 L344 173 Q344 161 354 151Z','#b2a47e','#e2d0b0',1.5);
+    ctx.save();ctx.translate(360,134);ctx.scale(-.68,.68);r27head(ctx,0,0);ctx.restore();
+    shape(ctx,'M331 184 L357 181 L378 187 L349 193Z','#cfad78','#e2c797',1.4);
+    r27line(ctx,[[359,161],[348,174],[347,185]],8,'#978764');r27hand(ctx,347,185,Math.PI,true);
+    r27walker(ctx,dx,256,p*2.1,false,1,'#829b85',0,.77);
+  }
+
+  function rel28Meat(ctx,t,scenery=true) {
+    const grab=ramp(t,.10,1.25),lift=ramp(t,1.35,2.9),x=301+lift*4,y=204-lift*89;
+    if(scenery){backdrop(ctx,'#514337');horizon(ctx);ellipse(ctx,287,253,164,9,'#15201988');}
+    // Prepared slice of cooked meat is initially resting on a ceramic dish.
+    shape(ctx,'M160 221 Q286 192 421 222 L408 251 Q289 271 173 248Z','#9f8862','#dec7a1',2);
+    ellipse(ctx,290,222,131,24,'#c7ae7e');ellipse(ctx,290,222,115,16,'#8d7350');
+    shape(ctx,'M204 218 q81 -15 174 1 M204 226 q81 11 174 -1',null,'#d5be98',1.1);
+    ellipse(ctx,x,y+31+lift*60,56-lift*5,7,'#372b2655');
+    shape(ctx,`M${x-49} ${y-5} Q${x-31} ${y-38} ${x+6} ${y-29} Q${x+38} ${y-30} ${x+51} ${y-2} L${x+40} ${y+20} Q${x+4} ${y+37} ${x-38} ${y+19} Z`,objectFinish(ctx,x-45,y,x+45,y+20,[[0,'#8c533c'],[.52,'#be8763'],[1,'#8c5039']]),'#e0b18b',2);
+    shape(ctx,`M${x-41} ${y+9} Q${x-17} ${y-7} ${x-4} ${y+5} T${x+41} ${y+1} M${x-21} ${y-20} q14 10 33 2 M${x-27} ${y+18} q28 8 48 -3`,null,'#ecbd95',3.2);
+    // The grip moves exactly with the upper-right edge of the slice after
+    // contact; a distinct sleeve, thumb, curled fingers and knuckles.
+    const hx=x+48+(1-grab)*88,hy=y-12-grab*6-(1-grab)*70;
+    shape(ctx,`M548 ${hy-45} L${hx+57} ${hy-35} Q${hx+31} ${hy-25} ${hx+18} ${hy-16} L${hx+8} ${hy+3} L${hx+28} ${hy+17} Q${hx+53} ${hy+11} 548 ${hy-9}Z`,'#a9a581','#ded0af',2);
+    shape(ctx,`M${hx+26} ${hy-24} L${hx+4} ${hy-23} Q${hx-12} ${hy-27} ${hx-34} ${hy-14} Q${hx-44} ${hy-4} ${hx-35} ${hy+1} Q${hx-29} ${hy+3} ${hx-16} ${hy-8} L${hx-4} ${hy-8} Q${hx-5} ${hy+8} ${hx-22} ${hy+17} Q${hx-27} ${hy+23} ${hx-18} ${hy+26} L${hx+1} ${hy+13} Q${hx+17} ${hy+14} ${hx+23} ${hy+2}Z`,'#d6b08c','#a8785b',1.7);
+    shape(ctx,`M${hx-27} ${hy-10} l13 2 M${hx-13} ${hy+20} l9 -6 M${hx-3} ${hy+8} l9 -8`,null,'#ad815e',1.3);
+  }
+
+  function rel28Curved(ctx,t,scenery=true) {
+    const fill=ramp(t,.45,2.42),tilt=.10*Math.sin(t*2.8)*(1-fill);
+    if(scenery){backdrop(ctx,'#4a4b38');horizon(ctx);ellipse(ctx,300,267,169,9,'#18251c88');}
+    ctx.save();ctx.translate(301,189);ctx.rotate(tilt);
+    // Bamboo-woven open elbow vessel, modeled as a curved receptacle rather
+    // than a claimed specific archaeological artifact.
+    shape(ctx,'M-88 51 Q-123 22 -116 -57 L-78 -61 Q-68 -10 -56 2 Q-45 9 -28 7 L111 7 L123 44 Q15 84 -88 51 Z','#987949','#e1c393',2.2);
+    shape(ctx,'M-78 -61 Q-62 -55 -56 -29 Q-47 -6 -30 -4 L111 -1 L121 8 Q18 36 -69 11 Q-86 1 -97 -47Z','#d2b078','#e8cfaa',2);
+    for(let i=0;i<11;i++){
+      let xx=-78+i*18;let yy=xx<-35?-12-(Math.abs(xx+35)*.75):6;
+      shape(ctx,`M${xx} ${yy+7} Q${xx+8} 32 ${xx+1} 51`,null,'#e0bd84',1.4);
+    }
+    for(let i=0;i<4;i++)shape(ctx,`M-104 ${-36+i*16} Q-87 ${28+i*8} -46 ${34+i*9} Q39 ${45+i*7} 117 ${19+i*8}`,null,'#c8a36d',1.2);
+    // The hand tips grain from a small bowl into the curved trough; the
+    // grain remains settled on its horizontal lower surface as it fills.
+    for(let i=0;i<30;i++){if(i/30>fill)continue;let x=-33+(i*39)%133,y=7+(i%3)*4;ellipse(ctx,x,y,3.5,2.5,i%3?'#ecd19b':'#b59157');}
+    ctx.restore();
+    const by=87+Math.sin(t*2.2)*3,bx=356;
+    ctx.save();ctx.translate(bx,by);ctx.rotate(-.45*fill);
+    shape(ctx,'M-48 0 Q-36 37 0 43 Q36 37 48 0Z','#b39465','#e1c9a2',1.6);
+    ellipse(ctx,0,0,48,12,'#d6b887');ellipse(ctx,0,-1,39,8,'#eed2a0');
+    objectHand(ctx,46,12,.2,.66);
+    ctx.restore();
+    for(let i=0;i<14;i++){const q=(t*1.4+i*.081)%1;if(fill>.04&&fill<.99)ellipse(ctx,329-q*31+Math.sin(i*5)*8,102+q*90,2.3,2.8,'#e3bf85');}
+  }
+
+  function rel28Mesh(ctx,t,scenery=true) {
+    const s=ramp(t,.05,2.55),spread=78+84*s;
+    if(scenery){backdrop(ctx,'#374f42');horizon(ctx);ellipse(ctx,300,270,170,10,'#14221b88');}
+    // Held open by both hands: a cross-laced rope net with a rim, visible
+    // crossings and a sagging lower border; no animal-catching mechanics.
+    const top=(u)=>[300+(u-.5)*spread*2,73+12*Math.sin(u*Math.PI)],bottom=(u)=>[300+(u-.5)*spread*1.5,245-28*Math.abs(2*u-1)];
+    function project(u,v){let A=top(u),B=bottom(u);return[A[0]+(B[0]-A[0])*v,A[1]+(B[1]-A[1])*v+14*Math.sin(u*Math.PI)*Math.sin(v*Math.PI)];}
+    for(let i=-7;i<8;i++){
+      const pts1=[],pts2=[];
+      for(let j=0;j<=60;j++){
+        let v=j/60,u=i/7+v; if(u>=0&&u<=1)pts1.push(project(u,v));
+        u=i/7+1-v;if(u>=0&&u<=1)pts2.push(project(u,v));
+      }
+      if(pts1.length>1)r27line(ctx,pts1,2.05,'#c9b18b');if(pts2.length>1)r27line(ctx,pts2,2.05,'#deca9f');
+    }
+    for(const edge of [0,1]){const pts=[];for(let i=0;i<=30;i++)pts.push(project(i/30,edge));r27line(ctx,pts,4.5,'#c7aa79');}
+    for(const edge of [0,1]){const pts=[];for(let i=0;i<=24;i++)pts.push(project(edge,i/24));r27line(ctx,pts,4.5,'#b89e75');}
+    for(let i=0;i<8;i++){const [x,y]=project(i/7,1);ellipse(ctx,x,y+5,4.8,6.5,'#927a54');ellipse(ctx,x-1,y+3,2.3,2.2,'#cbb18b');}
+    const lx=300-spread,rx=300+spread;
+    shape(ctx,`M20 82 L${lx-19} 58 Q${lx-3} 60 ${lx} 80 L${lx-11} 103 L20 128Z`,'#8da186','#d4cc9f',1.8);
+    shape(ctx,`M580 82 L${rx+19} 58 Q${rx+3} 60 ${rx} 80 L${rx+11} 103 L580 128Z`,'#8da186','#d4cc9f',1.8);
+    r27hand(ctx,lx,72,-.06,false);r27hand(ctx,rx,72,Math.PI+.06,false);
+  }
+
+  function rel28Carry(ctx,t,scenery=true) {
+    const p=ramp(t,.03,3.05),x=262+p*62,y=251-4*Math.sin(p*4*turn),lean=.11*Math.sin(p*turn),phase=p*2.6;
+    if(scenery){backdrop(ctx,'#42513e');horizon(ctx);ellipse(ctx,x,258,148,9,'#1b291e88');for(let i=0;i<8;i++)shape(ctx,`M${63+i*60} 251 l15 -2`,null,'#a3a27a88',1.3);}
+    // Two full hanging baskets are attached to the pole, which sits on the
+    // shoulder. All loads swing together as the person walks.
+    const poleY=y-109;
+    ctx.save();ctx.translate(x,poleY);ctx.rotate(lean);
+    shape(ctx,'M-151 -3 Q-10 -15 152 -2 L153 5 Q0 -8 -151 6Z','#c2a16b','#e5c797',1.6);
+    for(const ox of [-128,125]){
+      const yy=77;
+      r27line(ctx,[[ox,-3],[ox-31,yy],[ox+31,yy],[ox,-3]],1.6,'#e3c79c');
+      shape(ctx,`M${ox-36} ${yy-13} Q${ox-29} ${yy+18} ${ox} ${yy+21} Q${ox+29} ${yy+18} ${ox+36} ${yy-13}Z`,'#a89061','#e0c398',1.8);
+      ellipse(ctx,ox,yy-13,36,11,'#d0b584');
+      for(let i=0;i<10;i++)shape(ctx,`M${ox-30+i*6.4} ${yy-8} l${(4.5-i)*1.2} 26`,null,'#d5b782',1.35);
+      for(let i=0;i<4;i++)shape(ctx,`M${ox-30+i*2} ${yy+i*5-2} Q${ox} ${yy+i*6+7} ${ox+30-i*2} ${yy+i*5-2}`,null,'#745d43',1.05);
+      for(let i=0;i<11;i++)ellipse(ctx,ox-26+(i*19)%52,yy-15-(i%3)*4,4.2,3.4,i%2?'#e6c08c':'#bfa075');
+    }
+    ctx.restore();
+    ctx.save();ctx.translate(x,y);
+    const step=Math.sin(phase*turn), up=Math.max(0,step), down=Math.max(0,-step);
+    const hips=[-4,-75],ka=[-13-step*7,-38-down*7],kb=[11+step*7,-38-up*7],fa=[-14-step*18,-2-down*9],fb=[15+step*18,-2-up*9];
+    r27line(ctx,[hips,ka,fa],13,'#8a795a');r27line(ctx,[hips,kb,fb],13,'#b8a580');
+    for(const [fx,fy] of [fa,fb])shape(ctx,`M${fx-5} ${fy-5} H${fx+6} L${fx+14} ${fy} Q${fx+16} ${fy+6} ${fx+7} ${fy+6} H${fx-7}Z`,'#d6cab1','#e1d5ba',1.2);
+    shape(ctx,'M-23 -119 Q-6 -125 12 -116 L22 -76 Q-8 -64 -24 -77 L-33 -106 Q-33 -116 -23 -119Z','#b4a17b','#e1d0aa',1.7);
+    shape(ctx,'M-18 -119 L-3 -100 L11 -116 M-3 -100 L-8 -78 M-24 -87 L18 -87',null,'#e5d3b1',1.2);
+    ctx.save();ctx.translate(-1,-135);ctx.scale(.84,.84);r27head(ctx,0,0);ctx.restore();
+    const hx=47,hy=-109+6+Math.sin(lean)*47;
+    r27line(ctx,[[-18,-110],[-10,-85],[hx-5,hy+4]],11,'#877c60');r27hand(ctx,hx-5,hy+4,-.2,false,'#c4a17f');
+    r27line(ctx,[[11,-107],[23,-87],[hx,hy]],13,'#b8a580');r27hand(ctx,hx,hy,-.2,false);
+    ctx.restore();
+  }
+
+  function rem28Gaze(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#475849');shape(ctx,'M0 152 Q84 81 140 139 Q209 71 311 143 Q381 108 438 134 Q525 78 600 112 V300 H0Z','#657b60');shape(ctx,'M0 188 Q94 130 193 188 Q318 148 421 175 Q535 151 600 187 V300 H0Z','#425e4b');shape(ctx,'M300 211 Q392 173 600 212 V300 H239Z','#354f41');}
+    // A person stands on high ground and raises a hand to shade the eyes.
+    // Furthest settlement makes the direction of the gaze clear.
+    shape(ctx,'M0 248 L49 230 L106 175 L190 172 L255 206 L285 300 H0Z','#68765c','#b6ba97',1.7);
+    shape(ctx,'M0 268 L55 240 L121 189 L191 185 L244 211',null,'#d5d1ae',2);
+    const raise=ramp(t,.35,1.75);
+    // The feet are firmly supported on the ridge, with visible lower legs.
+    shape(ctx,'M137 128 H152 L147 174 H133Z M162 128 H177 L181 174 H166Z','#756f56','#c1b491',1.4);
+    shape(ctx,'M133 169 L147 171 L157 176 L155 182 H129Z M166 169 L181 170 L190 177 L187 182 H163Z','#b9a78a','#d6c199',1.3);
+    shape(ctx,'M143 83 Q164 75 181 83 L190 122 L177 139 H125 L115 123 L121 99Z','#9ba68a','#d7c6a2',1.7);
+    shape(ctx,'M130 87 L151 110 L177 84 M151 110 L156 133',null,'#d9cba5',1.5);
+    r27head(ctx,161,46,t,false);
+    const hx=197-raise*5,hy=109-raise*69;
+    r27line(ctx,[[180,96],[203,85],[hx-6,hy+7]],15,'#a1ac8d');
+    r27hand(ctx,hx,hy,-.02,true);
+    if(scenery){
+      for(const [x,y,s] of [[429,174,.5],[465,163,.67],[507,175,.5]])r27cottage(ctx,x,y,s);
+      shape(ctx,'M400 193 Q466 187 535 195',null,'#b8c6a2',1.7);
+      ellipse(ctx,478,118,18,18,'#e8d9b2');
+    }
+  }
+
+  function rem28Steward(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#4e473a');horizon(ctx);ellipse(ctx,300,263,203,13,'#1f251c88');}
+    // Under a hall roof a senior attendant checks and hands over a tablet
+    // to a household worker. This is the duty of administering a house.
+    shape(ctx,'M85 79 L300 14 L515 79 L481 87 L300 32 L120 87Z','#a48858','#e2c28f',2);
+    shape(ctx,'M114 87 H130 V250 H114Z M470 87 H486 V250 H470Z M130 90 H470 V104 H130Z','#98794d','#dcc092',1.7);
+    shape(ctx,'M141 239 H453 L470 251 H123Z','#ad9264','#dbc298',1.5);
+    const handoff=ramp(t,.25,2.65),x=268+72*handoff,y=153+10*handoff;
+    standingSeller(ctx,207,108,1,'#a3aa86',x-19,y+4,0.86);
+    standingSeller(ctx,383,108,-1,'#879b81',x+19+(1-handoff)*42,y+1,0.79);
+    shape(ctx,'M204 195 L299 195 L326 213 L194 217Z','#bd9b64','#e4c99a',1.7);
+    shape(ctx,'M194 217 H326 V228 H194Z M207 228 H219 V254 H207Z M300 228 H313 V254 H300Z','#8e704c','#cca977',1.3);
+    ctx.save();ctx.translate(x,y);ctx.rotate(-.16+.25*handoff);
+    shape(ctx,'M-27 -20 H27 V20 H-27Z','#b79d72','#e4c89b',1.5);
+    for(let i=0;i<6;i++)shape(ctx,`M${-22+i*8} -17 V17`,null,'#866d4d',1.1);
+    shape(ctx,'M-27 -6 H27 M-27 8 H27',null,'#826d4c',2);ctx.restore();
+    ellipse(ctx,x-22,y+6,7,5,'#d5b18b');if(handoff>.8)ellipse(ctx,x+22,y+3,7,4.8,'#d5b18b');
+  }
+
+  function rem28Wine(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#5a4934');horizon(ctx);ellipse(ctx,300,264,205,12,'#20291c88');}
+    // Real liquid travels from the mouth of the tilted vessel into a cup.
+    const tip=ramp(t,.35,1.6),down=ramp(t,2.45,3.3),ang=(tip-down)*1.15;
+    const x=232,y=133;
+    shape(ctx,'M298 218 H427 L450 229 H277Z','#ba9863','#e5c38f',1.7);
+    shape(ctx,'M277 229 H450 V240 H277Z M289 240 H303 V267 H289Z M424 240 H437 V267 H424Z','#92714a','#d2ac76',1.5);
+    const cupX=357,cupY=172;
+    shape(ctx,`M${cupX-47} ${cupY} Q${cupX-40} ${cupY+29} ${cupX} ${cupY+33} Q${cupX+38} ${cupY+29} ${cupX+47} ${cupY}Z`,'#809477','#d5c296',1.8);
+    shape(ctx,`M${cupX-8} ${cupY+30} H${cupX+8} L${cupX+12} 213 H${cupX-12}Z`,'#849375','#c9bd92',1.5);
+    ellipse(ctx,cupX,213,21,5,'#a4ac8b');ellipse(ctx,cupX,cupY,47,12,'#d0be92');ellipse(ctx,cupX,cupY-1,39,8,'#725b3e');
+    const level=ramp(t,1.15,2.42);ellipse(ctx,cupX,cupY-1,38*level+1,7*level,'#d6ae72');
+    // Vessel is held by a hand at its body, not by a disconnected sleeve.
+    const holdX=x-42*Math.cos(ang)-23*Math.sin(ang),holdY=y-42*Math.sin(ang)+23*Math.cos(ang);
+    shape(ctx,`M0 ${holdY-51} L${holdX} ${holdY-15} L${holdX-4} ${holdY+14} L0 ${holdY-18}Z`,'#a5a88b','#d4c7a3',1.6);
+    r27hand(ctx,holdX-10,holdY,ang,false);
+    rem28Jar(ctx,x,y,ang);
+    const mx=x+46*Math.sin(ang),my=y-46*Math.cos(ang);
+    if(tip-down>.48){
+      const q=Math.max(0,Math.min(1,(tip-down-.48)/.38)),w=6*q;
+      shape(ctx,`M${mx-3} ${my} Q${mx+28} ${my+5} ${cupX-8} ${cupY-3} L${cupX-8+w} ${cupY-3} Q${mx+31} ${my+2} ${mx+2} ${my-1}Z`,'#d7b379','#edcd99',.8);
+      const splash=(t*7)%1;if(q>.5)ellipse(ctx,cupX-8+splash*14,cupY-splash*6,2,1.2,'#f3dab0');
+    }
+  }
+
+  function rem28SpringRite(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#40543c');horizon(ctx);ellipse(ctx,300,262,212,12,'#17251c88');
+      shape(ctx,'M98 213 L84 50 M88 94 L43 68 M90 125 L138 87',null,'#987b50',7);
+      for(let i=0;i<22;i++){const xx=39+(i*23)%111,yy=49+(i*17)%64;ellipse(ctx,xx,yy,7,5,i%2?'#b0bc8c':'#ded3af');}
+    }
+    // Spring sacrifice with jade and cloth, per the rite described in
+    // Shuowen. Kneeling officiant recites, not a scene of offering animals.
+    r27altar(ctx,432,237,1.05);
+    shape(ctx,'M296 195 H393 L408 210 H284Z','#ba9a68','#e7ca97',1.6);
+    shape(ctx,'M284 210 H408 V220 H284Z M295 220 H307 V254 H295Z M386 220 H398 V254 H386Z','#96754e','#d5b389',1.5);
+    // Neatly folded fabric rests on the left. Jade disc laid to its right.
+    shape(ctx,'M298 179 L339 177 L348 192 L303 194Z','#c5b4a0','#ebd5ad',1.5);
+    shape(ctx,'M304 182 L340 182 M307 186 L344 186 M310 190 L347 190',null,'#e6d0ae',1.2);
+    const move=ramp(t,.4,2.45),release=ramp(t,2.48,3.3),x=259+101*move,y=145+46*move;
+    const personY=125,personX=185;
+    shape(ctx,'M155 211 Q178 201 211 218 L244 242 L238 252 H133 Q119 244 136 235Z','#82785d','#b9ab89',1.7);
+    shape(ctx,'M149 140 Q177 130 204 140 L223 220 Q186 239 143 219 L129 177 Q128 150 149 140Z','#b1ae91','#d9c9a7',1.9);
+    shape(ctx,'M150 141 L176 166 L201 140 M176 166 L173 220',null,'#ded0ab',1.6);
+    r27head(ctx,personX,personY-15,t,true);
+    r27line(ctx,[[201,162],[220,188],[x-15-release*64,y+6]],15,'#a2a48b');
+    r27hand(ctx,x-15-release*64,y+6,-.16,false);
+    ellipse(ctx,x,y,22,8,'#a0bca5');
+    ctx.save();ctx.strokeStyle='#d8e3c8';ctx.lineWidth=1.5;ctx.beginPath();ctx.ellipse(x,y,22,8,0,0,turn);ctx.stroke();ellipse(ctx,x,y,7.5,3.8,'#685f4b');ctx.restore();
+  }
+
+  function rel28Wrapped(ctx,t,scenery=true) {
+    const fold=ramp(t,.12,2.75),cx=300;
+    if(scenery){backdrop(ctx,'#4f493c');ellipse(ctx,300,264,157,13,'#1b272099');}
+    // Overhead view: open rectangular cloth surrounds a living, awake person,
+    // who draws both flaps over his shoulders. The feet remain out of the wrap.
+    shape(ctx,'M190 30 H410 L438 264 H162Z','#937956','#dac39a',1.6);
+    for(let i=0;i<12;i++)shape(ctx,`M${180+i*22} 259 l12 -225`,null,'#c6a77b99',.9);
+    for(let i=0;i<10;i++)shape(ctx,`M185 ${39+i*23} l235 -1`,null,'#c6a77b88',.9);
+    ellipse(ctx,cx,82,24,29,'#d7af89');shape(ctx,'M277 78 Q268 48 301 46 Q329 49 327 76 L314 65 L282 72Z','#40392c','#85704e',1.2);
+    ellipse(ctx,292,81,2.3,1.8,'#393228');ellipse(ctx,308,81,2.3,1.8,'#393228');shape(ctx,'M298 89 l4 1 m-9 5 q7 3 14 0',null,'#a47c5f',1.3);
+    shape(ctx,'M271 109 Q299 98 329 109 L346 186 Q299 203 254 186Z','#9fa785','#e1d1ad',1.7);
+    shape(ctx,'M271 109 L302 128 L329 109 M300 130 L293 195',null,'#d9c8a5',1.4);
+    shape(ctx,'M271 181 H300 L289 248 H261Z M302 181 H332 L342 247 H314Z','#b9a47e','#dfc6a4',1.6);
+    shape(ctx,'M261 245 H290 L294 262 H251 Q248 256 261 245Z M313 246 H342 L354 259 H315Z','#ceb89a','#e8d5b3',1.3);
+    const fl=fold*84;
+    shape(ctx,`M178 100 L${252+fl} 112 Q${242+fl} 158 ${223+fl} 212 L166 263Z`,'#b28c61','#e1c39a',2);
+    shape(ctx,`M422 100 L${348-fl} 112 Q${349-fl} 158 ${378-fl} 210 L434 263Z`,'#a78256','#e1c39a',2);
+    for(let i=0;i<4;i++){shape(ctx,`M${184+i*7} ${113+i*4} Q${221+fl-i*5} 145 ${185+i*8} 246`,null,'#e0bb85',1.4);shape(ctx,`M${415-i*7} ${113+i*4} Q${379-fl+i*5} 145 ${415-i*8} 246`,null,'#dfba84',1.3);}
+    let lx=252+fl,rx=348-fl,swap=fold*.45;
+    // Grasp cloth edge in both hands, arms crossing toward the end.
+    r27line(ctx,[[273,120],[252-fold*18,152],[lx-8,119]],12,'#98a080');r27hand(ctx,lx-7,117,-.48,false);
+    r27line(ctx,[[325,120],[348+fold*18,152],[rx+7,132]],12,'#b0b492');r27hand(ctx,rx+7,131,Math.PI+.45,false);
+  }
+  function rel28Here(ctx,t,scenery=true) {
+    const p=ramp(t,.1,2.0),s=ramp(t,2.05,2.95),x=160+p*138,y=245;
+    if(scenery){backdrop(ctx,'#414d3d');horizon(ctx);ellipse(ctx,300,259,208,10,'#14241c88');}
+    // Near and distant stones in clearly different locations. The person
+    // stops beside the near stone and points to the very ground at the feet.
+    shape(ctx,'M69 257 Q139 224 256 228 Q382 241 552 208 L552 241 Q376 268 256 264 Q144 260 69 281Z','#7d7655','#a79d75',1.4);
+    for(let i=0;i<8;i++)shape(ctx,`M${90+i*62} ${261-Math.sin(i*.55)*12} l19 -3`,null,'#c1b38b',1.1);
+    const nx=342,ny=244;
+    shape(ctx,'M313 249 Q316 220 340 218 Q366 219 375 247 L363 255 L324 256Z','#b7ab82','#e0d0a4',1.9);
+    shape(ctx,'M318 238 Q336 222 354 230 M334 250 l25 -9',null,'#dfcb9c',1.2);
+    shape(ctx,'M479 226 Q482 211 494 207 Q510 209 516 223 L509 230 H485Z','#96967b','#bbb994',1.35);
+    ellipse(ctx,nx,264,36+9*s,7,'#d5c59822');ctx.beginPath();ctx.ellipse(nx,264,36+9*s,7+2*s,0,0,turn);ctx.strokeStyle='#e0ca98';ctx.lineWidth=1.2;ctx.stroke();
+    const stride=Math.sin(p*turn*2)*(1-s),pa=[x-5,y-67],ka=[x-12-stride*7,y-34],kb=[x+11+stride*7,y-34],fa=[x-13-stride*18,y-3-Math.max(0,stride)*8],fb=[x+13+stride*18,y-3-Math.max(0,-stride)*8];
+    r27line(ctx,[pa,ka,fa],11,'#857c5e');r27line(ctx,[pa,kb,fb],11,'#b1a27e');
+    for(const [fx,fy] of [fa,fb])shape(ctx,`M${fx-5} ${fy-5} H${fx+6} L${fx+13} ${fy} Q${fx+16} ${fy+5} ${fx+7} ${fy+5} H${fx-7}Z`,'#d4c6a5','#e1d1b1',1.1);
+    shape(ctx,`M${x-19} ${y-113} Q${x-5} ${y-119} ${x+12} ${y-112} L${x+21} ${y-67} Q${x-2} ${y-58} ${x-22} ${y-68} L${x-28} ${y-98}Z`,'#8fa58c','#d9c9a4',1.6);
+    shape(ctx,`M${x-15} ${y-113} L${x-2} ${y-94} L${x+10} ${y-112} M${x-3} ${y-93} L${x-4} ${y-67}`,null,'#d8caa5',1.3);
+    ctx.save();ctx.translate(x-1,y-131);ctx.scale(.78,.78);r27head(ctx,0,0);ctx.restore();
+    r27line(ctx,[[x-17,y-105],[x-24,y-84],[x-19,y-69]],10.5,'#869777');r27hand(ctx,x-19,y-68,Math.PI/2,false);
+    // Foot comes to rest; extended index finger points down, not at person.
+    const hx=x+37+18*s,hy=y-79+34*s;
+    r27line(ctx,[[x+10,y-106],[x+24,y-83],[hx,hy]],10,'#9da98a');
+    ctx.save();ctx.translate(hx,hy);ctx.rotate(.65+s*.36);ctx.scale(.75,.75);
+    shape(ctx,'M-11 -8 Q0 -11 11 -6 L23 -3 Q29 0 24 4 L7 4 L8 12 Q4 18 -3 15 L-12 9Z','#d7b28f','#b58c67',1.4);ctx.restore();
+  }
+  function rel28Arrive(ctx,t,scenery=true) {
+    const p=ramp(t,.10,2.92),x=136+p*226,y=251-p*24;
+    if(scenery){backdrop(ctx,'#40584a');horizon(ctx);ellipse(ctx,301,259,215,11,'#14241c88');}
+    // Traveller reaches a recognizable lake shore, matching the 散氏盤
+    // journey example rather than reconstructing an arrow's construction.
+    shape(ctx,'M28 251 Q109 212 224 218 Q339 213 410 189 Q477 153 569 167 L600 182 V300 H26Z','#a09369','#d4c095',1.6);
+    shape(ctx,'M397 202 Q442 162 502 168 Q554 181 600 169 V300 H492 Q460 250 397 240Z','#527f7e','#9cbbb0',2);
+    for(let i=0;i<7;i++){
+      const yy=189+i*13+2*Math.sin(t*4+i);
+      shape(ctx,`M${422+i*9} ${yy} Q${462+i*6} ${yy-7} ${516+i*4} ${yy} T600 ${yy}`,null,'#a3cebd',1.4);
+    }
+    // Marker on shore and reeds identify the point of arrival.
+    shape(ctx,'M389 223 L395 151 H407 L414 223Z','#826d4d','#c8ae80',1.4);
+    shape(ctx,'M392 151 Q401 142 411 151 L407 173 H394Z','#c0a173','#edcea1',1.5);
+    for(let i=0;i<6;i++){let xx=472+i*12;shape(ctx,`M${xx} 246 l${-4+i%3*3} -41 m0 18 l-10 -11 m10 1 l12 -11`,null,'#92a16e',1.9);}
+    r27walker(ctx,x,y,Math.min(p,0.98)*3,false,1,'#a4ad8b',0,.79);
+    if(scenery){ctx.beginPath();ctx.ellipse(398,229,20,7,0,0,turn);ctx.strokeStyle='#e8d3a5';ctx.lineWidth=1.4;ctx.stroke();}
+  }
+  function rel28Measure(ctx,t,scenery=true) {
+    const put=ramp(t,.13,1.40),balance=ramp(t,1.45,2.8),tilt=.20*(1-balance),cx=301,cy=94;
+    if(scenery){backdrop(ctx,'#4d4435');horizon(ctx);ellipse(ctx,301,267,132,10,'#1b261e88');}
+    // Matching measuring vessels on suspended trays; the beam levels when
+    // the second measure comes to rest. Equal vessel shapes, equal contents.
+    shape(ctx,'M279 254 H325 L309 234 L306 99 Q300 89 294 99 L291 235Z','#a88a63','#ddc298',1.8);
+    shape(ctx,'M257 257 H347 L360 269 H244Z','#b59568','#e1c498',1.6);
+    ctx.save();ctx.translate(cx,cy);ctx.rotate(tilt);
+    shape(ctx,'M-163 -5 H163 L164 6 H-164Z','#b69a72','#e9cfa3',1.7);
+    ellipse(ctx,0,0,7,7,'#e3c79a');ctx.restore();
+    for(let side of [-1,1]){
+      const px=cx+side*158*Math.cos(tilt),py=cy+side*158*Math.sin(tilt),b=py+108;
+      r27line(ctx,[[px,py+4],[px-46,b],[px+46,b],[px,py+4]],1.6,'#d9bc90');
+      shape(ctx,`M${px-47} ${b} Q${px} ${b+20} ${px+47} ${b} Q${px+36} ${b+25} ${px-36} ${b+25}Z`,'#b6a17a','#ebd3aa',1.4);
+      let yy=b+1-(side===-1?(1-put)*61:0),xx=px;
+      shape(ctx,`M${xx-24} ${yy-35} H${xx+24} L${xx+20} ${yy} Q${xx} ${yy+8} ${xx-20} ${yy}Z`,'#a19370','#e3c99e',1.6);
+      ellipse(ctx,xx,yy-35,24,7,'#dec18d');
+      for(let i=0;i<15;i++)ellipse(ctx,xx-20+(i*17)%42,yy-36+(i%3)*2,2.7,1.7,'#e4c388');
+      if(side===-1&&put<.99)objectHand(ctx,xx-5,yy-24,Math.PI,.64);
+    }
+  }
+  function rel28Hairpin(ctx,t,scenery=true) {
+    const p=ramp(t,.10,2.58),sx=317+(1-p)*90,sy=55-(1-p)*22;
+    if(scenery){backdrop(ctx,'#554638');horizon(ctx);ellipse(ctx,285,268,140,10,'#1c261e88');}
+    // Close profile of a woman, distinct bun at her crown and a visible
+    // hand placing a modest pin into the hair. The face remains visible.
+    shape(ctx,'M183 279 Q185 223 239 203 L254 173 L312 174 L328 206 Q375 226 394 279Z','#b7a37d','#e0cfad',2);
+    shape(ctx,'M249 205 L278 231 L328 207 M277 231 L269 278 M213 258 L354 258',null,'#e5d5b9',2);
+    shape(ctx,'M252 152 L248 196 Q278 215 312 196 L308 161Z','#b98e68','#e0b795',1.4);
+    shape(ctx,'M235 119 Q235 67 285 65 Q321 67 328 110 L340 133 L327 137 L325 151 Q323 172 294 175 L274 174 L249 190 Q235 169 235 119Z','#d7ad89','#c18e68',1.75);
+    shape(ctx,'M231 137 Q207 98 230 67 Q251 41 288 60 Q329 71 329 113 Q305 79 271 87 Q250 102 254 135 L245 150Z','#4d4131','#a0855f',1.5);
+    ellipse(ctx,253,54,32,23,'#4b3b2c');ellipse(ctx,248,47,23,18,'#66513a');
+    shape(ctx,'M225 70 Q240 37 266 51 M228 53 q14 -23 36 -15 M231 90 Q242 63 273 71 M246 119 Q256 93 279 89',null,'#9f8060',1.4);
+    shape(ctx,'M303 109 l18 -1',null,'#6b513b',1.8);ellipse(ctx,312,117,3.4,2.4,'#3c3027');
+    shape(ctx,'M326 153 l-17 -1 M248 127 q-11 -7 -13 8 q1 9 9 5',null,'#a47756',1.6);
+    // Pin's tip slides through the dark bun, and a carved knob remains
+    // outside. It is a hair ornament, not an implement.
+    const ex=sx-99,ey=sy-15;
+    shape(ctx,`M${ex} ${ey} Q${sx-50} ${sy-12} ${sx} ${sy-4} L${sx} ${sy+3} Q${sx-50} ${sy-4} ${ex} ${ey+4}Z`,'#d4b183','#f0d2a2',1.4);
+    ellipse(ctx,sx+2,sy,9,7,'#b99a70');ellipse(ctx,sx+2,sy-1,5,4,'#ead0a7');
+    ctx.save();ctx.translate(sx+7,sy+4);ctx.rotate(.24);objectHand(ctx,0,0,0,.72);ctx.restore();
+  }
+  function rel28Eldest(ctx,t,scenery=true) {
+    const q=ramp(t,.12,2.68);
+    if(scenery){backdrop(ctx,'#48513e');horizon(ctx);ellipse(ctx,304,268,217,10,'#18261b88');}
+    // Brothers lined by seniority, the tallest first receives a full bowl
+    // while two younger siblings wait in the same line.
+    const sizes=[.93,.73,.54],positions=[276,367,443];
+    for(let i=1;i<3;i++){
+      const x=positions[i],size=sizes[i],y=251;
+      r27walker(ctx,x,y,0,false,-1,['#adab84','#95a18b','#b6a47a'][i],0,size);
+    }
+    function torso(x,facing,size,coat){
+      ctx.save();ctx.translate(x,251);ctx.scale(facing*size,size);
+      r27line(ctx,[[-5,-75],[-14,-40],[-18,-3]],13,'#8a7c5e');r27line(ctx,[[-5,-75],[12,-40],[17,-3]],13,'#ad9a75');
+      for(const px of [-18,17])shape(ctx,`M${px-5} -7 H${px+6} L${px+15} 0 Q${px+16} 5 ${px+7} 5 H${px-6}Z`,'#cfc1a7','#e0d0b1',1.1);
+      shape(ctx,'M-22 -132 Q-3 -140 15 -127 L23 -76 Q-6 -61 -25 -78 L-33 -116 Q-32 -128 -22 -132Z',coat,'#d4c49e',1.6);
+      shape(ctx,'M-18 -132 L-3 -111 L12 -128 M-3 -110 L-7 -78 M-24 -89 L19 -89',null,'#d8c7a2',1.4);
+      r27head(ctx,-1,-153);ctx.restore();
+    }
+    torso(129,1,1.03,'#c0a17d');torso(276,-1,.93,'#adab84');
+    const bx=171+65*q,by=140+1*q;
+    r27grainBowl(ctx,bx,by,.64);
+    const release=ramp(t,2.40,3.20),fatherX=bx-23-31*release,elderX=bx+22+30*(1-q);
+    r27line(ctx,[[117,127],[141,146],[fatherX,by+19]],11,'#a18b69');r27hand(ctx,fatherX,by+19,-.25,false);
+    r27line(ctx,[[139,127],[159,153],[fatherX-5,by+14]],12,'#b89a75');r27hand(ctx,fatherX-5,by+14,-.25,false);
+    r27line(ctx,[[287,132],[268,151],[elderX+6,by+18]],9.5,'#939675');r27hand(ctx,elderX+6,by+18,Math.PI,false);
+    r27line(ctx,[[265,140],[251,157],[elderX,by+14]],10.5,'#acaa83');r27hand(ctx,elderX,by+14,Math.PI,false);
+    if(scenery){for(let i=0;i<3;i++)ellipse(ctx,positions[i],263,13-i*2,4,i===0?'#d2ba8c':'#9e9a75');}
+  }
+
+  function rem28JadeRite(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#514534');horizon(ctx);ellipse(ctx,300,263,215,13,'#1d281d88');}
+    // An upright ceremonial stand holds a drum, while paired jade pieces
+    // are presented beside it. The ritual illustrates the early 豊 form.
+    shape(ctx,'M310 210 H475 L491 228 H294Z','#ac8d59','#dec28d',1.7);
+    shape(ctx,'M294 228 H491 V238 H294Z M307 238 H322 V263 H307Z M459 238 H475 V263 H459Z','#957149','#d4ad79',1.6);
+    shape(ctx,'M369 227 L375 167 H391 L397 227Z','#97764d','#d8b780',1.7);
+    shape(ctx,'M313 123 Q344 103 376 130 L376 169 Q344 192 314 169Z','#9d744a','#dfbe8c',2);
+    ellipse(ctx,313,146,17,25,'#dfc495');ellipse(ctx,315,146,13,21,'#b29873');
+    ellipse(ctx,376,149,15,22,'#ad875e');
+    for(let i=0;i<4;i++)shape(ctx,`M319 ${128+i*13} Q341 ${121+i*13} 369 ${134+i*10}`,null,'#d8af79',1.6);
+    shape(ctx,'M355 174 H394 V184 H355Z','#c0a273','#e4c89b',1.5);
+    // The two jade discs are distinctly placed together on the raised tray.
+    const lower=ramp(t,.3,2.45),release=ramp(t,2.5,3.3),x=205+lower*73,y=142+lower*64;
+    shape(ctx,'M116 132 Q139 113 171 125 L202 200 Q185 229 143 221 H111 L98 180 Q98 150 116 132Z','#91a28a','#d8c99e',1.8);
+    shape(ctx,'M135 215 Q168 206 205 233 L219 248 H119 Q99 246 112 238Z','#7b755c','#b8ab86',1.6);
+    r27head(ctx,148,98,t,false);
+    const hx=x-23-release*47,hy=y+8;
+    r27line(ctx,[[162,146],[187,166],[hx,hy]],15,'#a3af92');r27hand(ctx,hx,hy,.25,false);
+    for(const dx of [-9,18]){
+      ellipse(ctx,x+dx,y,18,8,'#94b5a1');ctx.save();ctx.strokeStyle='#e2e0bd';ctx.lineWidth=1.5;ctx.beginPath();ctx.ellipse(x+dx,y,18,8,0,0,turn);ctx.stroke();ellipse(ctx,x+dx,y,5,2.7,'#6d644e');ctx.restore();
+    }
+    shape(ctx,'M233 214 H305 L322 221 H225Z','#bd9c68','#ead09e',1.4);
+    shape(ctx,'M225 221 H322 V229 H225Z M232 229 H243 V254 H232Z M305 229 H315 V254 H305Z','#98744e','#d3af80',1.4);
+  }
+
+  function rem28Lid(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#4e5640');horizon(ctx);ellipse(ctx,300,266,220,13,'#19251988');
+      shape(ctx,'M34 300 L104 246 L300 204 L500 246 L573 300Z','#7e7653','#bcad7e',1.4);
+    }
+    // The bronze inscription 先會于平陰 records a meeting; people
+    // arriving from different sides gather around a common place.
+    const p=ramp(t,.15,2.7),left=133+105*p,right=467-105*p;
+    r27walker(ctx,65+112*p,251,t*.9,false,1,'#9ea48a',0,.63);
+    r27walker(ctx,535-112*p,251,t*.9,false,-1,'#ab9a79',0,.63);
+    const greet=ramp(t,1.1,2.45),lx=left+27+20*greet,rx=right-27-20*greet;
+    standingSeller(ctx,left,107,1,'#829d82',lx,158-7*greet,.88);
+    standingSeller(ctx,right,108,-1,'#af9d78',rx,158-7*greet,.88);
+    shape(ctx,'M244 198 H356 L372 210 H228Z','#c1a06b','#e0c497',1.8);
+    shape(ctx,'M228 210 H372 V221 H228Z M241 221 H254 V248 H241Z M347 221 H360 V248 H347Z','#9b7951','#d1af7d',1.5);
+    rem28OfferingBowl(ctx,300,192,'grain',.67);
+  }
+
+  function rem28Peace(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#4d5945');horizon(ctx);ellipse(ctx,300,267,222,13,'#1d251d88');}
+    // Food and people at ease under a house roof. A diner takes a bowl to
+    // the table and settles down, illustrating 寧 rather than old 宁 (storage).
+    shape(ctx,'M91 111 L300 27 L509 111 L478 121 L300 44 L122 121Z','#b29a6c','#e2cc9f',2);
+    shape(ctx,'M121 122 H136 V247 H121Z M465 122 H480 V247 H465Z M136 123 H465 V138 H136Z','#96794e','#d6b883',1.7);
+    shape(ctx,'M148 255 L449 255 L463 268 H135Z','#a28f65','#d8c69d',1.5);
+    const rest=ramp(t,.25,2.2),x=230+rest*20;
+    shape(ctx,`M${x-43} 228 Q${x-10} 207 ${x+26} 226 L${x+61} 251 H${x-65} Q${x-72} 242 ${x-43} 228Z`,'#847b5c','#c4b38c',1.6);
+    shape(ctx,`M${x-28} 152 Q${x-4} 144 ${x+21} 155 L${x+43} 225 Q${x+10} 245 ${x-38} 227 L${x-51} 190Z`,'#94a885','#ddcda6',1.8);
+    r27head(ctx,x+4,124+rest*6,t,false);
+    const eat=ramp(t,1.9,3.25),bowlX=x+48+25*rest-41*eat,bowlY=199-(1-rest)*21-43*eat;
+    r27line(ctx,[[x+15,166],[x+36,186-25*eat],[bowlX-20,bowlY]],13,'#aab691');
+    r27hand(ctx,bowlX-20,bowlY,0,false);rem28OfferingBowl(ctx,bowlX,bowlY,'grain',.8);
+    shape(ctx,'M299 223 H432 L448 237 H286Z','#bc9d6d','#dfc198',1.7);
+    shape(ctx,'M286 237 H448 V247 H286Z M300 247 H315 V262 H300Z M423 247 H438 V262 H423Z','#92734a','#cfae80',1.5);
+    rem28OfferingBowl(ctx,390,211,'fruit',.74);
+    shape(ctx,'M411 145 Q415 137 430 141 L430 196 H407Z','#d0b787','#e7ce9f',1.2);
+  }
+
+  function rem28Abundance(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#515d40');shape(ctx,'M0 177 Q136 116 241 171 Q392 136 600 169V300H0Z','#626b46');shape(ctx,'M0 242Q300 215 600 232V300H0Z','#80794a');}
+    // A harvest overflows the basket: the attested 豐年 usage (not the
+    // origin of old 丰 nor an assertion that the ancient 豐 graph is grain).
+    const pour=ramp(t,.45,1.7),finish=ramp(t,2.5,3.3),x=195,y=104;
+    const angle=(pour-finish)*.83;
+    const xx=300,yy=220;
+    shape(ctx,'M175 203 Q186 262 217 272 H383 Q414 262 426 203Z','#ae8a51','#e6c68a',2);
+    ellipse(ctx,300,203,126,24,'#caad76');ellipse(ctx,300,201,115,18,'#736346');
+    for(let i=0;i<22;i++){let q=-110+i*10;shape(ctx,`M${300+q} 207 L${300+q*.72} 267`,null,'#cfae71',1.5);}
+    for(let i=0;i<4;i++)shape(ctx,`M${183+i*5} ${213+i*13} Q300 ${239+i*13} ${417-i*5} ${213+i*13}`,null,'#e0bc79',1.25);
+    const grains=Math.floor(58+96*ramp(t,.9,2.7));
+    for(let i=0;i<grains;i++){const a=i*2.39996,r=Math.sqrt((i+.5)/grains),gx=300+Math.cos(a)*111*r,gy=202+Math.sin(a)*16*r-24*ramp(t,.9,2.7)*(1-r);ellipse(ctx,gx,gy,4,2.8,i%3?'#eacb8b':'#b99659');}
+    ctx.save();ctx.translate(x,y);ctx.rotate(angle);
+    shape(ctx,'M-67 -26 H67 L47 33 Q0 46 -47 33Z','#a98852','#d9bc85',1.7);ellipse(ctx,0,-26,67,14,'#d1b37e');ellipse(ctx,0,-27,58,11,'#765f3b');for(let i=0;i<46;i++){const a=i*2.39996,r=Math.sqrt((i+.5)/46);ellipse(ctx,Math.cos(a)*53*r,-27+Math.sin(a)*9*r,3,2,'#e7c68a');}
+    for(let i=-6;i<=6;i++)shape(ctx,`M${i*9} -18 L${i*6.5} 33`,null,'#d7b477',1.1);
+    ctx.restore();
+    const hx=x-63*Math.cos(angle)+10*Math.sin(angle),hy=y-63*Math.sin(angle)-10*Math.cos(angle);
+    shape(ctx,`M0 ${hy-40} L${hx} ${hy-12} L${hx-4} ${hy+13} L0 ${hy-11}Z`,'#939e7e','#d9c9a1',1.6);r27hand(ctx,hx,hy,angle,false);
+    if(pour-finish>.35){
+      const px=x+67*Math.cos(angle)+26*Math.sin(angle),py=y+67*Math.sin(angle)-26*Math.cos(angle);
+      for(let i=0;i<25;i++){const age=(i*.057+t*1.5)%1;ellipse(ctx,px+(298-px)*age+Math.sin(i*5)*12*age,py+(191-py)*age*age,3.25,2.15,i%2?'#e7c180':'#bfa165');}
+    }
+  }
+
+  function rel28Self(ctx,t,scenery=true){
+    const p=ramp(t,.10,2.4),nod=Math.sin(t*4)*2;
+    if(scenery){backdrop(ctx,'#514b3b');horizon(ctx);ellipse(ctx,302,263,164,12,'#17261b99');}
+    // One speaker turns his open palm back to his own chest; a smaller
+    // listener stays separate in the foreground to set up the pronoun.
+    shape(ctx,'M151 259 Q139 185 182 170 L224 157 L270 170 Q317 189 315 259Z','#a7a983','#e2d0ad',2);
+    shape(ctx,'M183 170 L225 208 L270 170 M225 208 L216 258 M164 241 L298 241',null,'#dec9a3',1.8);
+    shape(ctx,'M208 146 L208 170 L224 186 L243 170 L244 143Z','#b99069','#d4b38f',1.4);
+    ellipse(ctx,226,119+nod,34,41,'#d4ad86');
+    shape(ctx,`M191 ${124+nod} Q184 ${77+nod} 224 ${71+nod} Q268 ${74+nod} 263 ${124+nod} L249 ${101+nod} Q213 ${92+nod} 200 ${124+nod}Z`,'#493d2e','#937551',1.4);
+    ellipse(ctx,209,118+nod,3.1,2.5,'#3b3329');ellipse(ctx,243,118+nod,3.1,2.5,'#3b3329');
+    shape(ctx,`M225 ${119+nod} l-4 13 h9`,null,'#a17557',1.4);
+    ellipse(ctx,226,145+nod,6,1.6+1.9*Math.abs(Math.sin(t*8)),'#875941');
+    // Arm initially opens outward, then brings fingers to the upper chest.
+    let hx=347-116*p,hy=196-15*p;
+    r27line(ctx,[[273,186],[299,222],[hx,hy]],25,'#e1d0ab');r27line(ctx,[[273,186],[299,222],[hx,hy]],21,'#7e916d');
+    r27hand(ctx,hx,hy,Math.PI*p,true);
+    r27line(ctx,[[184,187],[169,227],[184,252]],20,'#89936e');r27hand(ctx,184,252,Math.PI*.6,false);
+    // Listener in profile, receiving the speaker's words.
+    ctx.save();ctx.translate(449,258);ctx.scale(-.87,.87);
+    shape(ctx,'M-44 0 Q-35 -90 -20 -108 Q12 -120 24 -103 Q51 -49 53 0Z','#a88d67','#dcc69d',1.8);shape(ctx,'M-21 -124 H4 L8 -105 L-23 -104Z','#d1aa84','#b68b66',1.2);r27head(ctx,-3,-139);ctx.restore();
+    if(scenery)for(let i=0;i<3;i++)shape(ctx,`M${266+i*12} ${144-i*6} q12 -4 22 -1`,null,'#e1c28c',1.4);
+  }
+  function rel28Refuse(ctx,t,scenery=true){
+    const p=ramp(t,.10,1.15),back=ramp(t,1.75,3.05),nod=(p-back*.2)*Math.sin(t*9)*.12;
+    if(scenery){backdrop(ctx,'#4f4b3c');horizon(ctx);ellipse(ctx,300,266,174,10,'#15251c88');}
+    // Receiver sits beside a low table and refuses the offered cup by
+    // turning his head and showing an open palm, then the cup withdraws.
+    shape(ctx,'M209 247 H367 L381 262 H196Z','#9b865e','#d7c09b',1.5);
+    shape(ctx,'M208 262 H219 V279 H208Z M356 262 H367 V279 H356Z','#94724c','#cfac83',1.4);
+    shape(ctx,'M361 278 Q365 208 397 178 Q422 166 446 184 L463 278Z','#b4a581','#e5d0ab',2);
+    shape(ctx,'M391 178 L416 204 L445 182 M417 204 V271',null,'#e7d6b6',1.5);
+    shape(ctx,'M409 163 L433 165 L439 183 L408 185Z','#d4ad87','#b78d66',1.4);ctx.save();ctx.translate(421,145);ctx.rotate(nod);ctx.scale(-1.14,1.14);r27head(ctx,0,0,t,true);ctx.restore();
+    let hx=358+20*(1-p),hy=169+35*(1-p);
+    r27line(ctx,[[398,191],[381,220],[hx,hy]],17,'#bdad8b');
+    ctx.save();ctx.translate(hx,hy);ctx.rotate(-Math.PI/2+.12);ctx.scale(1.13,1.13);r27hand(ctx,0,0,0,true);ctx.restore();
+    // Offered vessel is held the entire time; left hand moves it away.
+    let bx=250+57*p-86*back,by=192;
+    shape(ctx,`M${bx-27} ${by-13} Q${bx} ${by-18} ${bx+27} ${by-13} L${bx+18} ${by+22} Q${bx} ${by+29} ${bx-18} ${by+22}Z`,'#ac9270','#e0c39c',1.7);ellipse(ctx,bx,by-13,27,7,'#d6b888');ellipse(ctx,bx,by-12,21,4.7,'#826241');
+    shape(ctx,`M30 202 L${bx-24} ${by+1} L${bx-28} ${by+23} L30 241Z`,'#8e9c78','#c9c8a2',1.7);r27hand(ctx,bx-28,by+10,-.1,false);
+    if(scenery&&p>.6)for(let i=0;i<3;i++)shape(ctx,`M${379-i*10} ${132-i*4} q-8 -3 -12 0`,null,'#dfc597',1.4);
+  }
+  function rel28Make(ctx,t,scenery=true) {
+    const p=ramp(t,.12,2.85),h=22+70*p,rr=67-21*p,top=223-h;
+    if(scenery){backdrop(ctx,'#564537');horizon(ctx);ellipse(ctx,301,279,174,10,'#15251d88');}
+    // Pottery-making as everyday 作: distinct rotating support, clay rising
+    // into a vessel, two hands maintaining contact with the changing sides.
+    shape(ctx,'M264 236 H336 L330 266 H270Z','#a07b52','#d4b58b',1.7);ellipse(ctx,300,229,112,17,'#b38e60');ellipse(ctx,300,226,110,13,'#dbb985');
+    ctx.save();ctx.beginPath();ctx.ellipse(300,226,106,12,0,0,turn);ctx.clip();
+    for(let i=0;i<8;i++){const a=t*4+i*turn/8;r27line(ctx,[[300,226],[300+103*Math.cos(a),226+12*Math.sin(a)]],1.3,'#ae8658');}
+    ctx.restore();
+    shape(ctx,`M${300-rr*.66} 226 Q${300-rr-17} ${top+30} ${300-rr} ${top} Q300 ${top-15} ${300+rr} ${top} Q${300+rr+17} ${top+30} ${300+rr*.66} 226Z`,objectFinish(ctx,230,top,370,top,[[0,'#9d6347'],[.48,'#c48e64'],[1,'#a66b49']]),'#e0b189',2);
+    ellipse(ctx,300,top,rr,7+8*p,'#d7a67b');ellipse(ctx,300,top+1,rr*p*.83,Math.max(1,12*p),'#76513a');
+    for(let i=0;i<4;i++){let yy=top+22+i*(h-20)/4;shape(ctx,`M${300-rr+3} ${yy} Q300 ${yy+10} ${300+rr-3} ${yy}`,null,'#deb189',1.4);}
+    let hx=300-rr-2,hy=top+25;
+    shape(ctx,`M21 151 Q103 139 ${hx-9} ${hy-5} L${hx-13} ${hy+21} Q102 184 21 193Z`,'#9fa382','#e3d0aa',1.7);r27hand(ctx,hx-9,hy+1,0,false);
+    hx=300+rr+3;hy=top+5;
+    shape(ctx,`M579 108 Q482 106 ${hx+8} ${hy-4} L${hx+8} ${hy+22} Q481 149 579 152Z`,'#a6a883','#dfcca5',1.7);r27hand(ctx,hx+9,hy+6,Math.PI,false);
+  }
+  function rel28Bull(ctx,t,scenery=true){
+    const p=ramp(t,.10,2.82),x=228+31*p,y=170,step=Math.sin(t*8)*.9;
+    if(scenery){backdrop(ctx,'#40533e');horizon(ctx);ellipse(ctx,x,261,155,11,'#14251c88');
+      // Background enclosure and straw foreground signal domesticated stock.
+      for(let i=0;i<6;i++){let a=65+i*92;shape(ctx,`M${a} 90 h8 v94 h-8Z`,'#8d7955','#bca478',1.2);}
+      shape(ctx,'M66 113 H533 M66 146 H533',null,'#ab9469',5);
+      for(let i=0;i<13;i++){let a=(i*47)%550+25;shape(ctx,`M${a} 264 l5 -12 m-2 8 l-6 -4`,null,'#a5aa72',1.6);}
+    }
+    // Mother cow and a young calf stay behind the featured mature male.
+    // The calf presses its muzzle to the nursing cow rather than implying
+    // that horn size or simple coloration determines sex.
+    function cowFamily(xx,yy,scale,calf=false,facing=1){
+      ctx.save();ctx.translate(xx,yy);ctx.scale(scale*facing,scale);
+      const c=calf?'#c5ae88':'#b6aa8c',low=calf?'#a69171':'#938b73';
+      shape(ctx,'M-76 -15 Q-94 8 -83 37',null,'#a28f72',2.6);
+      for(const z of [-64,-45,43,61]){shape(ctx,`M${z-8} 12 H${z+7} L${z+3} 58 H${z-8}Z`,low,'#d5c39f',1.1);shape(ctx,`M${z-8} 52 H${z+3} l3 8 h-16Z`,'#534d3d');}
+      shape(ctx,'M-81 -21 Q-67 -42 -31 -37 Q11 -35 34 -40 Q72 -48 77 -10 Q77 27 48 31 Q4 43 -38 35 Q-81 28 -81 -21Z',c,'#e0d1af',1.6);
+      if(!calf){shape(ctx,'M-45 27 Q-25 29 -9 25 L-10 37 Q-25 46 -41 36Z','#d0b19a','#e1c3a9',1.15);shape(ctx,'M-33 37 v7 m11 -7 v7',null,'#cfaf98',2);}
+      shape(ctx,'M55 27 Q53 -15 73 -27 Q91 -40 102 -25 L113 -11 L128 -3 Q134 7 124 13 H105 L92 19 L76 37Z',c,'#d9c8a5',1.35);
+      shape(ctx,'M76 -25 Q60 -41 63 -49 Q82 -43 85 -27Z M94 -26 Q112 -39 113 -47 Q121 -31 106 -24Z','#b6a48b','#ddd1b1',1);
+      ellipse(ctx,101,-17,2.7,2.4,'#453c2f');ellipse(ctx,124,3,2,1.8,'#6f6050');ctx.restore();
+    }
+    if(scenery)shape(ctx,'M305 190 Q395 166 458 169 Q537 165 600 190 V227 Q512 207 420 211 Q350 208 305 224Z','#536044');
+    ellipse(ctx,466,179,51,6,'#28342466');ellipse(ctx,489,182,25,4,'#28342455');
+    cowFamily(467,136,.66,false);cowFamily(500,162,.39,true,-1);
+    ctx.save();ctx.translate(x,y);
+    const coat=animalTone(ctx,'#c1a477','#816244',-45,50),legCol='#ad9066';
+    // Deep neck/chest and muscular hindquarter; moving cloven hooves.
+    function leg(h,phase,fill){let d=phase*step,up=Math.max(0,d)*11;
+      shape(ctx,`M${h-13} 19 Q${h-10} 48 ${h+d*12} 65 L${h+d*23-5} ${87-up} H${h+d*23+9} Q${h+18+d*12} 53 ${h+11} 25Z`,fill,'#dbbc8f',1.3);
+      shape(ctx,`M${h+d*23-5} ${81-up} H${h+d*23+9} L${h+d*23+13} ${90-up} H${h+d*23-7}Z`,'#4e4434');shape(ctx,`M${h+d*23+3} ${83-up} v7`,null,'#7c6950',1);}
+    leg(-88,-1,'#8e7859');leg(62,1,'#8e7859');
+    shape(ctx,'M-110 -25 Q-100 -54 -53 -51 Q-10 -46 20 -49 Q61 -68 83 -40 Q100 -7 87 28 Q72 52 28 37 Q-11 50 -60 39 Q-108 33 -110 -25Z',coat,'#e0c197',2);
+    shape(ctx,'M-87 -38 Q-57 -46 -31 -34 M-77 27 Q-50 18 -27 24 M28 -38 Q56 -48 70 -28',null,'#d2ad7f',1.8);
+    leg(-84,1,legCol);leg(64,-1,legCol);
+    const tail=12*Math.sin(t*4);
+    shape(ctx,`M-103 -24 Q-128 -19 -129 8 Q-128 31 ${-128+tail} 48`,null,'#b59a70',4);shape(ctx,`M${-128+tail} 44 q15 10 4 24 q-9 -5 -4 -24Z`,'#795d43');
+    ctx.translate(85,-24);ctx.rotate(.06*Math.sin(t*4));
+    shape(ctx,'M-22 34 Q-16 -17 9 -32 L33 -35 Q54 -29 56 -13 L79 4 Q86 14 75 23 L47 20 Q37 33 25 27 L20 39 Q0 59 -15 43Z',coat,'#e3c39a',1.8);
+    shape(ctx,'M18 -31 Q-2 -36 -4 -64 Q17 -56 28 -35Z','#c3b08a','#e4d3ad',1.65);
+    shape(ctx,'M38 -31 Q57 -42 59 -64 Q72 -43 50 -26Z','#d2c19c','#e4d3ad',1.65);
+    shape(ctx,'M20 -27 Q0 -37 -8 -22 Q-2 -10 15 -14Z M43 -25 Q63 -27 65 -19 Q61 -11 50 -15Z','#af926a','#dec095',1.3);
+    shape(ctx,'M50 1 Q69 -2 80 6 Q86 17 70 23 L56 17Z','#96795d','#d0ad81',1.3);
+    ellipse(ctx,44,-15,3.7,3.1,'#352c24');ellipse(ctx,45,-16,1.2,1.1,'#eadcc1');ellipse(ctx,75,11,3,2.2,'#503e30');shape(ctx,'M65 18 q9 3 15 0',null,'#6a523d',1.5);
+    ctx.restore();
+  }
+
+  function rem28Basins(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#41554a');horizon(ctx);ellipse(ctx,300,263,220,10,'#16231d88');}
+    // Round basin and squared basin show how water takes the form of
+    // its vessel, the specific classical example of 盂.
+    shape(ctx,'M111 161 Q118 220 151 235 Q191 251 239 229 Q265 207 272 161Z','#879b85','#e1cc9d',2);
+    ellipse(ctx,191,161,82,25,'#c4bb98');ellipse(ctx,191,161,73,18,'#455a4d');
+    shape(ctx,'M336 143 L477 143 L515 177 L492 244 L365 244 L327 177Z','#8ba18b','#deca9e',2);
+    shape(ctx,'M336 143 H477 L515 177 H327Z','#beb696','#dfcbab',1.8);shape(ctx,'M347 151 H473 L498 171 H340Z','#40594c');
+    const leftLevel=ramp(t,.05,.85),rightLevel=ramp(t,1.86,3.12),wave=Math.sin(t*5);
+    ellipse(ctx,191,161,70*leftLevel+2,16*leftLevel+2,'#8cafa4');shape(ctx,`M${408-60*rightLevel} ${163-9*rightLevel} L${408+59*rightLevel} ${163-9*rightLevel} L${408+84*rightLevel} ${163+8*rightLevel} H${408-76*rightLevel}Z`,'#8cafa4','#bad5c3',.9);
+    for(let i=0;i<3;i++){shape(ctx,`M${139+i*27} ${162+wave*2} Q${164+i*27} ${157-wave*2} ${190+i*27} 162 M${352+i*35} ${163+wave*2}q18 -4 37 0`,null,'#d5ded0',1.1);}
+    const q=ramp(t,.15,2.4),jx=151+255*q,jy=83;
+    ctx.save();ctx.translate(jx,jy);ctx.rotate(.93);shape(ctx,'M-33 -27 H23 L39 8 Q29 32 4 37 Q-32 28 -39 8Z','#a3a78a','#d8cda6',1.7);ellipse(ctx,-5,-27,29,10,'#d8c49a');ellipse(ctx,-5,-27,23,6,'#5c6653');ctx.restore();
+    const target=q<.5?191:408,tx=jx+22,ty=jy-11;
+    if(q<.25||q>.72)shape(ctx,`M${tx} ${ty}Q${tx+30} ${ty+14} ${target} 164 L${target+4} 164 Q${tx+36} ${ty+12} ${tx+3} ${ty-1}Z`,'#9fbfb1','#d4dfcc',.8);
+    shape(ctx,`M0 32 L${jx-30} ${jy-12} L${jx-33} ${jy+11} L0 68Z`,'#a5ac8d','#d6c8a3',1.5);r27hand(ctx,jx-32,jy,0,false);
+  }
+  function rem28Shang(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,'#374c4b');shape(ctx,'M0 220 Q160 194 300 211 Q495 191 600 221 V300 H0Z','#253b35');
+      for(const [x,y,r] of [[86,51,1.5],[138,25,2],[439,50,2.1],[484,98,1.3],[517,40,1.7],[385,34,1.2]])ellipse(ctx,x,y,r,r,'#d8d5b4');
+    }
+    // The raised fire and red Antares star illustrate one published
+    // explanation of 商, not a settled original meaning.
+    ellipse(ctx,301,45,13,13,'#df9a79');ellipse(ctx,301,45,7,7,'#f1bb8c');
+    if(scenery){ctx.save();ctx.globalAlpha=.35;ellipse(ctx,301,45,24+Math.sin(t*2)*3,24+Math.sin(t*2)*3,'#ce8967');ctx.restore();}
+    shape(ctx,'M211 172 H390 L414 184 H187Z','#c3a272','#e3c897',2);
+    shape(ctx,'M187 184 H414 V194 H187Z M202 194 H221 L214 261 H194Z M379 194 H398 L405 261 H385Z','#9e7d52','#d5b786',1.7);
+    shape(ctx,'M215 214 H385 M212 249 L388 210 M212 210 L388 249',null,'#a18255',5);
+    for(let i=0;i<5;i++){let xx=271+i*13;shape(ctx,`M${xx-19} 168 L${xx+23} 147 L${xx+29} 154 L${xx-13} 174Z`,'#9f7c4f','#d7ba88',1.3);}
+    const rise=ramp(t,.1,2.7);
+    for(let i=0;i<5;i++){const x=272+i*14,h=(25+30*rise+11*Math.sin(t*6+i))*1;shape(ctx,`M${x-12} 166 Q${x-18} ${166-h*.35} ${x} ${166-h} Q${x+3} ${166-h*.42} ${x+13} 157 Q${x+20} 167 ${x+9} 170Z`,i%2?'#d88758':'#edbc77','#f1c68a',.6);}
+    // Kneeling participant faces the raised fire and the star in a gesture
+    // of respect. This makes the historical hypothesis visually explicit.
+    ctx.save();ctx.translate(123,240);ctx.scale(.72,.72);
+    shape(ctx,'M-33 -14 Q-12 -35 20 -18 L44 2 H-44 Q-55 -3 -33 -14Z','#8c8068','#c7b494',1.6);
+    shape(ctx,'M-15 -87 Q7 -96 26 -77 L47 -22 Q17 -7 -26 -26 L-39 -49Z','#879e86','#d7c49e',1.7);
+    r27head(ctx,14,-115,t,false);
+    const hx=47+8*rise,hy=-54-29*rise;
+    r27line(ctx,[[7,-67],[27,-36],[hx,hy]],12,'#a0b090');
+    r27hand(ctx,hx,hy,-.75,true);ctx.restore();
+    if(scenery)for(let i=0;i<7;i++){const a=(t*.55+i*.13)%1;ellipse(ctx,300+Math.sin(i*4+a*3)*22,145-a*64,1.6,1.6,'#e8b980');}
+  }
+
+  function rel28Morning(ctx,t,scenery=true){
+    const q=ramp(t,.08,2.6),sx=154,sy=179-q*85;
+    if(scenery){backdrop(ctx,'#4e5142');horizon(ctx);ellipse(ctx,350,260,162,9,'#17271d77');}
+    // Sun rises above a plain ridge while the caller cups a hand at his
+    // mouth; silhouettes of houses give a waking-village context.
+    ctx.save();ctx.globalAlpha=.6;ellipse(ctx,sx,sy,42,42,'#e3ae6b');ctx.restore();ellipse(ctx,sx,sy,33,33,'#f1cb84');
+    shape(ctx,'M24 185 Q97 160 167 177 Q213 190 251 179 L251 230 H24Z','#3b4b39','#91966f',1);
+    for(let i=0;i<4;i++){
+      const x=65+i*45,y=198-(i%2)*10;
+      shape(ctx,`M${x-20} ${y+6} L${x} ${y-15} L${x+20} ${y+6} L${x+16} ${y+7} V${y+31} H${x-15} V${y+7} Z`,'#967e55','#bfa780',1.3);
+      shape(ctx,`M${x-6} ${y+12} h12 v19 h-12Z`,'#384639');
+    }
+    shape(ctx,'M302 260 Q307 229 342 221 Q392 212 434 258Z','#9b8962','#cdb792',1.6);
+    ctx.save();ctx.translate(361,221);ctx.scale(-1.05,1.05);
+    shape(ctx,'M-23 -5 L-16 -70 H-3 L-4 -6 L-12 7 H-24Z M3 -69 H17 L31 -6 L32 6 H17Z','#b9a580','#e0c9a7',1.6);
+    shape(ctx,'M-22 -132 Q-3 -138 17 -127 L23 -74 Q2 -63 -25 -75 L-33 -116Z','#95a082','#d9cba7',1.8);
+    shape(ctx,'M-18 -132 L-2 -112 L13 -128 M-3 -112 L-4 -77',null,'#ddcda9',1.4);
+    r27head(ctx,0,-152,t,true);
+    r27line(ctx,[[-18,-115],[-26,-82],[-18,-76]],13,'#899478');r27hand(ctx,-18,-76,Math.PI/2,false);
+    const hx=30+2*Math.sin(t*4),hy=-145+2*Math.sin(t*4);
+    r27line(ctx,[[10,-120],[32,-107],[hx,hy]],13,'#9da98a');r27hand(ctx,hx,hy,-.8,true);ctx.restore();
+    for(let i=0;i<4;i++){
+      const f=(t*1.4+i*.21)%1,rx=317-f*49-i*9,yy=65+i*11;
+      ctx.save();ctx.globalAlpha=.7*(1-f);shape(ctx,`M${rx} ${yy} q-12 -9 -18 0`,null,'#f3d6a0',2.0);ctx.restore();
+    }
+  }
+  function rel28Grant(ctx,t,scenery=true){
+    const p=ramp(t,.15,2.15),release=ramp(t,2.15,3.14),x=310-78*p,y=98+78*p+17*release;
+    if(scenery){backdrop(ctx,'#494b3a');horizon(ctx);ellipse(ctx,300,261,160,9,'#16261d88');}
+    // Two counted strings of cowries are placed in an open recipient palm,
+    // after which the upper hand lets go, based on the 合40073 exchange gift.
+    shape(ctx,'M36 214 Q94 189 149 191 Q186 178 224 180 L272 187 Q289 197 272 209 L224 206 L277 220 Q291 232 273 239 L220 224 Q188 249 149 236 L36 250Z','#d3af8b','#ae815f',1.8);
+    shape(ctx,'M31 213 L108 198 Q116 223 111 244 L31 260Z','#9aa384','#e2d2ab',1.7);
+    shape(ctx,'M145 218 q27 -18 61 -16 M187 232 q22 -7 35 -10',null,'#a77c5a',1.5);
+    for(let j=0;j<2;j++){
+      const xx=x+j*(46-15*release)-16,yy=y+15*j-11*release*j;
+      ctx.save();ctx.translate(xx,yy);ctx.rotate((1-p)*.13*Math.sin(t*4+j));
+      const flat=1-.57*release;
+      r27line(ctx,[[-19,-21],[-31,7],[-22,35],[0,43],[20,35],[29,7],[19,-21],[-19,-21]].map(([a,b])=>[a,b*flat]),2.4,'#c6aa79');
+      for(let i=0;i<7;i++){const a=i/7*turn;treasureCowrie(ctx,Math.sin(a)*26,(12-Math.cos(a)*30)*flat,.67);}
+      ctx.restore();
+    }
+    const hx=x+27+release*65,hy=y-24-release*35;
+    if(release<.35){r27line(ctx,[[x-16,y-21],[hx-2,hy],[x+30,y-6]],1.8,'#d7ba85');}
+    shape(ctx,`M563 64 Q476 48 ${hx+14} ${hy-9} L${hx+12} ${hy+17} Q486 88 563 105Z`,'#bbab83','#e0d0aa',1.8);
+    r27hand(ctx,hx+7,hy,Math.PI,false);
+  }
+  function rel28Prepare(ctx,t,scenery=true){
+    const p=ramp(t,.15,2.75),x=300,y=169-65*p;
+    if(scenery){backdrop(ctx,'#48503f');horizon(ctx);ellipse(ctx,301,268,140,10,'#12261d88');}
+    // A serving altar is ready; the two hands hold and lift the two ears
+    // of a food-filled tripod cauldron together, exactly tracking contact.
+    shape(ctx,'M145 243 H455 L470 260 H130Z','#b29a70','#e0c8a0',1.7);
+    shape(ctx,'M145 260 H165 V285 H145Z M435 260 H455 V285 H435Z','#977653','#d1b48b',1.5);
+    ctx.save();ctx.translate(x,y);
+    const bronze=objectFinish(ctx,-95,0,95,0,[[0,'#746b4c'],[.5,'#b4a579'],[1,'#7b7052']]);
+    shape(ctx,'M-60 21 H-44 L-56 74 H-73Z M47 21 H62 L73 74 H56Z M-6 34 H6 L8 74 H-8Z',bronze,'#dec795',1.6);
+    shape(ctx,'M-98 -27 Q-97 30 0 48 Q97 30 98 -27Z',bronze,'#e1c79a',2);
+    ellipse(ctx,0,-27,98,18,'#c7b483');ellipse(ctx,0,-27,85,12,'#947e56');
+    for(let i=0;i<30;i++)ellipse(ctx,-77+(i*31)%154,-28+(i%3)*4,3.8,2.2,i%2?'#e5c78a':'#aa8752');
+    for(const ox of [-86,79])shape(ctx,`M${ox} -30 l-3 -36 h15 l-3 36 h-8Z`,'#af9b71','#e6cda0',1.8);
+    shape(ctx,'M-86 -8 Q0 16 86 -8 M-72 17 Q0 39 72 17',null,'#d4b98b',1.4);ctx.restore();
+    const lx=x-86,rx=x+86,hy=y-52;
+    shape(ctx,`M22 142 Q103 138 ${lx-7} ${hy-4} L${lx-9} ${hy+22} Q92 184 22 187Z`,'#a2aa8a','#ddd1ac',1.6);
+    shape(ctx,`M578 142 Q497 138 ${rx+7} ${hy-4} L${rx+9} ${hy+22} Q508 184 578 187Z`,'#a2aa8a','#ddd1ac',1.6);
+    r27hand(ctx,lx,hy,0,false);r27hand(ctx,rx,hy,Math.PI,false);
+  }
+
   function scene(paint) {
     return { draw: paint, drawSubject: (ctx, t) => paint(ctx, t, false) };
   }
 
   window.ANCIENT_MEANING_SCENES ??= {};
   Object.assign(window.ANCIENT_MEANING_SCENES, {
+    "morning-call": scene(rel28Morning),
+    "grant-cowries": scene(rel28Grant),
+    "prepare-tripod": scene(rel28Prepare),
+    "self-reference": scene(rel28Self),
+    "refuse-offer": scene(rel28Refuse),
+    "make-vessel": scene(rel28Make),
+    "bull-mu": scene(rel28Bull),
+    "wrapped-person": scene(rel28Wrapped),
+    "stopping-here": scene(rel28Here),
+    "arrive-landmark": scene(rel28Arrive),
+    "equal-measures": scene(rel28Measure),
+    "hairpin-woman": scene(rel28Hairpin),
+    "eldest-brother": scene(rel28Eldest),
+    "repeat-bowing": scene(rel28Repeat),
+    "being-present": scene(rel28Present),
+    "holding-meat": scene(rel28Meat),
+    "bent-vessel": scene(rel28Curved),
+    "woven-mesh": scene(rel28Mesh),
+    "shouldering-load": scene(rel28Carry),
     "market-stalls": scene(marketStalls),
     "handled-bucket": scene(handledBucket),
     "sealing-press": scene(sealingPress),
@@ -4301,6 +5120,20 @@
     "ritual-pyre": scene(ritualPyre),
     "border-state": scene(borderState),
     "clan-banner": scene(clanBanner),
+    "music-strings": scene(rem28Music),
+    "offerings-variety": scene(rem28Variety),
+    "blessing-offering": scene(rem28Blessing),
+    "ritual-ghost": scene(rem28Ghost),
+    "distant-gaze": scene(rem28Gaze),
+    "household-steward": scene(rem28Steward),
+    "pouring-wine": scene(rem28Wine),
+    "spring-rite": scene(rem28SpringRite),
+    "jade-rites": scene(rem28JadeRite),
+    "lid-union": scene(rem28Lid),
+    "household-peace": scene(rem28Peace),
+    "abundant-tone": scene(rem28Abundance),
+    "basin-water": scene(rem28Basins),
+    "shang-star": scene(rem28Shang),
     holding: scene(holdingGrain)
   });
 })();
