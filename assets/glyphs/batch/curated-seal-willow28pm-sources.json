@@ -1,0 +1,64 @@
+{
+  "records": {
+    "weeping-willow-oracle": {
+      "character": "柳",
+      "period": 0,
+      "witnessId": "oracle-42_EB1F",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%9F%B3/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/weeping-willow-oracle.svg",
+      "sha256": "532f00d17a51a278f7174caa115837b6ed8df9ef62b3ed6fc40a88013e4672ea",
+      "font": "archive/typography/oracle-5.woff2",
+      "slot": 1,
+      "fontSha256": "07fa721359d667c86aa4fdff7632b4f932ede8c6e2843249bce95ea88e66c960"
+    },
+    "weeping-willow-bronze": {
+      "character": "柳",
+      "period": 1,
+      "witnessId": "bronze-32_E943",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.E943",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/weeping-willow-bronze.svg",
+      "sha256": "b3f9b4d571e141816583f648336ddf4d806deab42421cb90556c6c1aca65c06b",
+      "font": "archive/typography/bronze-5.woff2",
+      "slot": 0,
+      "fontSha256": "1b44d5a89b9a7c11f545ac32e8c69bfb784d39bbb0e0867fe4a9e486d260fe53"
+    },
+    "weeping-willow-clerical": {
+      "character": "柳",
+      "period": 3,
+      "witnessId": "clerical-92_E6F6",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.E6F6",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/weeping-willow-clerical.svg",
+      "sha256": "4f835c742c34901012486348eece1ba6c5e9343c6e37aafcc023ce034d111254",
+      "font": "archive/typography/clerical-8.woff2",
+      "slot": 0,
+      "fontSha256": "20a60bab62d9899ad86cbaf8196f2d2b3aacafae1c0da86b6ff6cd48579efc2d"
+    },
+    "weeping-willow-seal": {
+      "character": "柳",
+      "period": 2,
+      "sourceId": "NLC09588-3-22-柳",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83621_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC3%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/weeping-willow-seal.png",
+      "sha256": "30d717dd5857467917181f19849a7ddff1261fb0bce4c61770a7c13eb758a34f",
+      "rawImage": "assets/glyphs/batch/weeping-willow-seal-source.png",
+      "rawSha256": "5f9ab95e2592e1b48f9c0cde3a5d774e5c444b86691bb10818582c250327cfa1",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC892-008432440-83621_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC3%E5%86%8A.pdf",
+      "sourcePdfSha256": "84777a55a3ba61f75f5576277d1adcbef6b21d11c8e0f682a3def459d60dba26",
+      "pdfPage": 22,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        1154,
+        950,
+        1247,
+        1066
+      ],
+      "components": 2,
+      "section": "卷六上·木部"
+    }
+  }
+}

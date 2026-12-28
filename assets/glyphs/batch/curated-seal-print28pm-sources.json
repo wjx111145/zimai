@@ -1,0 +1,124 @@
+{
+  "records": {
+    "animal-horn-oracle": {
+      "character": "角",
+      "period": 0,
+      "witnessId": "oracle-42_E2B3",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%A7%92/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/animal-horn-oracle.svg",
+      "sha256": "6b0b23626be5b471a8a3f1592a732e9967042b6685e7ed29a3a0b1a1bb6804cc",
+      "font": "archive/typography/oracle-4.woff2",
+      "slot": 1,
+      "fontSha256": "8923a8fd902ec73e902a88519fbd71cef0982f2644189d80f3311f3b4c516a1b"
+    },
+    "animal-horn-bronze": {
+      "character": "角",
+      "period": 1,
+      "witnessId": "bronze-32_E0B9",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.E0B9",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/animal-horn-bronze.svg",
+      "sha256": "586e65119a80a2ad48fe6b701b3bc52db3612a668d06976a554d4bfdc07cf07a",
+      "font": "archive/typography/bronze-4.woff2",
+      "slot": 0,
+      "fontSha256": "c9a45cd12254396acd1058b37cfcdc0dc4aab34b2203fef80de51a2bdb4591ac"
+    },
+    "animal-horn-clerical": {
+      "character": "角",
+      "period": 3,
+      "witnessId": "clerical-92_E02F",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.E02F",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/animal-horn-clerical.svg",
+      "sha256": "cd09040cab63b1c4a026a6b2cd93c0350182e3ab0a19cc3a2d055302dfb9d974",
+      "font": "archive/typography/clerical-6.woff2",
+      "slot": 1,
+      "fontSha256": "8591bfcab1b6899bcdffd894453379429151fb46574862c1dfff61e7d2bcce51"
+    },
+    "animal-horn-seal": {
+      "character": "角",
+      "period": 2,
+      "sourceId": "NLC09588-2-39-角",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/animal-horn-seal.png",
+      "sha256": "ad7ea0c1bcde537123c928943c92beb1a361ee1635e110cd0ed11ffd75fcd5e6",
+      "rawImage": "assets/glyphs/batch/animal-horn-seal-source.png",
+      "rawSha256": "68de9e2da014284c33cfa8cc23e51062721e5f9fbd7150d1798860803b6dec87",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+      "sourcePdfSha256": "4a95d8a7f4ba7c30b9080045814c2ec126a4ba01465026c4d619aff462ba3f43",
+      "pdfPage": 39,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        2339,
+        574,
+        2418,
+        691
+      ],
+      "components": 1,
+      "section": "卷四下·角部"
+    },
+    "herd-cattle-oracle": {
+      "character": "牧",
+      "period": 0,
+      "witnessId": "oracle-41_F250",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%89%A7/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/herd-cattle-oracle.svg",
+      "sha256": "7ad05a577d7dee9325826a1de83c12608242fb7d743afc15722937cfcc80eb44",
+      "font": "archive/typography/oracle-6.woff2",
+      "slot": 2,
+      "fontSha256": "d0c9dcb647cfd099ae13b8170aa4d25f04bf5ea57d37ded2281e472ca606908f"
+    },
+    "herd-cattle-bronze": {
+      "character": "牧",
+      "period": 1,
+      "witnessId": "bronze-31_F288",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.F288",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/herd-cattle-bronze.svg",
+      "sha256": "9b35545952ca45028a750be36d76ce20194e82b30bf790dfa82ad966077b2b11",
+      "font": "archive/typography/bronze-6.woff2",
+      "slot": 1,
+      "fontSha256": "0b3d081565642ead659d2f325c38c03129a846114dfb1ef7feccfc72c48d7640"
+    },
+    "herd-cattle-clerical": {
+      "character": "牧",
+      "period": 3,
+      "witnessId": "clerical-91_F30B",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F30B",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/herd-cattle-clerical.svg",
+      "sha256": "bb06bf9a6f93f7bff030213fcc967d51184abadc2074d0b6adbfdd78880638ae",
+      "font": "archive/typography/clerical-9.woff2",
+      "slot": 2,
+      "fontSha256": "c74b00645d3115d9da7ac40d625311261eed6486acfddb38ef341dcfec146a00"
+    },
+    "herd-cattle-seal": {
+      "character": "牧",
+      "period": 2,
+      "sourceId": "NLC09588-2-19-牧",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/herd-cattle-seal.png",
+      "sha256": "89144993d7f470a2eb15e50e7b41c1617e8c31c3d4cbf1de32805833589728ba",
+      "rawImage": "assets/glyphs/batch/herd-cattle-seal-source.png",
+      "rawSha256": "a102b4aa2617d9bfdd392cfea286610fdd29efe37633af3e12af005bd2868aea",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+      "sourcePdfSha256": "4a95d8a7f4ba7c30b9080045814c2ec126a4ba01465026c4d619aff462ba3f43",
+      "pdfPage": 19,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        459,
+        660,
+        552,
+        769
+      ],
+      "components": 7,
+      "section": "卷三下·攴部"
+    }
+  }
+}

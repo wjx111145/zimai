@@ -10,6 +10,49 @@ window.AncientMeaningCatalog = (() => {
     }
   }
 
+  group('meaning-scenes-objects.js', [
+    ["cloud-vapour", "cloud-vapour-oracle", "云气；气息，空气。", "云雾从山涧升起，呈舒展的云气", "本义", "form-and-meaning"],
+    ["cinnabar-mine", "cinnabar-mine-oracle", "朱砂；朱红色。", "岩层中露出朱砂矿石，采出后盛在器内", "字书义", "form-and-meaning"],
+    ["spindle-turn", "spindle-turn-oracle", "专一，独占；专门。古形有转动纺轮之说。", "手转纺锤，细丝逐渐绕紧", "构形示意", "form-and-meaning"],
+    ["wide-hall", "wide-hall-oracle", "宽广；广大；早期指大屋。", "宽敞厅堂的屋盖下露出连续柱列和开阔地面", "构形", "form-and-meaning"],
+    ["basin-profile", "basin-profile-oracle", "凡是；总括；平常。早期形体有侧立盥盘一说。", "浅盘从平放转为侧立，露出盘缘和圈足", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["charcoal-brazier", "charcoal-brazier-oracle", "古指火炉、饭器；今多用作姓。", "有透气孔的古炉中炭火泛红，热气上升", "构形示意", "form-and-meaning"],
+    ["linked-threads", "linked-threads-oracle", "联结，连续；引申为世系、系统。", "一双手把两根丝绳系成相连接的结", "构形", "form-and-meaning"],
+    ["written-law", "written-law-oracle", "法律、法令；规律；音律。", "执笔在简册上写令，成卷文书待颁行", "构形", "form-and-meaning"],
+    ["earthen-foundation", "earthen-foundation-oracle", "墙基、基础；引申为起始、根本。", "将箕中泥土倒入基槽，砌成平稳墙基", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["opposed-wings", "opposed-wings-oracle", "不是，不对；错误、违背。早期形体象左右翅膀。", "鸟背朝观者，左右翼同时相背展开", "构形", "form-and-meaning"],
+    ["basin-polish", "basin-polish-oracle", "种类、样式；古亦用作盘。", "手持工具轻敲侧立盥盘，示意盘形与攴旁", "构形示意", "form-and-meaning"],
+    ["resonant-drum", "resonant-drum-oracle", "鼓声；盛大、众多的样子；也用作姓氏。", "鼓面受敲击，连续声波向外扩散", "构形", "form-and-meaning"],
+    ["harmonious-family", "harmonious-family-oracle", "和乐，安宁，健康；古亦借作糠。", "家人围坐分享食物，表现安乐的家中场景", "文例示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["deep-pool", "deep-pool-oracle", "深水潭；深厚。", "近岸浅水通向幽深潭心，水底渐暗", "构形", "form-and-meaning"],
+    ["suburban-farm", "suburban-farm-oracle", "郊外的田地；古有掌农务的甸人。", "郊外田畴中，农人沿田垄播下种子", "构形示意", "form-and-meaning"],
+    ["full-grain-head", "full-grain-head-oracle", "端庄温和；恭敬美好。早期形体有成熟禾穗之说。", "近景饱满禾穗受谷粒重量压弯下垂", "构形示意", "form-and-meaning"],
+    ["huai-river-walk", "huai-river-walk-oracle", "淮河，古称淮水。", "人在宽阔河岸漫步，示意合41762所记到淮地", "文例示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["head-first", "head-first-oracle", "开始，第一；古义为头。", "侧身人物抬头，头部轮廓清晰显现", "构形", "form-and-meaning"],
+    ["merchant-cowries", "merchant-cowries-oracle", "经商、商人；姓氏。古亦借作价格。", "商人开匣存入贝币，示意一种早期构形解释", "构形示意", "form-and-meaning"],
+    ["companion-cups", "companion-cups-oracle", "搭配，匹配；配偶。", "两人对坐，斟于两杯，示意伴饮说", "构形示意", "form-and-meaning"],
+    ["thousand-counters", "thousand-counters-oracle", "数目，十个百；引申为众多。", "十块计数板各排一百粒，依次呈现共一千粒", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["great-bell", "great-bell-oracle", "平常；用。早期亦指大钟，后写作鏞。", "架上大型悬钟受到木槌轻击，钟声传出", "字义示意", "form-and-meaning"],
+    ["savory-fish", "savory-fish-oracle", "古国名；姓氏；迟钝。古文字也用作美好。", "把完整鲜鱼盛于大盘，示意器中盛鱼构形说", "构形示意", "form-and-meaning"],
+    ["spreading-water", "spreading-water-oracle", "蔓延、扩展；多余。古文字有水流溢出之说。", "水漫出沟渠，向道路交叉处与两侧扩展", "构形示意", "form-and-meaning"],
+    ["shading-eyes", "shading-eyes-oracle", "长远；柔美；延展。", "人物双手抬至眉上遮光，向远处张望", "构形示意", "form-and-meaning"]
+  ]);
+
   group('meaning-scenes-nature.js', [
     ["field-frontier", "field-frontier-oracle", "田地之间的界限；引申为疆界、疆土。", "两块耕地之间留出田埂，并用石块标出界线", "字义", "form-and-meaning"],
     ["lamplit-silk", "lamplit-silk-oracle", "古可指细小；后来引申为隐匿、幽暗、幽静。", "灯火照亮两缕细丝（据早期从火的构形解释）", "构形", "form-and-meaning"],
@@ -84,6 +127,96 @@ window.AncientMeaningCatalog = (() => {
   ]);
 
   group('meaning-scenes-body.js', [
+    ["lookDownRiver", "lookDownRiver-oracle", "俯视；面对；临近；到达。", "人在河岸边俯身看向脚下的川水。", "构形示意", "form-and-meaning"],
+    ["woodHarvest", "woodHarvest-oracle", "砍伐；征伐；夸耀。", "林中已砍倒的树干与树桩，工人移走木料，展示砍伐之义。", "文例示意", "form-and-meaning"],
+    ["farJourney", "farJourney-oracle", "远行；征讨；征收。", "带着行囊的远行者越过山岗，走向远处的聚落。", "构形示意", "form-and-meaning"],
+    ["feastFinished", "feastFinished-oracle", "都；全部；完毕。", "宴席上的人放下杯子，席间饮用的三只杯全部空了。", "文例示意", "form-and-meaning"],
+    ["lastWeave", "lastWeave-oracle", "结束；最终；终究。", "织布人将织完的布边收线系结，表现结束。", "构形示意", "form-and-meaning"],
+    ["ritualArchery", "ritualArchery-oracle", "射箭；发射；古代礼射。", "古代礼射场地中，箭落在立起的非人物箭靶上。", "文例示意", "form-and-meaning"],
+    ["brokenVessel", "brokenVessel-oracle", "损坏；失败；衰败。", "器皿受击后碎裂，手持的棍棒与鼎形相合。", "构形示意", "form-and-meaning"],
+    ["smoothHair", "smoothHair-oracle", "理顺；顺从；顺利。", "梳子从发根向发梢移动，把散乱的头发理顺。", "义项示意", "form-and-meaning"],
+    ["hostGuest", "hostGuest-oracle", "驾御；治理；侍奉、接待。", "主人将饮具递给来宾，招待宾客。", "文例示意", "form-and-meaning"],
+    ["terraceTemple", "terraceTemple-oracle", "接近；到达；成就。", "人沿台阶走至高台上的宗庙建筑。", "构形示意", "form-and-meaning"],
+    ["dispatchLetter", "dispatchLetter-oracle", "派遣；遣送；打发。", "主人将书册交给使者，指示去处，使者携带书册离开。", "义项示意", "form-and-meaning"],
+    ["elephantWork", "elephantWork-oracle", "做；成为；为了。", "人伸手引导大象，大象以长鼻卷起木料。", "构形示意", "form-and-meaning"],
+    ["weighGrain", "weighGrain-oracle", "衡量；数量；容量。", "用悬挂式衡器比较一袋谷物和砝码的轻重。", "义项示意", "form-and-meaning"],
+    ["completeWall", "completeWall-oracle", "完成；成就；成为。", "筑墙人砌上最后一块砖，修成完整的墙。", "义项示意", "form-and-meaning"],
+    ["chaseTraveler", "chaseTraveler-oracle", "追赶；追溯；追思。", "后方行人加快脚步追上前方掉落帽子的行人。", "构形示意", "form-and-meaning"],
+    ["meetOpposite", "meetOpposite-oracle", "迎接；相反；不顺。", "两位旅人从道路的两端相向行走，见面互相问候。", "构形示意", "form-and-meaning"],
+    ["birdForward", "birdForward-oracle", "向前；进步；进献。", "短尾鸟一跳一跳向前，留下连续足印。", "构形示意", "form-and-meaning"],
+    ["roadDoubt", "roadDoubt-oracle", "疑惑；怀疑。", "拄杖行人来到分岔路口，左右张望而停步。", "构形示意", "form-and-meaning"],
+    ["brideArrival", "brideArrival-oracle", "回来；归还；旧时也指女子出嫁。", "新娘随迎亲队伍到新居，门前有人举手迎接。", "文例示意", "form-and-meaning"],
+    ["passageClear", "passageClear-oracle", "到达；通行；通达；往来。", "行人沿桥跨过河水，示意道路畅通、到达。", "文例示意", "form-and-meaning"],
+    ["uprightPath", "uprightPath-oracle", "品德；德行；恩惠。", "行人把捡到的布袋送还失主（德行义示意）。", "义项示意", "form-and-meaning"],
+    ["oldOwl", "oldOwl-oracle", "旧的；从前的；久远。", "猫头鹰夜间在树枝上转头，展示早期雈形。", "构形示意", "form-and-meaning"],
+    ["clearMeal", "clearMeal-oracle", "撤除；贯通；彻底。", "饭后的手将三足炊器从旧位置撤去。", "构形示意", "form-and-meaning"],
+    ["turnBanner", "turnBanner-oracle", "旋转；回返；旋绕。", "一人看着飘动旌旗，沿旗旁的弯道转身。", "构形示意", "form-and-meaning"],
+    ["twistedCord", "twistedCord-oracle", "率领；全、皆；比率。", "粗麻绳上的多股纤维被拧紧，四周可见细丝。", "构形示意", "form-and-meaning"],
+    ["steamingRice", "steamingRice-oracle", "曾经；又、乃；姓氏。", "蒸锅下层烧水，上层竹箅托住米饭，水蒸汽穿过锅箅升起。", "构形示意", "form-and-meaning"],
+    ["infantCrown", "infantCrown-oracle", "小孩、幼儿；也用于人名和词尾。", "幼儿扎着两个总角髻；早期字形另有头囟未合的解释。", "构形解释示意", "form-and-meaning"],
+    ["drumJoy", "drumJoy-oracle", "喜乐、欢悦。", "众人击鼓唱歌，欢悦庆祝。", "构形示意", "form-and-meaning"],
+    ["offeringFoodYi", "offeringFoodYi-oracle", "古指陈肉于俎；佳肴、祭名；后指适宜。", "两块熟肉放置在高脚俎案上，示意陈肉之义。", "构形示意", "form-and-meaning"],
+    ["tasteSpoon", "tasteSpoon-oracle", "味道甘美；引申为主旨、旨意。", "人拿勺舀起食物品尝，示意甘美之义及匙入口的构形解释。", "构形解释示意", "form-and-meaning"],
+    ["evenGrain", "evenGrain-oracle", "整齐、一致；古国名。", "三株谷禾的穗顶呈现齐平之状。", "构形解释示意", "form-and-meaning"],
+    ["droopingGrain", "droopingGrain-oracle", "弯曲、下垂；积聚，后引申委托。", "成熟谷穗在重力下弯曲、随风下垂。", "构形示意", "form-and-meaning"],
+    ['gain-shell','gain-shell-oracle','取得、得到；可以；合适','路旁手伸向贝币，手指握住贝币并提起','构形','form-and-meaning'],
+    ['offer-lamb','offer-lamb-oracle','古指进献食物；今常指羞耻','古人抱一只羊前往礼台，示意进献的早期构形','构形','form-and-meaning'],
+    ['water-mirror','water-mirror-oracle','察看、监视；古指在盛水器中照看容颜','人俯身在盛水鉴中照看自己的倒影','构形','form-and-meaning'],
+    ['head-hair','head-hair-oracle','头；首领；最初、第一','侧面人头与梳理头发的动作，强调头部轮廓','构形','form-and-meaning'],
+    ['night-lodging','night-lodging-oracle','住宿、过夜；也指长久、平素','屋中人铺席后卧下休息','构形','form-and-meaning'],
+    ['thunderstorm','thunderstorm-oracle','雷；雷声','云团间闪电短暂出现，雷声以波纹向外扩散','构形示意','form-and-meaning'],
+    ['lidded-hu','lidded-hu-oracle','古代盛酒水的容器','带盖双耳、大腹圈足的壶，盖子提起并显示水面','构形','form-and-meaning'],
+    ['black-sheep','black-sheep-oracle','黑色；昏暗；与白相对','一黑一白两只羊并行，以毛色对照示意甲骨卜辞的黑羊','文例示意','ancient-example'],
+    ['ritual-dance','ritual-dance-oracle','跳舞；舞蹈；挥舞','人物双手执牛尾饰物，踏步旋身，表现早期舞姿','构形','form-and-meaning'],
+    ['eating-food','eating-food-oracle','吃、进食；食物','近景中手执勺从盛食器舀饭送入口中','构形','form-and-meaning'],
+    ["sealextra-record", "sealextra-record-oracle", "记录史事的官职；历史、史籍。", "史官在几案上执笔记录简册", "字书义", "form-and-meaning"],
+    ["sealextra-clear", "sealextra-clear-oracle", "古可指劳作、开荒；后来表示忽然或暂时。", "人持农事刀具清理树木低枝并收束枝条", "构形示意", "form-and-meaning"],
+    ["sealextra-farm", "sealextra-farm-oracle", "耕作、农事；从事农业。", "田间双手持农事工具清除土中杂草", "构形示意", "form-and-meaning"],
+    ["sealextra-buy", "sealextra-buy-oracle", "买入、购买物品。", "买家将贝交给售者，接过装在网袋里的谷物", "字义示意", "form-and-meaning"],
+    ["sealextra-feast", "sealextra-feast-oracle", "古指相向共食、饗宴；引申为家乡、乡里。", "两位客人相对跪坐，用手持小勺从同一盛粮器取食", "构形", "form-and-meaning"],
+    ["sealextra-guard", "sealextra-guard-oracle", "保护、守卫；也是古国名和姓氏。", "两位守卫沿城邑外的道路行走，护卫城门", "构形示意", "form-and-meaning"],
+    ["sealextra-clerk", "sealextra-clerk-oracle", "官吏、办理公务的人员。", "官吏核查盛粮器和登记的简册，向办事人说明", "字义示意", "form-and-meaning"],
+    ["sealextra-two", "sealextra-two-oracle", "数目二；第二。", "两根竹筹依次放在案上，表示数目二", "构形示意", "form-and-meaning"],
+    ["sealextra-five", "sealextra-five-oracle", "数目五；第五。", "五枚玉环依次排开，表现赐玉五件的数量", "字义示意", "form-and-meaning"],
+    ["sealextra-lost", "sealextra-lost-oracle", "逃亡；丢失；死亡。古借为无。", "羊从牧栏走出而不见，牧人前去找寻（亡羊文例）", "文例示意", "ancient-example"],
+    ["sealextra-sweet", "sealextra-sweet-oracle", "甘甜、美味；甘愿。", "人将甜果送入口中，突出嘴与口中物", "构形示意", "form-and-meaning"],
+    ["sealextra-right", "sealextra-right-oracle", "右手；右边；古同佑，辅助。", "面对观者的人伸出自己的右手拿起碗", "构形示意", "form-and-meaning"],
+    ["sealextra-grow", "sealextra-grow-oracle", "出生、生长；活的。", "泥土里的种子萌芽向上生长，新叶展开", "构形", "form-and-meaning"],
+    ["sealextra-together", "sealextra-together-oracle", "共同；古表示恭敬捧持、供奉。", "两只手左右合拢，稳稳托起一件祭器", "构形示意", "form-and-meaning"],
+    ["sealextra-light", "sealextra-light-oracle", "光明、照耀；荣光。", "屋内跪坐者受到上方灯盏的光照", "构形示意", "form-and-meaning"],
+    ["sealextra-nose", "sealextra-nose-oracle", "鼻子；引申为自己、从。", "面部特写，手指轻触鼻尖，突出鼻形", "构形", "form-and-meaning"],
+    ["sealextra-red", "sealextra-red-oracle", "红色、赤红。", "炉火燃烧，旁边红色布帛受光映照", "构形示意", "form-and-meaning"],
+    ["sealextra-using", "sealextra-using-oracle", "持携、提带；引申为用、凭借等。", "成人伸手从地面提起有把陶罐", "构形示意", "form-and-meaning"],
+    ["sealextra-nai", "sealextra-nai-oracle", "于是、才；古作第二人称及其物主代词。", "人手抛出绳索，绳身在空中自然展开（一种构形解释）", "构形示意", "form-and-meaning"],
+    ["sealextra-mao", "sealextra-mao-oracle", "十二地支第四位；可用于纪日、纪时。", "十二个纪日记号依次前移，第四个位置高亮，示意井鼎的辛卯日", "字义示意", "form-and-meaning"],
+    ["sealextra-small", "sealextra-small-oracle", "细小；体积或程度小。", "三枚细小砂粒与旁边较大的石块对照", "构形示意", "form-and-meaning"],
+    ["sealextra-hill", "sealextra-hill-oracle", "土丘、小山；也用作姓氏和地名。", "低平草地上凸起两座小土丘，薄雾逐渐消散", "构形", "form-and-meaning"],
+    ["sealextra-dead", "sealextra-dead-oracle", "死亡；消亡、失去生命。", "跪坐者低头悼念遗骨，示意早期构形的一种解释", "构形示意", "form-and-meaning"],
+    ["sealextra-armpits", "sealextra-armpits-oracle", "古形指腋下；借为也、又。", "人展开双臂，两侧腋下逐渐亮起", "构形", "form-and-meaning"],
+    ["sealextra-running", "sealextra-running-oracle", "古指奔跑；后来也指步行。", "跑者挥动手臂，双脚轮替蹬地奔跑", "构形", "form-and-meaning"],
+    ["sealextra-leave", "sealextra-leave-oracle", "离去；去除、废除。", "年少者离开门前的父母，走向远处", "文例示意", "ancient-example"],
+    ["orderedSlips", "orderedSlips-oracle", "有条理；古为思、论的初文。", "竹简从散乱到整齐排序，示意有条理的意思。", "构形解释示意", "form-and-meaning"],
+    ["luxuryDisplay", "luxuryDisplay-oracle", "张大；奢侈；现代也作誇的简化字，表示称赞。", "华丽器皿和层叠丝帛，表现古代夸的奢华义。", "构形示意", "form-and-meaning"],
+    ["earthenHeight", "earthenHeight-oracle", "高、高远；传说中的古帝王名。", "土丘层层堆叠，形成高而顶部平展的土台。", "构形示意", "form-and-meaning"],
+    ["relayCarriage", "relayCarriage-oracle", "古指驿站车马；传递、传授；也读 zhuàn，指传记。", "驿车驶抵传舍，候在站门的行人手持简札。", "构形解释示意", "form-and-meaning"],
+    ["paceBehind", "paceBehind-oracle", "落后，后面；后代。", "行人因脚边被绳索绊住而停下，同伴走在前面，示意落后。", "构形解释示意", "form-and-meaning"],
+    ["pairedAntlers", "pairedAntlers-oracle", "成双、成对；引申美丽。", "一只鹿转头，清楚显出一对分叉鹿角。", "构形示意", "form-and-meaning"],
+    ["liftBurden", "liftBurden-oracle", "古指肩负；能、胜任、战胜、完成。", "将沉重袋子抬到肩头，表现承担与能够胜任。", "构形解释示意", "form-and-meaning"],
+    ["carveJadeGrid", "carveJadeGrid-oracle", "古有雕琢、美密之义；周遍、环绕；古国名、姓氏。", "细工在玉片上琢刻纵横花纹，表现雕琢玉器的解释。", "构形示意", "form-and-meaning"],
+    ["restAtInn", "restAtInn-oracle", "弯曲、曲折；宛如；古代也通馆，指住处。", "旅客在馆舍内屈膝卧下，寓意早期住宿与后世屈曲义。", "构形示意", "form-and-meaning"],
+    ["craftImitation", "craftImitation-oracle", "效法、仿照；成效。", "工匠示范装饰泥坯，学徒照着做出相同花纹。", "构形解释示意", "form-and-meaning"],
+    ["pairedVessels", "pairedVessels-oracle", "相配、辅佐；差错；明亮、清爽。", "一个人两侧抱着两只相似器皿，表现左右相配的构形解释。", "构形解释示意", "form-and-meaning"],
+    ["thoughtfulMind", "thoughtfulMind-oracle", "思念、心念、念诵。", "人物低首双手合于胸前，回想远方亲人，表现思念义。", "构形示意", "form-and-meaning"],
+    ["teachWisdom", "teachWisdom-oracle", "智慧、知识；古代通知，表示知道、了解。", "长辈利用简册向孩子讲解天象，孩子指向其中的图案。", "构形示意", "form-and-meaning"],
+    ["nimbleWeave", "nimbleWeave-oracle", "敏捷、勤勉、反应迅速。", "织者迅速连续穿过经线，表现手脚灵活敏捷。", "构形示意", "form-and-meaning"],
+    ["handBump", "handBump-oracle", "古有赘疣、肉瘤义；尤其，超乎寻常；过失。", "手掌与手背转向观看，突出手背上无伤口的小突起。", "构形解释示意", "form-and-meaning"],
+    ["sweepServant", "sweepServant-oracle", "仆役、仆人；古代为侍从职称。", "侍从拿簸箕收集杂物，清扫室内地面。", "构形示意", "form-and-meaning"],
+    ["servantPosture", "servantPosture-oracle", "古代指奴隶、奴仆。", "一人屈膝、双手交于身后，另一人示意其劳作。", "构形示意", "form-and-meaning"],
+    ["campGroup", "campGroup-oracle", "军队、军师；教师、师长；古代官名。", "众人集结在高出平地的土丘附近，示意古代师的集体义。", "构形解释示意", "form-and-meaning"],
+    ["reciteLow", "reciteLow-oracle", "现在、当前；古有吟的早期构形解释。", "低头轻声吟诵的构形解释。", "构形解释示意", "form-and-meaning"],
+    ["attendIllness", "attendIllness-oracle", "快速、急速；疾病、病痛。", "病人卧在榻上，旁人端碗照料；用疾病义作开场。", "构形示意", "form-and-meaning"],
+    ["answerYes", "answerYes-oracle", "应答声；语气词；只有、唯独。", "说话者向倾听的人询问，对方点头回答「唯」；鸟形仅作声符说明。", "构形示意", "form-and-meaning"],
+    ["auspiciousBeast", "auspiciousBeast-oracle", "福庆、吉庆、庆贺。", "描画古代传说中带美丽纹饰的神兽廌，表现早期纹样的构形解释。", "构形解释示意", "form-and-meaning"],
     ["handledService", "handledService-oracle", "低微；谦卑、顺从。", "人持有柄工具打理工作台，示意一种持具执事的构形解释。", "构形示意", "form-and-meaning"],
     ["levelMeasure", "levelMeasure-oracle", "平坦、平等；古也用作地名及称谓。", "用标准量器将两份谷物调整为相同容量，演示夷的平、均平义。", "义项示意", "form-and-meaning"],
     ["ministerYi", "ministerYi-oracle", "伊姓、人名、水名；古汉语中也作人称代词。", "古代臣子持册向君主说明事务，示意伊尹的辅政含义。", "义项示意", "form-and-meaning"],
@@ -214,6 +347,18 @@ window.AncientMeaningCatalog = (() => {
   ]);
 
   group('meaning-scenes-objects.js', [
+    ['airy-corridor','airy-corridor-oracle','良好、美善','半穴居房屋两端入口通风的构形示意','构形','form-and-meaning'],
+    ['flood-memory','flood-memory-oracle','过去、往日','洪水与日形的构形示意','构形','form-and-meaning'],
+    ['walk-toward','walk-toward-oracle','前去、到达','行人沿道路前往远处房舍','构形','form-and-meaning'],
+    ['settled-home','settled-home-oracle','安定','人走进房屋中安顿下来','构形','form-and-meaning'],
+    ['official-hall','official-hall-oracle','官署、官职','官员在厅堂中议事的字义示意','字义','form-and-meaning'],
+    ['serve-plate','serve-plate-oracle','服事','人捧食盘服事的构形示意','构形','form-and-meaning'],
+    ['high-platform','high-platform-oracle','高大的楼台','人沿木阶登上高处楼台','构形','form-and-meaning'],
+    ['thickness','thickness-oracle','醇厚；厚重','窖藏酒坛的构形示意','构形','form-and-meaning'],
+    ['spring-growth','spring-growth-oracle','春季','春日暖阳下草木发芽舒展','构形','form-and-meaning'],
+    ['weeping-willow','weeping-willow-oracle','柳树','水边柳条低垂，细长叶随风摇动','本义','form-and-meaning'],
+    ['animal-horn','animal-horn-oracle','兽角','牛头俯仰，弯曲的角被突出显示','构形','form-and-meaning'],
+    ['herd-cattle','herd-cattle-oracle','放牧牲畜','牧人持牧杖，引导牛向草地走去','构形','form-and-meaning'],
     ['feather','feather-oracle','鸟的羽毛','两根有羽轴和羽枝的长羽随风飘落','构形','form-and-meaning'],
     ['well','well-oracle','水井','井栏四木横竖相交，井内水桶被提起','构形','form-and-meaning'],
     ['cattle-pen','cattle-pen-oracle','牲畜栏圈','牛在木栏圈中，圈门缓缓合上','构形','form-and-meaning'],
