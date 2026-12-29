@@ -24,6 +24,8 @@ python tools/import-archive.py --glyphs ../../work/glyph-research --unicode ../.
 
 释义按原始字头对应。字页的现代释义按字头和读音展示，保留可复核的辞典释文及书证。[现代释义来源与重建说明](modern-definitions/SOURCES.md)
 
+另有独立现代用字查阅入口：教育部《國語辭典簡編本》保留 CC BY-ND 3.0 台湾的[原文与授权](dictionary-learner/SOURCES.md)；CC-CEDICT 英文原始行及字脉中文释读按 CC BY-SA 4.0 授权，详见[来源和重建说明](dictionary-bilingual/SOURCES.md)。
+
 《说文解字》采用 [Shuowen.org 转录](https://github.com/shuowenjiezi/shuowen)，授权见 [Apache 2.0](definitions/LICENSE-APACHE-2.0.txt)。只以重文收录的字形另行显示。《康熙字典》采用 [Samson Hoi 转录](https://github.com/samsonhoi/kangxi-dictionary/tree/40f3e0d1b543c8d51af25a62f89c8108e8bf55fb)及 [Simon Wiles 页位索引](https://simonwiles.net/projects/kangxi-zidian/)。转录授权见 [MIT](definitions/LICENSE-KANGXI-MIT.txt)。互见字保留对应关系和出处。
 
 ### 古义白话释读

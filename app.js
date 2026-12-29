@@ -96,14 +96,54 @@ function entryCard(entry, match, lazyImage = false) {
 }
 
 function dictionaryCard(record) {
-  const label = record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
+  const label = record.bilingual ? `现代释义 · CC-CEDICT「${record.sourceHead}」` : record.learner ? `辞典释义 · 简编本「${record.sourceHead}」` : record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
   return `<a class="entry-card" href="#/dictionary/${record.id}">
     <div class="card-art" aria-hidden="true"><span class="glyph-character">${escapeHtml(record.head)}</span></div>
     <div class="card-copy"><div class="card-title"><h3>${escapeHtml(record.head)}</h3></div>
-      <p>${escapeHtml(label)} · 阅读辞典原文</p></div></a>`;
+      <p>${escapeHtml(label)} · ${record.bilingual ? "白话释读与原文" : "阅读辞典原文"}</p></div></a>`;
+}
+
+function learnerDictionaryPage(record, rows) {
+  const fields = ['字詞名','字詞號','部首字','總筆畫數','部首外筆畫數','多音排序','注音一式','變體類型 1:變 2:又音 3:語音 4:讀音','變體注音','漢語拼音','變體漢語拼音','相似詞','相反詞','釋義','多音參見訊息'];
+  const originalDownload = 'https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/dict_concised_download.html';
+  return `<section class="wrap inner" aria-labelledby="dictionary-heading">
+    <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
+    <h1 id="dictionary-heading">${escapeHtml(record.head)}</h1>
+    <p class="inner-desc">现代用字查阅 · 《國語辭典簡編本》 · ${escapeHtml(record.sourceHeads.join('、'))}</p>
+    <section class="archive-definitions" aria-labelledby="dictionary-definition-heading">
+      <h2 id="dictionary-definition-heading">辞典原文</h2>
+      <ul class="archive-definition-list">${rows.map(row => `<li>
+        <h3>${escapeHtml(row[0])}${row[9] ? ` · ${escapeHtml(row[9])}` : ''}</h3>
+        <p class="archive-modern-text">${escapeHtml(row[13].replace(/_x000D_/g,''))}</p>
+        <p>字詞號 ${escapeHtml(row[1])} · ${externalLink('https://dict.concised.moe.edu.tw/', '中華民國教育部《國語辭典簡編本》')}</p>
+        <details><summary>原始资料字段</summary><dl>${fields.map((field,i)=>`<dt>${escapeHtml(field)}</dt><dd class="archive-modern-text">${escapeHtml(row[i] == null ? '' : String(row[i]))}</dd>`).join('')}</dl></details>
+      </li>`).join('')}</ul>
+      <p class="inner-desc">版本 2014_20260929 · ${externalLink(originalDownload, '原始资料下载')} · ${externalLink('https://creativecommons.org/licenses/by-nd/3.0/tw/', 'CC BY-ND 3.0 臺灣')} · ${externalLink('archive/dictionary-learner/MOE-usage.pdf', '原版授权说明')}</p>
+    </section></section>`;
+}
+
+function bilingualDictionaryPage(record, data) {
+  return `<section class="wrap inner" aria-labelledby="dictionary-heading">
+    <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
+    <h1 id="dictionary-heading">${escapeHtml(record.head)}</h1>
+    <p class="inner-desc">现代用字查阅 · CC-CEDICT · ${escapeHtml(record.sourceHeads.join('、'))}</p>
+    <section class="archive-definitions" aria-labelledby="dictionary-definition-heading">
+      <h2 id="dictionary-definition-heading">现代释义</h2>
+      <ul class="archive-definition-list">${data.glosses.map(([reading,text]) => `<li>
+        <h3>${escapeHtml(record.head)} · ${escapeHtml(reading)}</h3>
+        <p class="archive-modern-text">${escapeHtml(text)}</p>
+      </li>`).join('')}</ul>
+      <p class="inner-desc">据 CC-CEDICT 英文释义整理的中文释读。</p>
+      <details><summary>辞典原文（全部音读与字形记录）</summary>
+        <ul class="archive-definition-list">${data.sourceRows.map(line=>`<li><p class="archive-modern-text dictionary-source-line" lang="en">${escapeHtml(line)}</p></li>`).join('')}</ul>
+      </details>
+      <p class="inner-desc">${externalLink('https://cc-cedict.org/wiki/start', 'CC-CEDICT（MDBG 及贡献者）')} · 1.0 · 2026-12-28T09:15:13Z · ${externalLink('https://www.mdbg.net/chinese/dictionary?page=cc-cedict', '原始资料下载')} · ${externalLink('archive/dictionary-bilingual/source-extract.txt','原始记录摘录')} · 原文及中文释读均按 ${externalLink('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0')} 授权。</p>
+    </section></section>`;
 }
 
 function dictionaryPage(record, rows) {
+  if (record.bilingual) return bilingualDictionaryPage(record, rows);
+  if (record.learner) return learnerDictionaryPage(record, rows);
   const sourceUrl = head => 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=' + encodeURIComponent('=' + head);
   return `<section class="wrap inner" aria-labelledby="dictionary-heading">
     <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
@@ -1008,6 +1048,7 @@ function renderSources() {
         <li>${externalLink('https://www.unicode.org/reports/tr38/#kRSUnicode', 'Unicode Unihan 部首资料')}<p>字部索引采用 Unihan 17.0 的部首编号。${externalLink('https://www.unicode.org/license.txt', 'Unicode 数据许可')}</p></li>
         <li>${externalLink('https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/index.php', '香港中文大学《汉语多功能字库》')}<p>参考形义源流、早期用例和释读。</p></li>
         <li>${externalLink('https://dict.variants.moe.edu.tw/', '教育部《异体字字典》')}<p>参考有字书或文献依据的异体关系。</p></li>
+        <li>${externalLink('https://cc-cedict.org/wiki/start', 'CC-CEDICT（MDBG 及贡献者）')}<p>现代用字独立白话释读及英文原文，采用 2026-12-28 固定版。${externalLink('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0')} · ${externalLink('archive/dictionary-bilingual/source-extract.txt','原始记录摘录')}</p></li>
       </ul>
     </section>
   </article>`;
