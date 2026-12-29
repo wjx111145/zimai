@@ -7,6 +7,7 @@ from collections import defaultdict
 from hashlib import sha256
 from io import BytesIO
 import json
+import re
 from pathlib import Path
 from zipfile import ZipFile
 import openpyxl
@@ -26,7 +27,12 @@ REVIEWED={
 '厕':'廁','侣':'侶','屉':'屜','弥':'彌瀰','线':'線','荡':'蕩','药':'藥','树':'樹',
 '战':'戰','骂':'罵','哗':'嘩','钟':'鍾鐘','钩':'鉤','须':'須鬚','说':'說','绝':'絕',
 '换':'換','获':'獲穫','恶':'惡噁','唤':'喚','赃':'贓','钻':'鑽','胰':'胰','脏':'臟髒',
-'阅':'閱','悦':'悅','绿':'綠','摆':'擺襬','签':'簽籤'
+'阅':'閱','悦':'悅','绿':'綠','摆':'擺襬','签':'簽籤',
+'别':'別','囱':'囪','挣':'掙','厘':'厘釐','竖':'豎','奖':'獎','涣':'渙','绣':'繡',
+'酝':'醞','厢':'廂','虚':'虛','睁':'睜','脱':'脫','盗':'盜','焕':'煥','淀':'澱',
+'窑':'窯','绷':'繃','锈':'鏽','锐':'銳','税':'稅','筝':'箏','奥':'奧','谣':'謠',
+'摇':'搖','蜕':'蛻','颓':'頹','毁':'毀','遥':'遙','韵':'韻','墙':'牆','蕴':'蘊',
+'横':'橫','踪':'蹤','凛':'凜','颜':'顏','潜':'潛','橱':'櫥','篱':'籬','缰':'韁','鳄':'鱷'
 }
 def load(p):return json.loads(p.read_text().split(' = ',1)[1].rstrip(';\n'))
 def main():
@@ -57,7 +63,7 @@ def main():
   assert all(by[t] for t in targets),(h,targets)
   rows=[r for t in targets for r in by[t]]
   # No count if the whole group is only a "see [compound]" or bare reference.
-  assert any(not r[13].strip().startswith('→') for r in rows),(h,targets)
+  assert any(not r[13].strip().startswith('→') and not re.fullmatch(r'同「[^」]+」。?',r[13].strip()) for r in rows),(h,targets)
   chunk=f'l{ord(h)%8:02x}';index[h]=[list(targets),chunk];shards[chunk][h]=rows
  serial=lambda v:json.dumps(v,ensure_ascii=False,separators=(',',':'))
  prefix='// 中華民國教育部《國語辭典簡編本》2014_20260929；CC BY-ND 3.0 臺灣。原始完整欄位。\n'

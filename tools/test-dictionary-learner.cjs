@@ -26,7 +26,7 @@ async function nav(hash){ctx.location.hash=hash;nodes.set('#catalog-query',Objec
   assert.match(html,/CC BY-ND 3\.0/);
   count++;sourceRows+=rows.length;
  }
- assert.ok(count>=40);
+ assert.equal(count,93);
  for(const h of '卤吩茉乓汹垃玻')assert.ok(!window.ZimaiDictionaryLearnerIndex[h],'ambiguous or compound-only not counted: '+h);
  await nav('#/catalog?q=发&period='+encodeURIComponent('甲骨文'));assert.doesNotMatch(nodes.get('.catalog-results').innerHTML,/#\/dictionary\//);
  console.log(JSON.stringify({count,sourceRows}));console.log('PASS independently labelled concise dictionary search, every original row, multiple source heads, and archive filter isolation');
