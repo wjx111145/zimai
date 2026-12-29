@@ -1,0 +1,130 @@
+{
+  "records": {
+    "sealextra-pagehead-oracle": {
+      "character": "頁",
+      "period": 0,
+      "witnessId": "oracle-43_E01A",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%A0%81/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-pagehead-oracle.svg",
+      "sha256": "d0a661995df314af5fc3e37139640bc1c7be6b7e4a583f15705db2a5e9eb8974",
+      "font": "archive/typography/oracle-29.woff2",
+      "slot": 2,
+      "fontSha256": "dc90860bb09a47822fb07a6587493762209bf2e053031f1127a1b446d697ecd8"
+    },
+    "sealextra-pagehead-bronze": {
+      "character": "頁",
+      "period": 1,
+      "witnessId": "bronze-33_E49F",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E49F",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-pagehead-bronze.svg",
+      "sha256": "4c458d790ebf916397860321fe4550e67d0a92f7db543e22db3f901602221815",
+      "font": "archive/typography/bronze-38.woff2",
+      "slot": 0,
+      "fontSha256": "1bb7a4e676d9e3a40bdd9e0eac6b99d2f06ad1406fae416e030663a540c6c482"
+    },
+    "sealextra-pagehead-clerical": {
+      "character": "頁",
+      "period": 3,
+      "witnessId": "clerical-93_E370",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E370",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-pagehead-clerical.svg",
+      "sha256": "9e850b8794ab2838739a7e1e6e7faf297d12a2f3b8e156496d155eee665c0186",
+      "font": "archive/typography/clerical-52.woff2",
+      "slot": 0,
+      "fontSha256": "6ee9844b10ea9e69216ba268484f50d5a881d8ecfb58aab9a49986cb9c4a438e"
+    },
+    "sealextra-pagehead-seal": {
+      "character": "頁",
+      "period": 2,
+      "sourceId": "NLC09588-4-19-頁",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/sealextra-pagehead-seal.png",
+      "sha256": "403cb18ed7023d92f078d50563d63bcf3aaa0165daea5d37fd757ad03445e094",
+      "rawImage": "assets/glyphs/batch/sealextra-pagehead-seal-source.png",
+      "rawSha256": "4846e2682388b14118a2da49caec5f2048c86857d8d44c96e4b24614ad9528c1",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "sourcePdfSha256": "a5313114f58a8458e3f9ac17ac9541699d7dcfe7bd18d67f7fa00c8ee19c2881",
+      "pdfPage": 19,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        510,
+        564,
+        598,
+        698
+      ],
+      "components": 2,
+      "section": "卷九上·頁部",
+      "inkCutoff": 145,
+      "inkRange": 115,
+      "edition": "宋元重修本第4册"
+    },
+    "sealextra-seven-oracle": {
+      "character": "七",
+      "period": 0,
+      "witnessId": "oracle-43_F566",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B8%83/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-seven-oracle.svg",
+      "sha256": "1c7e3ee15f9d36e438919c6bac77bb9be790857663c3da7383d869150d4380f5",
+      "font": "archive/typography/oracle-6.woff2",
+      "slot": 1,
+      "fontSha256": "d0c9dcb647cfd099ae13b8170aa4d25f04bf5ea57d37ded2281e472ca606908f"
+    },
+    "sealextra-seven-bronze": {
+      "character": "七",
+      "period": 1,
+      "witnessId": "bronze-34_E4EE",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=34.E4EE",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-seven-bronze.svg",
+      "sha256": "76e9daa05d70ded2a2b742f93af4d42b88f2c1bdfeb4b2b0e45333d05fd57711",
+      "font": "archive/typography/bronze-7.woff2",
+      "slot": 0,
+      "fontSha256": "64abe35967bb453d40f4ca2ed5c50411f89ddd5344f04584f2f335300c38446c"
+    },
+    "sealextra-seven-clerical": {
+      "character": "七",
+      "period": 3,
+      "witnessId": "clerical-94_EBAA",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=94.EBAA",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/sealextra-seven-clerical.svg",
+      "sha256": "f15130dbb0891c0a61210d96ca539c450f9c14a2422a0d6b02a3663e1b1fed83",
+      "font": "archive/typography/clerical-10.woff2",
+      "slot": 1,
+      "fontSha256": "e21d9ae95b9221fb198300a6834701fa89624277116d3629e91c630a518c08fe"
+    },
+    "sealextra-seven-seal": {
+      "character": "七",
+      "period": 2,
+      "sourceId": "NLC313741-63-七",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-312002098776-313741_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC2%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/sealextra-seven-seal.png",
+      "sha256": "1b414d8bb7066f8e5bca02c5681d62ebc79425d6381393346d93d16bfc77d0af",
+      "rawImage": "assets/glyphs/batch/sealextra-seven-seal-source.png",
+      "rawSha256": "047924a759b5da977ff8bc212c0dc1bebc55ec5bca6e01784abf492dff5d0f92",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NLC892-312002098776-313741_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC2%E5%86%8A.pdf",
+      "sourcePdfSha256": "dafc004931434ccaaa6e74f6777b7f6c6ba7b3a1ecdcfed013a37c7468ad317f",
+      "pdfPage": 63,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        2496,
+        441,
+        2573,
+        544
+      ],
+      "components": 1,
+      "section": "卷十四下·七部",
+      "inkCutoff": 105,
+      "inkRange": 80,
+      "edition": "清光绪十一年（1885）同文书局本第2册"
+    }
+  }
+}

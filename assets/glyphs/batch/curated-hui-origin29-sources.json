@@ -1,0 +1,56 @@
+{
+  "records": {
+    "hui-thread-whorl-oracle": {
+      "character": "叀",
+      "period": 0,
+      "witnessId": "oracle-42_E151",
+      "archiveLabel": "鐵104.1 歷組 · 合32985",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%8F%80/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hui-thread-whorl-oracle.svg",
+      "sha256": "f6ebff2b08377eb6920a7e54b02ffe302d95dc4cd5d238d20fc80e5f198eb843",
+      "font": "archive/typography/oracle-19.woff2",
+      "slot": 2,
+      "fontSha256": "fd985b1a83a96c070c3f978639e84dca6b91d7ae9c19b40fd5a8f6c4059e41d6"
+    },
+    "hui-thread-whorl-bronze": {
+      "character": "惠",
+      "period": 1,
+      "witnessId": "bronze-31_F727",
+      "archiveLabel": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%83%A0/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hui-thread-whorl-bronze.svg",
+      "sha256": "9e89e14501a14a8c4f2ceb2dc6ed6b48964ef1e5f5ef9aea8a504523d35b8693",
+      "font": "archive/typography/bronze-3.woff2",
+      "slot": 5,
+      "fontSha256": "8b0265ea3d99c7465d3c93cb665f7d692ca844c48944e4ac356cf42c1a1b8f85"
+    },
+    "hui-thread-whorl-seal": {
+      "character": "惠",
+      "period": 2,
+      "witnessId": "seal-27_60E0",
+      "archiveLabel": "說文‧叀部",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%83%A0/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hui-thread-whorl-seal.svg",
+      "sha256": "bc28605fbf0b0782d32b86ec61702ef3a2fda69535e3b8d019c8e1f6a1d7e381",
+      "font": "archive/typography/seal-2.woff2",
+      "slot": 0,
+      "fontSha256": "613320ebdb6417cb98b62537ec4a279f906b851de627f2d0dcf8b67b6610906e"
+    },
+    "hui-thread-whorl-clerical": {
+      "character": "惠",
+      "period": 3,
+      "witnessId": "clerical-91_F5E5",
+      "archiveLabel": "東漢 · 西狹頌",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%83%A0/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hui-thread-whorl-clerical.svg",
+      "sha256": "7482d26a1502abf3aaa354f098e6f418342a567181a1a9e70e18d5fb534eb0c8",
+      "font": "archive/typography/clerical-5.woff2",
+      "slot": 2,
+      "fontSha256": "d93f2887d5f9705ccdb67be6ab7dd010b954369c32064713b9c46c448a07b08c"
+    }
+  }
+}

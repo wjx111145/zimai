@@ -15,7 +15,10 @@ let lessons=0,witnesses=0;
 for(const e of entries){
  const glyphs=(e.witnesses||[]).map(k=>w.ANCIENT_GLYPHS[k]);
  if(glyphs.length!==4||glyphs.some(g=>!g?.witnessId))continue;
- const heads=[e.title,...(e.relations||[]).map(r=>r.label).filter(h=>/^\p{Script=Han}$/u.test(h))];
+ const heads=[e.title,...(e.relations||[]).map(r=>{
+   if(r.archiveHead!==undefined){assert.ok(/^\p{Script=Han}$/u.test(r.archiveHead)&&r.label.includes(r.archiveHead)&&e.sources.some(s=>s.id===r.sourceId),e.id+' explicit historical source head');return r.archiveHead;}
+   return r.label;
+ }).filter(h=>/^\p{Script=Han}$/u.test(h))];
  for(let i=0;i<periods.length;i++){
    const g=glyphs[i],candidates=heads.flatMap(h=>(byHead.get(h)||[]).filter(r=>r[0]===g.witnessId&&r[1]===i).map(r=>({h,r})));
    assert.equal(g.period,periods[i],e.id+' selected period');

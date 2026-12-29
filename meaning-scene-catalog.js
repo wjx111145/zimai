@@ -546,6 +546,140 @@ window.AncientMeaningCatalog = (() => {
     ["variant-climb","variant-climb-oracle","登上；乘坐；四匹马牵引的车为一乘。","人物攀上树杈，双脚踏住粗枝","构形示意","form-and-meaning"]
   ]);
 
+  group('meaning-scenes-body.js', [
+    ["variant-westnest", "variant-westnest-oracle", "西方；早期有鸟巢及鸟归巢的解释。", "夕阳下鸟收拢双翼，归入枝杈间的巢", "构形示意", "form-and-meaning"],
+    ["variant-beside", "variant-beside-oracle", "旁边；广泛；其他。", "主屋旁另有一舍，人物从侧屋门中走来", "文例示意", "ancient-example"],
+    ["variant-pairbags", "variant-pairbags-oracle", "同类；成组；古国名；姓。", "两只束口布袋并列，手把第二只放到第一只旁", "构形示意", "form-and-meaning"],
+    ["variant-migrate", "variant-migrate-oracle", "迁移；搬迁；调任。", "携带家中包裹的两人沿道路向新聚落行进", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["variant-discontinue", "variant-discontinue-oracle", "废除；停止；替代。", "两人原本立在相齐的平台，一人缓步下阶", "构形示意", "form-and-meaning"],
+    ["variant-yu-pipes", "variant-yu-pipes-oracle", "在；向；往。早期构形有竽管或吁气之说。", "人物双手持竽，吹入气流，竽管参差成列", "构形示意", "form-and-meaning"],
+    ["variant-covenant", "variant-covenant-oracle", "立盟誓；结盟；盟约。", "两位使者在礼案前奉持盟约简册、相向行礼", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["canonical-hidden-vessels", "canonical-hidden-vessels-oracle", "区域；区别；古有收藏、隐匿之义。", "将三只小陶器藏入一只带盖木匣中", "构形示意", "form-and-meaning"],
+    ["canonical-resounding-valley", "canonical-resounding-valley-oracle", "广大；扩充、弘扬。早期有声音宏大之义。", "山谷中人张口呼喊，回声随山势向远处扩展", "字义示意", "form-and-meaning"],
+    ["canonical-fine-rain", "canonical-fine-rain-oracle", "微小；轻视；无。", "细雨落在池中浮叶与水面，细小雨点泛出微圈", "文例示意", "ancient-example"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["variant-longhair","variant-longhair-oracle","长久、长度；长者，年长；生长。","长发老人拄杖行走，发丝垂至肩背","构形示意","form-and-meaning"],
+    ["variant-droopinghair","variant-droopinghair-oracle","柔弱下垂；冉冉，渐渐；姓。","柔软长须被手轻拂后沿两颊下垂","字书义","form-and-meaning"],
+    ["variant-eyeinspect","variant-eyeinspect-oracle","察看、反省；节省或省去；行政区域。","人俯身细察草木，视线与手指聚在幼苗","文例示意","form-and-meaning"],
+    ["variant-girdle","variant-girdle-oracle","古代束在腰间的大带；引申指绅士、乡绅。","衣袍外束上宽绅带，两端衣带垂下","字书义","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["variant-mourning","variant-mourning-oracle","丧失；丧亡；丧事、哀悼。","丧礼中的亲属披素服在灵前低头哀悼","字书义","form-and-meaning"],
+    ["variant-officialholding","variant-officialholding-oracle","持握；拘执；执掌、执行。","古代执事者双手持起木制笏板","文例示意","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["variant-openingdoor","variant-openingdoor-oracle","打开；开始；启发；禀告。","手推开单扇木门，逐渐显露庭院和光线","构形示意","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["sealextra-pagehead","sealextra-pagehead-oracle","古指头部；今指书页、一页纸。","跪坐者低首行礼，头部和短小身形清楚对照","构形示意","form-and-meaning"],
+    ["sealextra-seven","sealextra-seven-oracle","数词，六与八之间。","手将贝壳计数物排成上四下三，合为七枚","文例示意","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["variant-change", "variant-change-oracle", "更换、改变；继承；更加。", "两位官员交接木牍，示意继任职事。", "文例示意", "ancient-example"],
+    ["variant-levy", "variant-levy-oracle", "责任；要求、责问。西周金文中用于赋税。", "农人交纳袋装粮食，收纳者记账，示意古代赋税。", "文例示意", "ancient-example"],
+    ["variant-drawpattern", "variant-drawpattern-oracle", "描绘、图画；划分界限；计划。", "手执笔沿着帛面描绘弧形图案。", "构形示意", "form-and-meaning"],
+    ["variant-equipped", "variant-equipped-oracle", "准备、具备；全部；防备。", "将行囊、水葫芦和叠放的布包备齐。", "字义示意", "form-and-meaning"],
+    ["variant-casket", "variant-casket-oracle", "匣、盒；包含、容纳；书信。", "铜镜收进镜匣，盒盖合拢，示意容纳义。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["variant-orchid", "variant-orchid-oracle", "喜爱、悦服；美好；讨好。", "人物拿起开花兰草，赏其芳香。", "文例示意", "ancient-example"],
+    ["variant-admonish", "variant-admonish-oracle", "警戒；告诫；戒除。", "老者向后辈展开简册，指示书中的告诫。", "文例示意", "ancient-example"],
+    ["variant-ear-cord", "variant-ear-cord-oracle", "连接、联结；结合、联合。", "丝绳穿连小饰物，挂在耳边。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["exact-moonscribe", "exact-moonscribe-oracle", "霸主、称霸；古文字又表示月相。", "夜空月光渐盈，执笔者记录月相日期。", "文例示意", "ancient-example"],
+    ["exact-bedside", "exact-bedside-oracle", "殷商；盛大、深切；古义有病痛重之说。", "病人卧床护住腹部，照顾者在旁问候。", "文例示意", "ancient-example"],
+    ["exact-finishedrobe", "exact-finishedrobe-oracle", "结束、完成；士卒；去世。", "将缝好的衣服袖口向内折叠，再折整衣身。", "构形示意", "form-and-meaning"],
+    ["exact-endmusic", "exact-endmusic-oracle", "终止、完毕；究竟；竟然。", "琴曲奏至末音，琴师抬手，余音渐止。", "字书义", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-objects.js', [
+    ["exact-kitchenedge", "exact-kitchenedge-oracle", "刀口、锋缘。", "厨刀切过蔬菜，浅色刀缘清楚可见。", "构形示意", "form-and-meaning"],
+    ["exact-paired-bones", "exact-paired-bones-oracle", "聚集、屯驻；艰难；甲骨卜辞用作卜骨计量单位。", "四对经过整理的肩胛骨陆续摆放，表示卜骨计量。", "文例示意", "ancient-example"],
+    ["exact-order-scroll", "exact-order-scroll-oracle", "次第、顺序；第二、次等；停驻。", "三人按先后次序传递一卷公文。", "文例示意", "ancient-example"],
+    ["exact-hearing", "exact-hearing-oracle", "听不到声音；听力缺失。", "铃声响起时听者未转身，另一位人物以手势交流。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-nature.js', [
+    ["variant-depth","variant-depth-oracle","水深；引申为深切、深入。","水边人物把系绳石坠逐渐放入深潭","字义示意","form-and-meaning"],
+    ["variant-daylight","variant-daylight-oracle","白天，从日出到日落之间。","白昼时太阳移过天空，木表在地面的影子随之移动","字义示意","form-and-meaning"],
+    ["mo","moOracle","太阳将落，天色将暗。","夕阳逐渐沉入草木之间","构形","cuhk-mo"]
+  ]);
+
+  group('meaning-scenes-nature.js', [
+    ["variant-dun-vessel","variant-dun-vessel-oracle","敦厚；敦促；古读 duì，是盛黍稷的食器。","揭开青铜敦的器盖，露出热腾腾的谷物","字义示意","form-and-meaning"],
+    ["variant-difficulty","variant-difficulty-oracle","困难、艰难；困苦。","风雨中守望者在鼓旁击鼓示警","构形示意","form-and-meaning"],
+    ["variant-display-goods","variant-display-goods-oracle","陈列、陈设；商铺；放纵；大写数字四。","双手将织席展开，旁边备有低几","文例示意","ancient-example"]
+  ]);
+
+  group('meaning-scenes-nature.js', [
+    ["branch-chou-date","branch-chou-date-oracle","十二地支第二位，用于纪日、纪年等。","手指点选十二个纪日标记中的第二个","纪日示意","ancient-example"],
+    ["branch-hai-date","branch-hai-date-oracle","十二地支第十二位，古可纪日、纪时。","夜色下，纪日标记移向地支循环的最后一位","纪日示意","ancient-example"],
+    ["branch-xu-date","branch-xu-date-oracle","十二地支第十一位，用于纪日、纪年等。","铜鼎旁放置三月纪日示意牌，标出地支第十一位","文例示意","ancient-example"],
+    ["stem-wu-date","stem-wu-date-oracle","十天干第五位，古可纪日及用作祖先庙号。","甲骨旁放置天干纪日标记，手选第五位","文例示意","ancient-example"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["ritual-recommend","ritual-recommend-oracle","荐献、进献；引荐、推荐。","双手捧着盛放供物的器皿，缓缓陈放在祭案上","文例示意","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["dig-earth-caves","dig-earth-caves-oracle","陶土烧成的器物；制陶。古形有俯身掏挖洞穴之说。","阶梯状土山旁，两人俯身挖掘，掏出上下两个土穴","构形示意","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["hui-thread-whorl","hui-thread-whorl-oracle","仁爱、恩惠；给予好处。初文「叀」有纺轮的构形解释。","三股丝线逐渐在纺轮轴上收束，示意惠的初文「叀」","构形示意","whorl-form"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["neck-high", "neck-high-oracle", "高；过甚；古字书亦释人的颈项。", "人物微微仰首，颈部随头部抬起而伸展。", "字书义", "form-and-meaning"],
+    ["stem-calendar", "stem-calendar-oracle", "十天干的第七位，用以纪日、纪年；又指年龄。", "日历示意：书写者依次标记十枚竹签，标出第七位。", "字义示意", "form-and-meaning"],
+    ["big-speaking", "big-speaking-oracle", "古义为大言；又用作国名、朝代名、姓氏。", "一人挥袖向听者大声说话，听者专注聆听。", "字书义", "form-and-meaning"],
+    ["luo-river", "luo-river-oracle", "洛水，古水名；亦用于洛阳、洛邑等地名。", "河流在坡岸和田野间流动，近岸细浪与远处支流相接。", "字义示意", "form-and-meaning"],
+    ["lead-by-hand", "lead-by-hand-oracle", "率领；统帅；主帅。古字亦用于佩巾。", "前行的人回身伸手，引导同伴越过不平的道路。", "字义示意", "form-and-meaning"],
+    ["frontier-village", "frontier-village-oracle", "边郊；边邑；引申为浅陋、鄙陋。", "城墙之外是田地与架空粮仓，农人将收获的谷物运至仓边。", "构形示意", "form-and-meaning"],
+    ["stone-stairs", "stone-stairs-oracle", "台阶、阶梯；引申为级别、次序。", "人物将脚踏在相邻台阶上，由低处逐级向上登台。", "本义", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["sprout-curve", "sprout-curve-oracle", "十天干的第二位；又表示顺序第二。", "嫩芽穿过土层，弯曲的茎慢慢伸出地面。", "字书义示意", "form-and-meaning"],
+    ["coil-cord", "coil-cord-oracle", "自己、自身；天干第六位。古文字构形有屈曲丝绳之说。", "手牵丝绳，将散着的绳索绕成连续曲折的形状。", "构形示意", "form-and-meaning"],
+    ["coiled-serpent", "coiled-serpent-oracle", "十二地支的第六位，巳时为上午九时至十一时。", "一条小蛇沿地面蜿蜒爬行，停下后身体自然盘曲。", "构形示意", "form-and-meaning"],
+    ["stem-nine", "stem-nine-oracle", "天干的第九位；古人又将天干用于先祖的称号。", "人将盛有谷物的铜礼器安放在祭案上，旁边有先祖名的木主。", "文例示意", "form-and-meaning"],
+    ["platform-base", "platform-base-oracle", "天干第三位。古文字形有器物底座、高台等解释。", "器皿缓缓落入有足的木质底座，稳稳放在上方。", "构形示意", "form-and-meaning"],
+    ["wood-chisel", "wood-chisel-oracle", "艰辛、辛辣；天干第八位。早期形有凿形工具之说。", "木工手持凿子处理木料，木屑从木面槽口落下。", "构形示意", "form-and-meaning"],
+    ["stem-cycle-end", "stem-cycle-end-oracle", "天干第十位，又用于纪日、纪年及先祖名号。", "书写者查看先前刻有纹路的骨片，在竹签上记下日次。", "文例示意", "form-and-meaning"],
+    ["utter-word", "utter-word-oracle", "说、称作；常用于引出所说的话。", "侧面人脸张口发声，气息线条由口中轻轻伸出。", "本义", "form-and-meaning"],
+    ["meet-traveler", "meet-traveler-oracle", "相遇、碰上；引申为迎接。", "两位旅人从不同道路走来，走近后停下，彼此招手致意。", "本义", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["above-line", "above-line-oracle", "上方、高处；上升；在尊位者。", "小鸟振翅飞起，最后停在横伸的树枝上方。", "本义", "form-and-meaning"],
+    ["below-line", "below-line-oracle", "下方、低处；下降；后来、在下者。", "水平水面上浮着小舟，游鱼向水下更深处潜游。", "本义", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["two-standing", "two-standing-oracle", "并立；并行；一同；又表示且。", "两人走近，肩并肩正面站立在同一地面。", "本义", "form-and-meaning"],
+    ["earthly-third", "earthly-third-oracle", "地支第三位，用于干支纪年、纪日、纪时；又有敬义。", "依次排列十二地支签，将第三枚寅签从签列取出，与纪日竹签并列。", "字义示意", "form-and-meaning"],
+    ["ritual-seat", "ritual-seat-oracle", "古义屈膝坐；古礼中代先人受祭的活人；后借指遗体。", "身着礼服的人屈膝坐于几上，同席祭品与坐具清楚可见。", "本义", "form-and-meaning"],
+    ["open-birdnet", "open-birdnet-oracle", "鸟网；张网；包括、排列，亦指丝织品。", "飞来的鸟在绳网中部落停，翅膀收拢，网眼轻轻承住鸟身。", "本义", "form-and-meaning"],
+    ["mountain-valley", "mountain-valley-oracle", "山谷，两山之间的低地；引申为水流汇聚之处。", "高低两座山之间形成低狭谷地，细泉沿谷口流出。", "本义", "form-and-meaning"]
+  ]);
+
   function loadScript(path) {
     if (!requests.has(path)) {
       const script = document.createElement('script');

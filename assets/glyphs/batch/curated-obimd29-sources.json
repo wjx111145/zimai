@@ -1,0 +1,145 @@
+{
+  "datasetCommit": "4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+  "datasetHashes": {
+    "data.json": "b504b0d4e7a0126d494c161f5445c5ee4225659ff5e94182685fce35d261aa19",
+    "main.json": "17db8ffebf246571dd004c5ef7c42316e6c6dde74210fbdab466a4067c45de6e",
+    "facsimile.zip": "b1544e34ee1a6a34fc0a83475a227fd2141a67293f795eaa3c52760fedb50b0e",
+    "LICENSE": "e576994f883eb8533005f1547f8805cb66e778784b2f05402b097c4a3bcc7312"
+  },
+  "records": {
+    "ritual-recommend-oracle": {
+      "character": "薦",
+      "period": 0,
+      "sourceRecord": "H35906",
+      "originalPath": "facsimile/h35906.jpg",
+      "group": "InscriptionSentence2",
+      "order": 7,
+      "label": "xdjmj3ywdf",
+      "bbox": [
+        267,
+        42,
+        59,
+        71
+      ],
+      "crop": [
+        263,
+        38,
+        331,
+        117
+      ],
+      "sourceUrl": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "license": "CC-BY-4.0",
+      "facsimile": "archive/obimd/h35906.jpg",
+      "facsimileSha256": "1dee60566761b24d92b22a373afe79d206c77aee15eb1c3e345cfa4883c38821",
+      "rawCrop": "archive/obimd/h35906-jian-crop.png",
+      "rawCropSha256": "184df2818a05dc02d1b427be9cbfc537c6835b722fa47bf08cdd43df82f20e66",
+      "image": "assets/glyphs/batch/ritual-recommend-oracle.svg",
+      "sha256": "c84bf85d44936200410dfeda8e31617c54e2a1528db41f37431fe6661d19bfba",
+      "inkImage": "assets/glyphs/batch/ritual-recommend-oracle.png",
+      "inkSha256": "013bf1244c83f58d7032473f688fdb67437006206725b06c6d38f07460fe7129"
+    },
+    "ritual-recommend-bronze": {
+      "character": "薦",
+      "period": 1,
+      "witnessId": "bronze-33_E8DE",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%96%A6/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ritual-recommend-bronze.svg",
+      "sha256": "5b7df0be9b3441152241c8dfca8b610b2cb88e4655252cb3cf4dbf6e0ea06265",
+      "font": "archive/typography/bronze-32.woff2",
+      "slot": 0,
+      "fontSha256": "f3ecdc80d476f6790fb6620432b12836dabb74c9c725c0aa90e9d854ab96b5a1"
+    },
+    "ritual-recommend-seal": {
+      "character": "薦",
+      "period": 2,
+      "witnessId": "seal-27_85A6",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%96%A6/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ritual-recommend-seal.svg",
+      "sha256": "5dc1c53ec7b76240bd59da5b5a2e0d65d1aaa50f7a4285964a9501a398b04f9d",
+      "font": "archive/typography/seal-28.woff2",
+      "slot": 0,
+      "fontSha256": "a77dfbd1ecbd5317be1d280dacc547b8ea6c61d3402143dd5478fac921c9bd4b"
+    },
+    "ritual-recommend-clerical": {
+      "character": "薦",
+      "period": 3,
+      "witnessId": "clerical-93_E842",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%96%A6/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ritual-recommend-clerical.svg",
+      "sha256": "8b106b6e2fb6034a67856460150faca40a27ce25c1fe9d0b23e61a4c86cac71c",
+      "font": "archive/typography/clerical-44.woff2",
+      "slot": 3,
+      "fontSha256": "8d8b6a6a83d51fd35835625dffcb2a3a263252512c1a4331aff7171a562dcd3e"
+    },
+    "dig-earth-caves-oracle": {
+      "character": "陶",
+      "period": 0,
+      "sourceRecord": "H5788",
+      "originalPath": "facsimile/h05788.jpg",
+      "group": "InscriptionSentence1",
+      "order": 2,
+      "label": "du1603bntk",
+      "bbox": [
+        373,
+        477,
+        73,
+        187
+      ],
+      "crop": [
+        369,
+        473,
+        450,
+        668
+      ],
+      "sourceUrl": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "license": "CC-BY-4.0",
+      "facsimile": "archive/obimd/h05788.jpg",
+      "facsimileSha256": "71a0f2b455ab1c433345e422fb255d1b54d6c033c94d3e3d39048e5332e1573e",
+      "rawCrop": "archive/obimd/h05788-tao-crop.png",
+      "rawCropSha256": "9472650af5c6cea5a8a67f3bf7cb794fea25a6a423688f6bb94be08c17962d98",
+      "image": "assets/glyphs/batch/dig-earth-caves-oracle.svg",
+      "sha256": "f8fd5187af777c36066f0579acabf15c328ff70f4a9d970c28c8513cf2a776d2",
+      "inkImage": "assets/glyphs/batch/dig-earth-caves-oracle.png",
+      "inkSha256": "ce5a2efd337840bde9f68889c50a1d7571397c5ddeca9e58febcc77a0347806f"
+    },
+    "dig-earth-caves-bronze": {
+      "character": "陶",
+      "period": 1,
+      "witnessId": "bronze-34_E461",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%99%B6/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/dig-earth-caves-bronze.svg",
+      "sha256": "a16c16ce035d89a07ebb941129a86551d6fd32e4028f29a1b736c16da9c1292c",
+      "font": "archive/typography/bronze-9.woff2",
+      "slot": 0,
+      "fontSha256": "742f0467d0ef0b390b506a115a00a42e8b71405fa280777c816f56a717ded105"
+    },
+    "dig-earth-caves-seal": {
+      "character": "陶",
+      "period": 2,
+      "witnessId": "seal-27_9676",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%99%B6/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/dig-earth-caves-seal.svg",
+      "sha256": "7ef03b0c6003308fb82b9ae4a55aa039a1561b49664c0a082111a79cd6559036",
+      "font": "archive/typography/seal-4.woff2",
+      "slot": 0,
+      "fontSha256": "e08d46e5afe101691f55c5a0fe1d574a8adf876bc2247dfced85934765349465"
+    },
+    "dig-earth-caves-clerical": {
+      "character": "陶",
+      "period": 3,
+      "witnessId": "clerical-94_EB20",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%99%B6/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/dig-earth-caves-clerical.svg",
+      "sha256": "acee8eae4fab00a2908bcf9dd6cf082c00ce3389b5d4684f2c56fa3f8d927633",
+      "font": "archive/typography/clerical-12.woff2",
+      "slot": 2,
+      "fontSha256": "1c59cd4d09c603a961e66c4efcb21580f6d44bc563c932ffb345ad0159417cd9"
+    }
+  }
+}

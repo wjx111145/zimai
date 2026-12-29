@@ -34,7 +34,7 @@ window.ANCIENT_ENTRIES = [
         title: "落日入草木",
         phase: "构形",
         description: "一些甲骨字例把「日」放在草木之间，让人联想到天色渐暗的傍晚。",
-        visual: "sunset",
+        visual: "meaning-scene",
         evidence: "构形示意据甲骨文的「日」和草木部件。",
         sourceIds: ["cuhk-mo", "shuowen-mo"]
       },
@@ -56,6 +56,8 @@ window.ANCIENT_ENTRIES = [
         description: "金文多见「日」在草木间的结构。散氏盘铭文里的这个「莫」借作「墓」，出现在一段记述地界的文字里。",
         glyph: "moBronze",
         visual: "character",
+        compareWith: "moOracle",
+        compareCaption: "甲骨文与金文字形实例对照",
         evidence: "散氏盘，《殷周金文集成》10176。",
         sourceIds: ["cuhk-mo", "npm-san"]
       },
@@ -66,6 +68,8 @@ window.ANCIENT_ENTRIES = [
         description: "《说文解字》把「莫」收在茻部，用「日且冥也」解释它，也就是太阳将落、天色将暗。",
         glyph: "moSeal",
         visual: "character",
+        compareWith: "moBronze",
+        compareCaption: "金文与小篆字形实例对照",
         evidence: "《说文解字》卷一茻部。",
         sourceIds: ["shuowen-mo", "cuhk-mo"]
       },
@@ -100602,6 +100606,14905 @@ window.ANCIENT_ENTRIES.push(
       "label": "西漢 · 春秋事語42",
       "url": "https://www.zdic.net/hans/%F0%A0%85%9E/lishu",
       "note": "中研院小學堂字形资料 · 西漢 · 春秋事語42 · 字形 92_E658；識印固定版本字体轮廓（clerical-55.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-westnest",
+  "title": "西",
+  "pinyin": "xī",
+  "shortGloss": "西方；早期有鸟巢及鸟归巢的解释。",
+  "summary": "甲骨字形有鸟巢形的一系，后来用来表示西方。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "西方；早期有鸟巢及鸟归巢的解释。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "夕阳在西，鸟儿回巢栖息。",
+      "frame": 4,
+      "highlight": "日在西方而鳥棲",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "西",
+    "xī",
+    "㢴"
+  ],
+  "parts": [
+    "巢状形"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-westnest-oracle",
+    "variant-westnest-bronze",
+    "variant-westnest-seal",
+    "variant-westnest-clerical"
+  ],
+  "materialIds": [
+    "《说文解字·西部》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-westnest-oracle",
+      "title": "甲骨文里的「西」",
+      "phase": "构形",
+      "description": "甲骨字例有竖长的外廓与内格，形似编结的巢。",
+      "visual": "character",
+      "glyph": "variant-westnest-oracle",
+      "evidence": "拾5.7歷組 合33093 歷組 · 合33093",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-westnest-oracle",
+        "ratio": 0.3673,
+        "boxes": [
+          {
+            "label": "上端系状笔画",
+            "x": 22,
+            "y": 0,
+            "w": 56,
+            "h": 33
+          },
+          {
+            "label": "网格状巢体",
+            "x": 0,
+            "y": 33,
+            "w": 100,
+            "h": 67
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-westnest-bronze",
+      "title": "金文里的「西」",
+      "phase": "字形",
+      "description": "秦公簋字例呈近圆的交织形。",
+      "visual": "character",
+      "glyph": "variant-westnest-bronze",
+      "evidence": "春秋中期 · 秦公簋 · 集成4315",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-westnest-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-westnest-seal",
+      "title": "小篆里的「西」",
+      "phase": "字形",
+      "description": "《说文》正篆把上部和交织网格分写。",
+      "visual": "character",
+      "glyph": "variant-westnest-seal",
+      "evidence": "說文‧西部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-westnest-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-westnest-clerical",
+      "title": "隶书里的「西」",
+      "phase": "字形",
+      "description": "华山庙碑中外轮廓和内线趋于平直。",
+      "visual": "character",
+      "glyph": "variant-westnest-clerical",
+      "evidence": "東漢 · 華山廟碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-westnest-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「西」",
+      "phase": "字义",
+      "description": "夕阳在西，鸟儿回巢栖息。",
+      "display": "日在西方而鳥棲",
+      "visual": "text",
+      "highlightChar": "西",
+      "evidence": "《说文解字·西部》",
+      "citations": [
+        {
+          "label": "《说文解字·西部》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "日在西方而鳥棲",
+      "citation": "《说文解字·西部》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "日在西方而鳥棲"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "㢴",
+      "note": "异体字典载明此异体；四书体字例收于该档案归字。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 西",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%A5%BF",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 㢴",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=41024",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《说文解字·西部》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%A5%BF",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "拾5.7歷組 合33093 歷組 · 合33093",
+      "url": "https://www.zdic.net/hans/%E3%A2%B4/jiaguwen",
+      "note": "中研院小學堂字形资料 · 拾5.7歷組 合33093 歷組 · 合33093 · 字形 43_EBD2；識印固定版本字体轮廓（oracle-17.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋中期 · 秦公簋 · 集成4315",
+      "url": "https://www.zdic.net/hans/%E3%A2%B4/jinwen",
+      "note": "中研院小學堂字形资料 · 春秋中期 · 秦公簋 · 集成4315 · 字形 33_EE92；識印固定版本字体轮廓（bronze-18.woff2，slot 7）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧西部",
+      "url": "https://www.zdic.net/hans/%E3%A2%B4/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧西部 · 字形 27_897F；識印固定版本字体轮廓（seal-12.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 華山廟碑",
+      "url": "https://www.zdic.net/hans/%E3%A2%B4/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 華山廟碑 · 字形 93_F3D1；識印固定版本字体轮廓（clerical-26.woff2，slot 2）"
+    }
+  ]
+},
+{
+  "id": "variant-beside",
+  "title": "旁",
+  "pinyin": "páng",
+  "shortGloss": "旁边；广泛；其他。",
+  "summary": "甲骨文字由方形部件与另一部件相合，构形本义尚无定论。早期文献用作方位及旁侧。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "旁边；广泛；其他。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "刘邦正巧从旁边的房舍回来。",
+      "frame": 4,
+      "highlight": "高祖適從旁舍來",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "旁",
+    "páng",
+    "㫄"
+  ],
+  "parts": [
+    "方"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-beside-oracle",
+    "variant-beside-bronze",
+    "variant-beside-seal",
+    "variant-beside-clerical"
+  ],
+  "materialIds": [
+    "《史记·高祖本纪》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-beside-oracle",
+      "title": "甲骨文里的「旁」",
+      "phase": "构形",
+      "description": "甲骨字例上方有独立部件，下方为方形部件。",
+      "visual": "character",
+      "glyph": "variant-beside-oracle",
+      "evidence": "前2.3.2黃組 合36945 黃組 · 合36945",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-beside-oracle",
+        "ratio": 0.351,
+        "boxes": [
+          {
+            "label": "上端部件",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 40
+          },
+          {
+            "label": "下端方形",
+            "x": 17,
+            "y": 51,
+            "w": 78,
+            "h": 49
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-beside-bronze",
+      "title": "金文里的「旁」",
+      "phase": "字形",
+      "description": "者减钟字例的上部与方形部件交接。",
+      "visual": "character",
+      "glyph": "variant-beside-bronze",
+      "evidence": "春秋早期 · 者減鐘 · 集成198",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-beside-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-beside-seal",
+      "title": "小篆里的「旁」",
+      "phase": "字形",
+      "description": "《说文》篆体横画增多，包覆下部的方形。",
+      "visual": "character",
+      "glyph": "variant-beside-seal",
+      "evidence": "說文‧上部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-beside-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-beside-clerical",
+      "title": "隶书里的「旁」",
+      "phase": "字形",
+      "description": "马王堆老子乙本字例横画舒展，接近今字。",
+      "visual": "character",
+      "glyph": "variant-beside-clerical",
+      "evidence": "西漢 · 老子乙231下",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-beside-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「旁」",
+      "phase": "字义",
+      "description": "刘邦正巧从旁边的房舍回来。",
+      "display": "高祖適從旁舍來",
+      "visual": "text",
+      "highlightChar": "旁",
+      "evidence": "《史记·高祖本纪》",
+      "citations": [
+        {
+          "label": "《史记·高祖本纪》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "高祖適從旁舍來",
+      "citation": "《史记·高祖本纪》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "高祖適從旁舍來"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "㫄",
+      "note": "异体字典载明此异体；四书体字例收于该档案归字。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 旁",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%97%81",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 㫄",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=19375",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《史记·高祖本纪》",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=A01762",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前2.3.2黃組 合36945 黃組 · 合36945",
+      "url": "https://www.zdic.net/hans/%E3%AB%84/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前2.3.2黃組 合36945 黃組 · 合36945 · 字形 41_E08C；識印固定版本字体轮廓（oracle-17.woff2，slot 3）"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋早期 · 者減鐘 · 集成198",
+      "url": "https://www.zdic.net/hans/%E3%AB%84/jinwen",
+      "note": "中研院小學堂字形资料 · 春秋早期 · 者減鐘 · 集成198 · 字形 35_E0CC；識印固定版本字体轮廓（bronze-19.woff2，slot 5）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧上部",
+      "url": "https://www.zdic.net/hans/%E3%AB%84/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧上部 · 字形 27_65C1；識印固定版本字体轮廓（seal-12.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子乙231下",
+      "url": "https://www.zdic.net/hans/%E3%AB%84/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子乙231下 · 字形 91_E072；識印固定版本字体轮廓（clerical-26.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-pairbags",
+  "title": "曹",
+  "pinyin": "cáo",
+  "shortGloss": "同类；成组；古国名；姓。",
+  "summary": "甲骨文有两只袋状的东形，有学者释为成双、成对，后引申同辈和群组。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "同类；成组；古国名；姓。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "分成两组，齐头并进。",
+      "frame": 4,
+      "highlight": "分曹並進",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "曹",
+    "cáo",
+    "𣍘"
+  ],
+  "parts": [
+    "東",
+    "口"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-pairbags-oracle",
+    "variant-pairbags-bronze",
+    "variant-pairbags-seal",
+    "variant-pairbags-clerical"
+  ],
+  "materialIds": [
+    "《楚辞·招魂》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-pairbags-oracle",
+      "title": "甲骨文里的「曹」",
+      "phase": "构形",
+      "description": "甲骨字例上方是两个东形，下方为口形。",
+      "visual": "character",
+      "glyph": "variant-pairbags-oracle",
+      "evidence": "前2.5.5黃組 合36828 黃組 · 合36828",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-pairbags-oracle",
+        "ratio": 0.6222,
+        "boxes": [
+          {
+            "label": "两只袋状部件",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 77
+          },
+          {
+            "label": "下部口形",
+            "x": 10,
+            "y": 81,
+            "w": 80,
+            "h": 19
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-pairbags-bronze",
+      "title": "金文里的「曹」",
+      "phase": "字形",
+      "description": "七年趞曹鼎字例两袋并列，下部口内有短笔。",
+      "visual": "character",
+      "glyph": "variant-pairbags-bronze",
+      "evidence": "西周中期 · 七年趞曹鼎 · 集成2783",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-pairbags-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-pairbags-seal",
+      "title": "小篆里的「曹」",
+      "phase": "字形",
+      "description": "《说文》曰部正篆下方成为曰形。",
+      "visual": "character",
+      "glyph": "variant-pairbags-seal",
+      "evidence": "說文‧曰部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-pairbags-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-pairbags-clerical",
+      "title": "隶书里的「曹」",
+      "phase": "字形",
+      "description": "曹全碑所见两侧部件方整，隶笔舒展。",
+      "visual": "character",
+      "glyph": "variant-pairbags-clerical",
+      "evidence": "東漢 · 曹全碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-pairbags-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「曹」",
+      "phase": "字义",
+      "description": "分成两组，齐头并进。",
+      "display": "分曹並進",
+      "visual": "text",
+      "highlightChar": "曹",
+      "evidence": "《楚辞·招魂》",
+      "citations": [
+        {
+          "label": "《楚辞·招魂》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "分曹並進",
+      "citation": "《楚辞·招魂》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "分曹並進"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𣍘",
+      "note": "异体字典载明此异体；四书体字例收于该档案归字。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 曹",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9B%B9",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𣍘",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=20299",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《楚辞·招魂》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9B%B9",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前2.5.5黃組 合36828 黃組 · 合36828",
+      "url": "https://www.zdic.net/hans/%F0%A3%8D%98/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前2.5.5黃組 合36828 黃組 · 合36828 · 字形 42_E39E；識印固定版本字体轮廓（oracle-34.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 七年趞曹鼎 · 集成2783",
+      "url": "https://www.zdic.net/hans/%F0%A3%8D%98/jinwen",
+      "note": "中研院小學堂字形资料 · 西周中期 · 七年趞曹鼎 · 集成2783 · 字形 32_E30F；識印固定版本字体轮廓（bronze-43.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧曰部",
+      "url": "https://www.zdic.net/hans/%F0%A3%8D%98/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧曰部 · 字形 27_66F9；識印固定版本字体轮廓（seal-39.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 曹全碑",
+      "url": "https://www.zdic.net/hans/%F0%A3%8D%98/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 曹全碑 · 字形 92_E1ED；識印固定版本字体轮廓（clerical-58.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "variant-migrate",
+  "title": "徙",
+  "pinyin": "xǐ",
+  "shortGloss": "迁移；搬迁；调任。",
+  "summary": "甲骨文及早期金文常用行走、足形部件；徙表示移动、迁徙。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "迁移；搬迁；调任。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "调换官职、迁任。",
+      "frame": 4,
+      "highlight": "徙官",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "徙",
+    "xǐ",
+    "𨑭"
+  ],
+  "parts": [
+    "止",
+    "彳"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-migrate-oracle",
+    "variant-migrate-bronze",
+    "variant-migrate-seal",
+    "variant-migrate-clerical"
+  ],
+  "materialIds": [
+    "《睡虎地秦简·日书甲种》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-migrate-oracle",
+      "title": "甲骨文里的「徙」",
+      "phase": "构形",
+      "description": "两枚足形上下相续，表示行走。",
+      "visual": "character",
+      "glyph": "variant-migrate-oracle",
+      "evidence": "鐵22.2賓組 合19249 賓組 · 合19249",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-migrate-oracle",
+        "ratio": 0.2527,
+        "boxes": [
+          {
+            "label": "上部足形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 45
+          },
+          {
+            "label": "下部足形",
+            "x": 0,
+            "y": 54,
+            "w": 92,
+            "h": 46
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-migrate-bronze",
+      "title": "金文里的「徙」",
+      "phase": "字形",
+      "description": "金文字例有行走部件和足形部件。",
+      "visual": "character",
+      "glyph": "variant-migrate-bronze",
+      "evidence": "戰國中期 · 陳侯因敦 · 集成4649",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-migrate-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-migrate-seal",
+      "title": "小篆里的「徙」",
+      "phase": "字形",
+      "description": "小篆写作𨑭，从辵从止。",
+      "visual": "character",
+      "glyph": "variant-migrate-seal",
+      "evidence": "說文‧辵部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-migrate-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-migrate-clerical",
+      "title": "隶书里的「徙」",
+      "phase": "字形",
+      "description": "石门颂隶书笔画舒展，呈现隶变后的徙。",
+      "visual": "character",
+      "glyph": "variant-migrate-clerical",
+      "evidence": "東漢 · 石門頌",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-migrate-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「徙」",
+      "phase": "字义",
+      "description": "调换官职、迁任。",
+      "display": "徙官",
+      "visual": "text",
+      "highlightChar": "徙",
+      "evidence": "《睡虎地秦简·日书甲种》",
+      "citations": [
+        {
+          "label": "《睡虎地秦简·日书甲种》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "徙官",
+      "citation": "《睡虎地秦简·日书甲种》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "徙官"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𨑭",
+      "note": "异体字典载明此异体；四书体字例收于该档案归字。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 徙",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BE%99",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𨑭",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=14316",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《睡虎地秦简·日书甲种》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BE%99",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵22.2賓組 合19249 賓組 · 合19249",
+      "url": "https://www.zdic.net/hans/%F0%A8%91%AD/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵22.2賓組 合19249 賓組 · 合19249 · 字形 41_E7D2；識印固定版本字体轮廓（oracle-36.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國中期 · 陳侯因敦 · 集成4649",
+      "url": "https://www.zdic.net/hans/%F0%A8%91%AD/jinwen",
+      "note": "中研院小學堂字形资料 · 戰國中期 · 陳侯因敦 · 集成4649 · 字形 31_F253；識印固定版本字体轮廓（bronze-47.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧辵部",
+      "url": "https://www.zdic.net/hans/%F0%A8%91%AD/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧辵部 · 字形 27_5F99；識印固定版本字体轮廓（seal-44.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 石門頌",
+      "url": "https://www.zdic.net/hans/%F0%A8%91%AD/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 石門頌 · 字形 91_E97D；識印固定版本字体轮廓（clerical-62.woff2，slot 2）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-discontinue",
+  "title": "替",
+  "pinyin": "tì",
+  "shortGloss": "废除；停止；替代。",
+  "summary": "古文字有两人站立而位置高低不同的形体，学者据合32892释为替。《说文》以一偏下释废除。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "废除；停止；替代。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "不敢废弃上天的命令。",
+      "frame": 4,
+      "highlight": "不敢替上帝命",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "替",
+    "tì",
+    "𤾕"
+  ],
+  "parts": [
+    "立"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-discontinue-oracle",
+    "variant-discontinue-bronze",
+    "variant-discontinue-seal",
+    "variant-discontinue-clerical"
+  ],
+  "materialIds": [
+    "《尚书·大诰》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-discontinue-oracle",
+      "title": "甲骨文里的「替」",
+      "phase": "构形",
+      "description": "合32892两人形位置参差，一低一高。",
+      "visual": "character",
+      "glyph": "variant-discontinue-oracle",
+      "evidence": "零45歷組 合32892 歷組 · 合32892",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-discontinue-oracle",
+        "ratio": 0.7901,
+        "boxes": [
+          {
+            "label": "偏低人形",
+            "x": 0,
+            "y": 20,
+            "w": 50,
+            "h": 80
+          },
+          {
+            "label": "偏高人形",
+            "x": 51,
+            "y": 0,
+            "w": 49,
+            "h": 85
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-discontinue-bronze",
+      "title": "金文里的「替」",
+      "phase": "字形",
+      "description": "中山王鼎的两个人形一低一高，与甲骨构形相近。",
+      "visual": "character",
+      "glyph": "variant-discontinue-bronze",
+      "evidence": "戰國晚期 · 中山王昔鼎 · 集成2840",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-discontinue-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-discontinue-seal",
+      "title": "小篆里的「替」",
+      "phase": "字形",
+      "description": "《说文》並部篆字在两立形下增加形声部件。",
+      "visual": "character",
+      "glyph": "variant-discontinue-seal",
+      "evidence": "說文‧並部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-discontinue-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-discontinue-clerical",
+      "title": "隶书里的「替」",
+      "phase": "字形",
+      "description": "杨震碑隶书上部和下部写为平展的笔画。",
+      "visual": "character",
+      "glyph": "variant-discontinue-clerical",
+      "evidence": "東漢 · 楊震碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-discontinue-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「替」",
+      "phase": "字义",
+      "description": "不敢废弃上天的命令。",
+      "display": "不敢替上帝命",
+      "visual": "text",
+      "highlightChar": "替",
+      "evidence": "《尚书·大诰》",
+      "citations": [
+        {
+          "label": "《尚书·大诰》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "不敢替上帝命",
+      "citation": "《尚书·大诰》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "不敢替上帝命"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𤾕",
+      "note": "异体字典载明此异体；四书体字例收于该档案归字。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 替",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9B%BF",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𤾕",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=20340",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《尚书·大诰》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9B%BF",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "杨怀源、孙银琼《释甲骨文中的“去”》",
+      "url": "https://fdgwz.org.cn/Web/Show/2150",
+      "note": "明确列举合32892释替。"
+    },
+    {
+      "id": "witness-0",
+      "label": "零45歷組 合32892 歷組 · 合32892",
+      "url": "https://www.zdic.net/hans/%F0%A4%BE%95/jiaguwen",
+      "note": "中研院小學堂字形资料 · 零45歷組 合32892 歷組 · 合32892 · 字形 43_E7BA；識印固定版本字体轮廓（oracle-35.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國晚期 · 中山王昔鼎 · 集成2840",
+      "url": "https://www.zdic.net/hans/%F0%A4%BE%95/jinwen",
+      "note": "中研院小學堂字形资料 · 戰國晚期 · 中山王昔鼎 · 集成2840 · 字形 33_EB41；識印固定版本字体轮廓（bronze-45.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧並部",
+      "url": "https://www.zdic.net/hans/%F0%A4%BE%95/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧並部 · 字形 27_66FF；識印固定版本字体轮廓（seal-41.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 楊震碑",
+      "url": "https://www.zdic.net/hans/%F0%A4%BE%95/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 楊震碑 · 字形 93_EC2B；識印固定版本字体轮廓（clerical-60.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-yu-pipes",
+  "title": "于",
+  "pinyin": "yú",
+  "shortGloss": "在；向；往。早期构形有竽管或吁气之说。",
+  "summary": "甲金文有两横与曲长笔，有学者联系管乐器竽，也有学者解释为吹气。古文常用来引介时间、处所、对象。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "在；向；往。早期构形有竽管或吁气之说。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "在山涧之中。",
+      "frame": 4,
+      "highlight": "于澗之中",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "于",
+    "yú"
+  ],
+  "parts": [
+    "丂",
+    "一"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-yu-pipes-oracle",
+    "variant-yu-pipes-bronze",
+    "variant-yu-pipes-seal",
+    "variant-yu-pipes-clerical"
+  ],
+  "materialIds": [
+    "《诗经·召南·采蘩》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-yu-pipes-oracle",
+      "title": "甲骨文里的「于」",
+      "phase": "构形",
+      "description": "甲骨字例有两横与弯长的中笔。",
+      "visual": "character",
+      "glyph": "variant-yu-pipes-oracle",
+      "evidence": "前1.43.4 賓組 · 合2619",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-yu-pipes-oracle",
+        "ratio": 0.4791,
+        "boxes": [
+          {
+            "label": "两道横画",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 46
+          },
+          {
+            "label": "弯曲的长笔",
+            "x": 42,
+            "y": 40,
+            "w": 54,
+            "h": 60
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-yu-pipes-bronze",
+      "title": "金文里的「于」",
+      "phase": "字形",
+      "description": "王子午鼎字例线条纤细，长笔弯曲并见装饰。",
+      "visual": "character",
+      "glyph": "variant-yu-pipes-bronze",
+      "evidence": "春秋晚期 · 王子午鼎 · 集成2811",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-yu-pipes-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-yu-pipes-seal",
+      "title": "小篆里的「于」",
+      "phase": "字形",
+      "description": "《说文》于古字写作亏，长笔曲折。",
+      "visual": "character",
+      "glyph": "variant-yu-pipes-seal",
+      "evidence": "說文‧于部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-yu-pipes-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-yu-pipes-clerical",
+      "title": "隶书里的「于」",
+      "phase": "字形",
+      "description": "纵横家书中字形逐渐隶化。",
+      "visual": "character",
+      "glyph": "variant-yu-pipes-clerical",
+      "evidence": "西漢 · 縱橫家書142",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-yu-pipes-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「于」",
+      "phase": "字义",
+      "description": "在山涧之中。",
+      "display": "于澗之中",
+      "visual": "text",
+      "highlightChar": "于",
+      "evidence": "《诗经·召南·采蘩》",
+      "citations": [
+        {
+          "label": "《诗经·召南·采蘩》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "于澗之中",
+      "citation": "《诗经·召南·采蘩》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "于澗之中"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "亏（于古字）",
+      "archiveHead": "亏",
+      "note": "《说文》中的于写作亏；今简体亏也用来对应虧。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 于",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BA%8E",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 亏",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=566",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《诗经·召南·采蘩》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BA%8E",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前1.43.4 賓組 · 合2619",
+      "url": "https://www.zdic.net/hans/%E4%BA%8F/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前1.43.4 賓組 · 合2619 · 字形 42_E47F；識印固定版本字体轮廓（oracle-4.woff2，slot 4）"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋晚期 · 王子午鼎 · 集成2811",
+      "url": "https://www.zdic.net/hans/%E4%BA%8F/jinwen",
+      "note": "中研院小學堂字形资料 · 春秋晚期 · 王子午鼎 · 集成2811 · 字形 32_E3C7；識印固定版本字体轮廓（bronze-5.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧于部",
+      "url": "https://www.zdic.net/hans/%E4%BA%8F/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧于部 · 字形 27_4E8E；識印固定版本字体轮廓（seal-2.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 縱橫家書142",
+      "url": "https://www.zdic.net/hans/%E4%BA%8F/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 縱橫家書142 · 字形 92_E255；識印固定版本字体轮廓（clerical-7.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "variant-covenant",
+  "title": "盟",
+  "pinyin": "méng",
+  "shortGloss": "立盟誓；结盟；盟约。",
+  "summary": "甲骨文字从皿与囧形，金文有从朙的形体。古代盟誓有以器皿盛血立誓的仪式，字形与盟誓有关。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "立盟誓；结盟；盟约。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "诸国为消除疑虑而订立盟约。",
+      "frame": 4,
+      "highlight": "國有疑則盟",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "盟",
+    "méng",
+    "𧖸"
+  ],
+  "parts": [
+    "囧",
+    "皿"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-covenant-oracle",
+    "variant-covenant-bronze",
+    "variant-covenant-seal",
+    "variant-covenant-clerical"
+  ],
+  "materialIds": [
+    "《说文解字·囧部》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-covenant-oracle",
+      "title": "甲骨文里的「盟」",
+      "phase": "构形",
+      "description": "甲骨字例可分上方圈状部件和下方有足器形。",
+      "visual": "character",
+      "glyph": "variant-covenant-oracle",
+      "evidence": "甲2363 合21250 · 合21250",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-covenant-oracle",
+        "ratio": 0.8701,
+        "boxes": [
+          {
+            "label": "上部囧形",
+            "x": 5,
+            "y": 0,
+            "w": 90,
+            "h": 52
+          },
+          {
+            "label": "下部皿形",
+            "x": 0,
+            "y": 53,
+            "w": 100,
+            "h": 47
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-covenant-bronze",
+      "title": "金文里的「盟」",
+      "phase": "字形",
+      "description": "周公簋字例器形更高，口缘向上伸展。",
+      "visual": "character",
+      "glyph": "variant-covenant-bronze",
+      "evidence": "西周早期 · 作周公簋 · 集成4241",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-covenant-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-covenant-seal",
+      "title": "小篆里的「盟」",
+      "phase": "字形",
+      "description": "《说文》囧部正篆上部写作囧，下有器形。",
+      "visual": "character",
+      "glyph": "variant-covenant-seal",
+      "evidence": "說文‧囧部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-covenant-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-covenant-clerical",
+      "title": "隶书里的「盟」",
+      "phase": "字形",
+      "description": "熹平石经春秋僖公二十八年字例呈现明、皿组合。",
+      "visual": "character",
+      "glyph": "variant-covenant-clerical",
+      "evidence": "東漢 · 熹.春秋.僖廿八年",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-covenant-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「盟」",
+      "phase": "字义",
+      "description": "诸国为消除疑虑而订立盟约。",
+      "display": "國有疑則盟",
+      "visual": "text",
+      "highlightChar": "盟",
+      "evidence": "《说文解字·囧部》",
+      "citations": [
+        {
+          "label": "《说文解字·囧部》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "國有疑則盟",
+      "citation": "《说文解字·囧部》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "國有疑則盟"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𧖸",
+      "note": "异体字典载明此异体；四书体字例收于该档案归字。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 盟",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9B%9F",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𧖸",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=29482",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《说文解字·囧部》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9B%9F",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲2363 合21250 · 合21250",
+      "url": "https://www.zdic.net/hans/%F0%A7%96%B8/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲2363 合21250 · 合21250 · 字形 42_EF1C；識印固定版本字体轮廓（oracle-36.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 作周公簋 · 集成4241",
+      "url": "https://www.zdic.net/hans/%F0%A7%96%B8/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 作周公簋 · 集成4241 · 字形 32_F0C1；識印固定版本字体轮廓（bronze-46.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧囧部",
+      "url": "https://www.zdic.net/hans/%F0%A7%96%B8/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧囧部 · 字形 27_E5B6；識印固定版本字体轮廓（seal-43.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 熹.春秋.僖廿八年",
+      "url": "https://www.zdic.net/hans/%F0%A7%96%B8/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 熹.春秋.僖廿八年 · 字形 92_EF00；識印固定版本字体轮廓（clerical-61.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "canonical-hidden-vessels",
+  "title": "区",
+  "pinyin": "qū",
+  "shortGloss": "区域；区别；古有收藏、隐匿之义。",
+  "summary": "甲金文有多口形置于围框内，《说文》从匸中藏品解释为藏匿。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "区域；区别；古有收藏、隐匿之义。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "踦区，表示藏匿。",
+      "frame": 4,
+      "highlight": "踦區，藏匿也",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "区",
+    "qū",
+    "區"
+  ],
+  "parts": [
+    "匸",
+    "品"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "canonical-hidden-vessels-oracle",
+    "canonical-hidden-vessels-bronze",
+    "canonical-hidden-vessels-seal",
+    "canonical-hidden-vessels-clerical"
+  ],
+  "materialIds": [
+    "《说文解字·匸部》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-canonical-hidden-vessels-oracle",
+      "title": "甲骨文里的「区」",
+      "phase": "构形",
+      "description": "甲骨字例左下为围框，内部有三个口形。",
+      "visual": "character",
+      "glyph": "canonical-hidden-vessels-oracle",
+      "evidence": "甲584 歷組 · 合34679",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "canonical-hidden-vessels-oracle",
+        "ratio": 0.7939,
+        "boxes": [
+          {
+            "label": "左下围框",
+            "x": 0,
+            "y": 0,
+            "w": 39,
+            "h": 100
+          },
+          {
+            "label": "内部三口形",
+            "x": 40,
+            "y": 0,
+            "w": 60,
+            "h": 78
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-canonical-hidden-vessels-bronze",
+      "title": "金文里的「区」",
+      "phase": "字形",
+      "description": "子禾子釜字例的外围与三个口形相连。",
+      "visual": "character",
+      "glyph": "canonical-hidden-vessels-bronze",
+      "evidence": "戰國 · 子禾子釜 · 集成10374",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "canonical-hidden-vessels-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-canonical-hidden-vessels-seal",
+      "title": "小篆里的「区」",
+      "phase": "字形",
+      "description": "《说文》匸部篆形框内三口排列清楚。",
+      "visual": "character",
+      "glyph": "canonical-hidden-vessels-seal",
+      "evidence": "說文‧匸部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "canonical-hidden-vessels-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-canonical-hidden-vessels-clerical",
+      "title": "隶书里的「区」",
+      "phase": "字形",
+      "description": "张迁碑隶书将围框和口形写成方折。",
+      "visual": "character",
+      "glyph": "canonical-hidden-vessels-clerical",
+      "evidence": "東漢 · 張遷碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "canonical-hidden-vessels-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「区」",
+      "phase": "字义",
+      "description": "踦区，表示藏匿。",
+      "display": "踦區，藏匿也",
+      "visual": "text",
+      "highlightChar": "区",
+      "evidence": "《说文解字·匸部》",
+      "citations": [
+        {
+          "label": "《说文解字·匸部》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "踦區，藏匿也",
+      "citation": "《说文解字·匸部》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "踦區，藏匿也"
+    }
+  ],
+  "relations": [
+    {
+      "type": "繁体",
+      "label": "區",
+      "note": "规范繁体字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 區",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8D%80",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《说文解字·匸部》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8D%80",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲584 歷組 · 合34679",
+      "url": "https://www.zdic.net/hans/%E5%8D%80/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲584 歷組 · 合34679 · 字形 45_E3D9；識印固定版本字体轮廓（oracle-19.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國 · 子禾子釜 · 集成10374",
+      "url": "https://www.zdic.net/hans/%E5%8D%80/jinwen",
+      "note": "中研院小學堂字形资料 · 戰國 · 子禾子釜 · 集成10374 · 字形 33_F553；識印固定版本字体轮廓（bronze-21.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧匸部",
+      "url": "https://www.zdic.net/hans/%E5%8D%80/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧匸部 · 字形 27_5340；識印固定版本字体轮廓（seal-16.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 張遷碑",
+      "url": "https://www.zdic.net/hans/%E5%8D%80/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 張遷碑 · 字形 94_E09D；識印固定版本字体轮廓（clerical-29.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "canonical-resounding-valley",
+  "title": "弘",
+  "pinyin": "hóng",
+  "shortGloss": "广大；扩充、弘扬。早期有声音宏大之义。",
+  "summary": "早期形体从口与弓，《说文》释为弓声，另有声音洪大的解释，后来引申广大。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "广大；扩充、弘扬。早期有声音宏大之义。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "人能够发扬、扩大道义。",
+      "frame": 4,
+      "highlight": "人能弘道",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "弘",
+    "hóng"
+  ],
+  "parts": [
+    "口",
+    "弓"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "canonical-resounding-valley-oracle",
+    "canonical-resounding-valley-bronze",
+    "canonical-resounding-valley-seal",
+    "canonical-resounding-valley-clerical"
+  ],
+  "materialIds": [
+    "《论语·卫灵公》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-canonical-resounding-valley-oracle",
+      "title": "甲骨文里的「弘」",
+      "phase": "构形",
+      "description": "甲骨字例上部为弯曲形，下部为口形。",
+      "visual": "character",
+      "glyph": "canonical-resounding-valley-oracle",
+      "evidence": "乙828 賓組 · 合667",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "canonical-resounding-valley-oracle",
+        "ratio": 0.2993,
+        "boxes": [
+          {
+            "label": "上部弯曲弓形",
+            "x": 0,
+            "y": 0,
+            "w": 85,
+            "h": 68
+          },
+          {
+            "label": "下部口形",
+            "x": 0,
+            "y": 70,
+            "w": 100,
+            "h": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-canonical-resounding-valley-bronze",
+      "title": "金文里的「弘」",
+      "phase": "字形",
+      "description": "弓口作彝鬲字例弯曲形与口形左右布置。",
+      "visual": "character",
+      "glyph": "canonical-resounding-valley-bronze",
+      "evidence": "西周早期 · 弓口作彝鬲 · 集成488",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "canonical-resounding-valley-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-canonical-resounding-valley-seal",
+      "title": "小篆里的「弘」",
+      "phase": "字形",
+      "description": "《说文》弓部小篆的口形简变为厶形。",
+      "visual": "character",
+      "glyph": "canonical-resounding-valley-seal",
+      "evidence": "說文‧弓部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "canonical-resounding-valley-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-canonical-resounding-valley-clerical",
+      "title": "隶书里的「弘」",
+      "phase": "字形",
+      "description": "老子甲本隶书字形弓、厶趋于方折。",
+      "visual": "character",
+      "glyph": "canonical-resounding-valley-clerical",
+      "evidence": "西漢 · 老子甲後345",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "canonical-resounding-valley-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「弘」",
+      "phase": "字义",
+      "description": "人能够发扬、扩大道义。",
+      "display": "人能弘道",
+      "visual": "text",
+      "highlightChar": "弘",
+      "evidence": "《论语·卫灵公》",
+      "citations": [
+        {
+          "label": "《论语·卫灵公》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "人能弘道",
+      "citation": "《论语·卫灵公》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "人能弘道"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 弘",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BC%98",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《论语·卫灵公》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BC%98",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙828 賓組 · 合667",
+      "url": "https://www.zdic.net/hans/%E5%BC%98/jiaguwen",
+      "note": "中研院小學堂字形资料 · 乙828 賓組 · 合667 · 字形 41_E646；識印固定版本字体轮廓（oracle-3.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 弓口作彝鬲 · 集成488",
+      "url": "https://www.zdic.net/hans/%E5%BC%98/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 弓口作彝鬲 · 集成488 · 字形 33_F610；識印固定版本字体轮廓（bronze-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧弓部",
+      "url": "https://www.zdic.net/hans/%E5%BC%98/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧弓部 · 字形 27_5F18；識印固定版本字体轮廓（seal-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子甲後345",
+      "url": "https://www.zdic.net/hans/%E5%BC%98/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子甲後345 · 字形 94_E137；識印固定版本字体轮廓（clerical-4.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "canonical-fine-rain",
+  "title": "蔑",
+  "pinyin": "miè",
+  "shortGloss": "微小；轻视；无。",
+  "summary": "早期构形有表示伐灭的解释；甲骨卜辞还用来表示微小，后来也有轻视之义。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "微小；轻视；无。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "戊午日下了小雨。",
+      "frame": 4,
+      "highlight": "戊午雨蔑",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "蔑",
+    "miè"
+  ],
+  "parts": [
+    "艸",
+    "戈"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "canonical-fine-rain-oracle",
+    "canonical-fine-rain-bronze",
+    "canonical-fine-rain-seal",
+    "canonical-fine-rain-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》24901"
+  ],
+  "frames": [
+    {
+      "id": "glyph-canonical-fine-rain-oracle",
+      "title": "甲骨文里的「蔑」",
+      "phase": "构形",
+      "description": "甲骨字例上部人状形与下部器状笔画相接。",
+      "visual": "character",
+      "glyph": "canonical-fine-rain-oracle",
+      "evidence": "甲883 無名組 · 合30451",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "canonical-fine-rain-oracle",
+        "ratio": 0.3388,
+        "boxes": [
+          {
+            "label": "上部人状形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 59
+          },
+          {
+            "label": "下部器状笔画",
+            "x": 9,
+            "y": 59,
+            "w": 91,
+            "h": 41
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-canonical-fine-rain-bronze",
+      "title": "金文里的「蔑」",
+      "phase": "字形",
+      "description": "御史竞簋字形上部加目状部件，下方有交斜笔画。",
+      "visual": "character",
+      "glyph": "canonical-fine-rain-bronze",
+      "evidence": "西周早期 · 御史競簋 · 集成4135",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "canonical-fine-rain-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-canonical-fine-rain-seal",
+      "title": "小篆里的「蔑」",
+      "phase": "字形",
+      "description": "《说文》正篆写出上部目状形及下部交叉笔画。",
+      "visual": "character",
+      "glyph": "canonical-fine-rain-seal",
+      "evidence": "說文‧𥄕部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "canonical-fine-rain-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-canonical-fine-rain-clerical",
+      "title": "隶书里的「蔑」",
+      "phase": "字形",
+      "description": "张迁碑隶书字形趋于平直，横竖笔分明。",
+      "visual": "character",
+      "glyph": "canonical-fine-rain-clerical",
+      "evidence": "東漢 · 張遷碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "canonical-fine-rain-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「蔑」",
+      "phase": "字义",
+      "description": "戊午日下了小雨。",
+      "display": "戊午雨蔑",
+      "visual": "text",
+      "highlightChar": "蔑",
+      "evidence": "《甲骨文合集》24901",
+      "citations": [
+        {
+          "label": "《甲骨文合集》24901",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "戊午雨蔑",
+      "citation": "《甲骨文合集》24901",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "戊午雨蔑"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 蔑",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%94%91",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》24901",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%94%91",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲883 無名組 · 合30451",
+      "url": "https://www.zdic.net/hans/%E8%94%91/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲883 無名組 · 合30451 · 字形 41_F7DF；識印固定版本字体轮廓（oracle-6.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 御史競簋 · 集成4135",
+      "url": "https://www.zdic.net/hans/%E8%94%91/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 御史競簋 · 集成4135 · 字形 31_F629；識印固定版本字体轮廓（bronze-6.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧𥄕部",
+      "url": "https://www.zdic.net/hans/%E8%94%91/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧𥄕部 · 字形 27_8511；識印固定版本字体轮廓（seal-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 張遷碑",
+      "url": "https://www.zdic.net/hans/%E8%94%91/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 張遷碑 · 字形 91_F4D4；識印固定版本字体轮廓（clerical-8.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-longhair",
+  "title": "长",
+  "pinyin": "cháng / zhǎng",
+  "shortGloss": "长久、长度；长者，年长；生长。",
+  "summary": "甲金文中的长发人形通常释为年长者；长者之义后来引申至长度、长久。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "长久、长度；长者，年长；生长。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "文王和武王开创的长久功业。这里的剌读作烈。",
+      "frame": 4,
+      "highlight": "文武長剌",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "长",
+    "長",
+    "𠑷",
+    "cháng",
+    "zhǎng"
+  ],
+  "parts": [
+    "長",
+    "人"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-longhair-oracle",
+    "variant-longhair-bronze",
+    "variant-longhair-seal",
+    "variant-longhair-clerical"
+  ],
+  "materialIds": [
+    "史墙盘铭文"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-longhair-oracle",
+      "title": "甲骨文里的「长」",
+      "phase": "构形",
+      "description": "甲骨字形可见头顶长发向下延伸，下面呈侧立人形。",
+      "visual": "character",
+      "glyph": "variant-longhair-oracle",
+      "evidence": "後1.19.6 無名組 · 合27641",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-longhair-oracle",
+        "ratio": 0.2917,
+        "boxes": [
+          {
+            "label": "长发",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 40
+          },
+          {
+            "label": "人形",
+            "x": 0,
+            "y": 43,
+            "w": 100,
+            "h": 57
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-longhair-bronze",
+      "title": "金文里的「长」",
+      "phase": "字形",
+      "description": "长子鼎铭文仍可辨出上方长发与下方人形。",
+      "visual": "character",
+      "glyph": "variant-longhair-bronze",
+      "evidence": "西周 · 長子鼎 · 總集01.246",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-longhair-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-longhair-seal",
+      "title": "小篆里的「长」",
+      "phase": "字形",
+      "description": "《说文》长部收古文长，对应后世异体𠑷。",
+      "visual": "character",
+      "glyph": "variant-longhair-seal",
+      "evidence": "說文‧長部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-longhair-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-longhair-clerical",
+      "title": "隶书里的「长」",
+      "phase": "字形",
+      "description": "西汉一号墓竹简244的笔画趋于横平，呈隶书字势。",
+      "visual": "character",
+      "glyph": "variant-longhair-clerical",
+      "evidence": "秦 · 繹山碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-longhair-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「长」",
+      "phase": "字义",
+      "description": "文王和武王开创的长久功业。这里的剌读作烈。",
+      "display": "文武長剌",
+      "visual": "text",
+      "highlightChar": "長",
+      "evidence": "史墙盘铭文",
+      "citations": [
+        {
+          "label": "史墙盘铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "文武長剌",
+      "citation": "史墙盘铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "文武長剌"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𠑷",
+      "note": "教育部异体字典载明此异体；小篆字例收于该档案归字。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "長",
+      "note": "规范繁体字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 長",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%95%B7",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𠑷",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=47882&la=0",
+      "note": "核对异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "史墙盘铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%95%B7",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "後1.19.6 無名組 · 合27641",
+      "url": "https://www.zdic.net/hans/%E9%95%B7/jiaguwen",
+      "note": "中研院小學堂字形资料 · 後1.19.6 無名組 · 合27641 · 字形 43_E211；識印固定版本字体轮廓（oracle-28.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周 · 長子鼎 · 總集01.246",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E7B7",
+      "note": "中研院小學堂字形资料 · 西周 · 長子鼎 · 總集01.246 · 字形 33_E7B7；識印固定版本字体轮廓（bronze-37.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧長部",
+      "url": "https://www.zdic.net/hans/%F0%A0%91%B7/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧長部 · 字形 27_9577；識印固定版本字体轮廓（seal-36.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "秦 · 繹山碑",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E6C4",
+      "note": "中研院小學堂字形资料 · 秦 · 繹山碑 · 字形 93_E6C4；識印固定版本字体轮廓（clerical-51.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-droopinghair",
+  "title": "冉",
+  "pinyin": "rǎn",
+  "shortGloss": "柔弱下垂；冉冉，渐渐；姓。",
+  "summary": "《说文》用毛发柔弱下垂解释冉；早期金文的初义仍待厘清。冉冉后来形容渐进和下垂。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "柔弱下垂；冉冉，渐渐；姓。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "柔嫩的枝条纷纷下垂，叶子轻轻飘落。",
+      "frame": 4,
+      "highlight": "柔條紛冉冉，葉落何翩翩",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "冉",
+    "冄",
+    "rǎn"
+  ],
+  "parts": [
+    "冄"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-droopinghair-oracle",
+    "variant-droopinghair-bronze",
+    "variant-droopinghair-seal",
+    "variant-droopinghair-clerical"
+  ],
+  "materialIds": [
+    "曹植《美女篇》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-droopinghair-oracle",
+      "title": "甲骨文里的「冉」",
+      "phase": "构形",
+      "description": "甲骨文著录字形两边向下分岔，中间围成拱形。",
+      "visual": "character",
+      "glyph": "variant-droopinghair-oracle",
+      "evidence": "合6963 賓間",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-droopinghair-oracle",
+        "ratio": 0.9209,
+        "boxes": [
+          {
+            "label": "上方拱形",
+            "x": 23,
+            "y": 0,
+            "w": 54,
+            "h": 60
+          },
+          {
+            "label": "下垂分支",
+            "x": 0,
+            "y": 62,
+            "w": 100,
+            "h": 38
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-droopinghair-bronze",
+      "title": "金文里的「冉」",
+      "phase": "字形",
+      "description": "冉鉦鋮铭文左右分枝明显，整体近于相对的两组垂线。",
+      "visual": "character",
+      "glyph": "variant-droopinghair-bronze",
+      "evidence": "戰國早期 · 冉鉦鋮 · 集成428",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-droopinghair-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-droopinghair-seal",
+      "title": "小篆里的「冉」",
+      "phase": "字形",
+      "description": "《说文》冄部的篆形为异体冄，两侧短笔顺着长竖排列。",
+      "visual": "character",
+      "glyph": "variant-droopinghair-seal",
+      "evidence": "說文‧冉部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-droopinghair-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-droopinghair-clerical",
+      "title": "隶书里的「冉」",
+      "phase": "字形",
+      "description": "马王堆《老子乙本卷前古佚书》90下的字形笔画趋于隶化。",
+      "visual": "character",
+      "glyph": "variant-droopinghair-clerical",
+      "evidence": "西漢 · 老子乙前90下",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-droopinghair-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「冉」",
+      "phase": "字义",
+      "description": "柔嫩的枝条纷纷下垂，叶子轻轻飘落。",
+      "display": "柔條紛冉冉，葉落何翩翩",
+      "visual": "text",
+      "highlightChar": "冉",
+      "evidence": "曹植《美女篇》",
+      "citations": [
+        {
+          "label": "曹植《美女篇》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "柔條紛冉冉，葉落何翩翩",
+      "citation": "曹植《美女篇》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "柔條紛冉冉，葉落何翩翩"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "冄",
+      "note": "教育部异体字典载明此异体；小篆字例收于该档案归字。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 冉",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%86%89",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 冄",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=2915&la=0",
+      "note": "核对异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "曹植《美女篇》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%86%89",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "合6963 賓間",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=44.E2C4",
+      "note": "中研院小學堂字形资料 · 合6963 賓間 · 字形 44_E2C4；識印固定版本字体轮廓（oracle-7.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國早期 · 冉鉦鋮 · 集成428",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E7F2",
+      "note": "中研院小學堂字形资料 · 戰國早期 · 冉鉦鋮 · 集成428 · 字形 33_E7F2；識印固定版本字体轮廓（bronze-7.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧冉部",
+      "url": "https://www.zdic.net/hans/%E5%86%84/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧冉部 · 字形 27_5189；識印固定版本字体轮廓（seal-16.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子乙前90下",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E6F3",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子乙前90下 · 字形 93_E6F3；識印固定版本字体轮廓（clerical-10.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-eyeinspect",
+  "title": "省",
+  "pinyin": "xǐng / shěng",
+  "shortGloss": "察看、反省；节省或省去；行政区域。",
+  "summary": "甲金文从屮、目，早期字形后来分化为眚与省。《说文》释省为视，引申为省察、探望、减省。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "察看、反省；节省或省去；行政区域。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "王巡视文王、武王相关的功业；这里的省是巡察之意。",
+      "frame": 4,
+      "highlight": "王肈遹省文武",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "省",
+    "𡮀",
+    "xǐng",
+    "shěng"
+  ],
+  "parts": [
+    "屮",
+    "目"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-eyeinspect-oracle",
+    "variant-eyeinspect-bronze",
+    "variant-eyeinspect-seal",
+    "variant-eyeinspect-clerical"
+  ],
+  "materialIds": [
+    "宗周钟铭文"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-eyeinspect-oracle",
+      "title": "甲骨文里的「省」",
+      "phase": "构形",
+      "description": "甲骨字形上方屮形，下方为横置目形；早期亦有目疾本义的解释。",
+      "visual": "character",
+      "glyph": "variant-eyeinspect-oracle",
+      "evidence": "甲5",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-eyeinspect-oracle",
+        "ratio": 0.8268,
+        "boxes": [
+          {
+            "label": "屮形",
+            "x": 23,
+            "y": 0,
+            "w": 48,
+            "h": 57
+          },
+          {
+            "label": "目形",
+            "x": 0,
+            "y": 59,
+            "w": 100,
+            "h": 41
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-eyeinspect-bronze",
+      "title": "金文里的「省」",
+      "phase": "字形",
+      "description": "集成2721的西周鼎字形保留了屮、目的基本结构，旁有附笔。",
+      "visual": "character",
+      "glyph": "variant-eyeinspect-bronze",
+      "evidence": "西周中期 · 禹殳鼎 · 集成2721",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-eyeinspect-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-eyeinspect-seal",
+      "title": "小篆里的「省」",
+      "phase": "字形",
+      "description": "《说文》眉部收古文𡮀，形体与省察的省相对应。",
+      "visual": "character",
+      "glyph": "variant-eyeinspect-seal",
+      "evidence": "說文‧眉部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-eyeinspect-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-eyeinspect-clerical",
+      "title": "隶书里的「省」",
+      "phase": "字形",
+      "description": "西汉元始鈁的省上下布局规整，下部目形接近后世隶书。",
+      "visual": "character",
+      "glyph": "variant-eyeinspect-clerical",
+      "evidence": "西漢 · 元始鈁",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-eyeinspect-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「省」",
+      "phase": "字义",
+      "description": "王巡视文王、武王相关的功业；这里的省是巡察之意。",
+      "display": "王肈遹省文武",
+      "visual": "text",
+      "highlightChar": "省",
+      "evidence": "宗周钟铭文",
+      "citations": [
+        {
+          "label": "宗周钟铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "王肈遹省文武",
+      "citation": "宗周钟铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "王肈遹省文武"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𡮀",
+      "note": "教育部异体字典载明此异体；小篆字例收于该档案归字。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 省",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9C%81",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𡮀",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=29624&q=1",
+      "note": "核对异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "宗周钟铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9C%81",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲5",
+      "url": "https://www.zdic.net/hans/%E7%9C%81/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲5 · 字形 41_F513；識印固定版本字体轮廓（oracle-8.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 禹殳鼎 · 集成2721",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.E9B4",
+      "note": "中研院小學堂字形资料 · 西周中期 · 禹殳鼎 · 集成2721 · 字形 31_E9B4；識印固定版本字体轮廓（bronze-8.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧眉部",
+      "url": "https://www.zdic.net/hans/%F0%A1%AE%80/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧眉部 · 字形 27_7701；識印固定版本字体轮廓（seal-38.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 元始鈁",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F3D3",
+      "note": "中研院小學堂字形资料 · 西漢 · 元始鈁 · 字形 91_F3D3；識印固定版本字体轮廓（clerical-11.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-girdle",
+  "title": "绅",
+  "pinyin": "shēn",
+  "shortGloss": "古代束在腰间的大带；引申指绅士、乡绅。",
+  "summary": "古代的绅是束腰而垂下的大带。《说文》释为大带，从糸申声；其早期字形也有重重束缚的解释。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "古代束在腰间的大带；引申指绅士、乡绅。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "子张将孔子的话写在自己的大带上，时时记取。",
+      "frame": 4,
+      "highlight": "子張書諸紳",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "绅",
+    "紳",
+    "𦁴",
+    "shēn"
+  ],
+  "parts": [
+    "糸",
+    "申"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-girdle-oracle",
+    "variant-girdle-bronze",
+    "variant-girdle-seal",
+    "variant-girdle-clerical"
+  ],
+  "materialIds": [
+    "《论语·卫灵公》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-girdle-oracle",
+      "title": "甲骨文里的「绅」",
+      "phase": "构形",
+      "description": "《说文新证》将英2415反所见字形归入绅的早期形体，解释为束橐之意，并指出此形加田声。",
+      "visual": "character",
+      "glyph": "variant-girdle-oracle",
+      "evidence": "英2415反",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0",
+        "early-reading"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-girdle-oracle",
+        "ratio": 0.3721,
+        "boxes": [
+          {
+            "label": "上部束橐形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 63
+          },
+          {
+            "label": "下部田形",
+            "x": 13,
+            "y": 64,
+            "w": 87,
+            "h": 36
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-girdle-bronze",
+      "title": "金文里的「绅」",
+      "phase": "字形",
+      "description": "蔡侯残鼎盖金文形体繁复，可见多组重叠的束缚形状。",
+      "visual": "character",
+      "glyph": "variant-girdle-bronze",
+      "evidence": "春秋晚期 · 蔡侯殘鼎蓋 · 集成2222",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-girdle-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-girdle-seal",
+      "title": "小篆里的「绅」",
+      "phase": "字形",
+      "description": "《说文》糸部正篆在档案按异体𦁴归字，左糸右申。",
+      "visual": "character",
+      "glyph": "variant-girdle-seal",
+      "evidence": "說文‧糸部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-girdle-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-girdle-clerical",
+      "title": "隶书里的「绅」",
+      "phase": "字形",
+      "description": "东汉曹全碑的绅，左侧为糸旁，右侧申形已隶化。",
+      "visual": "character",
+      "glyph": "variant-girdle-clerical",
+      "evidence": "東漢 · 曹全碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-girdle-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「绅」",
+      "phase": "字义",
+      "description": "子张将孔子的话写在自己的大带上，时时记取。",
+      "display": "子張書諸紳",
+      "visual": "text",
+      "highlightChar": "紳",
+      "evidence": "《论语·卫灵公》",
+      "citations": [
+        {
+          "label": "《论语·卫灵公》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "子張書諸紳",
+      "citation": "《论语·卫灵公》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "子張書諸紳"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𦁴",
+      "note": "教育部异体字典载明此异体；小篆字例收于该档案归字。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "紳",
+      "note": "规范繁体字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 紳",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%B4%B3",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𦁴",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=33259&la=0",
+      "note": "核对异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《论语·卫灵公》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%B4%B3",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "early-reading",
+      "label": "季旭昇《说文新证》· 紳（附注引文）",
+      "url": "https://chazici.cn/zidian/%E7%B4%B3",
+      "note": "英2415反的早期构形与束橐之说。"
+    },
+    {
+      "id": "witness-0",
+      "label": "英2415反",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=44.E2CE",
+      "note": "中研院小學堂字形资料 · 英2415反 · 字形 44_E2CE；識印固定版本字体轮廓（oracle-25.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋晚期 · 蔡侯殘鼎蓋 · 集成2222",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.F7E1",
+      "note": "中研院小學堂字形资料 · 春秋晚期 · 蔡侯殘鼎蓋 · 集成2222 · 字形 31_F7E1；識印固定版本字体轮廓（bronze-31.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧糸部",
+      "url": "https://www.zdic.net/hans/%F0%A6%81%B4/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧糸部 · 字形 27_7D33；識印固定版本字体轮廓（seal-42.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 曹全碑",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=94.E2B2",
+      "note": "中研院小學堂字形资料 · 東漢 · 曹全碑 · 字形 94_E2B2；識印固定版本字体轮廓（clerical-41.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-mourning",
+  "title": "丧",
+  "pinyin": "sāng / sàng",
+  "shortGloss": "丧失；丧亡；丧事、哀悼。",
+  "summary": "甲金文可见桑和多个口，早期构形有不同解释；金文常表示丧失、灭亡。《说文》从哭从亡，丧事之义与死亡、哀悼相连。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "丧失；丧亡；丧事、哀悼。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "这将导致国家灭亡。或通国，丧在此表示丧失、灭亡。",
+      "frame": 4,
+      "highlight": "迺唯是喪我或",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "丧",
+    "喪",
+    "𠷔",
+    "sāng",
+    "sàng"
+  ],
+  "parts": [
+    "桑",
+    "口",
+    "亡"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-mourning-oracle",
+    "variant-mourning-bronze",
+    "variant-mourning-seal",
+    "variant-mourning-clerical"
+  ],
+  "materialIds": [
+    "毛公鼎铭文"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-mourning-oracle",
+      "title": "甲骨文里的「丧」",
+      "phase": "构形",
+      "description": "合集58字形以中央桑形为骨架，两侧各有口形。",
+      "visual": "character",
+      "glyph": "variant-mourning-oracle",
+      "evidence": "佚549賓組 合58 賓組 · 合58",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-mourning-oracle",
+        "ratio": 0.6491,
+        "boxes": [
+          {
+            "label": "桑形",
+            "x": 30,
+            "y": 0,
+            "w": 43,
+            "h": 100
+          },
+          {
+            "label": "口形",
+            "x": 0,
+            "y": 21,
+            "w": 28,
+            "h": 30
+          },
+          {
+            "label": "口形",
+            "x": 74,
+            "y": 63,
+            "w": 26,
+            "h": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-mourning-bronze",
+      "title": "金文里的「丧」",
+      "phase": "字形",
+      "description": "毛公鼎字形仍有多口，并可见亡形的增入。",
+      "visual": "character",
+      "glyph": "variant-mourning-bronze",
+      "evidence": "西周晚期 · 毛公鼎 · 集成2841",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-mourning-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-mourning-seal",
+      "title": "小篆里的「丧」",
+      "phase": "字形",
+      "description": "《说文》哭部的篆形从哭、从亡，后世据此楷化为异体𠷔。",
+      "visual": "character",
+      "glyph": "variant-mourning-seal",
+      "evidence": "說文‧哭部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-mourning-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-mourning-clerical",
+      "title": "隶书里的「丧」",
+      "phase": "字形",
+      "description": "西汉马王堆《老子》甲本157的丧字笔画进一步隶变。",
+      "visual": "character",
+      "glyph": "variant-mourning-clerical",
+      "evidence": "西漢 · 老子甲157",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-mourning-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「丧」",
+      "phase": "字义",
+      "description": "这将导致国家灭亡。或通国，丧在此表示丧失、灭亡。",
+      "display": "迺唯是喪我或",
+      "visual": "text",
+      "highlightChar": "喪",
+      "evidence": "毛公鼎铭文",
+      "citations": [
+        {
+          "label": "毛公鼎铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "迺唯是喪我或",
+      "citation": "毛公鼎铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "迺唯是喪我或"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𠷔",
+      "note": "教育部异体字典载明此异体；四书体字例收于该档案归字。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "喪",
+      "note": "规范繁体字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 喪",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%96%AA",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𠷔",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=6438",
+      "note": "核对异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "毛公鼎铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%96%AA",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "佚549賓組 合58 賓組 · 合58",
+      "url": "https://www.zdic.net/hans/%F0%A0%B7%94/jiaguwen",
+      "note": "中研院小學堂字形资料 · 佚549賓組 合58 賓組 · 合58 · 字形 41_E71D；識印固定版本字体轮廓（oracle-32.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 毛公鼎 · 集成2841",
+      "url": "https://www.zdic.net/hans/%F0%A0%B7%94/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 毛公鼎 · 集成2841 · 字形 31_E6B8；識印固定版本字体轮廓（bronze-41.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧哭部",
+      "url": "https://www.zdic.net/hans/%F0%A0%B7%94/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧哭部 · 字形 27_55AA；識印固定版本字体轮廓（seal-37.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子甲157",
+      "url": "https://www.zdic.net/hans/%F0%A0%B7%94/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子甲157 · 字形 91_E7E3；識印固定版本字体轮廓（clerical-56.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-officialholding",
+  "title": "执",
+  "pinyin": "zhí",
+  "shortGloss": "持握；拘执；执掌、执行。",
+  "summary": "甲金文形体从㚔、丮，古义为拘执，后引申为执掌、执行，也表示持握。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "持握；拘执；执掌、执行。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "和睦众邦，在秦担负职事。这里执表示执掌并履行事务。",
+      "frame": 4,
+      "highlight": "柔燮百邦，于秦執事",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "执",
+    "執",
+    "𡙕",
+    "zhí"
+  ],
+  "parts": [
+    "㚔",
+    "丮"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-officialholding-oracle",
+    "variant-officialholding-bronze",
+    "variant-officialholding-seal",
+    "variant-officialholding-clerical"
+  ],
+  "materialIds": [
+    "秦公钟铭文"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-officialholding-oracle",
+      "title": "甲骨文里的「执」",
+      "phase": "构形",
+      "description": "甲骨字形一侧为㚔形，另一侧为伸手跪坐的丮形，古义为拘执。",
+      "visual": "character",
+      "glyph": "variant-officialholding-oracle",
+      "evidence": "甲1268何組 合26983 何組 · 合26983",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-officialholding-oracle",
+        "ratio": 0.5789,
+        "boxes": [
+          {
+            "label": "㚔形",
+            "x": 0,
+            "y": 0,
+            "w": 58,
+            "h": 100
+          },
+          {
+            "label": "丮形",
+            "x": 59,
+            "y": 6,
+            "w": 41,
+            "h": 88
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-officialholding-bronze",
+      "title": "金文里的「执」",
+      "phase": "字形",
+      "description": "员方鼎铭文字形将左边㚔形和右边丮形分列。",
+      "visual": "character",
+      "glyph": "variant-officialholding-bronze",
+      "evidence": "西周早期或中期 · 員方鼎 · 集成2695",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-officialholding-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-officialholding-seal",
+      "title": "小篆里的「执」",
+      "phase": "字形",
+      "description": "《说文》㚔部正篆在档案按𡙕归字；后世楷化为執。",
+      "visual": "character",
+      "glyph": "variant-officialholding-seal",
+      "evidence": "說文‧㚔部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-officialholding-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-officialholding-clerical",
+      "title": "隶书里的「执」",
+      "phase": "字形",
+      "description": "西汉马王堆《老子》甲本26的字形趋于横平竖直。",
+      "visual": "character",
+      "glyph": "variant-officialholding-clerical",
+      "evidence": "西漢 · 老子甲26",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-officialholding-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「执」",
+      "phase": "字义",
+      "description": "和睦众邦，在秦担负职事。这里执表示执掌并履行事务。",
+      "display": "柔燮百邦，于秦執事",
+      "visual": "text",
+      "highlightChar": "執",
+      "evidence": "秦公钟铭文",
+      "citations": [
+        {
+          "label": "秦公钟铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "柔燮百邦，于秦執事",
+      "citation": "秦公钟铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "柔燮百邦，于秦執事"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𡙕",
+      "note": "教育部异体字典载明此异体；四书体字例收于该档案归字。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "執",
+      "note": "规范繁体字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 執",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%9F%B7",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𡙕",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00784-003",
+      "note": "核对异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "秦公钟铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%9F%B7",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲1268何組 合26983 何組 · 合26983",
+      "url": "https://www.zdic.net/hans/%F0%A1%99%95/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲1268何組 合26983 何組 · 合26983 · 字形 43_E6F1；識印固定版本字体轮廓（oracle-32.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期或中期 · 員方鼎 · 集成2695",
+      "url": "https://www.zdic.net/hans/%F0%A1%99%95/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期或中期 · 員方鼎 · 集成2695 · 字形 33_EAB3；識印固定版本字体轮廓（bronze-41.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧㚔部",
+      "url": "https://www.zdic.net/hans/%F0%A1%99%95/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧㚔部 · 字形 27_57F7；識印固定版本字体轮廓（seal-37.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子甲26",
+      "url": "https://www.zdic.net/hans/%F0%A1%99%95/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子甲26 · 字形 93_EB86；識印固定版本字体轮廓（clerical-56.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-openingdoor",
+  "title": "启",
+  "pinyin": "qǐ",
+  "shortGloss": "打开；开始；启发；禀告。",
+  "summary": "甲金文字形象手打开单扇门，兼有口形，本义是开启。《说文》分别收启（开也）与啟（教也），后来通行啟兼表开启、启发等义。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "打开；开始；启发；禀告。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "大力开拓邦国疆域；这里的启表示开辟。",
+      "frame": 4,
+      "highlight": "大啟邦宇",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "启",
+    "啟",
+    "qǐ"
+  ],
+  "parts": [
+    "戶",
+    "又",
+    "口"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-openingdoor-oracle",
+    "variant-openingdoor-bronze",
+    "variant-openingdoor-seal",
+    "variant-openingdoor-clerical"
+  ],
+  "materialIds": [
+    "中山王圆壶铭文"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-openingdoor-oracle",
+      "title": "甲骨文里的「启」",
+      "phase": "构形",
+      "description": "合集30215字形上部可见手与户形，下方另有口形。",
+      "visual": "character",
+      "glyph": "variant-openingdoor-oracle",
+      "evidence": "甲1859 · 合30215",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-openingdoor-oracle",
+        "ratio": 0.5597,
+        "boxes": [
+          {
+            "label": "又形",
+            "x": 0,
+            "y": 0,
+            "w": 39,
+            "h": 57
+          },
+          {
+            "label": "户形",
+            "x": 40,
+            "y": 12,
+            "w": 39,
+            "h": 61
+          },
+          {
+            "label": "口形",
+            "x": 58,
+            "y": 74,
+            "w": 42,
+            "h": 26
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-openingdoor-bronze",
+      "title": "金文里的「启」",
+      "phase": "字形",
+      "description": "西周启卣的铭文字形为户、又与口相配合，手形居右。",
+      "visual": "character",
+      "glyph": "variant-openingdoor-bronze",
+      "evidence": "西周早期 · 啟卣 · 集成5410",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-openingdoor-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-openingdoor-seal",
+      "title": "小篆里的「启」",
+      "phase": "字形",
+      "description": "《说文》攴部的啟从攴、启声，原释教也，后与开门的启通用。",
+      "visual": "character",
+      "glyph": "variant-openingdoor-seal",
+      "evidence": "說文‧攴部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-openingdoor-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-openingdoor-clerical",
+      "title": "隶书里的「启」",
+      "phase": "字形",
+      "description": "西汉马王堆《老子》乙本242上字形笔画转折隶化。",
+      "visual": "character",
+      "glyph": "variant-openingdoor-clerical",
+      "evidence": "西漢 · 老子乙242上",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-openingdoor-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「启」",
+      "phase": "字义",
+      "description": "大力开拓邦国疆域；这里的启表示开辟。",
+      "display": "大啟邦宇",
+      "visual": "text",
+      "highlightChar": "啟",
+      "evidence": "中山王圆壶铭文",
+      "citations": [
+        {
+          "label": "中山王圆壶铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "大啟邦宇",
+      "citation": "中山王圆壶铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "大啟邦宇"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "启",
+      "note": "教育部异体字典载明古字启与啟的关系；啟的四书体字例见对应档案。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "啟",
+      "note": "规范繁体字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 啟",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%95%9F",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 启",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=18689&la=0",
+      "note": "核对异体与正字的对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "中山王圆壶铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%95%9F",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲1859 · 合30215",
+      "url": "https://www.zdic.net/hans/%E5%95%9F/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲1859 · 合30215 · 字形 41_F1A9；識印固定版本字体轮廓（oracle-19.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 啟卣 · 集成5410",
+      "url": "https://www.zdic.net/hans/%E5%95%9F/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 啟卣 · 集成5410 · 字形 31_F1AE；識印固定版本字体轮廓（bronze-22.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧攴部",
+      "url": "https://www.zdic.net/hans/%E5%95%9F/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧攴部 · 字形 27_555F；識印固定版本字体轮廓（seal-17.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子乙242上",
+      "url": "https://www.zdic.net/hans/%E5%95%9F/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子乙242上 · 字形 91_F23D；識印固定版本字体轮廓（clerical-30.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "sealextra-pagehead",
+  "title": "页",
+  "pinyin": "yè",
+  "shortGloss": "古指头部；今指书页、一页纸。",
+  "summary": "甲金文字形突出跪坐的人头，古义为头部，《说文》释作头也。后世借頁写一叶纸张，发展为书页的页。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "古指头部；今指书页、一页纸。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "五个孩子叩头。这里的頁仍表示头部。",
+      "frame": 4,
+      "highlight": "五子叩頁",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "页",
+    "頁",
+    "yè"
+  ],
+  "parts": [
+    "首",
+    "卩"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "sealextra-pagehead-oracle",
+    "sealextra-pagehead-bronze",
+    "sealextra-pagehead-seal",
+    "sealextra-pagehead-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》22215"
+  ],
+  "frames": [
+    {
+      "id": "glyph-sealextra-pagehead-oracle",
+      "title": "甲骨文里的「页」",
+      "phase": "构形",
+      "description": "合集22215字形上方突出头部与发形，下方可见跪坐的人身。",
+      "visual": "character",
+      "glyph": "sealextra-pagehead-oracle",
+      "evidence": "乙8815 子組 · 合22215",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "sealextra-pagehead-oracle",
+        "ratio": 0.4614,
+        "boxes": [
+          {
+            "label": "头部与发形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 52
+          },
+          {
+            "label": "跪坐人身",
+            "x": 8,
+            "y": 53,
+            "w": 87,
+            "h": 47
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-sealextra-pagehead-bronze",
+      "title": "金文里的「页」",
+      "phase": "字形",
+      "description": "卯簋盖的字形上部头形方整，下部保持跪坐之形。",
+      "visual": "character",
+      "glyph": "sealextra-pagehead-bronze",
+      "evidence": "西周中期 · 卯簋蓋 · 集成4327",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "sealextra-pagehead-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-sealextra-pagehead-seal",
+      "title": "小篆里的「页」",
+      "phase": "字形",
+      "description": "宋元重修本《说文》卷九上列正篆于頁部之首，上方为𦣻、下方为儿形。",
+      "visual": "character",
+      "glyph": "sealextra-pagehead-seal",
+      "evidence": "《说文解字》卷九上·頁部 · 宋元重修本第4册 PDF 第19页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "sealextra-pagehead-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-sealextra-pagehead-clerical",
+      "title": "隶书里的「页」",
+      "phase": "字形",
+      "description": "东汉曹全碑阴的页隶变为方整笔画，下面两笔较为简洁。",
+      "visual": "character",
+      "glyph": "sealextra-pagehead-clerical",
+      "evidence": "東漢 · 曹全碑陰",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "sealextra-pagehead-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「页」",
+      "phase": "字义",
+      "description": "五个孩子叩头。这里的頁仍表示头部。",
+      "display": "五子叩頁",
+      "visual": "text",
+      "highlightChar": "頁",
+      "evidence": "《甲骨文合集》22215",
+      "citations": [
+        {
+          "label": "《甲骨文合集》22215",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "五子叩頁",
+      "citation": "《甲骨文合集》22215",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "五子叩頁"
+    }
+  ],
+  "relations": [
+    {
+      "type": "繁体",
+      "label": "頁",
+      "note": "规范繁体字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 頁",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%A0%81",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》22215",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%A0%81",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙8815 子組 · 合22215",
+      "url": "https://www.zdic.net/hans/%E9%A0%81/jiaguwen",
+      "note": "中研院小學堂字形资料 · 乙8815 子組 · 合22215 · 字形 43_E01A；識印固定版本字体轮廓（oracle-29.woff2，slot 2）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 卯簋蓋 · 集成4327",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E49F",
+      "note": "中研院小學堂字形资料 · 西周中期 · 卯簋蓋 · 集成4327 · 字形 33_E49F；識印固定版本字体轮廓（bronze-38.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷九上·頁部 · 宋元重修本第4册 PDF 第19页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "note": "中国国家图书馆藏本 09588 · 《说文解字》卷九上·頁部 · 宋元重修本第4册 PDF 第19页；据原墨像素分离，原裁片存档"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 曹全碑陰",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E370",
+      "note": "中研院小學堂字形资料 · 東漢 · 曹全碑陰 · 字形 93_E370；識印固定版本字体轮廓（clerical-52.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "sealextra-seven",
+  "title": "七",
+  "pinyin": "qī",
+  "shortGloss": "数词，六与八之间。",
+  "summary": "早期字形多为横竖相交，有中间切分的解释；甲骨文已有数词七的实际用例，小篆曲笔将其与十的形体区别。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "数词，六与八之间。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "第七个月。这里的七用作序数。",
+      "frame": 4,
+      "highlight": "七月",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "七",
+    "qī"
+  ],
+  "parts": [
+    "一",
+    "丨"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "sealextra-seven-oracle",
+    "sealextra-seven-bronze",
+    "sealextra-seven-seal",
+    "sealextra-seven-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》6"
+  ],
+  "frames": [
+    {
+      "id": "glyph-sealextra-seven-oracle",
+      "title": "甲骨文里的「七」",
+      "phase": "构形",
+      "description": "合集10650的七字由横、竖两笔相交组成。古文字中七与十形近，可据文例辨认。",
+      "visual": "character",
+      "glyph": "sealextra-seven-oracle",
+      "evidence": "前5.28.4 · 合10650",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "sealextra-seven-oracle",
+        "ratio": 0.8874,
+        "boxes": [
+          {
+            "label": "横画",
+            "x": 0,
+            "y": 47,
+            "w": 100,
+            "h": 30
+          },
+          {
+            "label": "竖画",
+            "x": 43,
+            "y": 0,
+            "w": 22,
+            "h": 43
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-sealextra-seven-bronze",
+      "title": "金文里的「七」",
+      "phase": "字形",
+      "description": "西周七年趞曹鼎铭文的七，同样可见横竖相交。",
+      "visual": "character",
+      "glyph": "sealextra-seven-bronze",
+      "evidence": "西周中期 · 七年趞曹鼎 · 集成2783",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "sealextra-seven-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-sealextra-seven-seal",
+      "title": "小篆里的「七」",
+      "phase": "字形",
+      "description": "1885年同文书局本《说文》卷十四下七部保留正篆，竖笔下部明显示出曲折。",
+      "visual": "character",
+      "glyph": "sealextra-seven-seal",
+      "evidence": "《说文解字》卷十四下·七部 · 清光绪十一年（1885）同文书局本第2册 PDF 第63页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "sealextra-seven-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-sealextra-seven-clerical",
+      "title": "隶书里的「七」",
+      "phase": "字形",
+      "description": "西汉一号墓竹简165的七，横笔长、竖笔较短，隶书字势明显。",
+      "visual": "character",
+      "glyph": "sealextra-seven-clerical",
+      "evidence": "西漢 · 一號墓竹簡165",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "sealextra-seven-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「七」",
+      "phase": "字义",
+      "description": "第七个月。这里的七用作序数。",
+      "display": "七月",
+      "visual": "text",
+      "highlightChar": "七",
+      "evidence": "《甲骨文合集》6",
+      "citations": [
+        {
+          "label": "《甲骨文合集》6",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "七月",
+      "citation": "《甲骨文合集》6",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "七月"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 七",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%83",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》6",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%83",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前5.28.4 · 合10650",
+      "url": "https://www.zdic.net/hans/%E4%B8%83/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前5.28.4 · 合10650 · 字形 43_F566；識印固定版本字体轮廓（oracle-6.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 七年趞曹鼎 · 集成2783",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=34.E4EE",
+      "note": "中研院小學堂字形资料 · 西周中期 · 七年趞曹鼎 · 集成2783 · 字形 34_E4EE；識印固定版本字体轮廓（bronze-7.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷十四下·七部 · 清光绪十一年（1885）同文书局本第2册 PDF 第63页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-312002098776-313741_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC2%E5%86%8A.pdf",
+      "note": "中国国家图书馆藏本 字131.1 254.19 · 《说文解字》卷十四下·七部 · 清光绪十一年（1885）同文书局本第2册 PDF 第63页；据原墨像素分离，原裁片存档"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 一號墓竹簡165",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=94.EBAA",
+      "note": "中研院小學堂字形资料 · 西漢 · 一號墓竹簡165 · 字形 94_EBAA；識印固定版本字体轮廓（clerical-10.woff2，slot 1）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-change",
+  "title": "更",
+  "pinyin": "gēng · gèng",
+  "shortGloss": "更换、改变；继承；更加。",
+  "summary": "甲骨文见丙与攴，初义尚有争议；西周金文有继承义，《说文》释为改变。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "更换、改变；继承；更加。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "命你继承祖先的职事。",
+      "frame": 4,
+      "highlight": "令女更乃且考事",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "更",
+    "gēng · gèng",
+    "㪅"
+  ],
+  "parts": [
+    "丙",
+    "攴"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-change-oracle",
+    "variant-change-bronze",
+    "variant-change-seal",
+    "variant-change-clerical"
+  ],
+  "materialIds": [
+    "呂服余盤"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-change-oracle",
+      "title": "甲骨文里的「更」",
+      "phase": "构形",
+      "description": "甲骨上部为丙形，下部为攴形。",
+      "visual": "character",
+      "glyph": "variant-change-oracle",
+      "evidence": "乙7680 𠂤賓間 · 合10951",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-change-oracle",
+        "ratio": 0.347,
+        "boxes": [
+          {
+            "label": "上部丙形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 35
+          },
+          {
+            "label": "下部攴形",
+            "x": 23,
+            "y": 37,
+            "w": 77,
+            "h": 63
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-change-bronze",
+      "title": "金文里的「更」",
+      "phase": "字形",
+      "description": "更鼎字形有两个丙形上下相叠，下方有攴形。",
+      "visual": "character",
+      "glyph": "variant-change-bronze",
+      "evidence": "西周早期 · 更鼎 · 集成1940",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-change-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-change-seal",
+      "title": "小篆里的「更」",
+      "phase": "字形",
+      "description": "《说文》小篆由丙形和攴形组成。",
+      "visual": "character",
+      "glyph": "variant-change-seal",
+      "evidence": "說文‧攴部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-change-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-change-clerical",
+      "title": "隶书里的「更」",
+      "phase": "字形",
+      "description": "西汉《天文杂占》字形逐渐方正，保留横折等结构。",
+      "visual": "character",
+      "glyph": "variant-change-clerical",
+      "evidence": "西漢 · 天文雜占2.2",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-change-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「更」",
+      "phase": "字义",
+      "description": "命你继承祖先的职事。",
+      "display": "令女更乃且考事",
+      "visual": "text",
+      "highlightChar": "更",
+      "evidence": "呂服余盤",
+      "citations": [
+        {
+          "label": "呂服余盤",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "令女更乃且考事",
+      "citation": "呂服余盤",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "令女更乃且考事"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "㪅",
+      "note": "教育部异体字典载明此异体；小篆字例取自该归字档案。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 更",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9B%B4",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 㪅",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=20267",
+      "note": "异体与正字对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "呂服余盤",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9B%B4",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙7680 𠂤賓間 · 合10951",
+      "url": "https://www.zdic.net/hans/%E6%9B%B4/jiaguwen",
+      "note": "中研院小學堂字形资料 · 乙7680 𠂤賓間 · 合10951 · 字形 41_F209；識印固定版本字体轮廓（oracle-2.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 更鼎 · 集成1940",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=35.F45C",
+      "note": "中研院小學堂字形资料 · 西周早期 · 更鼎 · 集成1940 · 字形 35_F45C；識印固定版本字体轮廓（bronze-2.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧攴部",
+      "url": "https://www.zdic.net/hans/%E3%AA%85/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧攴部 · 字形 27_66F4；識印固定版本字体轮廓（seal-12.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 天文雜占2.2",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F296",
+      "note": "中研院小學堂字形资料 · 西漢 · 天文雜占2.2 · 字形 91_F296；識印固定版本字体轮廓（clerical-4.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-levy",
+  "title": "责",
+  "pinyin": "zé",
+  "shortGloss": "责任；要求、责问。西周金文中用于赋税。",
+  "summary": "早期字形从貝、朿声，金文用于赋税与贡纳，引申为责任。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "责任；要求、责问。西周金文中用于赋税。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "四方的贡纳，远至南淮夷。",
+      "frame": 4,
+      "highlight": "四方責至于南淮尸",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "责",
+    "責",
+    "zé",
+    "𧵩"
+  ],
+  "parts": [
+    "朿",
+    "貝"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-levy-oracle",
+    "variant-levy-bronze",
+    "variant-levy-seal",
+    "variant-levy-clerical"
+  ],
+  "materialIds": [
+    "兮甲盘"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-levy-oracle",
+      "title": "甲骨文里的「责」",
+      "phase": "构形",
+      "description": "甲骨上为朿形，下为貝形。",
+      "visual": "character",
+      "glyph": "variant-levy-oracle",
+      "evidence": "乙39 · 合21327",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-levy-oracle",
+        "ratio": 0.404,
+        "boxes": [
+          {
+            "label": "上部朿形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 53
+          },
+          {
+            "label": "下部貝形",
+            "x": 17,
+            "y": 54,
+            "w": 83,
+            "h": 46
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-levy-bronze",
+      "title": "金文里的「责」",
+      "phase": "字形",
+      "description": "旂鼎的朿、貝两部分上下组合。",
+      "visual": "character",
+      "glyph": "variant-levy-bronze",
+      "evidence": "西周早期 · 旂鼎 · 集成2555",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-levy-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-levy-seal",
+      "title": "小篆里的「责」",
+      "phase": "字形",
+      "description": "《说文》貝部正篆：朿在上，貝在下。",
+      "visual": "character",
+      "glyph": "variant-levy-seal",
+      "evidence": "說文‧貝部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-levy-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-levy-clerical",
+      "title": "隶书里的「责」",
+      "phase": "字形",
+      "description": "西汉《孙子》竹简写成较方整的上下结构。",
+      "visual": "character",
+      "glyph": "variant-levy-clerical",
+      "evidence": "西漢 · 孫子37",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-levy-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「责」",
+      "phase": "字义",
+      "description": "四方的贡纳，远至南淮夷。",
+      "display": "四方責至于南淮尸",
+      "visual": "text",
+      "highlightChar": "責",
+      "evidence": "兮甲盘",
+      "citations": [
+        {
+          "label": "兮甲盘",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "四方責至于南淮尸",
+      "citation": "兮甲盘",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "四方責至于南淮尸"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𧵩",
+      "note": "教育部异体字典载明此异体；小篆字例取自该归字档案。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "責",
+      "note": "传统正字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 責",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%B2%AC",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𧵩",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=42947",
+      "note": "异体与正字对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "兮甲盘",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%B2%AC",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙39 · 合21327",
+      "url": "https://www.zdic.net/hans/%E8%B2%AC/jiaguwen",
+      "note": "中研院小學堂字形资料 · 乙39 · 合21327 · 字形 42_ED0D；識印固定版本字体轮廓（oracle-27.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 旂鼎 · 集成2555",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.ED4F",
+      "note": "中研院小學堂字形资料 · 西周早期 · 旂鼎 · 集成2555 · 字形 32_ED4F；識印固定版本字体轮廓（bronze-34.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧貝部",
+      "url": "https://www.zdic.net/hans/%F0%A7%B5%A9/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧貝部 · 字形 27_8CAC；識印固定版本字体轮廓（seal-44.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 孫子37",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.EB87",
+      "note": "中研院小學堂字形资料 · 西漢 · 孫子37 · 字形 92_EB87；識印固定版本字体轮廓（clerical-47.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-drawpattern",
+  "title": "画",
+  "pinyin": "huà",
+  "shortGloss": "描绘、图画；划分界限；计划。",
+  "summary": "甲骨字形为执笔与图案结合；许慎以小篆释作画界，已见字形和字义的变化。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "描绘、图画；划分界限；计划。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "画出棋盘，陈列棋子，作为处事借鉴。",
+      "frame": 4,
+      "highlight": "畫局陳畁以為耤",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "画",
+    "畫",
+    "huà",
+    "𨽶"
+  ],
+  "parts": [
+    "聿",
+    "田"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-drawpattern-oracle",
+    "variant-drawpattern-bronze",
+    "variant-drawpattern-seal",
+    "variant-drawpattern-clerical"
+  ],
+  "materialIds": [
+    "睡虎地秦简《为吏之道》简1–2"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-drawpattern-oracle",
+      "title": "甲骨文里的「画」",
+      "phase": "构形",
+      "description": "甲骨上部是执笔形，下部为所画图案。",
+      "visual": "character",
+      "glyph": "variant-drawpattern-oracle",
+      "evidence": "乙636 賓組 · 合8219",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-drawpattern-oracle",
+        "ratio": 0.323,
+        "boxes": [
+          {
+            "label": "上部执笔形",
+            "x": 0,
+            "y": 0,
+            "w": 93,
+            "h": 47
+          },
+          {
+            "label": "下部图案形",
+            "x": 5,
+            "y": 48,
+            "w": 95,
+            "h": 52
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-drawpattern-bronze",
+      "title": "金文里的「画」",
+      "phase": "字形",
+      "description": "商末金文字例将执笔形与所绘纹样分开。",
+      "visual": "character",
+      "glyph": "variant-drawpattern-bronze",
+      "evidence": "商代晚期 · 子聿乂器 · 集成10514",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-drawpattern-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-drawpattern-seal",
+      "title": "小篆里的「画」",
+      "phase": "字形",
+      "description": "《说文》正篆在田形旁保留界线，上部为聿。",
+      "visual": "character",
+      "glyph": "variant-drawpattern-seal",
+      "evidence": "說文‧畫部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-drawpattern-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-drawpattern-clerical",
+      "title": "隶书里的「画」",
+      "phase": "字形",
+      "description": "西汉简牍字形的田形和底横分明。",
+      "visual": "character",
+      "glyph": "variant-drawpattern-clerical",
+      "evidence": "西漢 · 一號墓竹簡165",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-drawpattern-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「画」",
+      "phase": "字义",
+      "description": "画出棋盘，陈列棋子，作为处事借鉴。",
+      "display": "畫局陳畁以為耤",
+      "visual": "text",
+      "highlightChar": "畫",
+      "evidence": "睡虎地秦简《为吏之道》简1–2",
+      "citations": [
+        {
+          "label": "睡虎地秦简《为吏之道》简1–2",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "畫局陳畁以為耤",
+      "citation": "睡虎地秦简《为吏之道》简1–2",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "畫局陳畁以為耤"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𨽶",
+      "note": "教育部异体字典载明此异体；小篆字例取自该归字档案。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "畫",
+      "note": "传统正字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 畫",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%95%AB",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𨽶",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=28506",
+      "note": "异体与正字对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "睡虎地秦简《为吏之道》简1–2",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%95%AB",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙636 賓組 · 合8219",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=41.F088",
+      "note": "中研院小學堂字形资料 · 乙636 賓組 · 合8219 · 字形 41_F088；識印固定版本字体轮廓（oracle-25.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 子聿乂器 · 集成10514",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.F121",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 子聿乂器 · 集成10514 · 字形 31_F121；識印固定版本字体轮廓（bronze-29.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧畫部",
+      "url": "https://www.zdic.net/hans/%F0%A8%BD%B6/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧畫部 · 字形 27_756B；識印固定版本字体轮廓（seal-45.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 一號墓竹簡165",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F179",
+      "note": "中研院小學堂字形资料 · 西漢 · 一號墓竹簡165 · 字形 91_F179；識印固定版本字体轮廓（clerical-39.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-equipped",
+  "title": "备",
+  "pinyin": "bèi",
+  "shortGloss": "准备、具备；全部；防备。",
+  "summary": "甲金文字形由人形和𤰈形组成，与古人肩负器物做好准备有关；《说文》训慎。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "准备、具备；全部；防备。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "叔向父做了两件备用的宝簋。",
+      "frame": 4,
+      "highlight": "弔向父為備寶簋兩",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "备",
+    "備",
+    "bèi",
+    "僃"
+  ],
+  "parts": [
+    "人",
+    "𤰈"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-equipped-oracle",
+    "variant-equipped-bronze",
+    "variant-equipped-seal",
+    "variant-equipped-clerical"
+  ],
+  "materialIds": [
+    "叔向父为备簋"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-equipped-oracle",
+      "title": "甲骨文里的「备」",
+      "phase": "构形",
+      "description": "甲骨字形左侧为器形，右侧为人形。",
+      "visual": "character",
+      "glyph": "variant-equipped-oracle",
+      "evidence": "合565 賓組",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-equipped-oracle",
+        "ratio": 0.907,
+        "boxes": [
+          {
+            "label": "左侧器形",
+            "x": 0,
+            "y": 0,
+            "w": 70,
+            "h": 68
+          },
+          {
+            "label": "右侧人形",
+            "x": 72,
+            "y": 0,
+            "w": 28,
+            "h": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-equipped-bronze",
+      "title": "金文里的「备」",
+      "phase": "字形",
+      "description": "金文中的人形转至左侧，右部器形笔画更规整。",
+      "visual": "character",
+      "glyph": "variant-equipped-bronze",
+      "evidence": "西周晚期 · 元年師史簋 · 集成4279",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-equipped-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-equipped-seal",
+      "title": "小篆里的「备」",
+      "phase": "字形",
+      "description": "《说文》人部正篆，左人右𤰈。",
+      "visual": "character",
+      "glyph": "variant-equipped-seal",
+      "evidence": "說文‧人部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-equipped-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-equipped-clerical",
+      "title": "隶书里的「备」",
+      "phase": "字形",
+      "description": "西汉《孙膑》竹简的右部转为较平直的笔画。",
+      "visual": "character",
+      "glyph": "variant-equipped-clerical",
+      "evidence": "西漢 · 孫臏43",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-equipped-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「备」",
+      "phase": "字义",
+      "description": "叔向父做了两件备用的宝簋。",
+      "display": "弔向父為備寶簋兩",
+      "visual": "text",
+      "highlightChar": "備",
+      "evidence": "叔向父为备簋",
+      "citations": [
+        {
+          "label": "叔向父为备簋",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "弔向父為備寶簋兩",
+      "citation": "叔向父为备簋",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "弔向父為備寶簋兩"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "僃",
+      "note": "教育部异体字典载明此异体；小篆字例取自该归字档案。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "備",
+      "note": "传统正字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 備",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%82%99",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 僃",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=1817",
+      "note": "异体与正字对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "叔向父为备簋",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%82%99",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "合565 賓組",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=44.E24B",
+      "note": "中研院小學堂字形资料 · 合565 賓組 · 字形 44_E24B；識印固定版本字体轮廓（oracle-18.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 元年師史簋 · 集成4279",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.F7BC",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 元年師史簋 · 集成4279 · 字形 32_F7BC；識印固定版本字体轮廓（bronze-20.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧人部",
+      "url": "https://www.zdic.net/hans/%E5%83%83/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧人部 · 字形 27_5099；識印固定版本字体轮廓（seal-16.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 孫臏43",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.F609",
+      "note": "中研院小學堂字形资料 · 西漢 · 孫臏43 · 字形 92_F609；識印固定版本字体轮廓（clerical-28.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-casket",
+  "title": "函",
+  "pinyin": "hán",
+  "shortGloss": "匣、盒；包含、容纳；书信。",
+  "summary": "甲金文形体表现封闭的容器和内部所藏之物，后来用于各类匣具；《说文》另以舌释圅。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "匣、盒；包含、容纳；书信。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "得到一个石匣。",
+      "frame": 4,
+      "highlight": "得一石函",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "函",
+    "hán",
+    "圅"
+  ],
+  "parts": [
+    "凵",
+    "𢎘"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-casket-oracle",
+    "variant-casket-bronze",
+    "variant-casket-seal",
+    "variant-casket-clerical"
+  ],
+  "materialIds": [
+    "《晋书·张华传》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-casket-oracle",
+      "title": "甲骨文里的「函」",
+      "phase": "构形",
+      "description": "甲骨文外侧见容器轮廓，内有竖直形，上侧有小环状笔画。",
+      "visual": "character",
+      "glyph": "variant-casket-oracle",
+      "evidence": "前2.32.2 黃組 · 合37545",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-casket-oracle",
+        "ratio": 0.672,
+        "boxes": [
+          {
+            "label": "外框容器形",
+            "x": 0,
+            "y": 0,
+            "w": 73,
+            "h": 100
+          },
+          {
+            "label": "内中所藏之形",
+            "x": 23,
+            "y": 23,
+            "w": 30,
+            "h": 62
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-casket-bronze",
+      "title": "金文里的「函」",
+      "phase": "字形",
+      "description": "不𡢁簋字例的外部容器与内部笔画组合。",
+      "visual": "character",
+      "glyph": "variant-casket-bronze",
+      "evidence": "西周晚期 · 不𡢁簋 · 集成4328",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-casket-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-casket-seal",
+      "title": "小篆里的「函」",
+      "phase": "字形",
+      "description": "《说文》正篆外部作𢎘形，内部笔画逐渐规范。",
+      "visual": "character",
+      "glyph": "variant-casket-seal",
+      "evidence": "說文‧𢎘部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-casket-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-casket-clerical",
+      "title": "隶书里的「函」",
+      "phase": "字形",
+      "description": "《汉印征》字形的上部弯笔与下部匣形可辨。",
+      "visual": "character",
+      "glyph": "variant-casket-clerical",
+      "evidence": "漢印徵",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-casket-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「函」",
+      "phase": "字义",
+      "description": "得到一个石匣。",
+      "display": "得一石函",
+      "visual": "text",
+      "highlightChar": "函",
+      "evidence": "《晋书·张华传》",
+      "citations": [
+        {
+          "label": "《晋书·张华传》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "得一石函",
+      "citation": "《晋书·张华传》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "得一石函"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "圅",
+      "note": "教育部异体字典载明此异体；小篆字例取自该归字档案。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 函",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%87%BD",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 圅",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=3380",
+      "note": "异体与正字对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《晋书·张华传》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%87%BD",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前2.32.2 黃組 · 合37545",
+      "url": "https://www.zdic.net/hans/%E5%87%BD/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前2.32.2 黃組 · 合37545 · 字形 42_EFC5；識印固定版本字体轮廓（oracle-3.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 不𡢁簋 · 集成4328",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.F150",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 不𡢁簋 · 集成4328 · 字形 32_F150；識印固定版本字体轮廓（bronze-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧𢎘部",
+      "url": "https://www.zdic.net/hans/%E5%9C%85/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧𢎘部 · 字形 27_51FD；識印固定版本字体轮廓（seal-17.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "漢印徵",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.EF50",
+      "note": "中研院小學堂字形资料 · 漢印徵 · 字形 92_EF50；識印固定版本字体轮廓（clerical-4.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-orchid",
+  "title": "媚",
+  "pinyin": "mèi",
+  "shortGloss": "喜爱、悦服；美好；讨好。",
+  "summary": "甲金文字形由眉与女组合，初义不明；《说文》训喜悦，文献又表示爱好、取悦和美好。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "喜爱、悦服；美好；讨好。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "因为兰草有出众的香气，人们佩戴并喜爱它。",
+      "frame": 4,
+      "highlight": "以蘭有國香，人服媚之如是",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "媚",
+    "mèi",
+    "𡡾"
+  ],
+  "parts": [
+    "女",
+    "眉"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-orchid-oracle",
+    "variant-orchid-bronze",
+    "variant-orchid-seal",
+    "variant-orchid-clerical"
+  ],
+  "materialIds": [
+    "《左传·宣公三年》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-orchid-oracle",
+      "title": "甲骨文里的「媚」",
+      "phase": "构形",
+      "description": "甲骨上部可辨眉形，下部为女形。",
+      "visual": "character",
+      "glyph": "variant-orchid-oracle",
+      "evidence": "乙519 賓組 · 合9717",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-orchid-oracle",
+        "ratio": 0.394,
+        "boxes": [
+          {
+            "label": "上部眉形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 50
+          },
+          {
+            "label": "下部女形",
+            "x": 5,
+            "y": 51,
+            "w": 80,
+            "h": 49
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-orchid-bronze",
+      "title": "金文里的「媚」",
+      "phase": "字形",
+      "description": "子媚觚铭文中用作人名，女、眉形体可辨。",
+      "visual": "character",
+      "glyph": "variant-orchid-bronze",
+      "evidence": "商代晚期 · 子媚觚 · 集成6899",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-orchid-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-orchid-seal",
+      "title": "小篆里的「媚」",
+      "phase": "字形",
+      "description": "《说文》女部小篆为左女右眉。",
+      "visual": "character",
+      "glyph": "variant-orchid-seal",
+      "evidence": "說文‧女部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-orchid-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-orchid-clerical",
+      "title": "隶书里的「媚」",
+      "phase": "字形",
+      "description": "《汉印征》字形的左右部分更加方整。",
+      "visual": "character",
+      "glyph": "variant-orchid-clerical",
+      "evidence": "漢印徵",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-orchid-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「媚」",
+      "phase": "字义",
+      "description": "因为兰草有出众的香气，人们佩戴并喜爱它。",
+      "display": "以蘭有國香，人服媚之如是",
+      "visual": "text",
+      "highlightChar": "媚",
+      "evidence": "《左传·宣公三年》",
+      "citations": [
+        {
+          "label": "《左传·宣公三年》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "以蘭有國香，人服媚之如是",
+      "citation": "《左传·宣公三年》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "以蘭有國香，人服媚之如是"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𡡾",
+      "note": "教育部异体字典载明此异体；小篆字例取自该归字档案。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 媚",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AA%9A",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𡡾",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=10130",
+      "note": "异体与正字对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《左传·宣公三年》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AA%9A",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙519 賓組 · 合9717",
+      "url": "https://www.zdic.net/hans/%E5%AA%9A/jiaguwen",
+      "note": "中研院小學堂字形资料 · 乙519 賓組 · 合9717 · 字形 43_ED26；識印固定版本字体轮廓（oracle-5.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 子媚觚 · 集成6899",
+      "url": "https://www.zdic.net/hans/%F0%A1%A1%BE/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 子媚觚 · 集成6899 · 字形 33_F207；識印固定版本字体轮廓（bronze-42.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧女部",
+      "url": "https://www.zdic.net/hans/%F0%A1%A1%BE/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧女部 · 字形 27_5A9A；識印固定版本字体轮廓（seal-38.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "漢印徵",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F760",
+      "note": "中研院小學堂字形资料 · 漢印徵 · 字形 93_F760；識印固定版本字体轮廓（clerical-8.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-admonish",
+  "title": "戒",
+  "pinyin": "jiè",
+  "shortGloss": "警戒；告诫；戒除。",
+  "summary": "甲金文由戈和双手形组成，有警惕之意。《说文》训警。西周至战国金文已有告诫后代的用法。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "警戒；告诫；戒除。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "把这些写在简册中，用以警醒继位的君王。",
+      "frame": 4,
+      "highlight": "載之簡策，以戒嗣王",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "戒",
+    "jiè",
+    "𢌵"
+  ],
+  "parts": [
+    "戈",
+    "廾"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-admonish-oracle",
+    "variant-admonish-bronze",
+    "variant-admonish-seal",
+    "variant-admonish-clerical"
+  ],
+  "materialIds": [
+    "中山王方壺"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-admonish-oracle",
+      "title": "甲骨文里的「戒」",
+      "phase": "构形",
+      "description": "上部为戈形，下部为双手形。",
+      "visual": "character",
+      "glyph": "variant-admonish-oracle",
+      "evidence": "甲2874 · 合35308",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-admonish-oracle",
+        "ratio": 0.316,
+        "boxes": [
+          {
+            "label": "上部戈形",
+            "x": 34,
+            "y": 0,
+            "w": 52,
+            "h": 52
+          },
+          {
+            "label": "下部双手形",
+            "x": 0,
+            "y": 51,
+            "w": 100,
+            "h": 49
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-admonish-bronze",
+      "title": "金文里的「戒」",
+      "phase": "字形",
+      "description": "中山王壶字形，上戈下双手形，铭文用于告诫。",
+      "visual": "character",
+      "glyph": "variant-admonish-bronze",
+      "evidence": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-admonish-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-admonish-seal",
+      "title": "小篆里的「戒」",
+      "phase": "字形",
+      "description": "《说文》廾部正篆上为戈，下为廾。",
+      "visual": "character",
+      "glyph": "variant-admonish-seal",
+      "evidence": "說文‧廾部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-admonish-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-admonish-clerical",
+      "title": "隶书里的「戒」",
+      "phase": "字形",
+      "description": "西汉《天文杂占》笔画趋于简化，上下结构仍在。",
+      "visual": "character",
+      "glyph": "variant-admonish-clerical",
+      "evidence": "西漢 · 天文雜占1.5",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-admonish-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「戒」",
+      "phase": "字义",
+      "description": "把这些写在简册中，用以警醒继位的君王。",
+      "display": "載之簡策，以戒嗣王",
+      "visual": "text",
+      "highlightChar": "戒",
+      "evidence": "中山王方壺",
+      "citations": [
+        {
+          "label": "中山王方壺",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "載之簡策，以戒嗣王",
+      "citation": "中山王方壺",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "載之簡策，以戒嗣王"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𢌵",
+      "note": "教育部异体字典载明此异体；小篆字例取自该归字档案。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 戒",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%88%92",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𢌵",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-16343",
+      "note": "异体与正字对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "中山王方壺",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%88%92",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲2874 · 合35308",
+      "url": "https://www.zdic.net/hans/%E6%88%92/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲2874 · 合35308 · 字形 41_ED03；識印固定版本字体轮廓（oracle-4.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.ED33",
+      "note": "中研院小學堂字形资料 · 戰國晚期 · 中山王昔壺 · 集成9735 · 字形 31_ED33；識印固定版本字体轮廓（bronze-4.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧廾部",
+      "url": "https://www.zdic.net/hans/%F0%A2%8C%B5/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧廾部 · 字形 27_6212；識印固定版本字体轮廓（seal-38.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 天文雜占1.5",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EF6F",
+      "note": "中研院小學堂字形资料 · 西漢 · 天文雜占1.5 · 字形 91_EF6F；識印固定版本字体轮廓（clerical-6.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-ear-cord",
+  "title": "联",
+  "pinyin": "lián",
+  "shortGloss": "连接、联结；结合、联合。",
+  "summary": "甲骨从耳与幺，金文从耳与糸。有用丝绳在耳边系饰物的构形解释，表示联结。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "连接、联结；结合、联合。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "雨水接连不断地下。",
+      "frame": 4,
+      "highlight": "聯雨",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "联",
+    "聯",
+    "lián",
+    "䏈"
+  ],
+  "parts": [
+    "耳",
+    "糸"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-ear-cord-oracle",
+    "variant-ear-cord-bronze",
+    "variant-ear-cord-seal",
+    "variant-ear-cord-clerical"
+  ],
+  "materialIds": [
+    "甲骨文《合集》32176"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-ear-cord-oracle",
+      "title": "甲骨文里的「联」",
+      "phase": "构形",
+      "description": "甲骨上左部为耳形，右下为丝线形。",
+      "visual": "character",
+      "glyph": "variant-ear-cord-oracle",
+      "evidence": "粹720 歷組 · 合32176",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-ear-cord-oracle",
+        "ratio": 0.484,
+        "boxes": [
+          {
+            "label": "上部耳形",
+            "x": 0,
+            "y": 0,
+            "w": 65,
+            "h": 66
+          },
+          {
+            "label": "右下丝线形",
+            "x": 60,
+            "y": 48,
+            "w": 40,
+            "h": 52
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-ear-cord-bronze",
+      "title": "金文里的「联」",
+      "phase": "字形",
+      "description": "金文上部耳形与下方纤细线形相连。",
+      "visual": "character",
+      "glyph": "variant-ear-cord-bronze",
+      "evidence": "西周中期 · 作耳糸鬲 · 集成470",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-ear-cord-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-variant-ear-cord-seal",
+      "title": "小篆里的「联」",
+      "phase": "字形",
+      "description": "《说文》耳部正篆，从耳从丝，右部呈两列。",
+      "visual": "character",
+      "glyph": "variant-ear-cord-seal",
+      "evidence": "說文‧耳部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-ear-cord-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-variant-ear-cord-clerical",
+      "title": "隶书里的「联」",
+      "phase": "字形",
+      "description": "《汉印征》中的右部两组结丝笔画规整。",
+      "visual": "character",
+      "glyph": "variant-ear-cord-clerical",
+      "evidence": "漢印徵",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-ear-cord-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「联」",
+      "phase": "字义",
+      "description": "雨水接连不断地下。",
+      "display": "聯雨",
+      "visual": "text",
+      "highlightChar": "聯",
+      "evidence": "甲骨文《合集》32176",
+      "citations": [
+        {
+          "label": "甲骨文《合集》32176",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "聯雨",
+      "citation": "甲骨文《合集》32176",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "聯雨"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "䏈",
+      "note": "教育部异体字典载明此异体；小篆字例取自该归字档案。",
+      "sourceId": "variant-source"
+    },
+    {
+      "type": "繁体",
+      "label": "聯",
+      "note": "传统正字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 聯",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%81%AF",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 䏈",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=35452",
+      "note": "异体与正字对应。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "甲骨文《合集》32176",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%81%AF",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "粹720 歷組 · 合32176",
+      "url": "https://www.zdic.net/hans/%E8%81%AF/jiaguwen",
+      "note": "中研院小學堂字形资料 · 粹720 歷組 · 合32176 · 字形 43_F122；識印固定版本字体轮廓（oracle-26.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 作耳糸鬲 · 集成470",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EF07",
+      "note": "中研院小學堂字形资料 · 西周中期 · 作耳糸鬲 · 集成470 · 字形 33_EF07；識印固定版本字体轮廓（bronze-31.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧耳部",
+      "url": "https://www.zdic.net/hans/%E4%8F%88/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧耳部 · 字形 27_806F；識印固定版本字体轮廓（seal-13.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "漢印徵",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F4CE",
+      "note": "中研院小學堂字形资料 · 漢印徵 · 字形 93_F4CE；識印固定版本字体轮廓（clerical-43.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "exact-moonscribe",
+  "title": "霸",
+  "pinyin": "bà · pò",
+  "shortGloss": "霸主、称霸；古文字又表示月相。",
+  "summary": "甲骨文字从革与月，古义与月光变化有关；金文常用月相记录日期。后世假借用于霸主、称霸。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "霸主、称霸；古文字又表示月相。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "六月既生霸的庚寅日。",
+      "frame": 4,
+      "highlight": "隹六月既生霸庚寅",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "霸",
+    "bà · pò"
+  ],
+  "parts": [
+    "月",
+    "雨",
+    "革"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "exact-moonscribe-oracle",
+    "exact-moonscribe-bronze",
+    "exact-moonscribe-seal",
+    "exact-moonscribe-clerical"
+  ],
+  "materialIds": [
+    "师𡘇父鼎"
+  ],
+  "frames": [
+    {
+      "id": "glyph-exact-moonscribe-oracle",
+      "title": "甲骨文里的「霸」",
+      "phase": "构形",
+      "description": "甲骨文上部曲折，下部笔画交错。学者以革与月解释这个形体。",
+      "visual": "character",
+      "glyph": "exact-moonscribe-oracle",
+      "evidence": "懷1915 反 黃組 · 合37848",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-study"
+      ],
+      "shapeMarks": {
+        "glyph": "exact-moonscribe-oracle",
+        "ratio": 0.45,
+        "boxes": [
+          {
+            "label": "上部曲折形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 45
+          },
+          {
+            "label": "下部交错形",
+            "x": 8,
+            "y": 46,
+            "w": 90,
+            "h": 54
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-exact-moonscribe-bronze",
+      "title": "金文里的「霸」",
+      "phase": "字形",
+      "description": "霸姞鼎字形有雨形在上，革形与月形并列。",
+      "visual": "character",
+      "glyph": "exact-moonscribe-bronze",
+      "evidence": "西周早期 · 霸姞鼎 · 集成2184",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "exact-moonscribe-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-exact-moonscribe-seal",
+      "title": "小篆里的「霸」",
+      "phase": "字形",
+      "description": "《说文》月部正篆延续雨、革、月组合。",
+      "visual": "character",
+      "glyph": "exact-moonscribe-seal",
+      "evidence": "說文‧月部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "exact-moonscribe-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-exact-moonscribe-clerical",
+      "title": "隶书里的「霸」",
+      "phase": "字形",
+      "description": "西汉《天文杂占》笔画趋于平顺。",
+      "visual": "character",
+      "glyph": "exact-moonscribe-clerical",
+      "evidence": "西漢 · 天文雜占2.1",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "exact-moonscribe-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「霸」",
+      "phase": "字义",
+      "description": "六月既生霸的庚寅日。",
+      "display": "隹六月既生霸庚寅",
+      "visual": "text",
+      "highlightChar": "霸",
+      "evidence": "师𡘇父鼎",
+      "citations": [
+        {
+          "label": "师𡘇父鼎",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "隹六月既生霸庚寅",
+      "citation": "师𡘇父鼎",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "隹六月既生霸庚寅"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 霸",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%9C%B8",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "师𡘇父鼎",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%9C%B8",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "懷1915 反 黃組 · 合37848",
+      "url": "https://www.zdic.net/hans/%E9%9C%B8/jiaguwen",
+      "note": "中研院小學堂字形资料 · 懷1915 反 黃組 · 合37848 · 字形 44_E26D；識印固定版本字体轮廓（oracle-0.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 霸姞鼎 · 集成2184",
+      "url": "https://www.zdic.net/hans/%E9%9C%B8/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 霸姞鼎 · 集成2184 · 字形 32_F061；識印固定版本字体轮廓（bronze-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧月部",
+      "url": "https://www.zdic.net/hans/%E9%9C%B8/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧月部 · 字形 27_9738；識印固定版本字体轮廓（seal-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 天文雜占2.1",
+      "url": "https://www.zdic.net/hans/%E9%9C%B8/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 天文雜占2.1 · 字形 92_EEB7；識印固定版本字体轮廓（clerical-0.woff2，slot 0）"
+    },
+    {
+      "id": "oracle-study",
+      "label": "《楊伯峻春秋左傳注成公至哀公條目訂補》",
+      "url": "https://www.ny.edu.hk/web/pdf/outcome/26.pdf#page=47",
+      "note": "早期字形与具体材料核对。"
+    }
+  ]
+},
+{
+  "id": "exact-bedside",
+  "title": "殷",
+  "pinyin": "yīn · yǐn · yān",
+  "shortGloss": "殷商；盛大、深切；古义有病痛重之说。",
+  "summary": "甲骨的身形与持物形组合，学者将其解释为古代疗疾，病痛盛重；金文亦用来称殷商。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "殷商；盛大、深切；古义有病痛重之说。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "占问疾病是否严重。",
+      "frame": 4,
+      "highlight": "貞：疾殷",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "殷",
+    "yīn · yǐn · yān"
+  ],
+  "parts": [
+    "身",
+    "又",
+    "殳"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "exact-bedside-oracle",
+    "exact-bedside-bronze",
+    "exact-bedside-seal",
+    "exact-bedside-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》13673"
+  ],
+  "frames": [
+    {
+      "id": "glyph-exact-bedside-oracle",
+      "title": "甲骨文里的「殷」",
+      "phase": "构形",
+      "description": "甲骨的身形与持物形相邻。",
+      "visual": "character",
+      "glyph": "exact-bedside-oracle",
+      "evidence": "乙276 賓組 · 合17979",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-study"
+      ],
+      "shapeMarks": {
+        "glyph": "exact-bedside-oracle",
+        "ratio": 0.354,
+        "boxes": [
+          {
+            "label": "右部身状形",
+            "x": 51,
+            "y": 0,
+            "w": 49,
+            "h": 64
+          },
+          {
+            "label": "左下持物形",
+            "x": 0,
+            "y": 52,
+            "w": 52,
+            "h": 48
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-exact-bedside-bronze",
+      "title": "金文里的「殷」",
+      "phase": "字形",
+      "description": "大盂鼎字形将身形与右部笔画相配，用于殷商国名。",
+      "visual": "character",
+      "glyph": "exact-bedside-bronze",
+      "evidence": "西周早期 · 大盂鼎 · 集成2837",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "exact-bedside-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-exact-bedside-seal",
+      "title": "小篆里的「殷」",
+      "phase": "字形",
+      "description": "《说文》㐆部字形为左㐆右殳。",
+      "visual": "character",
+      "glyph": "exact-bedside-seal",
+      "evidence": "說文‧𠂣部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "exact-bedside-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-exact-bedside-clerical",
+      "title": "隶书里的「殷」",
+      "phase": "字形",
+      "description": "西汉《天文杂占》保留左右结构。",
+      "visual": "character",
+      "glyph": "exact-bedside-clerical",
+      "evidence": "西漢 · 天文雜占4.2",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "exact-bedside-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「殷」",
+      "phase": "字义",
+      "description": "占问疾病是否严重。",
+      "display": "貞：疾殷",
+      "visual": "text",
+      "highlightChar": "殷",
+      "evidence": "《甲骨文合集》13673",
+      "citations": [
+        {
+          "label": "《甲骨文合集》13673",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "貞：疾殷",
+      "citation": "《甲骨文合集》13673",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "貞：疾殷"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 殷",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%AE%B7",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》13673",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%AE%B7",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙276 賓組 · 合17979",
+      "url": "https://www.zdic.net/hans/%E6%AE%B7/jiaguwen",
+      "note": "中研院小學堂字形资料 · 乙276 賓組 · 合17979 · 字形 45_E653；識印固定版本字体轮廓（oracle-11.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 大盂鼎 · 集成2837",
+      "url": "https://www.zdic.net/hans/%E6%AE%B7/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 33_E11D；識印固定版本字体轮廓（bronze-12.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧𠂣部",
+      "url": "https://www.zdic.net/hans/%E6%AE%B7/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧𠂣部 · 字形 27_6BB7；識印固定版本字体轮廓（seal-6.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 天文雜占4.2",
+      "url": "https://www.zdic.net/hans/%E6%AE%B7/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 天文雜占4.2 · 字形 93_E0CF；識印固定版本字体轮廓（clerical-16.woff2，slot 0）"
+    },
+    {
+      "id": "oracle-study",
+      "label": "《西周初以殷、衣代國號商研究》",
+      "url": "https://ccjournal.ccu.edu.tw/var/file/58/1058/img/173/13_06.pdf#page=5",
+      "note": "早期字形与具体材料核对。"
+    }
+  ]
+},
+{
+  "id": "exact-finishedrobe",
+  "title": "卒",
+  "pinyin": "zú · cù",
+  "shortGloss": "结束、完成；士卒；去世。",
+  "summary": "早期有从衣和交叉线条的写法。一种解释认为表示衣服缝制完毕；后世有士卒、终结等义。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "结束、完成；士卒；去世。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "古时在衣服上有标识的服役者。",
+      "frame": 4,
+      "highlight": "卒，衣有題識者",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "卒",
+    "zú · cù"
+  ],
+  "parts": [
+    "衣"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "exact-finishedrobe-oracle",
+    "exact-finishedrobe-bronze",
+    "exact-finishedrobe-seal",
+    "exact-finishedrobe-clerical"
+  ],
+  "materialIds": [
+    "《说文解字·衣部》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-exact-finishedrobe-oracle",
+      "title": "甲骨文里的「卒」",
+      "phase": "构形",
+      "description": "合35428甲骨字例上部呈衣领形，下部两侧线条交错。该字早期释读有不同意见。",
+      "visual": "character",
+      "glyph": "exact-finishedrobe-oracle",
+      "evidence": "甲337 黃組 · 合35428",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-study"
+      ],
+      "shapeMarks": {
+        "glyph": "exact-finishedrobe-oracle",
+        "ratio": 0.511,
+        "boxes": [
+          {
+            "label": "上部衣领形",
+            "x": 15,
+            "y": 0,
+            "w": 82,
+            "h": 35
+          },
+          {
+            "label": "下部衣身线条",
+            "x": 0,
+            "y": 41,
+            "w": 100,
+            "h": 59
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-exact-finishedrobe-bronze",
+      "title": "金文里的「卒」",
+      "phase": "字形",
+      "description": "天亡簋金文上部仍见衣领状形，下部笔画分开。",
+      "visual": "character",
+      "glyph": "exact-finishedrobe-bronze",
+      "evidence": "西周早期 · 天亡簋 · 集成4261",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "exact-finishedrobe-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-exact-finishedrobe-seal",
+      "title": "小篆里的「卒」",
+      "phase": "字形",
+      "description": "《说文》衣部正篆保留衣形的线条组合。",
+      "visual": "character",
+      "glyph": "exact-finishedrobe-seal",
+      "evidence": "說文‧衣部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "exact-finishedrobe-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-exact-finishedrobe-clerical",
+      "title": "隶书里的「卒」",
+      "phase": "字形",
+      "description": "西汉《老子》竹简逐渐形成规整横竖。",
+      "visual": "character",
+      "glyph": "exact-finishedrobe-clerical",
+      "evidence": "西漢 · 老子乙前45下",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "exact-finishedrobe-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「卒」",
+      "phase": "字义",
+      "description": "古时在衣服上有标识的服役者。",
+      "display": "卒，衣有題識者",
+      "visual": "text",
+      "highlightChar": "卒",
+      "evidence": "《说文解字·衣部》",
+      "citations": [
+        {
+          "label": "《说文解字·衣部》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "卒，衣有題識者",
+      "citation": "《说文解字·衣部》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "卒，衣有題識者"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 卒",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8D%92",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《说文解字·衣部》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8D%92",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲337 黃組 · 合35428",
+      "url": "https://www.zdic.net/hans/%E5%8D%92/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲337 黃組 · 合35428 · 字形 42_F693；識印固定版本字体轮廓（oracle-13.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 天亡簋 · 集成4261",
+      "url": "https://www.zdic.net/hans/%E5%8D%92/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 天亡簋 · 集成4261 · 字形 33_E12E；識印固定版本字体轮廓（bronze-13.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧衣部",
+      "url": "https://www.zdic.net/hans/%E5%8D%92/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧衣部 · 字形 27_5352；識印固定版本字体轮廓（seal-6.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子乙前45下",
+      "url": "https://www.zdic.net/hans/%E5%8D%92/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子乙前45下 · 字形 93_E192；識印固定版本字体轮廓（clerical-18.woff2，slot 0）"
+    },
+    {
+      "id": "oracle-study",
+      "label": "叶玉英《从甲骨文看商代语言的语音特征》",
+      "url": "https://www.academia.edu/129568919/%E4%BB%8E%E7%94%B2%E9%AA%A8%E6%96%87%E7%9C%8B%E5%95%86%E4%BB%A3%E8%AF%AD%E8%A8%80%E7%9A%84%E8%AF%AD%E9%9F%B3%E7%89%B9%E5%BE%81_%E5%8F%B6%E7%8E%89%E8%8B%B1",
+      "note": "早期字形与具体材料核对。"
+    }
+  ]
+},
+{
+  "id": "exact-endmusic",
+  "title": "竟",
+  "pinyin": "jìng",
+  "shortGloss": "终止、完毕；究竟；竟然。",
+  "summary": "早期从言从人，有不同构形解释。《说文》以乐曲奏完释竟，引申为终了。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "终止、完毕；究竟；竟然。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "乐曲演奏完毕，便称为竟。",
+      "frame": 4,
+      "highlight": "樂曲盡為竟",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "竟",
+    "jìng"
+  ],
+  "parts": [
+    "音",
+    "儿"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "exact-endmusic-oracle",
+    "exact-endmusic-bronze",
+    "exact-endmusic-seal",
+    "exact-endmusic-clerical"
+  ],
+  "materialIds": [
+    "《说文解字·音部》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-exact-endmusic-oracle",
+      "title": "甲骨文里的「竟」",
+      "phase": "构形",
+      "description": "合35224甲骨字例上部言状形，下部人形。",
+      "visual": "character",
+      "glyph": "exact-endmusic-oracle",
+      "evidence": "甲916 歷組 · 合35224",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-study"
+      ],
+      "shapeMarks": {
+        "glyph": "exact-endmusic-oracle",
+        "ratio": 0.248,
+        "boxes": [
+          {
+            "label": "上部言状形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 45
+          },
+          {
+            "label": "下部人形",
+            "x": 8,
+            "y": 47,
+            "w": 85,
+            "h": 53
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-exact-endmusic-bronze",
+      "title": "金文里的「竟」",
+      "phase": "字形",
+      "description": "竟鼎的上部与人形分明。",
+      "visual": "character",
+      "glyph": "exact-endmusic-bronze",
+      "evidence": "西周早期 · 竟鼎 · 集成1000",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "exact-endmusic-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-exact-endmusic-seal",
+      "title": "小篆里的「竟」",
+      "phase": "字形",
+      "description": "《说文》音部正篆从音从人。",
+      "visual": "character",
+      "glyph": "exact-endmusic-seal",
+      "evidence": "說文‧音部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "exact-endmusic-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-exact-endmusic-clerical",
+      "title": "隶书里的「竟」",
+      "phase": "字形",
+      "description": "西汉《纵横家书》字形横画增加，下部为儿形。",
+      "visual": "character",
+      "glyph": "exact-endmusic-clerical",
+      "evidence": "西漢 · 縱橫家書260",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "exact-endmusic-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「竟」",
+      "phase": "字义",
+      "description": "乐曲演奏完毕，便称为竟。",
+      "display": "樂曲盡為竟",
+      "visual": "text",
+      "highlightChar": "竟",
+      "evidence": "《说文解字·音部》",
+      "citations": [
+        {
+          "label": "《说文解字·音部》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "樂曲盡為竟",
+      "citation": "《说文解字·音部》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "樂曲盡為竟"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 竟",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%AB%9F",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《说文解字·音部》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%AB%9F",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲916 歷組 · 合35224",
+      "url": "https://www.zdic.net/hans/%E7%AB%9F/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲916 歷組 · 合35224 · 字形 41_ECA6；識印固定版本字体轮廓（oracle-4.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 竟鼎 · 集成1000",
+      "url": "https://www.zdic.net/hans/%E7%AB%9F/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 竟鼎 · 集成1000 · 字形 34_ECB3；識印固定版本字体轮廓（bronze-4.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧音部",
+      "url": "https://www.zdic.net/hans/%E7%AB%9F/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧音部 · 字形 27_7ADF；識印固定版本字体轮廓（seal-2.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 縱橫家書260",
+      "url": "https://www.zdic.net/hans/%E7%AB%9F/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 縱橫家書260 · 字形 91_EF0B；識印固定版本字体轮廓（clerical-6.woff2，slot 0）"
+    },
+    {
+      "id": "oracle-study",
+      "label": "甲骨文编码提案字形表 A-35224",
+      "url": "https://www.unicode.org/L2/L2015/15280-n4687-oracle-bone.pdf#page=116",
+      "note": "早期字形与具体材料核对。"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "exact-kitchenedge",
+  "title": "刃",
+  "pinyin": "rèn",
+  "shortGloss": "刀口、锋缘。",
+  "summary": "甲骨文字形是在刀形旁加指示符号，表明刀口所在的位置；金文、小篆继承刀形和附加笔画。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "刀口、锋缘。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "这里指刀的坚硬锋缘。",
+      "frame": 4,
+      "highlight": "刃，刀堅也",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "刃",
+    "rèn"
+  ],
+  "parts": [
+    "刀",
+    "丶"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "exact-kitchenedge-oracle",
+    "exact-kitchenedge-bronze",
+    "exact-kitchenedge-seal",
+    "exact-kitchenedge-clerical"
+  ],
+  "materialIds": [
+    "《说文解字·刃部》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-exact-kitchenedge-oracle",
+      "title": "甲骨文里的「刃」",
+      "phase": "构形",
+      "description": "甲骨文刀形一侧加短画作为指示符号。",
+      "visual": "character",
+      "glyph": "exact-kitchenedge-oracle",
+      "evidence": "前4.51.1 黃組 · 合27866",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "exact-kitchenedge-oracle",
+        "ratio": 0.385,
+        "boxes": [
+          {
+            "label": "左侧刀形",
+            "x": 0,
+            "y": 0,
+            "w": 62,
+            "h": 100
+          },
+          {
+            "label": "右上指示笔画",
+            "x": 70,
+            "y": 10,
+            "w": 30,
+            "h": 36
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-exact-kitchenedge-bronze",
+      "title": "金文里的「刃」",
+      "phase": "字形",
+      "description": "集成1801鼎铭字例为深底浅线，可见细长的内部笔画。",
+      "visual": "character",
+      "glyph": "exact-kitchenedge-bronze",
+      "evidence": "戰國 · 右刃鼎 · 集成1801",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "exact-kitchenedge-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-exact-kitchenedge-seal",
+      "title": "小篆里的「刃」",
+      "phase": "字形",
+      "description": "《说文》刃部正篆在刀形内部附加指示笔画。",
+      "visual": "character",
+      "glyph": "exact-kitchenedge-seal",
+      "evidence": "說文‧刃部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "exact-kitchenedge-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-exact-kitchenedge-clerical",
+      "title": "隶书里的「刃」",
+      "phase": "字形",
+      "description": "西汉《老子》乙本以墨画呈现弯曲刀形及附笔。",
+      "visual": "character",
+      "glyph": "exact-kitchenedge-clerical",
+      "evidence": "西漢 · 老子乙前30上",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "exact-kitchenedge-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「刃」",
+      "phase": "字义",
+      "description": "这里指刀的坚硬锋缘。",
+      "display": "刃，刀堅也",
+      "visual": "text",
+      "highlightChar": "刃",
+      "evidence": "《说文解字·刃部》",
+      "citations": [
+        {
+          "label": "《说文解字·刃部》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "刃，刀堅也",
+      "citation": "《说文解字·刃部》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "刃，刀堅也"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 刃",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%88%83",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《说文解字·刃部》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%88%83",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前4.51.1 黃組 · 合27866",
+      "url": "https://www.zdic.net/hans/%E5%88%83/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前4.51.1 黃組 · 合27866 · 字形 42_E29B；識印固定版本字体轮廓（oracle-7.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國 · 右刃鼎 · 集成1801",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=101.F51D",
+      "note": "中研院小學堂字形资料 · 戰國 · 右刃鼎 · 集成1801 · 字形 101_F51D；識印固定版本字体轮廓（bronze-8.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧刃部",
+      "url": "https://www.zdic.net/hans/%E5%88%83/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧刃部 · 字形 27_5203；識印固定版本字体轮廓（seal-4.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子乙前30上",
+      "url": "https://www.zdic.net/hans/%E5%88%83/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子乙前30上 · 字形 92_E012；識印固定版本字体轮廓（clerical-10.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "exact-paired-bones",
+  "title": "屯",
+  "pinyin": "tún · zhūn",
+  "shortGloss": "聚集、屯驻；艰难；甲骨卜辞用作卜骨计量单位。",
+  "summary": "早期构形尚未有定说，卜辞中一屯是一对左右肩胛骨。文献中又用于聚集和驻扎。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "聚集、屯驻；艰难；甲骨卜辞用作卜骨计量单位。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "癸卯这一天，妇井呈上四对卜骨。",
+      "frame": 4,
+      "highlight": "癸卯帚井示四屯",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "屯",
+    "tún · zhūn"
+  ],
+  "parts": [
+    "屮"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "exact-paired-bones-oracle",
+    "exact-paired-bones-bronze",
+    "exact-paired-bones-seal",
+    "exact-paired-bones-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》3286臼"
+  ],
+  "frames": [
+    {
+      "id": "glyph-exact-paired-bones-oracle",
+      "title": "甲骨文里的「屯」",
+      "phase": "构形",
+      "description": "甲骨字例以竖向中干贯穿弯折形体。",
+      "visual": "character",
+      "glyph": "exact-paired-bones-oracle",
+      "evidence": "甲2815 賓組 · 合6768",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "exact-paired-bones-oracle",
+        "ratio": 0.216,
+        "boxes": [
+          {
+            "label": "上部纵曲形",
+            "x": 15,
+            "y": 0,
+            "w": 70,
+            "h": 56
+          },
+          {
+            "label": "下部交叉形",
+            "x": 0,
+            "y": 57,
+            "w": 100,
+            "h": 43
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-exact-paired-bones-bronze",
+      "title": "金文里的「屯」",
+      "phase": "字形",
+      "description": "金文笔画在中部相交，上下结构依旧纵向排列。",
+      "visual": "character",
+      "glyph": "exact-paired-bones-bronze",
+      "evidence": "西周晚期 · 丼人𡚬鐘 · 集成112",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "exact-paired-bones-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-exact-paired-bones-seal",
+      "title": "小篆里的「屯」",
+      "phase": "字形",
+      "description": "《说文》屮部正篆上部横画明显，下端为弯曲笔画。",
+      "visual": "character",
+      "glyph": "exact-paired-bones-seal",
+      "evidence": "說文‧屮部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "exact-paired-bones-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-exact-paired-bones-clerical",
+      "title": "隶书里的「屯」",
+      "phase": "字形",
+      "description": "西汉《老子》乙本的整体笔形更加平直。",
+      "visual": "character",
+      "glyph": "exact-paired-bones-clerical",
+      "evidence": "西漢 · 老子乙194上",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "exact-paired-bones-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「屯」",
+      "phase": "字义",
+      "description": "癸卯这一天，妇井呈上四对卜骨。",
+      "display": "癸卯帚井示四屯",
+      "visual": "text",
+      "highlightChar": "屯",
+      "evidence": "《甲骨文合集》3286臼",
+      "citations": [
+        {
+          "label": "《甲骨文合集》3286臼",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "癸卯帚井示四屯",
+      "citation": "《甲骨文合集》3286臼",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "癸卯帚井示四屯"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 屯",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B1%AF",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》3286臼",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B1%AF",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲2815 賓組 · 合6768",
+      "url": "https://www.zdic.net/hans/%E5%B1%AF/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲2815 賓組 · 合6768 · 字形 41_E27C；識印固定版本字体轮廓（oracle-9.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 丼人𡚬鐘 · 集成112",
+      "url": "https://www.zdic.net/hans/%E5%B1%AF/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 丼人𡚬鐘 · 集成112 · 字形 31_E2B2；識印固定版本字体轮廓（bronze-9.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧屮部",
+      "url": "https://www.zdic.net/hans/%E5%B1%AF/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧屮部 · 字形 27_5C6F；識印固定版本字体轮廓（seal-5.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子乙194上",
+      "url": "https://www.zdic.net/hans/%E5%B1%AF/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子乙194上 · 字形 91_E27E；識印固定版本字体轮廓（clerical-13.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "exact-order-scroll",
+  "title": "次",
+  "pinyin": "cì",
+  "shortGloss": "次第、顺序；第二、次等；停驻。",
+  "summary": "早期字形与后来的两点和张口人形写法不同，金文有咨询、商议的解释。后世表示次第、依次。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "次第、顺序；第二、次等；停驻。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "按次序传阅。",
+      "frame": 4,
+      "highlight": "以次傳",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "次",
+    "cì"
+  ],
+  "parts": [
+    "欠",
+    "二"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "exact-order-scroll-oracle",
+    "exact-order-scroll-bronze",
+    "exact-order-scroll-seal",
+    "exact-order-scroll-clerical"
+  ],
+  "materialIds": [
+    "睡虎地秦简《语书》简8"
+  ],
+  "frames": [
+    {
+      "id": "glyph-exact-order-scroll-oracle",
+      "title": "甲骨文里的「次」",
+      "phase": "构形",
+      "description": "合7361甲骨字例以弯折的竖向笔画和下方横形组成。",
+      "visual": "character",
+      "glyph": "exact-order-scroll-oracle",
+      "evidence": "鐵168.3 · 合7361",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-study"
+      ],
+      "shapeMarks": {
+        "glyph": "exact-order-scroll-oracle",
+        "ratio": 0.324,
+        "boxes": [
+          {
+            "label": "上部曲折形",
+            "x": 15,
+            "y": 0,
+            "w": 70,
+            "h": 58
+          },
+          {
+            "label": "下部弯折与横形",
+            "x": 0,
+            "y": 60,
+            "w": 100,
+            "h": 40
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-exact-order-scroll-bronze",
+      "title": "金文里的「次」",
+      "phase": "字形",
+      "description": "次卣金文左有两点，右为欠形。",
+      "visual": "character",
+      "glyph": "exact-order-scroll-bronze",
+      "evidence": "西周中期 · 次卣 · 集成5405",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "exact-order-scroll-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-exact-order-scroll-seal",
+      "title": "小篆里的「次」",
+      "phase": "字形",
+      "description": "《说文》欠部正篆左作二，右作欠。",
+      "visual": "character",
+      "glyph": "exact-order-scroll-seal",
+      "evidence": "說文‧欠部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "exact-order-scroll-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-exact-order-scroll-clerical",
+      "title": "隶书里的「次」",
+      "phase": "字形",
+      "description": "西汉《老子》字例中两点与欠形分明。",
+      "visual": "character",
+      "glyph": "exact-order-scroll-clerical",
+      "evidence": "西漢 · 老子乙前9上",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "exact-order-scroll-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「次」",
+      "phase": "字义",
+      "description": "按次序传阅。",
+      "display": "以次傳",
+      "visual": "text",
+      "highlightChar": "次",
+      "evidence": "睡虎地秦简《语书》简8",
+      "citations": [
+        {
+          "label": "睡虎地秦简《语书》简8",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "以次傳",
+      "citation": "睡虎地秦简《语书》简8",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "以次傳"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 次",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%AC%A1",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "睡虎地秦简《语书》简8",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%AC%A1",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵168.3 · 合7361",
+      "url": "https://www.zdic.net/hans/%E6%AC%A1/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵168.3 · 合7361 · 字形 45_F195；識印固定版本字体轮廓（oracle-1.woff2，slot 2）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 次卣 · 集成5405",
+      "url": "https://www.zdic.net/hans/%E6%AC%A1/jinwen",
+      "note": "中研院小學堂字形资料 · 西周中期 · 次卣 · 集成5405 · 字形 33_E485；識印固定版本字体轮廓（bronze-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧欠部",
+      "url": "https://www.zdic.net/hans/%E6%AC%A1/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧欠部 · 字形 27_6B21；識印固定版本字体轮廓（seal-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子乙前9上",
+      "url": "https://www.zdic.net/hans/%E6%AC%A1/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子乙前9上 · 字形 93_E33D；識印固定版本字体轮廓（clerical-1.woff2，slot 0）"
+    },
+    {
+      "id": "oracle-study",
+      "label": "《甲骨文可釋字形總表》上·合7361",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/SSID-14430994_%E7%94%B2%E9%AA%A8%E6%96%87%E5%8F%AF%E9%87%8B%E5%AD%97%E5%BD%A2%E7%B8%BD%E8%A1%A8_%E4%B8%8A.pdf#page=94",
+      "note": "早期字形与具体材料核对。"
+    }
+  ]
+},
+{
+  "id": "exact-hearing",
+  "title": "聋",
+  "pinyin": "lóng",
+  "shortGloss": "听不到声音；听力缺失。",
+  "summary": "甲金文从耳、龙声；《说文》释无闻。早期卜辞残损，金文用作人名。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "听不到声音；听力缺失。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "耳朵不能听到五声的和谐，称为聋。",
+      "frame": 4,
+      "highlight": "耳不聽五聲之和為聾",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "聋",
+    "聾",
+    "lóng"
+  ],
+  "parts": [
+    "耳",
+    "龍"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "exact-hearing-oracle",
+    "exact-hearing-bronze",
+    "exact-hearing-seal",
+    "exact-hearing-clerical"
+  ],
+  "materialIds": [
+    "《左传·僖公二十四年》"
+  ],
+  "frames": [
+    {
+      "id": "glyph-exact-hearing-oracle",
+      "title": "甲骨文里的「聋」",
+      "phase": "构形",
+      "description": "合21099甲骨文中有耳形与龙形。",
+      "visual": "character",
+      "glyph": "exact-hearing-oracle",
+      "evidence": "佚234 𠂤組 · 合21099",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "exact-hearing-oracle",
+        "ratio": 0.623,
+        "boxes": [
+          {
+            "label": "左侧耳形",
+            "x": 0,
+            "y": 6,
+            "w": 48,
+            "h": 67
+          },
+          {
+            "label": "右侧龙状形",
+            "x": 49,
+            "y": 0,
+            "w": 51,
+            "h": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-exact-hearing-bronze",
+      "title": "金文里的「聋」",
+      "phase": "字形",
+      "description": "聋作宝器鼎铭文左龙右耳，字用作人名。",
+      "visual": "character",
+      "glyph": "exact-hearing-bronze",
+      "evidence": "西周中期 · 聾作寶器鼎 · 集成1974",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "exact-hearing-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-exact-hearing-seal",
+      "title": "小篆里的「聋」",
+      "phase": "字形",
+      "description": "《说文》耳部正篆上为龍，下为耳。",
+      "visual": "character",
+      "glyph": "exact-hearing-seal",
+      "evidence": "說文‧耳部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "exact-hearing-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-exact-hearing-clerical",
+      "title": "隶书里的「聋」",
+      "phase": "字形",
+      "description": "汉代《足臂灸经》保留龍与耳组合。",
+      "visual": "character",
+      "glyph": "exact-hearing-clerical",
+      "evidence": "秦 · 足臂灸經4",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "exact-hearing-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「聋」",
+      "phase": "字义",
+      "description": "耳朵不能听到五声的和谐，称为聋。",
+      "display": "耳不聽五聲之和為聾",
+      "visual": "text",
+      "highlightChar": "聾",
+      "evidence": "《左传·僖公二十四年》",
+      "citations": [
+        {
+          "label": "《左传·僖公二十四年》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "耳不聽五聲之和為聾",
+      "citation": "《左传·僖公二十四年》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "耳不聽五聲之和為聾"
+    }
+  ],
+  "relations": [
+    {
+      "type": "繁体",
+      "label": "聾",
+      "note": "传统正字。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 聾",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%81%BE",
+      "note": "形义解说。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《左传·僖公二十四年》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%81%BE",
+      "note": "引文与释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "佚234 𠂤組 · 合21099",
+      "url": "https://www.zdic.net/hans/%E8%81%BE/jiaguwen",
+      "note": "中研院小學堂字形资料 · 佚234 𠂤組 · 合21099 · 字形 45_EFB0；識印固定版本字体轮廓（oracle-26.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 聾作寶器鼎 · 集成1974",
+      "url": "https://www.zdic.net/hans/%E8%81%BE/jinwen",
+      "note": "中研院小學堂字形资料 · 西周中期 · 聾作寶器鼎 · 集成1974 · 字形 33_EF02；識印固定版本字体轮廓（bronze-31.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧耳部",
+      "url": "https://www.zdic.net/hans/%E8%81%BE/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧耳部 · 字形 27_807E；識印固定版本字体轮廓（seal-27.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "秦 · 足臂灸經4",
+      "url": "https://www.zdic.net/hans/%E8%81%BE/lishu",
+      "note": "中研院小學堂字形资料 · 秦 · 足臂灸經4 · 字形 93_F516；識印固定版本字体轮廓（clerical-43.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+// Nature variant-backed curated lessons, 2026-12-29.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-depth",
+  "title": "深",
+  "pinyin": "shēn",
+  "shortGloss": "与浅相对，水面到底部的距离大；引申为深厚、深远。",
+  "summary": "早期字形从水，以罙为声符。罙象手伸入穴中。水深的意思后来也用来表达深切的感情。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "与浅相对，水面到底部的距离大；引申为深厚、深远。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "高山与深溪，深指溪谷很深。",
+      "frame": 4,
+      "highlight": "高山深溪",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "深",
+    "shēn",
+    "㴱"
+  ],
+  "parts": [
+    "水",
+    "罙",
+    "又",
+    "穴"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-depth-oracle",
+    "variant-depth-bronze",
+    "variant-depth-seal",
+    "variant-depth-clerical"
+  ],
+  "materialIds": [
+    "《上海博物馆藏战国楚竹书（四）·柬大王泊旱》简8",
+    "合5362 賓組",
+    "戰國晚期 · 中山王昔壺 · 集成9735"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-depth-oracle",
+      "title": "甲骨文里的「深」",
+      "phase": "构形",
+      "description": "此甲骨字形左有水纹，右侧是罙形，部分笔画残缺。罙是探的初文，有手伸入穴中的构形说。",
+      "visual": "character",
+      "glyph": "variant-depth-oracle",
+      "evidence": "合5362 賓組",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-depth-oracle",
+        "ratio": 0.528,
+        "boxes": [
+          {
+            "label": "水形",
+            "x": 0,
+            "y": 9,
+            "w": 38,
+            "h": 74
+          },
+          {
+            "label": "穴状形",
+            "x": 42,
+            "y": 0,
+            "w": 58,
+            "h": 46
+          },
+          {
+            "label": "手状形",
+            "x": 65,
+            "y": 47,
+            "w": 28,
+            "h": 53
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-depth-bronze",
+      "title": "金文里的「深」",
+      "phase": "字形",
+      "description": "中山王壶上的深字，水旁与罙形的位置较甲骨字例有变化。铭文中用来表达深厚的感情。",
+      "visual": "character",
+      "glyph": "variant-depth-bronze",
+      "evidence": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-depth-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-depth-seal",
+      "title": "小篆里的「深」",
+      "phase": "字形",
+      "description": "《说文解字》水部深字作水旁与罙形。小篆取教育部列为深字异体的㴱所收正篆。",
+      "visual": "character",
+      "glyph": "variant-depth-seal",
+      "evidence": "說文‧水部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-depth-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-depth-clerical",
+      "title": "隶书里的「深」",
+      "phase": "字形",
+      "description": "新莽新嘉量上的隶书字形，水边笔画拉直，右边罙的结构趋于方整。",
+      "visual": "character",
+      "glyph": "variant-depth-clerical",
+      "evidence": "新莽 · 新嘉量",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-depth-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「深」",
+      "phase": "字义",
+      "description": "高山与深溪，深指溪谷很深。",
+      "display": "高山深溪",
+      "visual": "text",
+      "highlightChar": "深",
+      "evidence": "《上海博物馆藏战国楚竹书（四）·柬大王泊旱》简8",
+      "citations": [
+        {
+          "label": "《上海博物馆藏战国楚竹书（四）·柬大王泊旱》简8",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "高山深溪",
+      "citation": "《上海博物馆藏战国楚竹书（四）·柬大王泊旱》简8",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "高山深溪"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "㴱",
+      "note": "教育部异体字典列为深的异体，归字中收录《说文》正篆。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 深",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%B7%B1",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 㴱",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=24226",
+      "note": "异体关系的字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《上海博物馆藏战国楚竹书（四）·柬大王泊旱》简8",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%B7%B1",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "合5362 賓組",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=44.E264",
+      "note": "中研院小學堂字形资料 · 合5362 賓組 · 字形 44_E264；識印固定版本字体轮廓（oracle-8.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EC07",
+      "note": "中研院小學堂字形资料 · 戰國晚期 · 中山王昔壺 · 集成9735 · 字形 33_EC07；識印固定版本字体轮廓（bronze-8.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧水部",
+      "url": "https://www.zdic.net/hans/%E3%B4%B1/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧水部 · 字形 27_6DF1；識印固定版本字体轮廓（seal-13.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "新莽 · 新嘉量",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.EF32",
+      "note": "中研院小學堂字形资料 · 新莽 · 新嘉量 · 字形 93_EF32；識印固定版本字体轮廓（clerical-11.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-daylight",
+  "title": "昼",
+  "pinyin": "zhòu",
+  "shortGloss": "白天，与夜晚相对；从日出到日落的时段。",
+  "summary": "甲骨文和金文组合聿与日，已用于表示白昼。早期构形有不同解释：立木观测日影是一种说法。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "白天，与夜晚相对；从日出到日落的时段。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "这一天的白天。",
+      "frame": 4,
+      "highlight": "今晝",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "昼",
+    "晝",
+    "zhòu",
+    "𦘘"
+  ],
+  "parts": [
+    "聿",
+    "日",
+    "一"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-daylight-oracle",
+    "variant-daylight-bronze",
+    "variant-daylight-seal",
+    "variant-daylight-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》22942",
+    "合22942 出組 · 合22942",
+    "西周晚期 · 㝬簋 · 集成4317"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-daylight-oracle",
+      "title": "甲骨文里的「昼」",
+      "phase": "构形",
+      "description": "甲骨文从聿、从日，下部为日形，合22942的卜辞用此字表示白天。",
+      "visual": "character",
+      "glyph": "variant-daylight-oracle",
+      "evidence": "合22942 出組 · 合22942",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-daylight-oracle",
+        "ratio": 0.565,
+        "boxes": [
+          {
+            "label": "聿形",
+            "x": 28,
+            "y": 0,
+            "w": 72,
+            "h": 76
+          },
+          {
+            "label": "日形",
+            "x": 0,
+            "y": 73,
+            "w": 65,
+            "h": 27
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-daylight-bronze",
+      "title": "金文里的「昼」",
+      "phase": "字形",
+      "description": "西周㝬簋的形体，上方聿形较舒展，下方仍保留日形。铭文用昼夜表示日夜。",
+      "visual": "character",
+      "glyph": "variant-daylight-bronze",
+      "evidence": "西周晚期 · 㝬簋 · 集成4317",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-daylight-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-daylight-seal",
+      "title": "小篆里的「昼」",
+      "phase": "字形",
+      "description": "《说文解字》画部正篆从画省、从日。正篆取自𦘘（晝的籀文异体）归字中的晝正篆。",
+      "visual": "character",
+      "glyph": "variant-daylight-seal",
+      "evidence": "說文‧畫部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-daylight-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-daylight-clerical",
+      "title": "隶书里的「昼」",
+      "phase": "字形",
+      "description": "西汉《孙子》61的隶书，聿与日的笔画趋于平直，形体逐渐接近后来的晝。",
+      "visual": "character",
+      "glyph": "variant-daylight-clerical",
+      "evidence": "西漢 · 孫子61",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-daylight-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「昼」",
+      "phase": "字义",
+      "description": "这一天的白天。",
+      "display": "今晝",
+      "visual": "text",
+      "highlightChar": "晝",
+      "evidence": "《甲骨文合集》22942",
+      "citations": [
+        {
+          "label": "《甲骨文合集》22942",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "今晝",
+      "citation": "《甲骨文合集》22942",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "今晝"
+    }
+  ],
+  "relations": [
+    {
+      "type": "繁体",
+      "label": "晝",
+      "note": "昼的繁体写法。",
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "type": "异体",
+      "label": "𦘘",
+      "note": "教育部异体字典列为晝的异体，归字中收录《说文》正篆。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 晝",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%99%9D",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𦘘",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=19924",
+      "note": "异体关系的字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》22942",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%99%9D",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "合22942 出組 · 合22942",
+      "url": "https://www.zdic.net/hans/%E6%99%9D/jiaguwen",
+      "note": "中研院小學堂字形资料 · 合22942 出組 · 合22942 · 字形 44_E26B；識印固定版本字体轮廓（oracle-22.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 㝬簋 · 集成4317",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.F135",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 㝬簋 · 集成4317 · 字形 31_F135；識印固定版本字体轮廓（bronze-26.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧畫部",
+      "url": "https://www.zdic.net/hans/%F0%A6%98%98/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧畫部 · 字形 27_665D；識印固定版本字体轮廓（seal-42.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 孫子61",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F186",
+      "note": "中研院小學堂字形资料 · 西漢 · 孫子61 · 字形 91_F186；識印固定版本字体轮廓（clerical-34.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+// Three variant-backed courses in historical life and material culture.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "variant-dun-vessel",
+  "title": "敦",
+  "pinyin": "dūn · duì",
+  "shortGloss": "敦厚；敦促。另读duì，指古代盛黍稷的食器。",
+  "summary": "甲骨与部分金文早期形体有亯和羊的构形。古文字也用敦表示食器，开场展示青铜敦盛谷物的用途。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "敦厚；敦促。另读duì，指古代盛黍稷的食器。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "齐侯制作盛放谷物的敦。这里敦读duì。",
+      "frame": 4,
+      "highlight": "齊侯乍飤𦎫",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "敦",
+    "dūn · duì",
+    "𣀦"
+  ],
+  "parts": [
+    "亯",
+    "羊",
+    "攴"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-dun-vessel-oracle",
+    "variant-dun-vessel-bronze",
+    "variant-dun-vessel-seal",
+    "variant-dun-vessel-clerical"
+  ],
+  "materialIds": [
+    "齊侯敦铭文",
+    "佚890 出組 · 合23088",
+    "春秋晚期 · 齊侯作孟姜敦 · 集成4645"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-dun-vessel-oracle",
+      "title": "甲骨文里的「敦」",
+      "phase": "构形",
+      "description": "甲骨字形上为亯形，下为羊形。学者认为这类字形与祭祀熟食或烹煮相关。",
+      "visual": "character",
+      "glyph": "variant-dun-vessel-oracle",
+      "evidence": "佚890 出組 · 合23088",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-dun-vessel-oracle",
+        "ratio": 0.328,
+        "boxes": [
+          {
+            "label": "亯形",
+            "x": 0,
+            "y": 0,
+            "w": 94,
+            "h": 58
+          },
+          {
+            "label": "羊形",
+            "x": 7,
+            "y": 59,
+            "w": 89,
+            "h": 41
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-dun-vessel-bronze",
+      "title": "金文里的「敦」",
+      "phase": "字形",
+      "description": "齐侯作孟姜敦上的字形保留亯、羊结构。敦是一种盛黍稷的古代食器。",
+      "visual": "character",
+      "glyph": "variant-dun-vessel-bronze",
+      "evidence": "春秋晚期 · 齊侯作孟姜敦 · 集成4645",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-dun-vessel-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-dun-vessel-seal",
+      "title": "小篆里的「敦」",
+      "phase": "字形",
+      "description": "《说文》攴部正篆在原有形体右侧增加攴旁，取𣀦归字所收正篆。",
+      "visual": "character",
+      "glyph": "variant-dun-vessel-seal",
+      "evidence": "說文‧攴部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-dun-vessel-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-dun-vessel-clerical",
+      "title": "隶书里的「敦」",
+      "phase": "字形",
+      "description": "《天文杂占》1.6的隶书亯、羊和攴的线条趋于平直。",
+      "visual": "character",
+      "glyph": "variant-dun-vessel-clerical",
+      "evidence": "西漢 · 天文雜占1.6",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-dun-vessel-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「敦」",
+      "phase": "字义",
+      "description": "齐侯制作盛放谷物的敦。这里敦读duì。",
+      "display": "齊侯乍飤𦎫",
+      "visual": "text",
+      "highlightChar": "敦",
+      "evidence": "齊侯敦铭文",
+      "citations": [
+        {
+          "label": "齊侯敦铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "齊侯乍飤𦎫",
+      "citation": "齊侯敦铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "齊侯乍飤𦎫"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𣀦",
+      "note": "教育部异体字典列为敦的异体，归字中收录《说文》正篆。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 敦",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%95%A6",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𣀦",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=18754",
+      "note": "异体关系的字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "齊侯敦铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%95%A6",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "佚890 出組 · 合23088",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.E905",
+      "note": "中研院小學堂字形资料 · 佚890 出組 · 合23088 · 字形 42_E905；識印固定版本字体轮廓（oracle-1.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋晚期 · 齊侯作孟姜敦 · 集成4645",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.F254",
+      "note": "中研院小學堂字形资料 · 春秋晚期 · 齊侯作孟姜敦 · 集成4645 · 字形 31_F254；識印固定版本字体轮廓（bronze-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧攴部",
+      "url": "https://www.zdic.net/hans/%F0%A3%80%A6/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧攴部 · 字形 27_6566；識印固定版本字体轮廓（seal-39.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 天文雜占1.6",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F2CE",
+      "note": "中研院小學堂字形资料 · 西漢 · 天文雜占1.6 · 字形 91_F2CE；識印固定版本字体轮廓（clerical-2.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-difficulty",
+  "title": "艰",
+  "pinyin": "jiān",
+  "shortGloss": "困难、艰险；困苦。",
+  "summary": "甲骨文有从人形、鼓形的写法，学者认为是人在鼓旁守候以便报告艰险的事情。金文和小篆的构形发生变化。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "困难、艰险；困苦。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "今天没有将要到来的艰难或灾患。亡通无，囏是艱的古文字写法。",
+      "frame": 4,
+      "highlight": "今日亡來囏",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "艰",
+    "艱",
+    "jiān",
+    "𡆐"
+  ],
+  "parts": [
+    "人",
+    "壴",
+    "堇",
+    "艮"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-difficulty-oracle",
+    "variant-difficulty-bronze",
+    "variant-difficulty-seal",
+    "variant-difficulty-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》24161",
+    "鐵115.3 出組 · 合24147",
+    "西周晚期 · 不𡢁簋 · 集成4328"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-difficulty-oracle",
+      "title": "甲骨文里的「艰」",
+      "phase": "构形",
+      "description": "甲骨字形左侧是人状形，右侧为壴形，也就是鼓的早期写法。学者有击鼓报险的解释。",
+      "visual": "character",
+      "glyph": "variant-difficulty-oracle",
+      "evidence": "鐵115.3 出組 · 合24147",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-difficulty-oracle",
+        "ratio": 0.878,
+        "boxes": [
+          {
+            "label": "人状形",
+            "x": 0,
+            "y": 18,
+            "w": 48,
+            "h": 82
+          },
+          {
+            "label": "鼓状形",
+            "x": 51,
+            "y": 0,
+            "w": 49,
+            "h": 94
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-difficulty-bronze",
+      "title": "金文里的「艰」",
+      "phase": "字形",
+      "description": "不𡢁簋的左侧壴形与右侧人形均有变化，出现了繁复的笔画。",
+      "visual": "character",
+      "glyph": "variant-difficulty-bronze",
+      "evidence": "西周晚期 · 不𡢁簋 · 集成4328",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-difficulty-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-difficulty-seal",
+      "title": "小篆里的「艰」",
+      "phase": "字形",
+      "description": "《说文解字》堇部正篆改从堇、艮声；𡆐归字保存了这件艱的正篆。",
+      "visual": "character",
+      "glyph": "variant-difficulty-seal",
+      "evidence": "說文‧堇部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-difficulty-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-difficulty-clerical",
+      "title": "隶书里的「艰」",
+      "phase": "字形",
+      "description": "东汉《石门颂》隶书中，左侧堇状形与右侧艮形更加方整。",
+      "visual": "character",
+      "glyph": "variant-difficulty-clerical",
+      "evidence": "東漢 · 石門頌",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-difficulty-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「艰」",
+      "phase": "字义",
+      "description": "今天没有将要到来的艰难或灾患。亡通无，囏是艱的古文字写法。",
+      "display": "今日亡來囏",
+      "visual": "text",
+      "highlightChar": "艱",
+      "evidence": "《甲骨文合集》24161",
+      "citations": [
+        {
+          "label": "《甲骨文合集》24161",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "今日亡來囏",
+      "citation": "《甲骨文合集》24161",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "今日亡來囏"
+    }
+  ],
+  "relations": [
+    {
+      "type": "繁体",
+      "label": "艱",
+      "note": "艰的繁体写法。",
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "type": "异体",
+      "label": "𡆐",
+      "note": "教育部异体字典列为艱的异体，归字中收录《说文》正篆。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 艱",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%89%B1",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𡆐",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=37290",
+      "note": "异体关系的字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》24161",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%89%B1",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵115.3 出組 · 合24147",
+      "url": "https://www.zdic.net/hans/%E8%89%B1/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵115.3 出組 · 合24147 · 字形 42_F4C7；識印固定版本字体轮廓（oracle-26.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 不𡢁簋 · 集成4328",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=34.E07D",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 不𡢁簋 · 集成4328 · 字形 34_E07D；識印固定版本字体轮廓（bronze-32.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧堇部",
+      "url": "https://www.zdic.net/hans/%F0%A1%86%90/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧堇部 · 字形 27_8271；識印固定版本字体轮廓（seal-37.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 石門頌",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=94.E611",
+      "note": "中研院小學堂字形资料 · 東漢 · 石門頌 · 字形 94_E611；識印固定版本字体轮廓（clerical-44.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "variant-display-goods",
+  "title": "肆",
+  "pinyin": "sì",
+  "shortGloss": "陈列、陈设；商铺；放纵；数目四的大写。",
+  "summary": "学界对早期兽形、手形的构形有不同解释。古文字中用于祭名和放肆等意思，《说文》训为极陈，传世文献亦用于铺设席子、陈列物品。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "陈列、陈设；商铺；放纵；数目四的大写。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "有人布置筵席，有人摆放低几。肆在这里是陈列、铺设的意思。",
+      "frame": 4,
+      "highlight": "或肆之筵，或授之幾",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "肆",
+    "sì",
+    "𨽸"
+  ],
+  "parts": [
+    "㣇",
+    "又",
+    "巾",
+    "長",
+    "隶",
+    "聿"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "variant-display-goods-oracle",
+    "variant-display-goods-bronze",
+    "variant-display-goods-seal",
+    "variant-display-goods-clerical"
+  ],
+  "materialIds": [
+    "《诗经·大雅·行苇》",
+    "前1.22.2 黃組 · 合36169",
+    "西周早期 · 大盂鼎 · 集成2837"
+  ],
+  "frames": [
+    {
+      "id": "glyph-variant-display-goods-oracle",
+      "title": "甲骨文里的「肆」",
+      "phase": "构形",
+      "description": "甲骨文有兽状形及附加笔画；有学者将其解释为手持兽形，也有刷洗牲畜的构形解释。",
+      "visual": "character",
+      "glyph": "variant-display-goods-oracle",
+      "evidence": "前1.22.2 黃組 · 合36169",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "variant-display-goods-oracle",
+        "ratio": 0.533,
+        "boxes": [
+          {
+            "label": "上部附笔",
+            "x": 16,
+            "y": 0,
+            "w": 68,
+            "h": 29
+          },
+          {
+            "label": "兽状主体",
+            "x": 0,
+            "y": 31,
+            "w": 100,
+            "h": 69
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-variant-display-goods-bronze",
+      "title": "金文里的「肆」",
+      "phase": "字形",
+      "description": "大盂鼎的肆字分为左右两个部分，铭文用来表示恣纵。",
+      "visual": "character",
+      "glyph": "variant-display-goods-bronze",
+      "evidence": "西周早期 · 大盂鼎 · 集成2837",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-1"
+      ],
+      "compareWith": "variant-display-goods-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-display-goods-seal",
+      "title": "小篆里的「肆」",
+      "phase": "字形",
+      "description": "《说文》长部正篆从长、隶声，取异体𨽸所收的肆正篆。",
+      "visual": "character",
+      "glyph": "variant-display-goods-seal",
+      "evidence": "說文‧長部",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-2"
+      ],
+      "compareWith": "variant-display-goods-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-variant-display-goods-clerical",
+      "title": "隶书里的「肆」",
+      "phase": "字形",
+      "description": "《武威汉简·士相见》16的隶书写法趋于今天的肆字。",
+      "visual": "character",
+      "glyph": "variant-display-goods-clerical",
+      "evidence": "西漢 · 武威簡.士相見16",
+      "sourceIds": [
+        "form-and-meaning",
+        "variant-source",
+        "witness-3"
+      ],
+      "compareWith": "variant-display-goods-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「肆」",
+      "phase": "字义",
+      "description": "有人布置筵席，有人摆放低几。肆在这里是陈列、铺设的意思。",
+      "display": "或肆之筵，或授之幾",
+      "visual": "text",
+      "highlightChar": "肆",
+      "evidence": "《诗经·大雅·行苇》",
+      "citations": [
+        {
+          "label": "《诗经·大雅·行苇》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "或肆之筵，或授之幾",
+      "citation": "《诗经·大雅·行苇》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "或肆之筵，或授之幾"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𨽸",
+      "note": "教育部异体字典列为肆的异体，归字中收录《说文》正篆。",
+      "sourceId": "variant-source"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 肆",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%82%86",
+      "note": "形义解说。"
+    },
+    {
+      "id": "variant-source",
+      "label": "教育部《异体字字典》· 𨽸",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=35565",
+      "note": "异体关系的字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《诗经·大雅·行苇》",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=35564",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前1.22.2 黃組 · 合36169",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.F06E",
+      "note": "中研院小學堂字形资料 · 前1.22.2 黃組 · 合36169 · 字形 42_F06E；識印固定版本字体轮廓（oracle-8.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 大盂鼎 · 集成2837",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.F0F5",
+      "note": "中研院小學堂字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 31_F0F5；識印固定版本字体轮廓（bronze-9.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧長部",
+      "url": "https://www.zdic.net/hans/%F0%A8%BD%B8/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧長部 · 字形 27_8086；識印固定版本字体轮廓（seal-45.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 武威簡.士相見16",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E6E1",
+      "note": "中研院小學堂字形资料 · 西漢 · 武威簡.士相見16 · 字形 93_E6E1；識印固定版本字体轮廓（clerical-12.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+// Four independently sourced calendar courses.
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "branch-chou-date",
+  "title": "丑",
+  "pinyin": "chǒu",
+  "shortGloss": "十二地支的第二位；古代用于纪日、纪年等，也指丑时。",
+  "summary": "甲骨和金文的丑常作为地支名。早期字形也有手及指爪的构形解释。此处依据古代纪日用例展开。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "十二地支的第二位；古代用于纪日、纪年等，也指丑时。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "在正月丁丑这一天。隹通唯。丁为天干，丑为地支第二位。",
+      "frame": 4,
+      "highlight": "隹正月丁丑",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "丑",
+    "chǒu"
+  ],
+  "parts": [
+    "丑",
+    "又"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "branch-chou-date-oracle",
+    "branch-chou-date-bronze",
+    "branch-chou-date-seal",
+    "branch-chou-date-clerical"
+  ],
+  "materialIds": [
+    "貉子卣铭文",
+    "鐵181.2 賓組 · 合15769",
+    "西周早期 · 作冊大方鼎 · 集成2759"
+  ],
+  "frames": [
+    {
+      "id": "glyph-branch-chou-date-oracle",
+      "title": "甲骨文里的「丑」",
+      "phase": "字形",
+      "description": "合15769的丑字，上部为屈曲的笔画，下部为延长的竖向笔画。甲骨卜辞中的丑常用于纪日。",
+      "visual": "character",
+      "glyph": "branch-chou-date-oracle",
+      "evidence": "鐵181.2 賓組 · 合15769",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "branch-chou-date-oracle",
+        "ratio": 0.368,
+        "boxes": [
+          {
+            "label": "屈曲笔画",
+            "x": 4,
+            "y": 0,
+            "w": 95,
+            "h": 67
+          },
+          {
+            "label": "下伸笔画",
+            "x": 6,
+            "y": 66,
+            "w": 37,
+            "h": 34
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-branch-chou-date-bronze",
+      "title": "金文里的「丑」",
+      "phase": "字形",
+      "description": "作册大方鼎的丑字笔画较粗，数条弯曲线相连。金文也用丑纪日。",
+      "visual": "character",
+      "glyph": "branch-chou-date-bronze",
+      "evidence": "西周早期 · 作冊大方鼎 · 集成2759",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "branch-chou-date-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-branch-chou-date-seal",
+      "title": "小篆里的「丑」",
+      "phase": "字形",
+      "description": "《说文解字》丑部的小篆，横线与弯折笔画更加齐整。",
+      "visual": "character",
+      "glyph": "branch-chou-date-seal",
+      "evidence": "說文‧丑部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "branch-chou-date-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-branch-chou-date-clerical",
+      "title": "隶书里的「丑」",
+      "phase": "字形",
+      "description": "居延汉简甲37上的丑字，横向笔画舒展。",
+      "visual": "character",
+      "glyph": "branch-chou-date-clerical",
+      "evidence": "西漢 · 居延簡甲37",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "branch-chou-date-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「丑」",
+      "phase": "字义",
+      "description": "在正月丁丑这一天。隹通唯。丁为天干，丑为地支第二位。",
+      "display": "隹正月丁丑",
+      "visual": "text",
+      "highlightChar": "丑",
+      "evidence": "貉子卣铭文",
+      "citations": [
+        {
+          "label": "貉子卣铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "隹正月丁丑",
+      "citation": "貉子卣铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "隹正月丁丑"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 丑",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%91",
+      "note": "形义解说和纪日方式。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "貉子卣铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%91",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵181.2 賓組 · 合15769",
+      "url": "https://www.zdic.net/hans/%E4%B8%91/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵181.2 賓組 · 合15769 · 字形 43_F7E4；識印固定版本字体轮廓（oracle-1.woff2，slot 4）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 作冊大方鼎 · 集成2759",
+      "url": "https://www.zdic.net/hans/%E4%B8%91/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 作冊大方鼎 · 集成2759 · 字形 34_E94C；識印固定版本字体轮廓（bronze-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧丑部",
+      "url": "https://www.zdic.net/hans/%E4%B8%91/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧丑部 · 字形 27_4E11；識印固定版本字体轮廓（seal-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 居延簡甲37",
+      "url": "https://www.zdic.net/hans/%E4%B8%91/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 居延簡甲37 · 字形 94_ED37；識印固定版本字体轮廓（clerical-1.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "branch-hai-date",
+  "title": "亥",
+  "pinyin": "hài",
+  "shortGloss": "十二地支第十二位；古代用于纪日、纪时、纪年等。",
+  "summary": "亥的早期构形有不同解释。甲骨、金文及竹简都用它表示地支，常和天干组合纪日。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "十二地支第十二位；古代用于纪日、纪时、纪年等。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "乙亥这一天，乙是天干，亥是地支。",
+      "frame": 4,
+      "highlight": "乙亥",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "亥",
+    "hài"
+  ],
+  "parts": [
+    "亥"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "branch-hai-date-oracle",
+    "branch-hai-date-bronze",
+    "branch-hai-date-seal",
+    "branch-hai-date-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》1887",
+    "乙7795 賓組 · 合6834",
+    "商代晚期 · 小子弓廾鼎 · 集成2648"
+  ],
+  "frames": [
+    {
+      "id": "glyph-branch-hai-date-oracle",
+      "title": "甲骨文里的「亥」",
+      "phase": "字形",
+      "description": "合6834的亥字有顶端横笔、垂直和斜向的线条。亥用于地支纪日，构形初义未定。",
+      "visual": "character",
+      "glyph": "branch-hai-date-oracle",
+      "evidence": "乙7795 賓組 · 合6834",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "branch-hai-date-oracle",
+        "ratio": 0.407,
+        "boxes": [
+          {
+            "label": "顶端横笔",
+            "x": 15,
+            "y": 0,
+            "w": 85,
+            "h": 16
+          },
+          {
+            "label": "左侧短笔",
+            "x": 0,
+            "y": 17,
+            "w": 48,
+            "h": 43
+          },
+          {
+            "label": "下部弯笔",
+            "x": 28,
+            "y": 52,
+            "w": 45,
+            "h": 48
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-branch-hai-date-bronze",
+      "title": "金文里的「亥」",
+      "phase": "字形",
+      "description": "小子鼎金文形体与甲骨例相比，弯折线条更粗且趋于整齐。",
+      "visual": "character",
+      "glyph": "branch-hai-date-bronze",
+      "evidence": "商代晚期 · 小子弓廾鼎 · 集成2648",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "branch-hai-date-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-branch-hai-date-seal",
+      "title": "小篆里的「亥」",
+      "phase": "字形",
+      "description": "《说文》亥部小篆，上部横向笔画清晰，下方线条弯曲伸展。",
+      "visual": "character",
+      "glyph": "branch-hai-date-seal",
+      "evidence": "說文‧亥部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "branch-hai-date-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-branch-hai-date-clerical",
+      "title": "隶书里的「亥」",
+      "phase": "字形",
+      "description": "流沙简《小学》5.1中的亥字具有平直横线和舒展的下部笔画。",
+      "visual": "character",
+      "glyph": "branch-hai-date-clerical",
+      "evidence": "西漢 · 流沙簡.小學5.1",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "branch-hai-date-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「亥」",
+      "phase": "字义",
+      "description": "乙亥这一天，乙是天干，亥是地支。",
+      "display": "乙亥",
+      "visual": "text",
+      "highlightChar": "亥",
+      "evidence": "《甲骨文合集》1887",
+      "citations": [
+        {
+          "label": "《甲骨文合集》1887",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "乙亥",
+      "citation": "《甲骨文合集》1887",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "乙亥"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 亥",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BA%A5",
+      "note": "形义解说和纪日方式。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》1887",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BA%A5",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙7795 賓組 · 合6834",
+      "url": "https://www.zdic.net/hans/%E4%BA%A5/jiaguwen",
+      "note": "中研院小學堂字形资料 · 乙7795 賓組 · 合6834 · 字形 44_E1F4；識印固定版本字体轮廓（oracle-3.woff2，slot 3）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 小子弓廾鼎 · 集成2648",
+      "url": "https://www.zdic.net/hans/%E4%BA%A5/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 小子弓廾鼎 · 集成2648 · 字形 34_EBC4；識印固定版本字体轮廓（bronze-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧亥部",
+      "url": "https://www.zdic.net/hans/%E4%BA%A5/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧亥部 · 字形 27_4EA5；識印固定版本字体轮廓（seal-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 流沙簡.小學5.1",
+      "url": "https://www.zdic.net/hans/%E4%BA%A5/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 流沙簡.小學5.1 · 字形 94_EE46；識印固定版本字体轮廓（clerical-4.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "branch-xu-date",
+  "title": "戌",
+  "pinyin": "xū",
+  "shortGloss": "十二地支第十一位；古代用来纪日、纪年等。",
+  "summary": "甲骨文和金文已用戌表示地支。它与戊等古文字在早期字形上有相近之处，而在纪日时承担不同的位置。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "十二地支第十一位；古代用来纪日、纪年等。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "三月初吉甲戌日，戌为第十一地支。",
+      "frame": 4,
+      "highlight": "唯三月初吉甲戌",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "戌",
+    "xū"
+  ],
+  "parts": [
+    "戌",
+    "戈"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "branch-xu-date-oracle",
+    "branch-xu-date-bronze",
+    "branch-xu-date-seal",
+    "branch-xu-date-clerical"
+  ],
+  "materialIds": [
+    "康鼎铭文，《殷周金文集成》2786",
+    "燕580 · 合18324",
+    "西周晚期 · 康鼎 · 集成2786"
+  ],
+  "frames": [
+    {
+      "id": "glyph-branch-xu-date-oracle",
+      "title": "甲骨文里的「戌」",
+      "phase": "字形",
+      "description": "合18324所见戌字，纵笔一侧有交汇的弧线。古卜辞用于记录日期。",
+      "visual": "character",
+      "glyph": "branch-xu-date-oracle",
+      "evidence": "燕580 · 合18324",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "branch-xu-date-oracle",
+        "ratio": 0.502,
+        "boxes": [
+          {
+            "label": "左部交汇线",
+            "x": 0,
+            "y": 0,
+            "w": 72,
+            "h": 57
+          },
+          {
+            "label": "右侧纵笔",
+            "x": 43,
+            "y": 0,
+            "w": 57,
+            "h": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-branch-xu-date-bronze",
+      "title": "金文里的「戌」",
+      "phase": "字形",
+      "description": "西周康鼎上的戌字，纵向线条弯曲。台北故宫博物院公布的器铭记有三月甲戌日。",
+      "visual": "character",
+      "glyph": "branch-xu-date-bronze",
+      "evidence": "西周晚期 · 康鼎 · 集成2786",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "branch-xu-date-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-branch-xu-date-seal",
+      "title": "小篆里的「戌」",
+      "phase": "字形",
+      "description": "《说文》戌部小篆，形体比早期戌字更加平整，内侧有一横。",
+      "visual": "character",
+      "glyph": "branch-xu-date-seal",
+      "evidence": "說文‧戌部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "branch-xu-date-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-branch-xu-date-clerical",
+      "title": "隶书里的「戌」",
+      "phase": "字形",
+      "description": "流沙简《小学》5.1上隶书戌字的横笔与斜笔更为平直。",
+      "visual": "character",
+      "glyph": "branch-xu-date-clerical",
+      "evidence": "西漢 · 流沙簡.小學5.1",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "branch-xu-date-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「戌」",
+      "phase": "字义",
+      "description": "三月初吉甲戌日，戌为第十一地支。",
+      "display": "唯三月初吉甲戌",
+      "visual": "text",
+      "highlightChar": "戌",
+      "evidence": "康鼎铭文，《殷周金文集成》2786",
+      "citations": [
+        {
+          "label": "康鼎铭文，《殷周金文集成》2786",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "唯三月初吉甲戌",
+      "citation": "康鼎铭文，《殷周金文集成》2786",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "唯三月初吉甲戌"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 戌",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%88%8C",
+      "note": "形义解说和纪日方式。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "康鼎铭文，《殷周金文集成》2786",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1432?dep=U",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "燕580 · 合18324",
+      "url": "https://www.zdic.net/hans/%E6%88%8C/jiaguwen",
+      "note": "中研院小學堂字形资料 · 燕580 · 合18324 · 字形 44_E1BD；識印固定版本字体轮廓（oracle-10.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 康鼎 · 集成2786",
+      "url": "https://www.zdic.net/hans/%E6%88%8C/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 康鼎 · 集成2786 · 字形 34_EBB1；識印固定版本字体轮廓（bronze-11.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧戌部",
+      "url": "https://www.zdic.net/hans/%E6%88%8C/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧戌部 · 字形 27_620C；識印固定版本字体轮廓（seal-5.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 流沙簡.小學5.1",
+      "url": "https://www.zdic.net/hans/%E6%88%8C/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 流沙簡.小學5.1 · 字形 94_EE3C；識印固定版本字体轮廓（clerical-15.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "stem-wu-date",
+  "title": "戊",
+  "pinyin": "wù",
+  "shortGloss": "十天干第五位；古代用来纪日、纪年，也作祖先庙号。",
+  "summary": "甲骨、金文中的戊用作天干第五位，也出现在祖先的称号中。早期形体与戌、戉等字存在相近写法。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "十天干第五位；古代用来纪日、纪年，也作祖先庙号。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "在戊辰日进行占卜。戊是第五天干，辰为地支。",
+      "frame": 4,
+      "highlight": "戊辰卜",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "戊",
+    "wù"
+  ],
+  "parts": [
+    "戊",
+    "戈"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "stem-wu-date-oracle",
+    "stem-wu-date-bronze",
+    "stem-wu-date-seal",
+    "stem-wu-date-clerical"
+  ],
+  "materialIds": [
+    "《甲骨文合集》36287",
+    "甲903 歷組 · 合34165",
+    "商代晚期 · 且戊鼎 · 集成1253"
+  ],
+  "frames": [
+    {
+      "id": "glyph-stem-wu-date-oracle",
+      "title": "甲骨文里的「戊」",
+      "phase": "字形",
+      "description": "合34165所见戊字由交汇线与较长的直笔构成。古代卜辞使用戊来纪日。",
+      "visual": "character",
+      "glyph": "stem-wu-date-oracle",
+      "evidence": "甲903 歷組 · 合34165",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "stem-wu-date-oracle",
+        "ratio": 0.487,
+        "boxes": [
+          {
+            "label": "左部斜笔",
+            "x": 0,
+            "y": 5,
+            "w": 47,
+            "h": 35
+          },
+          {
+            "label": "右侧长笔",
+            "x": 53,
+            "y": 0,
+            "w": 21,
+            "h": 100
+          },
+          {
+            "label": "顶部横笔",
+            "x": 35,
+            "y": 15,
+            "w": 65,
+            "h": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-stem-wu-date-bronze",
+      "title": "金文里的「戊」",
+      "phase": "字形",
+      "description": "祖戊鼎上的戊字比甲骨例的线条更粗繁。本器名保存了古代祖先的称号。",
+      "visual": "character",
+      "glyph": "stem-wu-date-bronze",
+      "evidence": "商代晚期 · 且戊鼎 · 集成1253",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "stem-wu-date-oracle",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-stem-wu-date-seal",
+      "title": "小篆里的「戊」",
+      "phase": "字形",
+      "description": "《说文》戊部正篆，弧线与直笔相接，内侧没有戌字的小横。",
+      "visual": "character",
+      "glyph": "stem-wu-date-seal",
+      "evidence": "說文‧戊部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "stem-wu-date-bronze",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "glyph-stem-wu-date-clerical",
+      "title": "隶书里的「戊」",
+      "phase": "字形",
+      "description": "《天文杂占》3.1的隶书例证中，线条方折，右侧长笔向斜方伸展。",
+      "visual": "character",
+      "glyph": "stem-wu-date-clerical",
+      "evidence": "西漢 · 天文雜占3.1",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "stem-wu-date-seal",
+      "compareCaption": "历代字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「戊」",
+      "phase": "字义",
+      "description": "在戊辰日进行占卜。戊是第五天干，辰为地支。",
+      "display": "戊辰卜",
+      "visual": "text",
+      "highlightChar": "戊",
+      "evidence": "《甲骨文合集》36287",
+      "citations": [
+        {
+          "label": "《甲骨文合集》36287",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "戊辰卜",
+      "citation": "《甲骨文合集》36287",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "戊辰卜"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 戊",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%88%8A",
+      "note": "形义解说和纪日方式。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》36287",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%88%8A",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲903 歷組 · 合34165",
+      "url": "https://www.zdic.net/hans/%E6%88%8A/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲903 歷組 · 合34165 · 字形 43_F684；識印固定版本字体轮廓（oracle-9.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 且戊鼎 · 集成1253",
+      "url": "https://www.zdic.net/hans/%E6%88%8A/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 且戊鼎 · 集成1253 · 字形 34_E699；識印固定版本字体轮廓（bronze-10.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧戊部",
+      "url": "https://www.zdic.net/hans/%E6%88%8A/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧戊部 · 字形 27_620A；識印固定版本字体轮廓（seal-5.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 天文雜占3.1",
+      "url": "https://www.zdic.net/hans/%E6%88%8A/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 天文雜占3.1 · 字形 94_EC4D；識印固定版本字体轮廓（clerical-14.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "ritual-recommend",
+  "title": "薦",
+  "pinyin": "jiàn",
+  "shortGloss": "荐献、进献；引荐、推荐。",
+  "summary": "单育辰、葛亮引于省吾之说：早期甲骨形表现双手奉持廌首至几案，专指一种祭礼。后世以「薦」表示荐献，进而有引荐义。《说文》廌部的「薦」原指兽食之草。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "荐献、进献；引荐、推荐。",
+      "frame": 0,
+      "sourceId": "form-and-meaning",
+      "searchMatch": {
+        "terms": [
+          "荐"
+        ],
+        "label": "现代简化字「荐」对应的薦字课程"
+      }
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "甲寅日占卜：王对祖甲举行宾礼并行薦祭，是否没有灾咎？",
+      "frame": 4,
+      "highlight": "甲寅卜，貞：王賓祖甲薦，亡尤？",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "薦",
+    "jiàn"
+  ],
+  "parts": [
+    "廌",
+    "丙",
+    "又",
+    "艸"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "ritual-recommend-oracle",
+    "ritual-recommend-bronze",
+    "ritual-recommend-seal",
+    "ritual-recommend-clerical"
+  ],
+  "materialIds": [
+    "合集35906",
+    "鄭登伯鬲·集成597",
+    "說文‧廌部",
+    "祀三公山碑"
+  ],
+  "frames": [
+    {
+      "id": "glyph-ritual-recommend-oracle",
+      "title": "甲骨文里的「薦」",
+      "phase": "构形",
+      "description": "于省吾释为廌首形、持奉之手和几案，图中是《合集》35906黄组的专家摹本。",
+      "visual": "character",
+      "glyph": "ritual-recommend-oracle",
+      "evidence": "商代晚期 · 甲骨文合集 35906 · 黄组",
+      "sourceIds": [
+        "form-and-meaning",
+        "oracle-research",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "ritual-recommend-oracle",
+        "ratio": 0.8608,
+        "boxes": [
+          {
+            "label": "廌首形",
+            "x": 27,
+            "y": 12,
+            "w": 43,
+            "h": 40
+          },
+          {
+            "label": "持奉形",
+            "x": 10,
+            "y": 38,
+            "w": 83,
+            "h": 29
+          },
+          {
+            "label": "几案形",
+            "x": 30,
+            "y": 54,
+            "w": 47,
+            "h": 36
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-ritual-recommend-bronze",
+      "title": "金文里的「薦」",
+      "phase": "字形",
+      "description": "鄭登伯鬲里写作古代荐献字形，单育辰列为金文荐字例。",
+      "visual": "character",
+      "glyph": "ritual-recommend-bronze",
+      "evidence": "西周晚期 · 鄭登伯鬲 · 集成597",
+      "sourceIds": [
+        "form-and-meaning",
+        "oracle-research",
+        "witness-1"
+      ],
+      "compareWith": "ritual-recommend-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-ritual-recommend-seal",
+      "title": "小篆里的「薦」",
+      "phase": "字形",
+      "description": "《说文》廌部正篆；上部增草形，廌在下。",
+      "visual": "character",
+      "glyph": "ritual-recommend-seal",
+      "evidence": "說文‧廌部",
+      "sourceIds": [
+        "form-and-meaning",
+        "oracle-research",
+        "witness-2"
+      ],
+      "compareWith": "ritual-recommend-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-ritual-recommend-clerical",
+      "title": "隶书里的「薦」",
+      "phase": "字形",
+      "description": "东汉祀三公山碑中，可见横折与伸展的隶书笔画。",
+      "visual": "character",
+      "glyph": "ritual-recommend-clerical",
+      "evidence": "東漢 · 祀三公山碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "oracle-research",
+        "witness-3"
+      ],
+      "compareWith": "ritual-recommend-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「薦」",
+      "phase": "字义",
+      "description": "甲寅日占卜：王对祖甲举行宾礼并行薦祭，是否没有灾咎？",
+      "display": "甲寅卜，貞：王賓祖甲薦，亡尤？",
+      "visual": "text",
+      "highlightChar": "薦",
+      "evidence": "《甲骨文合集》35906",
+      "citations": [
+        {
+          "label": "《甲骨文合集》35906，单育辰释读",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "甲寅卜，貞：王賓祖甲薦，亡尤？",
+      "citation": "《甲骨文合集》35906（单育辰释读）",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "甲寅卜，貞：王賓祖甲薦，亡尤？"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "葛亮《古文字“丙”与古器物“房”》",
+      "url": "https://www.fdgwz.org.cn/Web/Show/4305",
+      "note": "据于省吾《释薦初文》论及奉持和几案的早期构形。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "单育辰《说“麇”“廌”》·《合集》35906",
+      "url": "https://www.fdgwz.org.cn/Web/Show/917",
+      "note": "第四节荐的卜辞及金文举例。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "单育辰《说“麇”“廌”》",
+      "url": "https://www.fdgwz.org.cn/Web/Show/917",
+      "note": "卜辞黄组《合集》35906与鄭登伯鬲（集成597）所见字形。"
+    },
+    {
+      "id": "shouwen-meaning",
+      "label": "《说文解字》廌部·薦",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%96%A6",
+      "note": "旧字书字形与原义。"
+    },
+    {
+      "id": "witness-0",
+      "label": "商代晚期 · 甲骨文合集 35906 · 黄组",
+      "url": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "note": "KLOBIP（Oracle Bone Inscriptions Multi-modal Dataset，DOI 10.57967/hf/7828）；专家摹本，原裁片及透明墨像，CC BY 4.0。"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 鄭登伯鬲 · 集成597",
+      "url": "https://www.zdic.net/hans/%E8%96%A6/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 鄭登伯鬲 · 集成597；識印固定版本字体轮廓（bronze-32.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧廌部",
+      "url": "https://www.zdic.net/hans/%E8%96%A6/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧廌部；識印固定版本字体轮廓（seal-28.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 祀三公山碑",
+      "url": "https://www.zdic.net/hans/%E8%96%A6/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 祀三公山碑；識印固定版本字体轮廓（clerical-44.woff2，slot 3）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "dig-earth-caves",
+  "title": "陶",
+  "pinyin": "táo",
+  "shortGloss": "陶土烧成的器物；制陶。古形有俯身掏挖洞穴之说。",
+  "summary": "据沈培、梁月娥的考释，甲骨、金文字形以土山和俯身的两个人表现挖掘洞穴，为「掏」的初文。《说文》阜部释为两层高坡；制陶、陶器等为今常用义。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "陶土烧成的器物；制陶。古形有俯身掏挖洞穴之说。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "先民还没有屋室时，掏挖横向和竖向的洞穴。",
+      "frame": 4,
+      "highlight": "陶復陶穴，未有家室",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "陶",
+    "táo"
+  ],
+  "parts": [
+    "阜",
+    "人",
+    "勹",
+    "匋"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "dig-earth-caves-oracle",
+    "dig-earth-caves-bronze",
+    "dig-earth-caves-seal",
+    "dig-earth-caves-clerical"
+  ],
+  "materialIds": [
+    "合集5788",
+    "不其簋·集成4328",
+    "說文‧阜部",
+    "禮器碑"
+  ],
+  "frames": [
+    {
+      "id": "glyph-dig-earth-caves-oracle",
+      "title": "甲骨文里的「陶」",
+      "phase": "构形",
+      "description": "左部是阶梯状土山，右边是上下两个人俯身的形状；此为《合集》5788专家摹本。",
+      "visual": "character",
+      "glyph": "dig-earth-caves-oracle",
+      "evidence": "商代 · 甲骨文合集 5788",
+      "sourceIds": [
+        "form-and-meaning",
+        "oracle-research",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "dig-earth-caves-oracle",
+        "ratio": 0.4153846153846154,
+        "boxes": [
+          {
+            "label": "阜形（土山）",
+            "x": 8,
+            "y": 7,
+            "w": 42,
+            "h": 89
+          },
+          {
+            "label": "上方俯身人形",
+            "x": 45,
+            "y": 2,
+            "w": 48,
+            "h": 48
+          },
+          {
+            "label": "下方俯身人形",
+            "x": 46,
+            "y": 47,
+            "w": 47,
+            "h": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-dig-earth-caves-bronze",
+      "title": "金文里的「陶」",
+      "phase": "字形",
+      "description": "不其簋的陶字，可见阜形及右部俯伏人形。",
+      "visual": "character",
+      "glyph": "dig-earth-caves-bronze",
+      "evidence": "西周晚期 · 不𡢁簋 · 集成4328",
+      "sourceIds": [
+        "form-and-meaning",
+        "oracle-research",
+        "witness-1"
+      ],
+      "compareWith": "dig-earth-caves-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-dig-earth-caves-seal",
+      "title": "小篆里的「陶」",
+      "phase": "字形",
+      "description": "《说文》阜部正篆，左阜、右匋。",
+      "visual": "character",
+      "glyph": "dig-earth-caves-seal",
+      "evidence": "說文‧阜部",
+      "sourceIds": [
+        "form-and-meaning",
+        "oracle-research",
+        "witness-2"
+      ],
+      "compareWith": "dig-earth-caves-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-dig-earth-caves-clerical",
+      "title": "隶书里的「陶」",
+      "phase": "字形",
+      "description": "东汉《礼器碑》陶字，笔画横向铺展，隶书结构成熟。",
+      "visual": "character",
+      "glyph": "dig-earth-caves-clerical",
+      "evidence": "東漢 · 禮器碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "oracle-research",
+        "witness-3"
+      ],
+      "compareWith": "dig-earth-caves-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「陶」",
+      "phase": "字义",
+      "description": "先民还没有屋室时，掏挖横向和竖向的洞穴。",
+      "display": "陶復陶穴，未有家室",
+      "visual": "text",
+      "highlightChar": "陶",
+      "evidence": "《诗经·大雅·緜》",
+      "citations": [
+        {
+          "label": "《诗经·大雅·緜》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "陶復陶穴，未有家室",
+      "citation": "《诗经·大雅·緜》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "陶復陶穴，未有家室"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 陶",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%99%B6",
+      "note": "据沈培、梁月娥说解释甲骨、金文掏穴构形，并列《合集》5788字例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《诗经·大雅·緜》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%99%B6",
+      "note": "段玉裁读「陶」为「掏」，字库引原文及解释。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "香港中文大学字库·《甲骨文合集》5788 字例",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oracle/9676-1315375051.jpg",
+      "note": "字库标示「甲骨文合集．5788」，与独立OBIMD摹本墨迹相符。"
+    },
+    {
+      "id": "witness-0",
+      "label": "商代 · 甲骨文合集 5788",
+      "url": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "note": "KLOBIP（Oracle Bone Inscriptions Multi-modal Dataset，DOI 10.57967/hf/7828）；专家摹本，原裁片及透明墨像，CC BY 4.0。"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 不𡢁簋 · 集成4328",
+      "url": "https://www.zdic.net/hans/%E9%99%B6/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 不𡢁簋 · 集成4328；識印固定版本字体轮廓（bronze-9.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧阜部",
+      "url": "https://www.zdic.net/hans/%E9%99%B6/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧阜部；識印固定版本字体轮廓（seal-4.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 禮器碑",
+      "url": "https://www.zdic.net/hans/%E9%99%B6/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 禮器碑；識印固定版本字体轮廓（clerical-12.woff2，slot 2）"
+    }
+  ]
+}
+);
+
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "hui-thread-whorl",
+  "title": "惠",
+  "pinyin": "huì",
+  "shortGloss": "仁爱、恩惠；给予好处。初文「叀」有纺轮的构形解释。",
+  "summary": "《汉语多功能字库》认为甲骨文「叀」象纺轮，三股丝线聚在纺轮上。金文加心旁，孳乳为「惠」，表示顺从、仁爱或善良，后用作恩惠。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "仁爱、恩惠；给予好处。初文「叀」有纺轮的构形解释。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "中山王方壶铭文称赞慈爱、孝亲和仁惠的品德。",
+      "frame": 4,
+      "highlight": "慈孝㝨惠",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "惠",
+    "huì"
+  ],
+  "parts": [
+    "叀",
+    "心"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "hui-thread-whorl-oracle",
+    "hui-thread-whorl-bronze",
+    "hui-thread-whorl-seal",
+    "hui-thread-whorl-clerical"
+  ],
+  "materialIds": [
+    "合32985",
+    "中山王方壶·集成9735",
+    "說文‧叀部",
+    "西狹頌"
+  ],
+  "frames": [
+    {
+      "id": "glyph-hui-thread-whorl-oracle",
+      "title": "甲骨文·叀（惠的初文）",
+      "phase": "构形",
+      "description": "这里是甲骨文初文「叀」。按徐中舒的解释，上部是三股丝线，中间象纺轮；后来加心孳乳出惠字。",
+      "visual": "character",
+      "glyph": "hui-thread-whorl-oracle",
+      "evidence": "鐵104.1 歷組 · 合32985",
+      "sourceIds": [
+        "form-and-meaning",
+        "whorl-form",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "hui-thread-whorl-oracle",
+        "ratio": 0.269661733615222,
+        "boxes": [
+          {
+            "label": "上部三股丝线",
+            "x": 19,
+            "y": 0,
+            "w": 81,
+            "h": 35
+          },
+          {
+            "label": "纺轮形",
+            "x": 5,
+            "y": 31,
+            "w": 89,
+            "h": 46
+          },
+          {
+            "label": "下部连缀笔画",
+            "x": 33,
+            "y": 75,
+            "w": 55,
+            "h": 25
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-hui-thread-whorl-bronze",
+      "title": "金文里的「惠」",
+      "phase": "字形",
+      "description": "中山王方壶的惠，叀下已经有心形，构成表示仁爱的字。",
+      "visual": "character",
+      "glyph": "hui-thread-whorl-bronze",
+      "evidence": "戰國晚期 · 中山王方壺 · 集成9735",
+      "sourceIds": [
+        "form-and-meaning",
+        "whorl-form",
+        "witness-1"
+      ],
+      "compareWith": "hui-thread-whorl-oracle",
+      "compareCaption": "初文叀与金文惠对照"
+    },
+    {
+      "id": "glyph-hui-thread-whorl-seal",
+      "title": "小篆里的「惠」",
+      "phase": "字形",
+      "description": "《说文》叀部的惠，叀、心两部分用圆转笔画写出。",
+      "visual": "character",
+      "glyph": "hui-thread-whorl-seal",
+      "evidence": "說文‧叀部",
+      "sourceIds": [
+        "form-and-meaning",
+        "whorl-form",
+        "witness-2"
+      ],
+      "compareWith": "hui-thread-whorl-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-hui-thread-whorl-clerical",
+      "title": "隶书里的「惠」",
+      "phase": "字形",
+      "description": "东汉《西狭颂》惠字的横画铺展、心形变为隶书笔势。",
+      "visual": "character",
+      "glyph": "hui-thread-whorl-clerical",
+      "evidence": "東漢 · 西狹頌",
+      "sourceIds": [
+        "form-and-meaning",
+        "whorl-form",
+        "witness-3"
+      ],
+      "compareWith": "hui-thread-whorl-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「惠」",
+      "phase": "字义",
+      "description": "中山王方壶铭文称赞慈爱、孝亲和仁惠的品德。",
+      "display": "慈孝㝨惠",
+      "visual": "text",
+      "highlightChar": "惠",
+      "evidence": "中山王方壶（集成9735）",
+      "citations": [
+        {
+          "label": "中山王方壶（集成9735）",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "慈孝㝨惠",
+      "citation": "中山王方壶（集成9735）",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "慈孝㝨惠"
+    }
+  ],
+  "relations": [
+    {
+      "type": "初文",
+      "label": "叀",
+      "note": "惠从叀加心孳乳；甲骨所见初文另有纺轮、语气助词等用法。",
+      "sourceId": "whorl-form"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 惠",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%83%A0",
+      "note": "说明惠由叀加心旁孳乳而成；金文的仁爱义及历史文例。"
+    },
+    {
+      "id": "whorl-form",
+      "label": "香港中文大学《汉语多功能字库》· 叀",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8F%80",
+      "note": "据徐中舒的纺轮构形解释，上部三股丝线收束；另载叀作语气助词。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "中山王方壶（集成9735）铭文 · 香港中文大学字库",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%83%A0",
+      "note": "金文仁爱义的出处。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵104.1 歷組 · 合32985",
+      "url": "https://www.zdic.net/hans/%E5%8F%80/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵104.1 歷組 · 合32985；識印固定版本字体轮廓（oracle-19.woff2，slot 2），档案归字叀。"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國晚期 · 中山王方壺 · 集成9735",
+      "url": "https://www.zdic.net/hans/%E6%83%A0/jinwen",
+      "note": "中研院小學堂字形资料 · 戰國晚期 · 中山王方壺 · 集成9735；識印固定版本字体轮廓（bronze-3.woff2，slot 5），档案归字惠。"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧叀部",
+      "url": "https://www.zdic.net/hans/%E6%83%A0/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧叀部；識印固定版本字体轮廓（seal-2.woff2，slot 0），档案归字惠。"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 西狹頌",
+      "url": "https://www.zdic.net/hans/%E6%83%A0/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 西狹頌；識印固定版本字体轮廓（clerical-5.woff2，slot 2），档案归字惠。"
+    }
+  ]
+}
+);
+
+// 29 December canonical historical witness courses
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "neck-high",
+  "title": "亢",
+  "pinyin": "kàng",
+  "shortGloss": "高；过甚；古字书亦释人的颈项。",
+  "summary": "甲金文像站立的人形，身下有斜画；郭沫若认为与高义相关，《说文》则释为人颈。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "高；过甚；古字书亦释人的颈项。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "王道不能兴起。",
+      "frame": 4,
+      "highlight": "則王道不亢矣",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "亢",
+    "kàng"
+  ],
+  "parts": [
+    "大",
+    "亠",
+    "几"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "neck-high-oracle",
+    "neck-high-bronze",
+    "neck-high-seal",
+    "neck-high-clerical"
+  ],
+  "materialIds": [
+    "佚43 𠂤組 · 合20723",
+    "商代晚期 · 亢爵 · 集成7336",
+    "說文‧亢部",
+    "西漢 · 孫臏331"
+  ],
+  "frames": [
+    {
+      "id": "glyph-neck-high-oracle",
+      "title": "甲骨文里的「亢」",
+      "phase": "构形",
+      "description": "甲骨形像人正立，腿部之间另有一道斜画。",
+      "visual": "character",
+      "glyph": "neck-high-oracle",
+      "evidence": "佚43 𠂤組 · 合20723",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "neck-high-oracle",
+        "ratio": 0.46642441860465117,
+        "boxes": [
+          {
+            "label": "人形上身",
+            "x": 0,
+            "y": 0,
+            "w": 86,
+            "h": 35
+          },
+          {
+            "label": "下部斜画",
+            "x": 18,
+            "y": 34,
+            "w": 82,
+            "h": 66
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-neck-high-bronze",
+      "title": "金文里的「亢」",
+      "phase": "字形",
+      "description": "商代晚期亢爵的金文人形轮廓较粗，弯折的下部清楚可见。",
+      "visual": "character",
+      "glyph": "neck-high-bronze",
+      "evidence": "商代晚期 · 亢爵 · 集成7336",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "neck-high-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-neck-high-seal",
+      "title": "小篆里的「亢」",
+      "phase": "字形",
+      "description": "《说文》亢部篆形上部呈弧线，下部为弯曲的人形轮廓。",
+      "visual": "character",
+      "glyph": "neck-high-seal",
+      "evidence": "說文‧亢部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "neck-high-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-neck-high-clerical",
+      "title": "隶书里的「亢」",
+      "phase": "字形",
+      "description": "西汉简牍的亢上部和下部写成平直而舒展的笔势。",
+      "visual": "character",
+      "glyph": "neck-high-clerical",
+      "evidence": "西漢 · 孫臏331",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "neck-high-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「亢」",
+      "phase": "字义",
+      "description": "王道不能兴起。",
+      "display": "則王道不亢矣",
+      "visual": "text",
+      "highlightChar": "亢",
+      "evidence": "《穀梁传·僖公十六年》",
+      "citations": [
+        {
+          "label": "《穀梁传·僖公十六年》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "則王道不亢矣",
+      "citation": "《穀梁传·僖公十六年》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "則王道不亢矣"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 亢",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BA%A2",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《穀梁传·僖公十六年》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BA%A2",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "佚43 𠂤組 · 合20723",
+      "url": "https://www.zdic.net/hans/%E4%BA%A2/jiaguwen",
+      "note": "中研院小學堂字形资料 · 佚43 𠂤組 · 合20723 · 字形 43_E72A；識印固定版本字体轮廓（oracle-4.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 亢爵 · 集成7336",
+      "url": "https://www.zdic.net/hans/%E4%BA%A2/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 亢爵 · 集成7336 · 字形 33_EACB；識印固定版本字体轮廓（bronze-5.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧亢部",
+      "url": "https://www.zdic.net/hans/%E4%BA%A2/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧亢部 · 字形 27_4EA2；識印固定版本字体轮廓（seal-2.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 孫臏331",
+      "url": "https://www.zdic.net/hans/%E4%BA%A2/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 孫臏331 · 字形 93_EBB3；識印固定版本字体轮廓（clerical-7.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "stem-calendar",
+  "title": "庚",
+  "pinyin": "gēng",
+  "shortGloss": "十天干的第七位，用以纪日、纪年；又指年龄。",
+  "summary": "庚在甲金文中多用来记录日子，也用于名字或庙号。其早期构形说法不一。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "十天干的第七位，用以纪日、纪年；又指年龄。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "在庚戌这一天进行占卜。",
+      "frame": 4,
+      "highlight": "庚戌卜",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "庚",
+    "gēng"
+  ],
+  "parts": [
+    "广",
+    "丨",
+    "人"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "stem-calendar-oracle",
+    "stem-calendar-bronze",
+    "stem-calendar-seal",
+    "stem-calendar-clerical"
+  ],
+  "materialIds": [
+    "菁4.1 賓組 · 合10405",
+    "西周晚期 · 克鎛 · 集成209",
+    "說文‧庚部",
+    "西漢 · 武威簡.燕禮31"
+  ],
+  "frames": [
+    {
+      "id": "glyph-stem-calendar-oracle",
+      "title": "甲骨文里的「庚」",
+      "phase": "构形",
+      "description": "合10405的上方为交叉笔画，中间是框状和纵笔。",
+      "visual": "character",
+      "glyph": "stem-calendar-oracle",
+      "evidence": "菁4.1 賓組 · 合10405",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "stem-calendar-oracle",
+        "ratio": 0.44726966873706003,
+        "boxes": [
+          {
+            "label": "上端交叉形",
+            "x": 26,
+            "y": 0,
+            "w": 53,
+            "h": 23
+          },
+          {
+            "label": "框状中部",
+            "x": 0,
+            "y": 24,
+            "w": 100,
+            "h": 50
+          },
+          {
+            "label": "中竖",
+            "x": 41,
+            "y": 22,
+            "w": 20,
+            "h": 78
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-stem-calendar-bronze",
+      "title": "金文里的「庚」",
+      "phase": "字形",
+      "description": "西周晚期克鎛展现结构更饱满的庚形。",
+      "visual": "character",
+      "glyph": "stem-calendar-bronze",
+      "evidence": "西周晚期 · 克鎛 · 集成209",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "stem-calendar-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-stem-calendar-seal",
+      "title": "小篆里的「庚」",
+      "phase": "字形",
+      "description": "《说文》庚部正篆保留中部框状结构，线条匀整。",
+      "visual": "character",
+      "glyph": "stem-calendar-seal",
+      "evidence": "說文‧庚部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "stem-calendar-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-stem-calendar-clerical",
+      "title": "隶书里的「庚」",
+      "phase": "字形",
+      "description": "西汉武威简燕礼31的庚笔画转为平展隶势。",
+      "visual": "character",
+      "glyph": "stem-calendar-clerical",
+      "evidence": "西漢 · 武威簡.燕禮31",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "stem-calendar-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「庚」",
+      "phase": "字义",
+      "description": "在庚戌这一天进行占卜。",
+      "display": "庚戌卜",
+      "visual": "text",
+      "highlightChar": "庚",
+      "evidence": "《甲骨文合集》1705",
+      "citations": [
+        {
+          "label": "《甲骨文合集》1705",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "庚戌卜",
+      "citation": "《甲骨文合集》1705",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "庚戌卜"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 庚",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BA%9A",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》1705",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BA%9A",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "菁4.1 賓組 · 合10405",
+      "url": "https://www.zdic.net/hans/%E5%BA%9A/jiaguwen",
+      "note": "中研院小學堂字形资料 · 菁4.1 賓組 · 合10405 · 字形 43_F6DA；識印固定版本字体轮廓（oracle-2.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 克鎛 · 集成209",
+      "url": "https://www.zdic.net/hans/%E5%BA%9A/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 克鎛 · 集成209 · 字形 34_E749；識印固定版本字体轮廓（bronze-2.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧庚部",
+      "url": "https://www.zdic.net/hans/%E5%BA%9A/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧庚部 · 字形 27_5E9A；識印固定版本字体轮廓（seal-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 武威簡.燕禮31",
+      "url": "https://www.zdic.net/hans/%E5%BA%9A/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 武威簡.燕禮31 · 字形 94_EC78；識印固定版本字体轮廓（clerical-4.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "big-speaking",
+  "title": "唐",
+  "pinyin": "táng",
+  "shortGloss": "古义为大言；又用作国名、朝代名、姓氏。",
+  "summary": "甲金文从口、庚声，《说文》释为大言；早期铭辞又用作人名及方国名。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "古义为大言；又用作国名、朝代名、姓氏。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "无边无际的宏阔言说。",
+      "frame": 4,
+      "highlight": "荒唐之言",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "唐",
+    "táng"
+  ],
+  "parts": [
+    "口",
+    "庚"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "big-speaking-oracle",
+    "big-speaking-bronze",
+    "big-speaking-seal",
+    "big-speaking-clerical"
+  ],
+  "materialIds": [
+    "甲932 · 合24374",
+    "商代晚期 · 唐子且乙觶 · 集成6367",
+    "說文‧口部",
+    "西漢 · 一號墓木牌34"
+  ],
+  "frames": [
+    {
+      "id": "glyph-big-speaking-oracle",
+      "title": "甲骨文里的「唐」",
+      "phase": "构形",
+      "description": "甲骨形上部为庚，下部有口形。",
+      "visual": "character",
+      "glyph": "big-speaking-oracle",
+      "evidence": "甲932 · 合24374",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "big-speaking-oracle",
+        "ratio": 0.3369441044471644,
+        "boxes": [
+          {
+            "label": "庚声符",
+            "x": 12,
+            "y": 0,
+            "w": 79,
+            "h": 72
+          },
+          {
+            "label": "口形",
+            "x": 5,
+            "y": 73,
+            "w": 90,
+            "h": 27
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-big-speaking-bronze",
+      "title": "金文里的「唐」",
+      "phase": "字形",
+      "description": "唐子且乙觶字形保留庚与下部口形。",
+      "visual": "character",
+      "glyph": "big-speaking-bronze",
+      "evidence": "商代晚期 · 唐子且乙觶 · 集成6367",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "big-speaking-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-big-speaking-seal",
+      "title": "小篆里的「唐」",
+      "phase": "字形",
+      "description": "《说文》口部小篆以庚为声符，口为义符。",
+      "visual": "character",
+      "glyph": "big-speaking-seal",
+      "evidence": "說文‧口部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "big-speaking-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-big-speaking-clerical",
+      "title": "隶书里的「唐」",
+      "phase": "字形",
+      "description": "西汉一号墓木牌34的唐字横竖笔画密集，底部口形仍清楚。",
+      "visual": "character",
+      "glyph": "big-speaking-clerical",
+      "evidence": "西漢 · 一號墓木牌34",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "big-speaking-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「唐」",
+      "phase": "字义",
+      "description": "无边无际的宏阔言说。",
+      "display": "荒唐之言",
+      "visual": "text",
+      "highlightChar": "唐",
+      "evidence": "《庄子·天下》",
+      "citations": [
+        {
+          "label": "《庄子·天下》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "荒唐之言",
+      "citation": "《庄子·天下》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "荒唐之言"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 唐",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%94%90",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《庄子·天下》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%94%90",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲932 · 合24374",
+      "url": "https://www.zdic.net/hans/%E5%94%90/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲932 · 合24374 · 字形 41_E5DA；識印固定版本字体轮廓（oracle-9.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 唐子且乙觶 · 集成6367",
+      "url": "https://www.zdic.net/hans/%E5%94%90/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 唐子且乙觶 · 集成6367 · 字形 31_E643；識印固定版本字体轮廓（bronze-9.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧口部",
+      "url": "https://www.zdic.net/hans/%E5%94%90/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧口部 · 字形 27_5510；識印固定版本字体轮廓（seal-4.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 一號墓木牌34",
+      "url": "https://www.zdic.net/hans/%E5%94%90/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 一號墓木牌34 · 字形 91_E786；識印固定版本字体轮廓（clerical-12.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "luo-river",
+  "title": "洛",
+  "pinyin": "luò",
+  "shortGloss": "洛水，古水名；亦用于洛阳、洛邑等地名。",
+  "summary": "甲金文从水、各声。《说文》所述洛水为陕西渭河支流；伊洛与洛邑等亦见先秦文献。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "洛水，古水名；亦用于洛阳、洛邑等地名。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "禹又疏通了伊水和洛水。",
+      "frame": 4,
+      "highlight": "禹乃通伊、洛",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "洛",
+    "luò"
+  ],
+  "parts": [
+    "水",
+    "各"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "luo-river-oracle",
+    "luo-river-bronze",
+    "luo-river-seal",
+    "luo-river-clerical"
+  ],
+  "materialIds": [
+    "甲346 黃組 · 合36959",
+    "西周晚期 · 大師虘豆 · 集成4692",
+    "說文‧水部",
+    "西漢 · 老子甲159"
+  ],
+  "frames": [
+    {
+      "id": "glyph-luo-river-oracle",
+      "title": "甲骨文里的「洛」",
+      "phase": "构形",
+      "description": "合36959形中可见水形与各的足、口状部件。",
+      "visual": "character",
+      "glyph": "luo-river-oracle",
+      "evidence": "甲346 黃組 · 合36959",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "luo-river-oracle",
+        "ratio": 0.5685272827559906,
+        "boxes": [
+          {
+            "label": "水形流线",
+            "x": 0,
+            "y": 11,
+            "w": 21,
+            "h": 70
+          },
+          {
+            "label": "各的足状部分",
+            "x": 28,
+            "y": 0,
+            "w": 68,
+            "h": 50
+          },
+          {
+            "label": "各的口形",
+            "x": 32,
+            "y": 53,
+            "w": 44,
+            "h": 26
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-luo-river-bronze",
+      "title": "金文里的「洛」",
+      "phase": "字形",
+      "description": "大師虘豆金文字例左侧见水形，右部各有明显变化。",
+      "visual": "character",
+      "glyph": "luo-river-bronze",
+      "evidence": "西周晚期 · 大師虘豆 · 集成4692",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "luo-river-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-luo-river-seal",
+      "title": "小篆里的「洛」",
+      "phase": "字形",
+      "description": "《说文》水部小篆从水，各声。",
+      "visual": "character",
+      "glyph": "luo-river-seal",
+      "evidence": "說文‧水部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "luo-river-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-luo-river-clerical",
+      "title": "隶书里的「洛」",
+      "phase": "字形",
+      "description": "西汉老子甲本159的洛字左部水写成点画，右部各舒展。",
+      "visual": "character",
+      "glyph": "luo-river-clerical",
+      "evidence": "西漢 · 老子甲159",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "luo-river-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「洛」",
+      "phase": "字义",
+      "description": "禹又疏通了伊水和洛水。",
+      "display": "禹乃通伊、洛",
+      "visual": "text",
+      "highlightChar": "洛",
+      "evidence": "上博竹书二《容成氏》简26",
+      "citations": [
+        {
+          "label": "上博竹书二《容成氏》简26",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "禹乃通伊、洛",
+      "citation": "上博竹书二《容成氏》简26",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "禹乃通伊、洛"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 洛",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%B4%9B",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "上博竹书二《容成氏》简26",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%B4%9B",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲346 黃組 · 合36959",
+      "url": "https://www.zdic.net/hans/%E6%B4%9B/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲346 黃組 · 合36959 · 字形 43_E81B；識印固定版本字体轮廓（oracle-5.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 大師虘豆 · 集成4692",
+      "url": "https://www.zdic.net/hans/%E6%B4%9B/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 大師虘豆 · 集成4692 · 字形 33_EC03；識印固定版本字体轮廓（bronze-6.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧水部",
+      "url": "https://www.zdic.net/hans/%E6%B4%9B/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧水部 · 字形 27_6D1B；識印固定版本字体轮廓（seal-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子甲159",
+      "url": "https://www.zdic.net/hans/%E6%B4%9B/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子甲159 · 字形 93_EEFD；識印固定版本字体轮廓（clerical-8.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "lead-by-hand",
+  "title": "帅",
+  "pinyin": "shuài",
+  "shortGloss": "率领；统帅；主帅。古字亦用于佩巾。",
+  "summary": "甲骨形有双手持物的构形解释；金文添巾旁，常表示率领、遵循，亦有佩巾说。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "率领；统帅；主帅。古字亦用于佩巾。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "我遵循先王的命令。",
+      "frame": 4,
+      "highlight": "今余隹（惟）帥井（刑）先王令",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "帅",
+    "shuài",
+    "帥"
+  ],
+  "parts": [
+    "巾",
+    "爪"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "lead-by-hand-oracle",
+    "lead-by-hand-bronze",
+    "lead-by-hand-seal",
+    "lead-by-hand-clerical"
+  ],
+  "materialIds": [
+    "前7.21.4 賓組 · 合7074",
+    "春秋中期 · 秦公簋 · 集成4315",
+    "說文‧巾部",
+    "東漢 · 北海相景君銘"
+  ],
+  "frames": [
+    {
+      "id": "glyph-lead-by-hand-oracle",
+      "title": "甲骨文里的「帅」",
+      "phase": "构形",
+      "description": "合7074早期字形有两组手状笔画与纵线。",
+      "visual": "character",
+      "glyph": "lead-by-hand-oracle",
+      "evidence": "前7.21.4 賓組 · 合7074",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "lead-by-hand-oracle",
+        "ratio": 0.22566886390073673,
+        "boxes": [
+          {
+            "label": "上部手状形",
+            "x": 8,
+            "y": 0,
+            "w": 90,
+            "h": 43
+          },
+          {
+            "label": "下部手状形",
+            "x": 0,
+            "y": 48,
+            "w": 98,
+            "h": 52
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-lead-by-hand-bronze",
+      "title": "金文里的「帅」",
+      "phase": "字形",
+      "description": "秦公簋金文左部保留旧式轮廓，右增巾旁。",
+      "visual": "character",
+      "glyph": "lead-by-hand-bronze",
+      "evidence": "春秋中期 · 秦公簋 · 集成4315",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "lead-by-hand-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-lead-by-hand-seal",
+      "title": "小篆里的「帅」",
+      "phase": "字形",
+      "description": "《说文》巾部正篆写出巾旁，释义为佩巾。",
+      "visual": "character",
+      "glyph": "lead-by-hand-seal",
+      "evidence": "說文‧巾部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "lead-by-hand-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-lead-by-hand-clerical",
+      "title": "隶书里的「帅」",
+      "phase": "字形",
+      "description": "东汉北海相景君铭的帅隶形左方笔画趋于平直，右侧巾形舒展。",
+      "visual": "character",
+      "glyph": "lead-by-hand-clerical",
+      "evidence": "東漢 · 北海相景君銘",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "lead-by-hand-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「帅」",
+      "phase": "字义",
+      "description": "我遵循先王的命令。",
+      "display": "今余隹（惟）帥井（刑）先王令",
+      "visual": "text",
+      "highlightChar": "帥",
+      "evidence": "師虎簋铭文",
+      "citations": [
+        {
+          "label": "師虎簋铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "今余隹（惟）帥井（刑）先王令",
+      "citation": "師虎簋铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "今余隹（惟）帥井（刑）先王令"
+    }
+  ],
+  "relations": [
+    {
+      "type": "繁体",
+      "label": "帥",
+      "note": "现代规范简化字与传统字形对应。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 帥",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B8%A5",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "師虎簋铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B8%A5",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前7.21.4 賓組 · 合7074",
+      "url": "https://www.zdic.net/hans/%E5%B8%A5/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前7.21.4 賓組 · 合7074 · 字形 45_E751；識印固定版本字体轮廓（oracle-21.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋中期 · 秦公簋 · 集成4315",
+      "url": "https://www.zdic.net/hans/%E5%B8%A5/jinwen",
+      "note": "中研院小學堂字形资料 · 春秋中期 · 秦公簋 · 集成4315 · 字形 32_F6A5；識印固定版本字体轮廓（bronze-24.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧巾部",
+      "url": "https://www.zdic.net/hans/%E5%B8%A5/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧巾部 · 字形 27_5E25；識印固定版本字体轮廓（seal-18.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 北海相景君銘",
+      "url": "https://www.zdic.net/hans/%E5%B8%A5/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 北海相景君銘 · 字形 92_F4C3；識印固定版本字体轮廓（clerical-32.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "frontier-village",
+  "title": "鄙",
+  "pinyin": "bǐ",
+  "shortGloss": "边郊；边邑；引申为浅陋、鄙陋。",
+  "summary": "甲金文初形为啚，学者认为表现城外粮仓，指边郊；后来加邑旁写成鄙。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "边郊；边邑；引申为浅陋、鄙陋。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "东部边郊的五个城邑。",
+      "frame": 4,
+      "highlight": "東啚（鄙）五邑",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "鄙",
+    "bǐ"
+  ],
+  "parts": [
+    "啚",
+    "邑"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "frontier-village-oracle",
+    "frontier-village-bronze",
+    "frontier-village-seal",
+    "frontier-village-clerical"
+  ],
+  "materialIds": [
+    "甲3401 · 合6938",
+    "西周早期 · 雍伯鼎 · 集成2531",
+    "說文‧㐭部",
+    "西漢 · 滿城漢墓宮中行樂錢"
+  ],
+  "frames": [
+    {
+      "id": "glyph-frontier-village-oracle",
+      "title": "甲骨文里的「鄙」",
+      "phase": "构形",
+      "description": "合6938的啚形上部分布着仓廪状轮廓，下方有围形。",
+      "visual": "character",
+      "glyph": "frontier-village-oracle",
+      "evidence": "甲3401 · 合6938",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "early-form"
+      ],
+      "shapeMarks": {
+        "glyph": "frontier-village-oracle",
+        "ratio": 0.8885226832105467,
+        "boxes": [
+          {
+            "label": "仓廪状上部",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 76
+          },
+          {
+            "label": "下部围形",
+            "x": 27,
+            "y": 78,
+            "w": 44,
+            "h": 22
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-frontier-village-bronze",
+      "title": "金文里的「鄙」",
+      "phase": "字形",
+      "description": "雍伯鼎初文啚的围形与仓廪状笔画相连。",
+      "visual": "character",
+      "glyph": "frontier-village-bronze",
+      "evidence": "西周早期 · 雍伯鼎 · 集成2531",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "early-form"
+      ],
+      "compareWith": "frontier-village-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-frontier-village-seal",
+      "title": "小篆里的「鄙」",
+      "phase": "字形",
+      "description": "《说文》以啚为初文，收在㐭部；后加邑写作鄙。",
+      "visual": "character",
+      "glyph": "frontier-village-seal",
+      "evidence": "說文‧㐭部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2",
+        "early-form"
+      ],
+      "compareWith": "frontier-village-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-frontier-village-clerical",
+      "title": "隶书里的「鄙」",
+      "phase": "字形",
+      "description": "西汉满城汉墓宫中行乐钱的鄙字已有邑旁。",
+      "visual": "character",
+      "glyph": "frontier-village-clerical",
+      "evidence": "西漢 · 滿城漢墓宮中行樂錢",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "frontier-village-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「鄙」",
+      "phase": "字义",
+      "description": "东部边郊的五个城邑。",
+      "display": "東啚（鄙）五邑",
+      "visual": "text",
+      "highlightChar": "鄙",
+      "evidence": "殷簋铭文",
+      "citations": [
+        {
+          "label": "殷簋铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "東啚（鄙）五邑",
+      "citation": "殷簋铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "東啚（鄙）五邑"
+    }
+  ],
+  "relations": [
+    {
+      "type": "古文",
+      "label": "啚",
+      "note": "鄙的初文。",
+      "sourceId": "early-form"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 鄙",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%84%99",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "殷簋铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%95%9A",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "early-form",
+      "label": "香港中文大学《汉语多功能字库》· 啚",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%95%9A",
+      "note": "啚为鄙初文，早期边郊义。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲3401 · 合6938",
+      "url": "https://www.zdic.net/hans/%E9%84%99/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲3401 · 合6938 · 字形 42_E945；識印固定版本字体轮廓（oracle-0.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 雍伯鼎 · 集成2531",
+      "url": "https://www.zdic.net/hans/%E9%84%99/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 雍伯鼎 · 集成2531 · 字形 32_E8CB；識印固定版本字体轮廓（bronze-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧㐭部",
+      "url": "https://www.zdic.net/hans/%E9%84%99/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧㐭部 · 字形 27_F563；識印固定版本字体轮廓（seal-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 滿城漢墓宮中行樂錢",
+      "url": "https://www.zdic.net/hans/%E9%84%99/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 滿城漢墓宮中行樂錢 · 字形 92_EC15；識印固定版本字体轮廓（clerical-0.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "stone-stairs",
+  "title": "阶",
+  "pinyin": "jiē",
+  "shortGloss": "台阶、阶梯；引申为级别、次序。",
+  "summary": "阶的古字从阜、皆声。阜的早期字形有一级级梯形的解释，为阶梯、山陵等字的义符。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "台阶、阶梯；引申为级别、次序。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "如同天空无法沿阶梯攀登一样。",
+      "frame": 4,
+      "highlight": "猶天之不可階而升也",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "阶",
+    "jiē",
+    "階"
+  ],
+  "parts": [
+    "阜",
+    "皆"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "stone-stairs-oracle",
+    "stone-stairs-bronze",
+    "stone-stairs-seal",
+    "stone-stairs-clerical"
+  ],
+  "materialIds": [
+    "摭 合36938 黃組 · 續175",
+    "戰國早期 · 楷侯微逆簠 · 集成4521",
+    "說文‧阜部",
+    "西漢 · 武威簡.有司3"
+  ],
+  "frames": [
+    {
+      "id": "glyph-stone-stairs-oracle",
+      "title": "甲骨文里的「阶」",
+      "phase": "构形",
+      "description": "旧摹录续175字例的左部为阶级状的阜，右旁由成对笔画与口状部分构成。",
+      "visual": "character",
+      "glyph": "stone-stairs-oracle",
+      "evidence": "摭 合36938 黃組 · 續175",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "stone-stairs-oracle",
+        "ratio": 0.5830232558139534,
+        "boxes": [
+          {
+            "label": "左部阜状",
+            "x": 0,
+            "y": 6,
+            "w": 18,
+            "h": 94
+          },
+          {
+            "label": "右部声符",
+            "x": 38,
+            "y": 0,
+            "w": 62,
+            "h": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-stone-stairs-bronze",
+      "title": "金文里的「阶」",
+      "phase": "字形",
+      "description": "楷侯微逆簠金文左阜右皆式结构清晰。",
+      "visual": "character",
+      "glyph": "stone-stairs-bronze",
+      "evidence": "戰國早期 · 楷侯微逆簠 · 集成4521",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "stone-stairs-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-stone-stairs-seal",
+      "title": "小篆里的「阶」",
+      "phase": "字形",
+      "description": "《说文》阜部小篆从阜、皆声，表示台阶。",
+      "visual": "character",
+      "glyph": "stone-stairs-seal",
+      "evidence": "說文‧阜部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "stone-stairs-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-stone-stairs-clerical",
+      "title": "隶书里的「阶」",
+      "phase": "字形",
+      "description": "西汉武威简《有司》3的阶字转为平直的隶书笔画。",
+      "visual": "character",
+      "glyph": "stone-stairs-clerical",
+      "evidence": "西漢 · 武威簡.有司3",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "stone-stairs-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「阶」",
+      "phase": "字义",
+      "description": "如同天空无法沿阶梯攀登一样。",
+      "display": "猶天之不可階而升也",
+      "visual": "text",
+      "highlightChar": "階",
+      "evidence": "《论语·子张》",
+      "citations": [
+        {
+          "label": "《论语·子张》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "猶天之不可階而升也",
+      "citation": "《论语·子张》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "猶天之不可階而升也"
+    }
+  ],
+  "relations": [
+    {
+      "type": "繁体",
+      "label": "階",
+      "note": "现代规范简化字与传统字形对应。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 階",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%9A%8E",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《论语·子张》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%9A%8E",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "摭 合36938 黃組 · 續175",
+      "url": "https://www.zdic.net/hans/%E9%9A%8E/jiaguwen",
+      "note": "中研院小學堂字形资料 · 摭 合36938 黃組 · 續175 · 字形 45_F1A3；識印固定版本字体轮廓（oracle-29.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國早期 · 楷侯微逆簠 · 集成4521",
+      "url": "https://www.zdic.net/hans/%E9%9A%8E/jinwen",
+      "note": "中研院小學堂字形资料 · 戰國早期 · 楷侯微逆簠 · 集成4521 · 字形 39_E96E；識印固定版本字体轮廓（bronze-37.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧阜部",
+      "url": "https://www.zdic.net/hans/%E9%9A%8E/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧阜部 · 字形 27_968E；識印固定版本字体轮廓（seal-33.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 武威簡.有司3",
+      "url": "https://www.zdic.net/hans/%E9%9A%8E/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 武威簡.有司3 · 字形 94_EB2F；識印固定版本字体轮廓（clerical-51.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+// 29 December second canonical historical witness courses
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "sprout-curve",
+  "title": "乙",
+  "pinyin": "yǐ",
+  "shortGloss": "十天干的第二位；又表示顺序第二。",
+  "summary": "甲骨、金文早已用乙纪日。《说文》以曲折出土的草木释形，古文字构形仍有多种解释。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "十天干的第二位；又表示顺序第二。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "乙酉这一天进行占卜。",
+      "frame": 4,
+      "highlight": "乙酉卜",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "乙",
+    "yǐ"
+  ],
+  "parts": [
+    "乙"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "sprout-curve-oracle",
+    "sprout-curve-bronze",
+    "sprout-curve-seal",
+    "sprout-curve-clerical"
+  ],
+  "materialIds": [
+    "甲3 · 合1517",
+    "西周早期 · 旂鼎 · 集成2670",
+    "說文‧乙部",
+    "西漢 · 陽泉熏盧"
+  ],
+  "frames": [
+    {
+      "id": "glyph-sprout-curve-oracle",
+      "title": "甲骨文里的「乙」",
+      "phase": "构形",
+      "description": "合1517的乙形为一条弯曲的线。",
+      "visual": "character",
+      "glyph": "sprout-curve-oracle",
+      "evidence": "甲3 · 合1517",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "sprout-curve-oracle",
+        "ratio": 0.1592360173516586,
+        "boxes": [
+          {
+            "label": "曲折线",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-sprout-curve-bronze",
+      "title": "金文里的「乙」",
+      "phase": "字形",
+      "description": "旂鼎的乙形笔画比甲骨形粗厚，仍呈弯曲轮廓。",
+      "visual": "character",
+      "glyph": "sprout-curve-bronze",
+      "evidence": "西周早期 · 旂鼎 · 集成2670",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "sprout-curve-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-sprout-curve-seal",
+      "title": "小篆里的「乙」",
+      "phase": "字形",
+      "description": "《说文》乙部小篆横头转折后垂下。",
+      "visual": "character",
+      "glyph": "sprout-curve-seal",
+      "evidence": "說文‧乙部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "sprout-curve-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-sprout-curve-clerical",
+      "title": "隶书里的「乙」",
+      "phase": "字形",
+      "description": "阳泉熏炉的隶形已经出现明显向右舒展的尾笔。",
+      "visual": "character",
+      "glyph": "sprout-curve-clerical",
+      "evidence": "西漢 · 陽泉熏盧",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "sprout-curve-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「乙」",
+      "phase": "字义",
+      "description": "乙酉这一天进行占卜。",
+      "display": "乙酉卜",
+      "visual": "text",
+      "highlightChar": "乙",
+      "evidence": "《屯南》4286",
+      "citations": [
+        {
+          "label": "《屯南》4286",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "乙酉卜",
+      "citation": "《屯南》4286",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "乙酉卜"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 乙",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B9%99",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《屯南》4286",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B9%99",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲3 · 合1517",
+      "url": "https://www.zdic.net/hans/%E4%B9%99/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲3 · 合1517 · 字形 43_F613；識印固定版本字体轮廓（oracle-11.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 旂鼎 · 集成2670",
+      "url": "https://www.zdic.net/hans/%E4%B9%99/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 旂鼎 · 集成2670 · 字形 34_E636；識印固定版本字体轮廓（bronze-11.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧乙部",
+      "url": "https://www.zdic.net/hans/%E4%B9%99/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧乙部 · 字形 27_4E59；識印固定版本字体轮廓（seal-5.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 陽泉熏盧",
+      "url": "https://www.zdic.net/hans/%E4%B9%99/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 陽泉熏盧 · 字形 94_EC12；識印固定版本字体轮廓（clerical-15.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "coil-cord",
+  "title": "己",
+  "pinyin": "jǐ",
+  "shortGloss": "自己、自身；天干第六位。古文字构形有屈曲丝绳之说。",
+  "summary": "己的甲金文字形如曲折回绕的丝绳，学者认为为纪的初文；后来借为自身以及第六位天干。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "自己、自身；天干第六位。古文字构形有屈曲丝绳之说。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "在己亥日进行占卜。",
+      "frame": 4,
+      "highlight": "己亥卜",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "己",
+    "jǐ"
+  ],
+  "parts": [
+    "己"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "coil-cord-oracle",
+    "coil-cord-bronze",
+    "coil-cord-seal",
+    "coil-cord-clerical"
+  ],
+  "materialIds": [
+    "甲2262 子組 · 合22484",
+    "西周早期 · 乃孫作且己鼎 · 集成2431",
+    "說文‧己部",
+    "西漢 · 春秋事語28"
+  ],
+  "frames": [
+    {
+      "id": "glyph-coil-cord-oracle",
+      "title": "甲骨文里的「己」",
+      "phase": "构形",
+      "description": "合22484的己字呈上下曲折相接的线条。",
+      "visual": "character",
+      "glyph": "coil-cord-oracle",
+      "evidence": "甲2262 子組 · 合22484",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "coil-cord-oracle",
+        "ratio": 0.6411166574228139,
+        "boxes": [
+          {
+            "label": "上部转折",
+            "x": 22,
+            "y": 0,
+            "w": 78,
+            "h": 54
+          },
+          {
+            "label": "下部曲线",
+            "x": 0,
+            "y": 50,
+            "w": 100,
+            "h": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-coil-cord-bronze",
+      "title": "金文里的「己」",
+      "phase": "字形",
+      "description": "乃孙作且己鼎的金文字例有较方直的折角。",
+      "visual": "character",
+      "glyph": "coil-cord-bronze",
+      "evidence": "西周早期 · 乃孫作且己鼎 · 集成2431",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "coil-cord-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-coil-cord-seal",
+      "title": "小篆里的「己」",
+      "phase": "字形",
+      "description": "《说文》己部小篆写成上下连续转折的线弯。",
+      "visual": "character",
+      "glyph": "coil-cord-seal",
+      "evidence": "說文‧己部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "coil-cord-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-coil-cord-clerical",
+      "title": "隶书里的「己」",
+      "phase": "字形",
+      "description": "西汉《春秋事语》28的隶字横折更加平展。",
+      "visual": "character",
+      "glyph": "coil-cord-clerical",
+      "evidence": "西漢 · 春秋事語28",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "coil-cord-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「己」",
+      "phase": "字义",
+      "description": "在己亥日进行占卜。",
+      "display": "己亥卜",
+      "visual": "text",
+      "highlightChar": "己",
+      "evidence": "《甲骨文合集》3649",
+      "citations": [
+        {
+          "label": "《甲骨文合集》3649",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "己亥卜",
+      "citation": "《甲骨文合集》3649",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "己亥卜"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 己",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B7%B1",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》3649",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B7%B1",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲2262 子組 · 合22484",
+      "url": "https://www.zdic.net/hans/%E5%B7%B1/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲2262 子組 · 合22484 · 字形 43_F6BE；識印固定版本字体轮廓（oracle-3.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 乃孫作且己鼎 · 集成2431",
+      "url": "https://www.zdic.net/hans/%E5%B7%B1/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 乃孫作且己鼎 · 集成2431 · 字形 34_E6F7；識印固定版本字体轮廓（bronze-4.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧己部",
+      "url": "https://www.zdic.net/hans/%E5%B7%B1/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧己部 · 字形 27_5DF1；識印固定版本字体轮廓（seal-2.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 春秋事語28",
+      "url": "https://www.zdic.net/hans/%E5%B7%B1/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 春秋事語28 · 字形 94_EC67；識印固定版本字体轮廓（clerical-5.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "coiled-serpent",
+  "title": "巳",
+  "pinyin": "sì",
+  "shortGloss": "十二地支的第六位，巳时为上午九时至十一时。",
+  "summary": "巳的早期字形有胎儿形和蛇虫形两说，《说文》释作蛇形；长期用于干支纪时。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "十二地支的第六位，巳时为上午九时至十一时。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "干支组合，用来记日。",
+      "frame": 4,
+      "highlight": "癸巳",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "巳",
+    "sì"
+  ],
+  "parts": [
+    "己",
+    "巳"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "coiled-serpent-oracle",
+    "coiled-serpent-bronze",
+    "coiled-serpent-seal",
+    "coiled-serpent-clerical"
+  ],
+  "materialIds": [
+    "鐵263.4 · 合17736",
+    "西周早期 · 大盂鼎 · 集成2837",
+    "說文‧巳部",
+    "西漢 · 武威簡.少牢1"
+  ],
+  "frames": [
+    {
+      "id": "glyph-coiled-serpent-oracle",
+      "title": "甲骨文里的「巳」",
+      "phase": "构形",
+      "description": "合17736上端为闭合圈状，下部弯曲呈钩状。",
+      "visual": "character",
+      "glyph": "coiled-serpent-oracle",
+      "evidence": "鐵263.4 · 合17736",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "coiled-serpent-oracle",
+        "ratio": 0.4161031702400587,
+        "boxes": [
+          {
+            "label": "上部圆形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 34
+          },
+          {
+            "label": "下部曲折形",
+            "x": 13,
+            "y": 31,
+            "w": 87,
+            "h": 69
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-coiled-serpent-bronze",
+      "title": "金文里的「巳」",
+      "phase": "字形",
+      "description": "大盂鼎字形保留粗厚的上部围形，尾部曲折。",
+      "visual": "character",
+      "glyph": "coiled-serpent-bronze",
+      "evidence": "西周早期 · 大盂鼎 · 集成2837",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "coiled-serpent-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-coiled-serpent-seal",
+      "title": "小篆里的「巳」",
+      "phase": "字形",
+      "description": "《说文》巳部小篆呈连贯弯曲线条。",
+      "visual": "character",
+      "glyph": "coiled-serpent-seal",
+      "evidence": "說文‧巳部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "coiled-serpent-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-coiled-serpent-clerical",
+      "title": "隶书里的「巳」",
+      "phase": "字形",
+      "description": "西汉武威《少牢》简1的隶形上部和下端笔势横化。",
+      "visual": "character",
+      "glyph": "coiled-serpent-clerical",
+      "evidence": "西漢 · 武威簡.少牢1",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "coiled-serpent-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「巳」",
+      "phase": "字义",
+      "description": "干支组合，用来记日。",
+      "display": "癸巳",
+      "visual": "text",
+      "highlightChar": "巳",
+      "evidence": "车啬夫鼎铭文",
+      "citations": [
+        {
+          "label": "车啬夫鼎铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "癸巳",
+      "citation": "车啬夫鼎铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "癸巳"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 巳",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B7%B3",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "车啬夫鼎铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B7%B3",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵263.4 · 合17736",
+      "url": "https://www.zdic.net/hans/%E5%B7%B3/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵263.4 · 合17736 · 字形 44_E04D；識印固定版本字体轮廓（oracle-8.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 大盂鼎 · 集成2837",
+      "url": "https://www.zdic.net/hans/%E5%B7%B3/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 34_E9D2；識印固定版本字体轮廓（bronze-9.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧巳部",
+      "url": "https://www.zdic.net/hans/%E5%B7%B3/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧巳部 · 字形 27_5DF3；識印固定版本字体轮廓（seal-4.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 武威簡.少牢1",
+      "url": "https://www.zdic.net/hans/%E5%B7%B3/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 武威簡.少牢1 · 字形 94_ED70；識印固定版本字体轮廓（clerical-12.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "stem-nine",
+  "title": "壬",
+  "pinyin": "rén",
+  "shortGloss": "天干的第九位；古人又将天干用于先祖的称号。",
+  "summary": "早期壬形似工，后来中间添点或横画，其本义尚无定论；早期铭辞常用作干支名或庙号。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "天干的第九位；古人又将天干用于先祖的称号。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "员为先父壬制作珍贵的祭祀用铜器。",
+      "frame": 4,
+      "highlight": "員乍（作）父壬寶尊彝",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "壬",
+    "rén"
+  ],
+  "parts": [
+    "士",
+    "丿"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "stem-nine-oracle",
+    "stem-nine-bronze",
+    "stem-nine-seal",
+    "stem-nine-clerical"
+  ],
+  "materialIds": [
+    "鐵75.1 賓組 · 合13952",
+    "商代晚期 · 木父壬鼎 · 集成1665",
+    "說文‧壬部",
+    "漢印徵"
+  ],
+  "frames": [
+    {
+      "id": "glyph-stem-nine-oracle",
+      "title": "甲骨文里的「壬」",
+      "phase": "构形",
+      "description": "合13952的壬形由两横及中间纵线构成，与工形接近。",
+      "visual": "character",
+      "glyph": "stem-nine-oracle",
+      "evidence": "鐵75.1 賓組 · 合13952",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "stem-nine-oracle",
+        "ratio": 0.5815080853472984,
+        "boxes": [
+          {
+            "label": "上横",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 15
+          },
+          {
+            "label": "中竖",
+            "x": 36,
+            "y": 13,
+            "w": 26,
+            "h": 72
+          },
+          {
+            "label": "下横",
+            "x": 0,
+            "y": 83,
+            "w": 100,
+            "h": 17
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-stem-nine-bronze",
+      "title": "金文里的「壬」",
+      "phase": "字形",
+      "description": "木父壬鼎金文字形笔画增厚，保持两横和中竖。",
+      "visual": "character",
+      "glyph": "stem-nine-bronze",
+      "evidence": "商代晚期 · 木父壬鼎 · 集成1665",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "stem-nine-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-stem-nine-seal",
+      "title": "小篆里的「壬」",
+      "phase": "字形",
+      "description": "《说文》壬部小篆中间增加一条横线。",
+      "visual": "character",
+      "glyph": "stem-nine-seal",
+      "evidence": "說文‧壬部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "stem-nine-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-stem-nine-clerical",
+      "title": "隶书里的「壬」",
+      "phase": "字形",
+      "description": "汉印徵的隶字保留纵线和三道平直横画。",
+      "visual": "character",
+      "glyph": "stem-nine-clerical",
+      "evidence": "漢印徵",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "stem-nine-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「壬」",
+      "phase": "字义",
+      "description": "员为先父壬制作珍贵的祭祀用铜器。",
+      "display": "員乍（作）父壬寶尊彝",
+      "visual": "text",
+      "highlightChar": "壬",
+      "evidence": "員尊铭文",
+      "citations": [
+        {
+          "label": "員尊铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "員乍（作）父壬寶尊彝",
+      "citation": "員尊铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "員乍（作）父壬寶尊彝"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 壬",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%A3%AC",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "員尊铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%A3%AC",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵75.1 賓組 · 合13952",
+      "url": "https://www.zdic.net/hans/%E5%A3%AC/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵75.1 賓組 · 合13952 · 字形 43_F750；識印固定版本字体轮廓（oracle-7.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 木父壬鼎 · 集成1665",
+      "url": "https://www.zdic.net/hans/%E5%A3%AC/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 木父壬鼎 · 集成1665 · 字形 34_E833；識印固定版本字体轮廓（bronze-7.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧壬部",
+      "url": "https://www.zdic.net/hans/%E5%A3%AC/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧壬部 · 字形 27_58EC；識印固定版本字体轮廓（seal-4.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "漢印徵",
+      "url": "https://www.zdic.net/hans/%E5%A3%AC/lishu",
+      "note": "中研院小學堂字形资料 · 漢印徵 · 字形 94_ECB1；識印固定版本字体轮廓（clerical-10.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "platform-base",
+  "title": "丙",
+  "pinyin": "bǐng",
+  "shortGloss": "天干第三位。古文字形有器物底座、高台等解释。",
+  "summary": "丙早期构形说法不一，学者有器物底座或几架的解释。甲骨和金文早已用来记日、表示庙号。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "天干第三位。古文字形有器物底座、高台等解释。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "以天干地支标记日期。",
+      "frame": 4,
+      "highlight": "丙午",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "丙",
+    "bǐng"
+  ],
+  "parts": [
+    "一",
+    "冂"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "platform-base-oracle",
+    "platform-base-bronze",
+    "platform-base-seal",
+    "platform-base-clerical"
+  ],
+  "materialIds": [
+    "前1.36.6 賓組 · 合23395",
+    "商代晚期 · 犬父丙鼎 · 集成1565",
+    "說文‧丙部",
+    "西漢 · 群臣上醻題字"
+  ],
+  "frames": [
+    {
+      "id": "glyph-platform-base-oracle",
+      "title": "甲骨文里的「丙」",
+      "phase": "构形",
+      "description": "合23395有外框、内侧斜线和下部小圈状笔画。",
+      "visual": "character",
+      "glyph": "platform-base-oracle",
+      "evidence": "前1.36.6 賓組 · 合23395",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "platform-base-oracle",
+        "ratio": 0.8849135234297955,
+        "boxes": [
+          {
+            "label": "外部架形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100
+          },
+          {
+            "label": "内侧交接线",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 53
+          },
+          {
+            "label": "下部口状笔画",
+            "x": 22,
+            "y": 60,
+            "w": 60,
+            "h": 37
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-platform-base-bronze",
+      "title": "金文里的「丙」",
+      "phase": "字形",
+      "description": "犬父丙鼎金文保留外部围框及内侧折线。",
+      "visual": "character",
+      "glyph": "platform-base-bronze",
+      "evidence": "商代晚期 · 犬父丙鼎 · 集成1565",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "platform-base-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-platform-base-seal",
+      "title": "小篆里的「丙」",
+      "phase": "字形",
+      "description": "《说文》丙部小篆外部呈框状，内部曲线相交。",
+      "visual": "character",
+      "glyph": "platform-base-seal",
+      "evidence": "說文‧丙部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "platform-base-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-platform-base-clerical",
+      "title": "隶书里的「丙」",
+      "phase": "字形",
+      "description": "群臣上醻题字的隶形横端舒展，轮廓与现代字形渐近。",
+      "visual": "character",
+      "glyph": "platform-base-clerical",
+      "evidence": "西漢 · 群臣上醻題字",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "platform-base-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「丙」",
+      "phase": "字义",
+      "description": "以天干地支标记日期。",
+      "display": "丙午",
+      "visual": "text",
+      "highlightChar": "丙",
+      "evidence": "《甲骨文合集》11",
+      "citations": [
+        {
+          "label": "《甲骨文合集》11",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "丙午",
+      "citation": "《甲骨文合集》11",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "丙午"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 丙",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%99",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》11",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%99",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前1.36.6 賓組 · 合23395",
+      "url": "https://www.zdic.net/hans/%E4%B8%99/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前1.36.6 賓組 · 合23395 · 字形 41_EBC8；識印固定版本字体轮廓（oracle-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 犬父丙鼎 · 集成1565",
+      "url": "https://www.zdic.net/hans/%E4%B8%99/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 犬父丙鼎 · 集成1565 · 字形 34_E65A；識印固定版本字体轮廓（bronze-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧丙部",
+      "url": "https://www.zdic.net/hans/%E4%B8%99/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧丙部 · 字形 27_4E19；識印固定版本字体轮廓（seal-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 群臣上醻題字",
+      "url": "https://www.zdic.net/hans/%E4%B8%99/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 群臣上醻題字 · 字形 94_EC3C；識印固定版本字体轮廓（clerical-0.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "wood-chisel",
+  "title": "辛",
+  "pinyin": "xīn",
+  "shortGloss": "艰辛、辛辣；天干第八位。早期形有凿形工具之说。",
+  "summary": "甲金文字形有古代凿形工具的解释。辛在早期卜辞中已经作为天干使用，用来纪日。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "艰辛、辛辣；天干第八位。早期形有凿形工具之说。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "在辛未这一天进行占卜。",
+      "frame": 4,
+      "highlight": "辛未卜",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "辛",
+    "xīn"
+  ],
+  "parts": [
+    "辛"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "wood-chisel-oracle",
+    "wood-chisel-bronze",
+    "wood-chisel-seal",
+    "wood-chisel-clerical"
+  ],
+  "materialIds": [
+    "鐵164.4 · 合12392",
+    "商代晚期 · 父辛鼎 · 集成1267",
+    "說文‧辛部",
+    "西漢 · 春秋事語67"
+  ],
+  "frames": [
+    {
+      "id": "glyph-wood-chisel-oracle",
+      "title": "甲骨文里的「辛」",
+      "phase": "构形",
+      "description": "合12392上方呈三角状，小横斜挑，向下延伸成尖长一笔。",
+      "visual": "character",
+      "glyph": "wood-chisel-oracle",
+      "evidence": "鐵164.4 · 合12392",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "wood-chisel-oracle",
+        "ratio": 0.36594487383961066,
+        "boxes": [
+          {
+            "label": "凿状上端",
+            "x": 8,
+            "y": 0,
+            "w": 90,
+            "h": 45
+          },
+          {
+            "label": "下端尖笔",
+            "x": 0,
+            "y": 42,
+            "w": 100,
+            "h": 58
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-wood-chisel-bronze",
+      "title": "金文里的「辛」",
+      "phase": "字形",
+      "description": "父辛鼎金文上部有横笔，中部弯折，下方为纵笔。",
+      "visual": "character",
+      "glyph": "wood-chisel-bronze",
+      "evidence": "商代晚期 · 父辛鼎 · 集成1267",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "wood-chisel-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-wood-chisel-seal",
+      "title": "小篆里的「辛」",
+      "phase": "字形",
+      "description": "《说文》辛部小篆中部收束，下部纵画清楚。",
+      "visual": "character",
+      "glyph": "wood-chisel-seal",
+      "evidence": "說文‧辛部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "wood-chisel-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-wood-chisel-clerical",
+      "title": "隶书里的「辛」",
+      "phase": "字形",
+      "description": "西汉《春秋事语》67隶形的横笔明显增加。",
+      "visual": "character",
+      "glyph": "wood-chisel-clerical",
+      "evidence": "西漢 · 春秋事語67",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "wood-chisel-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「辛」",
+      "phase": "字义",
+      "description": "在辛未这一天进行占卜。",
+      "display": "辛未卜",
+      "visual": "text",
+      "highlightChar": "辛",
+      "evidence": "《甲骨文合集》20191",
+      "citations": [
+        {
+          "label": "《甲骨文合集》20191",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "辛未卜",
+      "citation": "《甲骨文合集》20191",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "辛未卜"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 辛",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%BE%9B",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》20191",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%BE%9B",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵164.4 · 合12392",
+      "url": "https://www.zdic.net/hans/%E8%BE%9B/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵164.4 · 合12392 · 字形 43_F71C；識印固定版本字体轮廓（oracle-10.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 父辛鼎 · 集成1267",
+      "url": "https://www.zdic.net/hans/%E8%BE%9B/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 父辛鼎 · 集成1267 · 字形 34_E7AA；識印固定版本字体轮廓（bronze-10.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧辛部",
+      "url": "https://www.zdic.net/hans/%E8%BE%9B/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧辛部 · 字形 27_8F9B；識印固定版本字体轮廓（seal-5.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 春秋事語67",
+      "url": "https://www.zdic.net/hans/%E8%BE%9B/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 春秋事語67 · 字形 94_EC81；識印固定版本字体轮廓（clerical-14.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "stem-cycle-end",
+  "title": "癸",
+  "pinyin": "guǐ",
+  "shortGloss": "天干第十位，又用于纪日、纪年及先祖名号。",
+  "summary": "甲金文的癸有交叉的构形，各端折笔明显；早期用途主要为天干名，构形初义尚有争论。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "天干第十位，又用于纪日、纪年及先祖名号。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "在癸巳日进行占卜。",
+      "frame": 4,
+      "highlight": "癸巳卜",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "癸",
+    "guǐ"
+  ],
+  "parts": [
+    "癶",
+    "天"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "stem-cycle-end-oracle",
+    "stem-cycle-end-bronze",
+    "stem-cycle-end-seal",
+    "stem-cycle-end-clerical"
+  ],
+  "materialIds": [
+    "鐵112.3 · 合13131",
+    "商代晚期 · 𤰈戉父癸甗 · 集成846",
+    "說文‧癸部",
+    "東晉 · 朱曼妻薛買地券"
+  ],
+  "frames": [
+    {
+      "id": "glyph-stem-cycle-end-oracle",
+      "title": "甲骨文里的「癸」",
+      "phase": "构形",
+      "description": "合13131的癸形中央交叉，四端向外折曲。",
+      "visual": "character",
+      "glyph": "stem-cycle-end-oracle",
+      "evidence": "鐵112.3 · 合13131",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "stem-cycle-end-oracle",
+        "ratio": 0.5140730402419168,
+        "boxes": [
+          {
+            "label": "上方交叉端",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 41
+          },
+          {
+            "label": "中央交叉",
+            "x": 18,
+            "y": 24,
+            "w": 63,
+            "h": 48
+          },
+          {
+            "label": "下方交叉端",
+            "x": 0,
+            "y": 59,
+            "w": 100,
+            "h": 41
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-stem-cycle-end-bronze",
+      "title": "金文里的「癸」",
+      "phase": "字形",
+      "description": "父癸甗金文交叉结构及四个端部轮廓较清楚。",
+      "visual": "character",
+      "glyph": "stem-cycle-end-bronze",
+      "evidence": "商代晚期 · 𤰈戉父癸甗 · 集成846",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "stem-cycle-end-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-stem-cycle-end-seal",
+      "title": "小篆里的「癸」",
+      "phase": "字形",
+      "description": "《说文》癸部正篆仍有对称分叉的曲线。",
+      "visual": "character",
+      "glyph": "stem-cycle-end-seal",
+      "evidence": "說文‧癸部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "stem-cycle-end-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-stem-cycle-end-clerical",
+      "title": "隶书里的「癸」",
+      "phase": "字形",
+      "description": "汉代买地券隶字中间交接笔画逐渐舒展。",
+      "visual": "character",
+      "glyph": "stem-cycle-end-clerical",
+      "evidence": "東晉 · 朱曼妻薛買地券",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "stem-cycle-end-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「癸」",
+      "phase": "字义",
+      "description": "在癸巳日进行占卜。",
+      "display": "癸巳卜",
+      "visual": "text",
+      "highlightChar": "癸",
+      "evidence": "《甲骨文合集》22074",
+      "citations": [
+        {
+          "label": "《甲骨文合集》22074",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "癸巳卜",
+      "citation": "《甲骨文合集》22074",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "癸巳卜"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 癸",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%99%B8",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》22074",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%99%B8",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵112.3 · 合13131",
+      "url": "https://www.zdic.net/hans/%E7%99%B8/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵112.3 · 合13131 · 字形 43_F765；識印固定版本字体轮廓（oracle-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "商代晚期 · 𤰈戉父癸甗 · 集成846",
+      "url": "https://www.zdic.net/hans/%E7%99%B8/jinwen",
+      "note": "中研院小學堂字形资料 · 商代晚期 · 𤰈戉父癸甗 · 集成846 · 字形 34_E849；識印固定版本字体轮廓（bronze-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧癸部",
+      "url": "https://www.zdic.net/hans/%E7%99%B8/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧癸部 · 字形 27_7678；識印固定版本字体轮廓（seal-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東晉 · 朱曼妻薛買地券",
+      "url": "https://www.zdic.net/hans/%E7%99%B8/lishu",
+      "note": "中研院小學堂字形资料 · 東晉 · 朱曼妻薛買地券 · 字形 94_ECB4；識印固定版本字体轮廓（clerical-4.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "utter-word",
+  "title": "曰",
+  "pinyin": "yuē",
+  "shortGloss": "说、称作；常用于引出所说的话。",
+  "summary": "甲金文从口和一短笔，表现说话从口中出。《说文》释为词语；和表示太阳的日并非同一字。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "说、称作；常用于引出所说的话。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "周王这样说道。",
+      "frame": 4,
+      "highlight": "王若曰",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "曰",
+    "yuē"
+  ],
+  "parts": [
+    "口",
+    "一"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "utter-word-oracle",
+    "utter-word-bronze",
+    "utter-word-seal",
+    "utter-word-clerical"
+  ],
+  "materialIds": [
+    "甲933 · 合7154",
+    "西周中期 · 善鼎 · 集成2820",
+    "說文‧曰部",
+    "西漢 · 老子甲30"
+  ],
+  "frames": [
+    {
+      "id": "glyph-utter-word-oracle",
+      "title": "甲骨文里的「曰」",
+      "phase": "构形",
+      "description": "合7154早期曰形有口状轮廓，内部有表示出语的短横。",
+      "visual": "character",
+      "glyph": "utter-word-oracle",
+      "evidence": "甲933 · 合7154",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "utter-word-oracle",
+        "ratio": 0.9491472868217055,
+        "boxes": [
+          {
+            "label": "口形轮廓",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100
+          },
+          {
+            "label": "口中短画",
+            "x": 20,
+            "y": 25,
+            "w": 62,
+            "h": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-utter-word-bronze",
+      "title": "金文里的「曰」",
+      "phase": "字形",
+      "description": "善鼎的金文口状结构及内笔仍明显。",
+      "visual": "character",
+      "glyph": "utter-word-bronze",
+      "evidence": "西周中期 · 善鼎 · 集成2820",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "utter-word-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-utter-word-seal",
+      "title": "小篆里的「曰」",
+      "phase": "字形",
+      "description": "《说文》曰部小篆保持口和内侧短笔。",
+      "visual": "character",
+      "glyph": "utter-word-seal",
+      "evidence": "說文‧曰部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "utter-word-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-utter-word-clerical",
+      "title": "隶书里的「曰」",
+      "phase": "字形",
+      "description": "西汉《老子》甲本30的隶形横直，内侧笔画更加规整。",
+      "visual": "character",
+      "glyph": "utter-word-clerical",
+      "evidence": "西漢 · 老子甲30",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "utter-word-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「曰」",
+      "phase": "字义",
+      "description": "周王这样说道。",
+      "display": "王若曰",
+      "visual": "text",
+      "highlightChar": "曰",
+      "evidence": "大盂鼎铭文",
+      "citations": [
+        {
+          "label": "大盂鼎铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "王若曰",
+      "citation": "大盂鼎铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "王若曰"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 曰",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9B%B0",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "大盂鼎铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9B%B0",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲933 · 合7154",
+      "url": "https://www.zdic.net/hans/%E6%9B%B0/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲933 · 合7154 · 字形 42_E34B；識印固定版本字体轮廓（oracle-12.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 善鼎 · 集成2820",
+      "url": "https://www.zdic.net/hans/%E6%9B%B0/jinwen",
+      "note": "中研院小學堂字形资料 · 西周中期 · 善鼎 · 集成2820 · 字形 32_E2E4；識印固定版本字体轮廓（bronze-12.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧曰部",
+      "url": "https://www.zdic.net/hans/%E6%9B%B0/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧曰部 · 字形 27_66F0；識印固定版本字体轮廓（seal-6.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子甲30",
+      "url": "https://www.zdic.net/hans/%E6%9B%B0/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子甲30 · 字形 92_E1D0；識印固定版本字体轮廓（clerical-16.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "meet-traveler",
+  "title": "逢",
+  "pinyin": "féng",
+  "shortGloss": "相遇、碰上；引申为迎接。",
+  "summary": "早期逢从彳、夆声，象在道路上迎面相遇；《说文》释为遇。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "相遇、碰上；引申为迎接。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "仁德之人适逢其时。",
+      "frame": 4,
+      "highlight": "仁以逢時",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "逢",
+    "féng"
+  ],
+  "parts": [
+    "辵",
+    "夆"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "meet-traveler-oracle",
+    "meet-traveler-bronze",
+    "meet-traveler-seal",
+    "meet-traveler-clerical"
+  ],
+  "materialIds": [
+    "後1.10.4 黃組 · 合36904",
+    "戰國晚期 · 妾子𧊒壺 · 集成9734",
+    "說文‧辵部",
+    "西漢 · 老子甲36"
+  ],
+  "frames": [
+    {
+      "id": "glyph-meet-traveler-oracle",
+      "title": "甲骨文里的「逢」",
+      "phase": "构形",
+      "description": "合36904的字例存左侧道路状细线和右部足状、声符笔画。",
+      "visual": "character",
+      "glyph": "meet-traveler-oracle",
+      "evidence": "後1.10.4 黃組 · 合36904",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "meet-traveler-oracle",
+        "ratio": 0.6046450111099355,
+        "boxes": [
+          {
+            "label": "左侧道路笔画",
+            "x": 0,
+            "y": 21,
+            "w": 34,
+            "h": 66
+          },
+          {
+            "label": "上端足状形",
+            "x": 18,
+            "y": 0,
+            "w": 69,
+            "h": 31
+          },
+          {
+            "label": "右下声符",
+            "x": 40,
+            "y": 48,
+            "w": 60,
+            "h": 52
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-meet-traveler-bronze",
+      "title": "金文里的「逢」",
+      "phase": "字形",
+      "description": "妾子壶金文的字形线条较细，存道路与右侧构形的局部笔画。",
+      "visual": "character",
+      "glyph": "meet-traveler-bronze",
+      "evidence": "戰國晚期 · 妾子𧊒壺 · 集成9734",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "meet-traveler-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-meet-traveler-seal",
+      "title": "小篆里的「逢」",
+      "phase": "字形",
+      "description": "《说文》辵部小篆从辵，峯省声。",
+      "visual": "character",
+      "glyph": "meet-traveler-seal",
+      "evidence": "說文‧辵部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "meet-traveler-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-meet-traveler-clerical",
+      "title": "隶书里的「逢」",
+      "phase": "字形",
+      "description": "西汉《老子》甲本36的隶形笔势平直。",
+      "visual": "character",
+      "glyph": "meet-traveler-clerical",
+      "evidence": "西漢 · 老子甲36",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "meet-traveler-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「逢」",
+      "phase": "字义",
+      "description": "仁德之人适逢其时。",
+      "display": "仁以逢時",
+      "visual": "text",
+      "highlightChar": "逢",
+      "evidence": "《郭店简·唐虞之道》简14",
+      "citations": [
+        {
+          "label": "《郭店简·唐虞之道》简14",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "仁以逢時",
+      "citation": "《郭店简·唐虞之道》简14",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "仁以逢時"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 逢",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%80%A2",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《郭店简·唐虞之道》简14",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%80%A2",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "後1.10.4 黃組 · 合36904",
+      "url": "https://www.zdic.net/hans/%E9%80%A2/jiaguwen",
+      "note": "中研院小學堂字形资料 · 後1.10.4 黃組 · 合36904 · 字形 41_E9BB；識印固定版本字体轮廓（oracle-2.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國晚期 · 妾子𧊒壺 · 集成9734",
+      "url": "https://www.zdic.net/hans/%E9%80%A2/jinwen",
+      "note": "中研院小學堂字形资料 · 戰國晚期 · 妾子𧊒壺 · 集成9734 · 字形 31_E84C；識印固定版本字体轮廓（bronze-2.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧辵部",
+      "url": "https://www.zdic.net/hans/%E9%80%A2/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧辵部 · 字形 27_9022；識印固定版本字体轮廓（seal-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子甲36",
+      "url": "https://www.zdic.net/hans/%E9%80%A2/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子甲36 · 字形 91_E968；識印固定版本字体轮廓（clerical-3.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+// 29 December real positive seal witnesses for paired directional characters
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "above-line",
+  "title": "上",
+  "pinyin": "shàng",
+  "shortGloss": "上方、高处；上升；在尊位者。",
+  "summary": "甲骨文在基准横画上方加短画，以表示上方，是典型的指事字。春秋晚期又增竖笔。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "上方、高处；上升；在尊位者。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "先王恭敬地在天上。",
+      "frame": 4,
+      "highlight": "先王其嚴才（在）上",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "上",
+    "shàng"
+  ],
+  "parts": [
+    "一",
+    "丨"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "above-line-oracle",
+    "above-line-bronze",
+    "above-line-seal",
+    "above-line-clerical"
+  ],
+  "materialIds": [
+    "甲1164 何組 · 合30388",
+    "西周早期 · 天亡簋 · 集成4261",
+    "清光绪十一年蕉心室刊本《说文解字》卷一上 · 丄部正篆 · 第21页",
+    "西漢 · 老子甲1"
+  ],
+  "frames": [
+    {
+      "id": "glyph-above-line-oracle",
+      "title": "甲骨文里的「上」",
+      "phase": "构形",
+      "description": "合30388的长画在下，短笔在上，表示上方。",
+      "visual": "character",
+      "glyph": "above-line-oracle",
+      "evidence": "甲1164 何組 · 合30388",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "above-line-oracle",
+        "ratio": 1.9703681075301667,
+        "boxes": [
+          {
+            "label": "上方短画",
+            "x": 9,
+            "y": 0,
+            "w": 77,
+            "h": 40
+          },
+          {
+            "label": "基准长画",
+            "x": 0,
+            "y": 59,
+            "w": 100,
+            "h": 41
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-above-line-bronze",
+      "title": "金文里的「上」",
+      "phase": "字形",
+      "description": "天亡簋的字例同样以较长下笔作基准，顶上另有较短的一笔。",
+      "visual": "character",
+      "glyph": "above-line-bronze",
+      "evidence": "西周早期 · 天亡簋 · 集成4261",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "above-line-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-above-line-seal",
+      "title": "小篆里的「上」",
+      "phase": "字形",
+      "description": "1885年蕉心室刊本《说文》丄部所收篆文上，曲竖接长横，短横居于基准上方。",
+      "visual": "character",
+      "glyph": "above-line-seal",
+      "evidence": "清光绪十一年蕉心室刊本《说文解字》卷一上 · 丄部正篆 · 第21页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "above-line-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-above-line-clerical",
+      "title": "隶书里的「上」",
+      "phase": "字形",
+      "description": "西汉《老子》甲本1的隶形以短横与竖画相接，下面有平直长横。",
+      "visual": "character",
+      "glyph": "above-line-clerical",
+      "evidence": "西漢 · 老子甲1",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "above-line-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「上」",
+      "phase": "字义",
+      "description": "先王恭敬地在天上。",
+      "display": "先王其嚴才（在）上",
+      "visual": "text",
+      "highlightChar": "上",
+      "evidence": "㝬鐘铭文",
+      "citations": [
+        {
+          "label": "㝬鐘铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "先王其嚴才（在）上",
+      "citation": "㝬鐘铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "先王其嚴才（在）上"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 上",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%8A",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "㝬鐘铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%8A",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲1164 何組 · 合30388",
+      "url": "https://www.zdic.net/hans/%E4%B8%8A/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲1164 何組 · 合30388 · 字形 41_E063；識印固定版本字体轮廓（oracle-7.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 天亡簋 · 集成4261",
+      "url": "https://www.zdic.net/hans/%E4%B8%8A/jinwen",
+      "note": "中研院小學堂字形资料 · 西周早期 · 天亡簋 · 集成4261 · 字形 31_E06C；識印固定版本字体轮廓（bronze-8.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "清光绪十一年蕉心室刊本《说文解字》卷一上 · 丄部正篆 · 第21页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-312002098767-313236_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf",
+      "note": "中国国家图书馆馆藏 · 清光绪十一年蕉心室刊本《说文解字》卷一上 · 丄部正篆 · 第21页；取原印迹像素，原裁片公开存档。"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子甲1",
+      "url": "https://www.zdic.net/hans/%E4%B8%8A/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子甲1 · 字形 91_E04B；識印固定版本字体轮廓（clerical-11.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "below-line",
+  "title": "下",
+  "pinyin": "xià",
+  "shortGloss": "下方、低处；下降；后来、在下者。",
+  "summary": "甲骨文在基准横画下方加短画，以表示下方，与上相对。春秋晚期又逐渐增加竖画。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "下方、低处；下降；后来、在下者。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "大大启迪后世在人间的子孙。",
+      "frame": 4,
+      "highlight": "廣啟厥孫子于下",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "下",
+    "xià"
+  ],
+  "parts": [
+    "一",
+    "卜"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "below-line-oracle",
+    "below-line-bronze",
+    "below-line-seal",
+    "below-line-clerical"
+  ],
+  "materialIds": [
+    "甲636 歷無名間 · 合27340",
+    "西周晚期 · 番生簋蓋 · 集成4326",
+    "宋元重修本《说文解字》卷一上 · 丄部正篆 · 第10页",
+    "東晉 · 朱曼妻薛買地券"
+  ],
+  "frames": [
+    {
+      "id": "glyph-below-line-oracle",
+      "title": "甲骨文里的「下」",
+      "phase": "构形",
+      "description": "合27340的长画在上，短笔在下，表示下方。",
+      "visual": "character",
+      "glyph": "below-line-oracle",
+      "evidence": "甲636 歷無名間 · 合27340",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "below-line-oracle",
+        "ratio": 2.1286318440082646,
+        "boxes": [
+          {
+            "label": "基准长画",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 53
+          },
+          {
+            "label": "下方短画",
+            "x": 25,
+            "y": 66,
+            "w": 55,
+            "h": 34
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-below-line-bronze",
+      "title": "金文里的「下」",
+      "phase": "字形",
+      "description": "番生簋盖的金文长画下方另有短画。",
+      "visual": "character",
+      "glyph": "below-line-bronze",
+      "evidence": "西周晚期 · 番生簋蓋 · 集成4326",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "below-line-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-below-line-seal",
+      "title": "小篆里的「下」",
+      "phase": "字形",
+      "description": "宋元重修本《说文》丄部所附篆文下，基准长横上方平展，曲竖和短横垂在下方。",
+      "visual": "character",
+      "glyph": "below-line-seal",
+      "evidence": "宋元重修本《说文解字》卷一上 · 丄部正篆 · 第10页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "below-line-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-below-line-clerical",
+      "title": "隶书里的「下」",
+      "phase": "字形",
+      "description": "東晉 · 朱曼妻薛買地券的隶书字例长横居上，竖画向下舒展。",
+      "visual": "character",
+      "glyph": "below-line-clerical",
+      "evidence": "東晉 · 朱曼妻薛買地券",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "below-line-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「下」",
+      "phase": "字义",
+      "description": "大大启迪后世在人间的子孙。",
+      "display": "廣啟厥孫子于下",
+      "visual": "text",
+      "highlightChar": "下",
+      "evidence": "番生簋蓋铭文",
+      "citations": [
+        {
+          "label": "番生簋蓋铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "廣啟厥孫子于下",
+      "citation": "番生簋蓋铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "廣啟厥孫子于下"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 下",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%8B",
+      "note": "形义源流与字书依据。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "番生簋蓋铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%8B",
+      "note": "引文及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲636 歷無名間 · 合27340",
+      "url": "https://www.zdic.net/hans/%E4%B8%8B/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲636 歷無名間 · 合27340 · 字形 41_E091；識印固定版本字体轮廓（oracle-10.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 番生簋蓋 · 集成4326",
+      "url": "https://www.zdic.net/hans/%E4%B8%8B/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 番生簋蓋 · 集成4326 · 字形 31_E09A；識印固定版本字体轮廓（bronze-10.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "宋元重修本《说文解字》卷一上 · 丄部正篆 · 第10页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf",
+      "note": "中国国家图书馆馆藏 · 宋元重修本《说文解字》卷一上 · 丄部正篆 · 第10页；取原印迹像素，原裁片公开存档。"
+    },
+    {
+      "id": "witness-3",
+      "label": "東晉 · 朱曼妻薛買地券",
+      "url": "https://www.zdic.net/hans/%E4%B8%8B/lishu",
+      "note": "中研院小學堂字形资料 · 東晉 · 朱曼妻薛買地券 · 字形 91_E080；識印固定版本字体轮廓（clerical-14.woff2，slot 0）"
+    }
+  ]
+}
+);
+
+// 29 December variant and primary-print courses
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "two-standing",
+  "title": "並",
+  "pinyin": "bìng",
+  "shortGloss": "并立；并行；一同；又表示且。",
+  "summary": "甲金文从两个正面站立的人形，表示并立。《说文》正篆楷定作竝，古代並和并的字形及用法有别。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "并立；并行；一同；又表示且。",
+      "frame": 0,
+      "sourceId": "form-and-meaning",
+      "searchMatch": {"terms":["并"],"label":"现代简化字「并」的並字课程"}
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "万物一起生长不互相妨害，道理并行不相抵触。",
+      "frame": 4,
+      "highlight": "萬物並育而不相害，道並行而不相悖。",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "並",
+    "bìng",
+    "竝"
+  ],
+  "parts": [
+    "立",
+    "大"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "two-standing-oracle",
+    "two-standing-bronze",
+    "two-standing-seal",
+    "two-standing-clerical"
+  ],
+  "materialIds": [
+    "前4.25.6 賓組 · 合19138",
+    "戰國晚期 · 中山王昔壺 · 集成9735",
+    "說文‧並部",
+    "東漢 · 西狹頌"
+  ],
+  "frames": [
+    {
+      "id": "glyph-two-standing-oracle",
+      "title": "甲骨文里的「並」",
+      "phase": "构形",
+      "description": "合19138可见两个人形各自立在地面上。",
+      "visual": "character",
+      "glyph": "two-standing-oracle",
+      "evidence": "前4.25.6 賓組 · 合19138",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "variant-relation"
+      ],
+      "shapeMarks": {
+        "glyph": "two-standing-oracle",
+        "ratio": 0.7180105853051058,
+        "boxes": [
+          {
+            "label": "左侧站立人形",
+            "x": 0,
+            "y": 0,
+            "w": 55,
+            "h": 92
+          },
+          {
+            "label": "右侧站立人形",
+            "x": 58,
+            "y": 23,
+            "w": 42,
+            "h": 77
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-two-standing-bronze",
+      "title": "金文里的「並」",
+      "phase": "字形",
+      "description": "中山王壶的两人并排共立。",
+      "visual": "character",
+      "glyph": "two-standing-bronze",
+      "evidence": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "variant-relation"
+      ],
+      "compareWith": "two-standing-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-two-standing-seal",
+      "title": "小篆里的「並」",
+      "phase": "字形",
+      "description": "《说文》竝部正篆从二立。",
+      "visual": "character",
+      "glyph": "two-standing-seal",
+      "evidence": "說文‧並部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2",
+        "variant-relation"
+      ],
+      "compareWith": "two-standing-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-two-standing-clerical",
+      "title": "隶书里的「並」",
+      "phase": "字形",
+      "description": "西狹頌隶形转为上下平展的笔画。",
+      "visual": "character",
+      "glyph": "two-standing-clerical",
+      "evidence": "東漢 · 西狹頌",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "variant-relation"
+      ],
+      "compareWith": "two-standing-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「並」",
+      "phase": "字义",
+      "description": "万物一起生长不互相妨害，道理并行不相抵触。",
+      "display": "萬物並育而不相害，道並行而不相悖。",
+      "visual": "text",
+      "highlightChar": "並",
+      "evidence": "《礼记·中庸》",
+      "citations": [
+        {
+          "label": "《礼记·中庸》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "萬物並育而不相害，道並行而不相悖。",
+      "citation": "《礼记·中庸》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "萬物並育而不相害，道並行而不相悖。"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "竝",
+      "note": "古字书正篆楷定形。",
+      "sourceId": "variant-relation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 並",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%A6",
+      "note": "形义源流及古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《礼记·中庸》",
+      "url": "https://ctext.org/liji/zhong-yong/zh",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "variant-relation",
+      "label": "教育部《异体字字典》· 竝",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=151",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前4.25.6 賓組 · 合19138",
+      "url": "https://www.zdic.net/hans/%E7%AB%9D/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前4.25.6 賓組 · 合19138 · 字形 43_E7AA；識印固定版本字体轮廓（oracle-25.woff2，slot 5）"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "url": "https://www.zdic.net/hans/%E7%AB%9D/jinwen",
+      "note": "中研院小學堂字形资料 · 戰國晚期 · 中山王昔壺 · 集成9735 · 字形 33_EB3E；識印固定版本字体轮廓（bronze-30.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧並部",
+      "url": "https://www.zdic.net/hans/%E7%AB%9D/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧並部 · 字形 27_4E26；識印固定版本字体轮廓（seal-25.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 西狹頌",
+      "url": "https://www.zdic.net/hans/%E7%AB%9D/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 西狹頌 · 字形 93_EC27；識印固定版本字体轮廓（clerical-40.woff2，slot 2）"
+    }
+  ]
+},
+{
+  "id": "earthly-third",
+  "title": "寅",
+  "pinyin": "yín",
+  "shortGloss": "地支第三位，用于干支纪年、纪日、纪时；又有敬义。",
+  "summary": "学者认为甲金文由矢形加分化标志，后用于地支名；《说文》正篆楷定作𡩟。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "地支第三位，用于干支纪年、纪日、纪时；又有敬义。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "在丙寅这一天进行占卜。",
+      "frame": 4,
+      "highlight": "丙寅卜",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "寅",
+    "yín",
+    "𡩟"
+  ],
+  "parts": [
+    "宀",
+    "矢"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "earthly-third-oracle",
+    "earthly-third-bronze",
+    "earthly-third-seal",
+    "earthly-third-clerical"
+  ],
+  "materialIds": [
+    "菁5.1賓組 合137 賓組 · 合137",
+    "西周中期 · 𨕘甗 · 集成948",
+    "說文‧寅部",
+    "東漢 · 孔龢碑"
+  ],
+  "frames": [
+    {
+      "id": "glyph-earthly-third-oracle",
+      "title": "甲骨文里的「寅」",
+      "phase": "构形",
+      "description": "合137形上部保留矢状笔画，中下部增加分化形。",
+      "visual": "character",
+      "glyph": "earthly-third-oracle",
+      "evidence": "菁5.1賓組 合137 賓組 · 合137",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "variant-relation"
+      ],
+      "shapeMarks": {
+        "glyph": "earthly-third-oracle",
+        "ratio": 0.30797342192691035,
+        "boxes": [
+          {
+            "label": "上部矢状笔画",
+            "x": 12,
+            "y": 0,
+            "w": 78,
+            "h": 35
+          },
+          {
+            "label": "中部附加笔画",
+            "x": 20,
+            "y": 38,
+            "w": 65,
+            "h": 40
+          },
+          {
+            "label": "下部交叉线条",
+            "x": 12,
+            "y": 75,
+            "w": 78,
+            "h": 25
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-earthly-third-bronze",
+      "title": "金文里的「寅」",
+      "phase": "字形",
+      "description": "𨕘甗金文上端轮廓展开，中部两侧笔画清晰。",
+      "visual": "character",
+      "glyph": "earthly-third-bronze",
+      "evidence": "西周中期 · 𨕘甗 · 集成948",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "variant-relation"
+      ],
+      "compareWith": "earthly-third-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-earthly-third-seal",
+      "title": "小篆里的「寅」",
+      "phase": "字形",
+      "description": "《说文》寅部正篆外形呈宀，内部有对称笔画。",
+      "visual": "character",
+      "glyph": "earthly-third-seal",
+      "evidence": "說文‧寅部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2",
+        "variant-relation"
+      ],
+      "compareWith": "earthly-third-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-earthly-third-clerical",
+      "title": "隶书里的「寅」",
+      "phase": "字形",
+      "description": "孔龢碑隶形逐渐写成今见的寅。",
+      "visual": "character",
+      "glyph": "earthly-third-clerical",
+      "evidence": "東漢 · 孔龢碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "variant-relation"
+      ],
+      "compareWith": "earthly-third-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「寅」",
+      "phase": "字义",
+      "description": "在丙寅这一天进行占卜。",
+      "display": "丙寅卜",
+      "visual": "text",
+      "highlightChar": "寅",
+      "evidence": "《甲骨文合集》35966",
+      "citations": [
+        {
+          "label": "《甲骨文合集》35966",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "丙寅卜",
+      "citation": "《甲骨文合集》35966",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "丙寅卜"
+    }
+  ],
+  "relations": [
+    {
+      "type": "异体",
+      "label": "𡩟",
+      "note": "古字书正篆楷定形。",
+      "sourceId": "variant-relation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 寅",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AF%85",
+      "note": "形义源流及古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》35966",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AF%85",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "variant-relation",
+      "label": "教育部《异体字字典》· 𡩟",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=10899",
+      "note": "异体与正字的对应。"
+    },
+    {
+      "id": "witness-0",
+      "label": "菁5.1賓組 合137 賓組 · 合137",
+      "url": "https://www.zdic.net/hans/%F0%A1%A9%9F/jiaguwen",
+      "note": "中研院小學堂字形资料 · 菁5.1賓組 合137 賓組 · 合137 · 字形 43_F816；識印固定版本字体轮廓（oracle-32.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 𨕘甗 · 集成948",
+      "url": "https://www.zdic.net/hans/%F0%A1%A9%9F/jinwen",
+      "note": "中研院小學堂字形资料 · 西周中期 · 𨕘甗 · 集成948 · 字形 34_E970；識印固定版本字体轮廓（bronze-42.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧寅部",
+      "url": "https://www.zdic.net/hans/%F0%A1%A9%9F/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧寅部 · 字形 27_5BC5；識印固定版本字体轮廓（seal-38.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 孔龢碑",
+      "url": "https://www.zdic.net/hans/%F0%A1%A9%9F/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 孔龢碑 · 字形 94_ED4B；識印固定版本字体轮廓（clerical-56.woff2，slot 1）"
+    }
+  ]
+},
+{
+  "id": "ritual-seat",
+  "title": "尸",
+  "pinyin": "shī",
+  "shortGloss": "古义屈膝坐；古礼中代先人受祭的活人；后借指遗体。",
+  "summary": "甲金文像人侧身屈膝坐下，也表示礼仪中代先人受祭的活人。屍后来专用于遗体。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "古义屈膝坐；古礼中代先人受祭的活人；后借指遗体。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "孙辈可以在仪礼中担任代表祖父受祭的角色。",
+      "frame": 4,
+      "highlight": "孫可以為王父尸",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "尸",
+    "shī"
+  ],
+  "parts": [
+    "尸",
+    "人"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "ritual-seat-oracle",
+    "ritual-seat-bronze",
+    "ritual-seat-seal",
+    "ritual-seat-clerical"
+  ],
+  "materialIds": [
+    "鐵35.2 · 合20643",
+    "西周早期 · 作冊睘卣 · 集成5407",
+    "《说文解字》卷八上·尸部 · 宋元重修本PDF第12页",
+    "東漢 · 徐勝買地券"
+  ],
+  "frames": [
+    {
+      "id": "glyph-ritual-seat-oracle",
+      "title": "甲骨文里的「尸」",
+      "phase": "构形",
+      "description": "合20643的侧身轮廓下部有弯折，像人屈膝。",
+      "visual": "character",
+      "glyph": "ritual-seat-oracle",
+      "evidence": "鐵35.2 · 合20643",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "ritual-seat-oracle",
+        "ratio": 0.38323945797929826,
+        "boxes": [
+          {
+            "label": "上部人形",
+            "x": 8,
+            "y": 0,
+            "w": 45,
+            "h": 42
+          },
+          {
+            "label": "屈膝腿部",
+            "x": 44,
+            "y": 34,
+            "w": 56,
+            "h": 66
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-ritual-seat-bronze",
+      "title": "金文里的「尸」",
+      "phase": "字形",
+      "description": "作冊睘卣金文保持头身与弯腿轮廓。",
+      "visual": "character",
+      "glyph": "ritual-seat-bronze",
+      "evidence": "西周早期 · 作冊睘卣 · 集成5407",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "ritual-seat-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-ritual-seat-seal",
+      "title": "小篆里的「尸」",
+      "phase": "字形",
+      "description": "《说文》尸部正篆写作上部横弯、下部一纵。",
+      "visual": "character",
+      "glyph": "ritual-seat-seal",
+      "evidence": "《说文解字》卷八上·尸部 · 宋元重修本PDF第12页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "ritual-seat-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-ritual-seat-clerical",
+      "title": "隶书里的「尸」",
+      "phase": "字形",
+      "description": "徐勝買地券的隶形横折平直、撇画舒展。",
+      "visual": "character",
+      "glyph": "ritual-seat-clerical",
+      "evidence": "東漢 · 徐勝買地券",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "ritual-seat-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「尸」",
+      "phase": "字义",
+      "description": "孙辈可以在仪礼中担任代表祖父受祭的角色。",
+      "display": "孫可以為王父尸",
+      "visual": "text",
+      "highlightChar": "尸",
+      "evidence": "《礼记·曲礼》",
+      "citations": [
+        {
+          "label": "《礼记·曲礼》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "孫可以為王父尸",
+      "citation": "《礼记·曲礼》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "孫可以為王父尸"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 尸",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B0%B8",
+      "note": "形义源流及古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《礼记·曲礼》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B0%B8",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "鐵35.2 · 合20643",
+      "url": "https://www.zdic.net/hans/%E5%B0%B8/jiaguwen",
+      "note": "中研院小學堂字形资料 · 鐵35.2 · 合20643 · 字形 42_F6D4；識印固定版本字体轮廓（oracle-8.woff2，slot 2）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 作冊睘卣 · 集成5407",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E2DE",
+      "note": "中研院小學堂字形资料 · 西周早期 · 作冊睘卣 · 集成5407 · 字形 33_E2DE；識印固定版本字体轮廓（bronze-8.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷八上·尸部 · 宋元重修本PDF第12页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "note": "中国国家图书馆善本09588，原色裁片及墨像存档。"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 徐勝買地券",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E204",
+      "note": "中研院小學堂字形资料 · 東漢 · 徐勝買地券 · 字形 93_E204；識印固定版本字体轮廓（clerical-11.woff2，slot 2）"
+    }
+  ]
+},
+{
+  "id": "open-birdnet",
+  "title": "罗",
+  "pinyin": "luó",
+  "shortGloss": "鸟网；张网；包括、排列，亦指丝织品。",
+  "summary": "甲骨文从网从隹，后又加糸，写作羅，本义是捕鸟的网。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "鸟网；张网；包括、排列，亦指丝织品。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "野兔自在奔走，雉鸟却遭遇了鸟网。",
+      "frame": 4,
+      "highlight": "有兔爰爰，雉離于羅",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "罗",
+    "luó",
+    "羅"
+  ],
+  "parts": [
+    "网",
+    "糸",
+    "隹"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "open-birdnet-oracle",
+    "open-birdnet-bronze",
+    "open-birdnet-seal",
+    "open-birdnet-clerical"
+  ],
+  "materialIds": [
+    "乙5395 賓組 · 合880",
+    "春秋晚期 · 羅兒匜 · NA1266 (吳越286頁)",
+    "《说文解字》卷七下·网部 · 宋元重修本PDF第56页",
+    "西漢 · 一號墓竹簡274"
+  ],
+  "frames": [
+    {
+      "id": "glyph-open-birdnet-oracle",
+      "title": "甲骨文里的「罗」",
+      "phase": "构形",
+      "description": "合880的甲骨形上部网状交叉，下部为鸟形。",
+      "visual": "character",
+      "glyph": "open-birdnet-oracle",
+      "evidence": "乙5395 賓組 · 合880",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "open-birdnet-oracle",
+        "ratio": 0.5867564875314457,
+        "boxes": [
+          {
+            "label": "上部网形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 65
+          },
+          {
+            "label": "下部隹形",
+            "x": 27,
+            "y": 43,
+            "w": 55,
+            "h": 57
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-open-birdnet-bronze",
+      "title": "金文里的「罗」",
+      "phase": "字形",
+      "description": "春秋晚期羅兒匜保留网、糸和鸟形的笔画。",
+      "visual": "character",
+      "glyph": "open-birdnet-bronze",
+      "evidence": "春秋晚期 · 羅兒匜 · NA1266 (吳越286頁)",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "open-birdnet-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-open-birdnet-seal",
+      "title": "小篆里的「罗」",
+      "phase": "字形",
+      "description": "《说文》网部正篆上部为网，下分糸、隹。",
+      "visual": "character",
+      "glyph": "open-birdnet-seal",
+      "evidence": "《说文解字》卷七下·网部 · 宋元重修本PDF第56页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "open-birdnet-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-open-birdnet-clerical",
+      "title": "隶书里的「罗」",
+      "phase": "字形",
+      "description": "西汉一號墓竹簡274的羅写成舒展的隶体。",
+      "visual": "character",
+      "glyph": "open-birdnet-clerical",
+      "evidence": "西漢 · 一號墓竹簡274",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "open-birdnet-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「罗」",
+      "phase": "字义",
+      "description": "野兔自在奔走，雉鸟却遭遇了鸟网。",
+      "display": "有兔爰爰，雉離于羅",
+      "visual": "text",
+      "highlightChar": "羅",
+      "evidence": "《诗经·王风·兔爰》",
+      "citations": [
+        {
+          "label": "《诗经·王风·兔爰》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "有兔爰爰，雉離于羅",
+      "citation": "《诗经·王风·兔爰》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "有兔爰爰，雉離于羅"
+    }
+  ],
+  "relations": [
+    {
+      "type": "繁体",
+      "label": "羅",
+      "note": "现代规范简化字与传统字形对应。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 羅",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BE%85",
+      "note": "形义源流及古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《诗经·王风·兔爰》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BE%85",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙5395 賓組 · 合880",
+      "url": "https://www.zdic.net/hans/%E7%BE%85/jiaguwen",
+      "note": "中研院小學堂字形资料 · 乙5395 賓組 · 合880 · 字形 42_F3D2；識印固定版本字体轮廓（oracle-26.woff2，slot 3）"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋晚期 · 羅兒匜 · NA1266 (吳越286頁)",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=37.E706",
+      "note": "中研院小學堂字形资料 · 春秋晚期 · 羅兒匜 · NA1266 (吳越286頁) · 字形 37_E706；識印固定版本字体轮廓（bronze-31.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷七下·网部 · 宋元重修本PDF第56页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83621_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC3%E5%86%8A.pdf",
+      "note": "中国国家图书馆善本09588，原色裁片及墨像存档。"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 一號墓竹簡274",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.F487",
+      "note": "中研院小學堂字形资料 · 西漢 · 一號墓竹簡274 · 字形 92_F487；識印固定版本字体轮廓（clerical-43.woff2，slot 0）"
+    }
+  ]
+},
+{
+  "id": "mountain-valley",
+  "title": "谷",
+  "pinyin": "gǔ",
+  "shortGloss": "山谷，两山之间的低地；引申为水流汇聚之处。",
+  "summary": "古文字的分叉形可理解为两山之间的谷口；《说文》以泉出通川为谷。谷与谷物的穀本为不同的字。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "山谷，两山之间的低地；引申为水流汇聚之处。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "两山之间的低狭地带。",
+      "frame": 4,
+      "highlight": "山谷",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "谷",
+    "gǔ"
+  ],
+  "parts": [
+    "谷",
+    "口"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "mountain-valley-oracle",
+    "mountain-valley-bronze",
+    "mountain-valley-seal",
+    "mountain-valley-clerical"
+  ],
+  "materialIds": [
+    "前2.5.4 賓組 · 合8395",
+    "西周早期 · 啟作且丁尊 · 集成5983",
+    "《说文解字》卷十一下·谷部 · 宋元重修本PDF第14页",
+    "西漢 · 流沙簡.屯戍5.24"
+  ],
+  "frames": [
+    {
+      "id": "glyph-mountain-valley-oracle",
+      "title": "甲骨文里的「谷」",
+      "phase": "构形",
+      "description": "合8395形由两侧分开的短画和口形组成。",
+      "visual": "character",
+      "glyph": "mountain-valley-oracle",
+      "evidence": "前2.5.4 賓組 · 合8395",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "mountain-valley-oracle",
+        "ratio": 0.5090713130950243,
+        "boxes": [
+          {
+            "label": "上部两侧坡形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 58
+          },
+          {
+            "label": "下部谷口形",
+            "x": 20,
+            "y": 62,
+            "w": 70,
+            "h": 38
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-mountain-valley-bronze",
+      "title": "金文里的「谷」",
+      "phase": "字形",
+      "description": "啟作且丁尊金文上部两坡分开，下部为三角口形。",
+      "visual": "character",
+      "glyph": "mountain-valley-bronze",
+      "evidence": "西周早期 · 啟作且丁尊 · 集成5983",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "mountain-valley-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-mountain-valley-seal",
+      "title": "小篆里的「谷」",
+      "phase": "字形",
+      "description": "《说文》谷部正篆把山谷口及水流形写成规整线条。",
+      "visual": "character",
+      "glyph": "mountain-valley-seal",
+      "evidence": "《说文解字》卷十一下·谷部 · 宋元重修本PDF第14页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "mountain-valley-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-mountain-valley-clerical",
+      "title": "隶书里的「谷」",
+      "phase": "字形",
+      "description": "西汉流沙简屯戍5.24的谷字笔画转为隶势。",
+      "visual": "character",
+      "glyph": "mountain-valley-clerical",
+      "evidence": "西漢 · 流沙簡.屯戍5.24",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "mountain-valley-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「谷」",
+      "phase": "字义",
+      "description": "两山之间的低狭地带。",
+      "display": "山谷",
+      "visual": "text",
+      "highlightChar": "谷",
+      "evidence": "啟卣铭文",
+      "citations": [
+        {
+          "label": "啟卣铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "山谷",
+      "citation": "啟卣铭文",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "山谷"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 谷",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%B0%B7",
+      "note": "形义源流及古文字用例。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "啟卣铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%B0%B7",
+      "note": "文例及释读。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前2.5.4 賓組 · 合8395",
+      "url": "https://www.zdic.net/hans/%E8%B0%B7/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前2.5.4 賓組 · 合8395 · 字形 43_EA3A；識印固定版本字体轮廓（oracle-2.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 啟作且丁尊 · 集成5983",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.ED59",
+      "note": "中研院小學堂字形资料 · 西周早期 · 啟作且丁尊 · 集成5983 · 字形 33_ED59；識印固定版本字体轮廓（bronze-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷十一下·谷部 · 宋元重修本PDF第14页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83623_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC5%E5%86%8A.pdf",
+      "note": "中国国家图书馆善本09588，原色裁片及墨像存档。"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 流沙簡.屯戍5.24",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F26E",
+      "note": "中研院小學堂字形资料 · 西漢 · 流沙簡.屯戍5.24 · 字形 93_F26E；識印固定版本字体轮廓（clerical-4.woff2，slot 0）"
     }
   ]
 }

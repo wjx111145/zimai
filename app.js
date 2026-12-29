@@ -291,6 +291,8 @@ function matchesHeadword(entry, query) {
 
 function meaningOpening(entry) {
   const scene = meaningCatalog.get(entry.id);
+  // Keep a curated lesson's original opening when its authored frame already hosts the Canvas.
+  if (scene && entry.frames[0]?.visual === 'meaning-scene') return null;
   if (scene) return {
     title: scene.gloss,
     phase: scene.phase ?? '本义',

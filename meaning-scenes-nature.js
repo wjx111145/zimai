@@ -2267,7 +2267,307 @@
     if(q>.25){for(let i=0;i<5;i++){let yy=y+100+(i*14+t*27)%Math.max(4,158-y-100);if(yy<160){oval(ctx,292+i*21,yy,2.2,4.2,0,'#88b8c2');}}}
   }
 
+
+  // Daytime is depicted with a sunlit gnomon; the early glyph's precise construction is debated.
+  function variantDaylight(ctx,t,subjectOnly=false){
+    let q=smooth(t/3.35),sx=108+384*q,sy=177-117*Math.sin(Math.PI*(.12+.76*q));
+    const shadow=-(sx-300)*.57, long=1.1+Math.abs(sx-300)/120;
+    if(!subjectOnly){
+      const sky=ctx.createLinearGradient(0,0,0,300);
+      sky.addColorStop(0,'#3e625f');sky.addColorStop(.65,'#adc0a3');sky.addColorStop(1,'#536747');
+      ctx.fillStyle=sky;ctx.fillRect(0,0,600,300);
+      ridge(ctx,[[0,197],[76,155],[144,187],[208,144],[282,181],[348,151],[418,180],[492,150],[600,192]],'#536a5d','#c2c7a4',220);
+      ridge(ctx,[[0,225],[100,204],[211,226],[328,206],[448,221],[600,198]],'#727b58','#bdc49d',300);
+      for(let i=0;i<25;i++){
+        let x=(i*41)%600,y=248+(i*17)%45;
+        line(ctx,[[x,y],[x+5,y-7]],'#b6b18774',1);
+      }
+      const sunlight=ctx.createRadialGradient(sx,sy,9,sx,sy,82);sunlight.addColorStop(0,'#f5e2ae80');sunlight.addColorStop(1,'#f5e2ae00');circle(ctx,sx,sy,85,sunlight);
+    }
+    circle(ctx,sx,sy,23,'#f6dd9c');circle(ctx,sx-3,sy-3,19,'#fff0bc');
+    // A marked stone plinth and a plain upright timber cast a changing shadow.
+    polygon(ctx,[[205,239],[320,198],[410,235],[307,278]],'#a9a28b','#e1d4b3',2);
+    polygon(ctx,[[205,239],[307,278],[410,235],[407,246],[307,288],[206,250]],'#696a5b','#bdba9c',1.5);
+    for(let i=0;i<7;i++){
+      let x=239+i*23,y=248-Math.abs(i-3)*4;
+      line(ctx,[[x,y],[x+5,y+8]],'#d5cfb3',1.7);
+    }
+    polygon(ctx,[[293,237],[304,241],[304+shadow,243+21*long],[294+shadow,239+21*long]],'#253b36aa');
+    polygon(ctx,[[293,237],[306,241],[306,104],[293,100]],'#ac7750','#ecdab5',1.7);
+    polygon(ctx,[[306,241],[311,237],[311,101],[306,104]],'#674e39','#a18358',1.2);
+    polygon(ctx,[[293,100],[300,97],[311,101],[306,104]],'#f8d5a4','#e8c89a',1.0);
+    for(let i=0;i<5;i++)line(ctx,[[299,118+i*23],[300,133+i*23]],'#6a5439',1);
+  }
+  // A stone on a line is progressively lowered into a visibly deep cutaway pool.
+  function variantDepth(ctx,t,subjectOnly=false){
+    const q=smooth(t/3.35),weightY=150+100*q;
+    if(!subjectOnly){
+      backdrop(ctx,'#435c52');
+      ridge(ctx,[[0,106],[88,67],[137,95],[205,64],[270,95],[390,57],[470,90],[600,64]],'#516658','#9ba987',155);
+      ctx.fillStyle='#687350';ctx.fillRect(0,138,600,162);
+    }
+    // Retain the actual water cross-section and banks in the morph silhouette.
+    polygon(ctx,[[63,145],[130,145],[171,180],[215,194],[245,222],[298,279],[385,283],[433,247],[474,186],[530,145],[560,145],[560,300],[63,300]],'#826c4d','#ae9470',1.5);
+    ctx.beginPath();ctx.moveTo(135,145);ctx.lineTo(526,145);ctx.bezierCurveTo(485,165,462,237,421,263);ctx.bezierCurveTo(384,300,317,285,291,268);ctx.bezierCurveTo(251,244,240,215,214,204);ctx.quadraticCurveTo(167,190,135,145);ctx.closePath();
+    const water=ctx.createLinearGradient(0,140,0,283);
+    water.addColorStop(0,'#84b8b5');water.addColorStop(.28,'#478b90');water.addColorStop(1,'#1d4854');ctx.fillStyle=water;ctx.fill();
+    line(ctx,[[136,145],[526,145]],'#e1e2bc',2.0);
+    for(let i=0;i<7;i++){
+      let x=170+i*47+Math.sin(t*2+i)*8,y=152+(i%3)*8;
+      line(ctx,[[x,y],[x+19,y+1],[x+30,y]],'#d3e4ce88',1.5);
+    }
+    for(let i=0;i<7;i++){
+      const x=256+i*22,y=207+Math.sin(i*1.7)*14;
+      line(ctx,[[x,y],[x+20,y+4]],'#80bcc45a',1.2);
+    }
+    // Kneeling figure rests on the left bank, arm reaching out and holding the line.
+    oval(ctx,92,143,52,7,0,'#273b3099');
+    polygon(ctx,[[46,108],[76,100],[107,115],[139,136],[106,142],[68,142],[42,133]],'#807e67','#dfd4b4',1.3);
+    oval(ctx,123,142,22,7,-.1,'#514e3c');oval(ctx,50,140,22,7,.08,'#514e3c');
+    polygon(ctx,[[72,69],[96,76],[113,112],[76,129],[42,103]],'#a3aa8d','#e4dac2',1.8);
+    oval(ctx,85,56,20,25,.12,'#d8b48d');
+    ctx.beginPath();ctx.ellipse(79,45,20,18,.08,Math.PI,2*Math.PI);ctx.fillStyle='#283c36';ctx.fill();oval(ctx,66,47,8,11,-.2,'#283c36');
+    line(ctx,[[100,83],[137,92],[155,113]],'#87977e',20);line(ctx,[[101,81],[137,89],[157,107]],'#c6c6a6',2);
+    line(ctx,[[155,113],[193,108],[220,115]],'#d8b48d',9);oval(ctx,221,115,8,5,0,'#d8b48d');
+    // Long reed held firmly in the hand; cord stays attached to its outer tip.
+    line(ctx,[[180,124],[368,113]],'#72634b',5.6);line(ctx,[[180,122],[368,111]],'#ddc68f',1.6);
+    line(ctx,[[368,113],[368,weightY]],'#eadbb2',2.3);
+    polygon(ctx,[[358,weightY],[370,weightY-3],[380,weightY+8],[374,weightY+19],[361,weightY+20],[353,weightY+8]],'#998b72','#e5dbbc',1.2);
+    if(weightY>170){oval(ctx,368,147,15+3*Math.sin(t*4),3.5,0,'#a7d1c5');line(ctx,[[368,113],[368,weightY]],'#e3d9b9',1.6);}
+  }
+  // The existing 莫 lesson's grass-and-sun composition, now drawn and morphed in Canvas.
+  function moSunset(ctx,t,subjectOnly=false){
+    const q=smooth(t/3.35),sy=91+96*q;
+    if(!subjectOnly){
+      const g=ctx.createLinearGradient(0,0,0,300);g.addColorStop(0,'#344842');g.addColorStop(.52,'#826d56');g.addColorStop(.82,'#c89163');g.addColorStop(1,'#35463d');
+      ctx.fillStyle=g;ctx.fillRect(0,0,600,300);
+      ridge(ctx,[[0,181],[75,153],[145,175],[221,169],[292,180],[390,151],[468,179],[538,145],[600,172]],'#697161','#b6ad8d',231);
+      ridge(ctx,[[0,245],[104,219],[185,243],[276,224],[380,242],[500,217],[600,242]],'#384f42','#839179',300);
+      const a=ctx.createRadialGradient(300,sy,6,300,sy,116);a.addColorStop(0,'#f4c99185');a.addColorStop(1,'#f4c99100');circle(ctx,300,sy,116,a);
+    }
+    circle(ctx,300,sy,39,'#edac6d');circle(ctx,298,sy-1,34,'#f4c38a');
+    // Four clumps, high distant grass and low foreground grass, enclose the disc.
+    function tuft(x,y,scale,flip){
+      ctx.save();ctx.translate(x,y);ctx.scale(flip*scale,scale);
+      for(let i=0;i<7;i++){
+        let a=(i-3)*14, h=63+((i*23)%35), sway=Math.sin(t*1.6+i)*4;
+        ctx.beginPath();ctx.moveTo(0,5);ctx.quadraticCurveTo(a*.50+sway,-h*.65,a+sway,-h);
+        ctx.quadraticCurveTo(a*.37+sway+8,-h*.35,2,5);ctx.closePath();
+        ctx.fillStyle=i%2?'#84976f':'#b7b68e';ctx.fill();
+        line(ctx,[[0,4],[a*.4,-h*.5],[a+sway,-h]],'#354b3e',.9);
+        if(i%3===0){oval(ctx,a+sway,-h,3.6,7,-a/70,'#cfca96');}
+      }
+      ctx.restore();
+    }
+    tuft(191,176,.89,-1);tuft(411,173,.87,1);
+    tuft(234,291,1.15,1);tuft(369,290,1.18,-1);
+    if(!subjectOnly){
+      tuft(80,282,.75,-1);tuft(529,295,.93,1);
+      for(let i=0;i<24;i++){let x=(i*83+15)%600,y=287+(i*19)%12;line(ctx,[[x,y],[x+Math.sin(i)*4,y-8-(i%5)*2]],'#718466',1.3);}
+    }
+  }
+
+
+  // The 齊侯敦 inscription names the bronze grain vessel. Show its lid opening.
+  function dunGrainVessel(ctx,t,subjectOnly=false){
+    let q=smooth(t/3.35),lidY=146-83*q,lidX=300+54*q;
+    if(!subjectOnly){
+      backdrop(ctx,'#4b5b48');
+      polygon(ctx,[[88,216],[512,216],[580,270],[20,270]],'#7d7058','#c9b293',1.6);
+      ctx.fillStyle='#5c5844';ctx.fillRect(20,270,560,30);
+      for(let i=0;i<10;i++){line(ctx,[[90+i*48,220],[62+i*53,268]],'#b9a58155',1);}
+    }
+    oval(ctx,300,257,122,13,0,'#29362f99');
+    // Three attached low bronze feet, a rounded bowl, open mouth, and two handles.
+    for(const [x,y] of [[249,223],[350,223],[300,239]]){
+      polygon(ctx,[[x-13,y],[x+14,y],[x+11,y+29],[x-16,y+29]],'#707e62','#b4ba91',1.5);oval(ctx,x-2,y+28,15,4,0,'#425a4a');
+    }
+    ctx.beginPath();ctx.moveTo(191,150);ctx.bezierCurveTo(184,211,228,237,300,241);ctx.bezierCurveTo(372,237,416,210,410,150);ctx.closePath();
+    const metal=ctx.createLinearGradient(189,150,411,220);metal.addColorStop(0,'#405b4b');metal.addColorStop(.48,'#889b74');metal.addColorStop(.72,'#627e5e');metal.addColorStop(1,'#394e40');ctx.fillStyle=metal;ctx.fill();ctx.strokeStyle='#c5ca9e';ctx.lineWidth=2;ctx.stroke();
+    for(const x of [193,407]){ctx.beginPath();ctx.ellipse(x+Math.sign(x-300)*10,182,20,26,0,0,tau);ctx.strokeStyle='#c5c6a0';ctx.lineWidth=10;ctx.stroke();ctx.strokeStyle='#536e52';ctx.lineWidth=5;ctx.stroke();}
+    for(let band of [176,191,216]){
+      ctx.beginPath();ctx.ellipse(300,band,103-(band-176)*.51,12,0,0,Math.PI);ctx.strokeStyle='#c3bc91';ctx.lineWidth=1.6;ctx.stroke();
+    }
+    for(let i=0;i<12;i++){
+      let x=211+i*16,y=196+7*Math.sin(i/11*Math.PI);
+      line(ctx,[[x-4,y-5],[x-4,y+4],[x+5,y+4],[x+5,y-3],[x,y-3],[x,y+1]],'#c4b992',1.3);
+    }
+    oval(ctx,300,149,112,28,0,'#91a37d');oval(ctx,300,149,101,21,0,'#34463a');
+    oval(ctx,300,154,89,17,0,'#d6ac67');
+    for(let i=0;i<59;i++){let x=220+(i*37%159),y=139+(i*13%30); if(((x-300)/84)**2+((y-154)/16)**2<1)oval(ctx,x,y,3.4,1.8,i*.52,i%3?'#e8ca83':'#b98d4f');}
+    // Bronze lid lifted by the central knob.
+    ctx.beginPath();ctx.moveTo(lidX-109,lidY);ctx.quadraticCurveTo(lidX-85,lidY-42,lidX,lidY-45);ctx.quadraticCurveTo(lidX+85,lidY-42,lidX+109,lidY);ctx.quadraticCurveTo(lidX,lidY+22,lidX-109,lidY);ctx.closePath();
+    ctx.fillStyle='#78916a';ctx.fill();ctx.strokeStyle='#c9caa1';ctx.lineWidth=2;ctx.stroke();oval(ctx,lidX,lidY,108,11,0,'#5a7757');
+    for(let i=0;i<8;i++){let x=lidX-74+i*21;line(ctx,[[x,lidY-18],[x+7,lidY-12],[x+13,lidY-19]],'#d6c69a',1.35);}
+    oval(ctx,lidX,lidY-44,17,8,0,'#a2aa84');oval(ctx,lidX,lidY-47,10,6,0,'#444f40');
+    // Sleeve enters beside, with fingers exactly on the raised knob.
+    polygon(ctx,[[485,0],[550,0],[467,36],[lidX+29,lidY-51],[lidX+13,lidY-62]],'#c0bc9d','#e2d9bd',1.5);
+    line(ctx,[[lidX+24,lidY-53],[lidX+10,lidY-45],[lidX-3,lidY-48]],'#ddbb90',12);
+    if(q>.25)for(let i=0;i<5;i++){let x=270+i*15,y=142-(t*24+i*12)%65;
+      ctx.beginPath();ctx.moveTo(x,y+12);ctx.bezierCurveTo(x+12,y-2,x-11,y-12,x+8,y-23);ctx.strokeStyle='#e1e2c078';ctx.lineWidth=2.2;ctx.stroke();
+    }
+  }
+
+  // The early difficulty glyph places a person beside a drum. A watchkeeper
+  // rings an alarm during a storm, showing the attested explanation concretely.
+  function alarmDifficulty(ctx,t,subjectOnly=false){
+    const hit=(1-Math.cos(t*4.6))/2,mx=303-hit*54,my=105+hit*13;
+    if(!subjectOnly){
+      backdrop(ctx,'#52615b');
+      ridge(ctx,[[0,129],[76,55],[148,114],[207,40],[294,108],[369,70],[448,119],[525,57],[600,113]],'#4c625b','#94af9d',200);
+      ridge(ctx,[[0,223],[90,180],[196,227],[307,198],[429,240],[600,213]],'#776d57','#b0a48a',300);
+      // Abruptly flooded footpath beyond the watch shelter.
+      polygon(ctx,[[405,183],[452,176],[483,205],[532,207],[600,249],[600,300],[434,300],[395,260]],'#538c91','#b1cebe',1.6);
+      for(let i=0;i<8;i++)line(ctx,[[421+i*20,218+i*8],[448+i*20,216+i*8]],'#c4dcce88',2);
+      for(let i=0;i<55;i++){let x=(i*83+Math.floor(t*72))%600,y=(i*41+t*105)%300;line(ctx,[[x,y],[x-7,y+19]],'#bfcfc36a',1.1);}
+    }
+    // Rain shelter and watch drum: vertical drum mouth faces the player.
+    polygon(ctx,[[58,76],[149,23],[283,76],[259,93],[150,51],[76,94]],'#90785d','#d9c09b',2);
+    for(let i=0;i<9;i++){let x=96+i*18;line(ctx,[[x,75],[150+(x-150)*.52,46]],'#b6a282',1.15);}
+    polygon(ctx,[[73,95],[84,94],[84,245],[73,245]],'#a18b66','#d1bb92');
+    // Drum supported by crossed legs and rails.
+    line(ctx,[[108,173],[89,254]],'#a78a65',11);line(ctx,[[203,178],[229,254]],'#a78a65',11);line(ctx,[[87,254],[239,254]],'#d1bb8d',7);
+    polygon(ctx,[[130,92],[211,91],[211,191],[130,190]],'#925e48','#d2a87f',2);
+    oval(ctx,130,141,40,49,0,'#684b3c');oval(ctx,207,142,44,53,0,'#d8b78c');
+    oval(ctx,207,142,35,44,0,'#ac825d');
+    for(let i=0;i<14;i++){let a=i*tau/14;circle(ctx,207+40*Math.cos(a),142+48*Math.sin(a),2.7,'#665342');}
+    // Seated watcher raises the drum striker, then meets the hide on the right.
+    oval(ctx,350,260,76,9,0,'#303c35aa');
+    polygon(ctx,[[337,211],[379,215],[404,248],[362,260],[302,254],[288,239]],'#7e8874','#dad3b5',1.3);
+    oval(ctx,305,255,20,7,-.1,'#494e41');oval(ctx,402,253,19,7,0,'#494e41');
+    polygon(ctx,[[327,93],[353,100],[385,205],[327,224],[300,177]],'#8f9b81','#ddd5b8',1.7);
+    oval(ctx,338,70,23,30,-.2,'#d1ad86');oval(ctx,350,56,21,16,.25,'#26352f');oval(ctx,365,66,7,14,.1,'#26352f');line(ctx,[[321,72],[315,78],[322,81]],'#8f745c',1.4);circle(ctx,327,69,2,'#28382f');
+    line(ctx,[[320,112],[298,141],[mx+25,my+13]],'#a4ad91',21);line(ctx,[[mx+25,my+13],[mx+12,my+5]],'#d0ad85',10);
+    line(ctx,[[mx+16,my+8],[mx-13,my+1]],'#876d50',5.2);oval(ctx,mx-14,my+1,6,8,.3,'#c1a77d');
+    if(hit>.72){for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(242,142,10+11*i,18+12*i,0,-.7,.7);ctx.strokeStyle='#e4dbb9'+['90','70','50'][i];ctx.lineWidth=1.4;ctx.stroke();}}
+  }
+
+  // The transmitted example is laying out mats and low stands, not a modern
+  // picture of a disputed prehistoric component. The weave rolls out by hand.
+  function spreadMats(ctx,t,subjectOnly=false){
+    let q=smooth(t/3.35),endX=265+195*q;
+    if(!subjectOnly){
+      backdrop(ctx,'#58614d');polygon(ctx,[[54,80],[547,80],[547,148],[54,148]],'#81705a','#c0aa8c',1.6);
+      polygon(ctx,[[31,148],[569,148],[600,300],[0,300]],'#aa9374','#d6c09d',2);
+      for(let i=0;i<14;i++)line(ctx,[[50+i*38,150],[i*45,300]],'#d6bd9562',1.1);
+      for(let x of [81,519]){polygon(ctx,[[x-11,71],[x+11,71],[x+11,148],[x-11,148]],'#786a51','#d7be93',1.6);}
+    }
+    // Low furniture offered with the mat.
+    polygon(ctx,[[343,74],[489,74],[523,100],[366,100]],'#b49a72','#e2c9a2',1.6);
+    polygon(ctx,[[366,100],[523,100],[523,112],[366,112]],'#6d614a','#c0a786');
+    for(let [x,y] of [[367,110],[511,110]])polygon(ctx,[[x,y],[x+10,y],[x+10,y+46],[x,y+46]],'#8e7657','#c8aa80',1.1);
+    // Rectangular woven mat lies flat, with the rolled end kept under the hands.
+    polygon(ctx,[[129,168],[endX,168],[endX+28,256],[151,256]],'#bcb38a','#e2cea0',1.7);
+    ctx.save();ctx.beginPath();ctx.moveTo(129,168);ctx.lineTo(endX,168);ctx.lineTo(endX+28,256);ctx.lineTo(151,256);ctx.closePath();ctx.clip();
+    for(let i=0;i<45;i++){let x=129+i*9;line(ctx,[[x,168],[x+22,256]],i%2?'#887a57':'#d3c396',1.2);}
+    for(let i=0;i<15;i++){let y=170+i*6;line(ctx,[[128,y],[endX+28,y]],i%2?'#9c8f69':'#dad0a4',1.0);}
+    ctx.restore();line(ctx,[[133,174],[endX+3,174]],'#e6d8ae',4);line(ctx,[[150,251],[endX+25,251]],'#6c7158',4);
+    oval(ctx,endX+13,212,14,45,-.25,'#7a6f52');oval(ctx,endX+14,212,10,42,-.25,'#d7c79a');line(ctx,[[endX+2,172],[endX+27,253]],'#eee2ba',1.7);
+    // The worker crawls along the mat's rolling edge; both hands remain on it.
+    const hx=endX-14;
+    oval(ctx,hx-70,160,38,6,0,'#343e33aa');
+    polygon(ctx,[[hx-99,121],[hx-62,120],[hx-38,146],[hx-75,165],[hx-117,157]],'#858c76','#d2d0ad',1.4);
+    oval(ctx,hx-115,157,21,7,-.25,'#4b5643');oval(ctx,hx-62,161,19,6,0,'#4b5643');
+    polygon(ctx,[[hx-66,76],[hx-35,89],[hx-30,119],[hx-68,139],[hx-96,111]],'#a9ae91','#e1d8b9',1.7);
+    oval(ctx,hx-40,66,20,25,.32,'#d9b28a');oval(ctx,hx-47,54,18,14,.25,'#2e3a30');oval(ctx,hx-62,61,7,10,-.1,'#2e3a30');
+    line(ctx,[[hx-34,94],[hx-9,123],[endX-1,168]],'#969f85',16);line(ctx,[[endX-1,166],[endX+5,181]],'#d9b38c',9);
+    line(ctx,[[hx-57,104],[hx-25,145],[endX+12,177]],'#aeb49a',17);line(ctx,[[endX+12,177],[endX+14,193]],'#e0bc94',9);
+  }
+
+
+  // Counted pieces are a teaching diagram for ancient calendrical inscriptions,
+  // not a reconstructed Shang calendar implement.
+  function dateMarker(ctx,x,y,w,h,active=false){
+    polygon(ctx,[[x,y],[x+w,y],[x+w,y+h],[x,y+h]],active?'#d0ad66':'#8d9b83',active?'#f2d9a0':'#d1ceb0',1.5);
+    for(let i=0;i<3;i++)line(ctx,[[x+w*(.23+i*.25),y+4],[x+w*(.23+i*.25),y+h-4]],active?'#a8844e':'#657d6e',.8);
+  }
+  function chouDate(ctx,t,subjectOnly=false){
+    const q=smooth(t/3.35),px=153+24*q,py=68+48*q;
+    if(!subjectOnly){backdrop(ctx,'#455f53');polygon(ctx,[[35,127],[565,127],[600,278],[0,278]],'#7f765c','#b5ab8b',1.8);ctx.fillStyle='#554f42';ctx.fillRect(0,278,600,22);
+      for(let i=0;i<11;i++)line(ctx,[[45+i*49,130],[i*55,278]],'#beb18c55',1.1);}
+    // Twelve branch markers, second one selected; lower pair illustrates 丁丑.
+    for(let i=0;i<12;i++){let x=83+(i%6)*77,y=153+Math.floor(i/6)*54;dateMarker(ctx,x,y,56,36,i===1&&q>.45);}
+    // A finger lowers a distinct wooden tally onto the second branch.
+    oval(ctx,188,197,37,7,0,'#35463877');
+    polygon(ctx,[[px-32,0],[px+12,0],[px+22,py-20],[px+10,py-9],[px-16,py-18]],'#b4b29a','#ddd5b9',1.5);
+    polygon(ctx,[[px-14,py-19],[px+13,py-17],[px+17,py+8],[px+2,py+17],[px-12,py+11]],'#d9b28b','#e2c3a0',1.3);
+    line(ctx,[[px+9,py+9],[px+11,py+36]],'#d9b28b',12);oval(ctx,px+11,py+36,6,5,0,'#e7c6a3');
+    for(let i=0;i<3;i++)line(ctx,[[px-13+i*7,py+2],[px-12+i*7,py+12]],'#9f7b60',1);
+    if(q>.45){line(ctx,[[160,195],[160,199],[214,199],[214,195]],'#f5ce82',3);if(!subjectOnly){ctx.save();ctx.fillStyle='#f1d095';ctx.font='bold 20px sans-serif';ctx.textAlign='center';ctx.fillText('2 / 12',252,136);ctx.restore();}}
+  }
+  function haiDate(ctx,t,subjectOnly=false){
+    const q=smooth(t/3.35),cx=300,cy=155,rx=180,ry=91;
+    if(!subjectOnly){
+      const sky=ctx.createLinearGradient(0,0,0,300);sky.addColorStop(0,'#172d3a');sky.addColorStop(1,'#4f6557');ctx.fillStyle=sky;ctx.fillRect(0,0,600,300);
+      for(let i=0;i<40;i++)circle(ctx,20+(i*83)%560,14+(i*37)%128,i%5===0?1.9:1,'#eadfc1aa');
+      ctx.beginPath();ctx.arc(505,62,32,-1.1,2.25);ctx.quadraticCurveTo(499,73,505+16,-17+62);ctx.fillStyle='#e9dfbc';ctx.fill();
+      ridge(ctx,[[0,207],[97,158],[173,199],[266,164],[385,210],[485,172],[600,204]],'#35473f','#748780',300);
+    }
+    oval(ctx,cx,cy,rx+20,ry+19,0,'#786d52');oval(ctx,cx,cy-5,rx+12,ry+13,0,'#9a9974');oval(ctx,cx,cy-5,rx-19,ry-15,0,'#65745c');
+    // Move a small tally around the last few branch positions.
+    for(let i=0;i<12;i++){let a=-Math.PI/2+i*tau/12,x=cx+rx*.89*Math.cos(a),y=cy+ry*.82*Math.sin(a);
+      oval(ctx,x,y,13,9,0,i===11&&q>.7?'#efc985':'#c0c2a0');
+      line(ctx,[[x-5,y-2],[x+5,y+2]],'#66775e',1.4);}
+    let a=-Math.PI/2+(9+2*q)*tau/12,x=cx+rx*.89*Math.cos(a),y=cy+ry*.82*Math.sin(a);
+    circle(ctx,x,y,12,'#e4af68');circle(ctx,x-2,y-3,7,'#f4dcaa');
+    // Lamp anchors the scene as a night record rather than the earlier solar lesson.
+    polygon(ctx,[[276,162],[324,162],[311,180],[289,180]],'#aa8055','#dfbb82',1.3);oval(ctx,300,161,24,7,0,'#7e573b');
+    ctx.beginPath();ctx.moveTo(295,156);ctx.quadraticCurveTo(287,146,301,123+2*Math.sin(t*7));ctx.quadraticCurveTo(313,145,305,156);ctx.fillStyle='#f6c879';ctx.fill();circle(ctx,301,151,4,'#ffebba');
+    const halo=ctx.createRadialGradient(300,148,3,300,148,59);halo.addColorStop(0,'#f9cc7355');halo.addColorStop(1,'#f9cc7300');circle(ctx,300,148,59,halo);
+    if(q>.55&&!subjectOnly){ctx.fillStyle='#f2d49b';ctx.font='bold 20px sans-serif';ctx.textAlign='center';ctx.fillText('12 / 12',300,207);}
+  }
+  function xuDate(ctx,t,subjectOnly=false){
+    const q=smooth(t/3.35),tagX=524-145*q,tagY=123+52*q;
+    if(!subjectOnly){backdrop(ctx,'#536352');polygon(ctx,[[56,213],[541,213],[580,270],[21,270]],'#8f7c5d','#c3b493',1.5);ctx.fillStyle='#6b604b';ctx.fillRect(21,270,559,30);}
+    // Bronze ding on a low stand; its dated inscription supplies this lesson.
+    oval(ctx,229,250,111,10,0,'#25383299');
+    // The museum describes the Kang ding as a round-bellied tripod with two upright ears.
+    for(let [x,y] of [[171,191],[285,191],[228,208]]){polygon(ctx,[[x-13,y],[x+14,y],[x+11,y+42],[x-11,y+42]],'#627b5d','#a7b18d',1.5);oval(ctx,x,y+41,12,4,0,'#425c48');}
+    ctx.beginPath();ctx.moveTo(120,114);ctx.bezierCurveTo(114,167,141,210,226,221);ctx.bezierCurveTo(297,216,336,174,331,114);ctx.closePath();
+    const patina=ctx.createLinearGradient(120,114,331,214);patina.addColorStop(0,'#415e4b');patina.addColorStop(.45,'#8ca17a');patina.addColorStop(1,'#42614e');ctx.fillStyle=patina;ctx.fill();ctx.strokeStyle='#c8cb9f';ctx.lineWidth=2;ctx.stroke();
+    oval(ctx,225,114,105,27,0,'#a4b493');oval(ctx,225,113,92,20,0,'#344c3d');
+    for(let x of [138,282]){line(ctx,[[x,112],[x,68],[x+32,68],[x+32,110]],'#b1b893',11);line(ctx,[[x,109],[x,68],[x+32,68],[x+32,109]],'#52725b',5);}
+    for(let i=0;i<11;i++){let x=134+i*18,y=143+11*Math.sin(i/10*Math.PI);line(ctx,[[x,y+4],[x+4,y-3],[x+13,y-3],[x+10,y+5],[x+3,y+5]],'#c1bc8c',1.8);}
+    ctx.beginPath();ctx.ellipse(225,156,96,12,0,0,Math.PI);ctx.strokeStyle='#c7c39a';ctx.lineWidth=2;ctx.stroke();
+    // Dated note is a modern visual aid, not a forged bronze inscription.
+    polygon(ctx,[[tagX-11,tagY-65],[tagX+37,tagY-65],[tagX+37,tagY+1],[tagX-11,tagY+1]],'#d9c295','#f1dbb0',1.6);
+    line(ctx,[[tagX-5,tagY-56],[tagX+31,tagY-56]],'#8d7754',1.3);
+    if(!subjectOnly){ctx.fillStyle='#5c5946';ctx.font='bold 19px sans-serif';ctx.textAlign='center';ctx.fillText('3',tagX+13,tagY-29);}
+    for(let i=0;i<3;i++)line(ctx,[[tagX+5+i*8,tagY-19],[tagX+5+i*8,tagY-10]],'#8d7754',1.2);
+    polygon(ctx,[[535,0],[567,9],[tagX+38,tagY-65],[tagX+15,tagY-82]],'#a3a88e','#d8c9ac',1.2);
+    line(ctx,[[tagX+33,tagY-67],[tagX+14,tagY-63]],'#dbb78e',9);
+    for(let i=0;i<12;i++){let x=350+(i%6)*34,y=215+Math.floor(i/6)*27;dateMarker(ctx,x,y,25,20,i===10&&q>.5);}
+    if(q>.5&&!subjectOnly){ctx.fillStyle='#e8cb91';ctx.font='bold 17px sans-serif';ctx.fillText('11 / 12',435,205)}
+  }
+  function wuDate(ctx,t,subjectOnly=false){
+    const q=smooth(t/3.35),handX=472+29*q,handY=84+89*q;
+    if(!subjectOnly){backdrop(ctx,'#536358');polygon(ctx,[[73,67],[535,67],[575,278],[27,278]],'#80755b','#cdbb98',1.7);for(let i=0;i<10;i++)line(ctx,[[75+i*45,70],[30+i*54,279]],'#c2b18c55',1.2);}
+    // Plastron with its natural seams, placed beside date counters. No invented inscription.
+    ctx.beginPath();ctx.moveTo(146,86);ctx.quadraticCurveTo(201,66,261,102);ctx.bezierCurveTo(301,136,282,215,220,250);ctx.quadraticCurveTo(165,271,116,220);ctx.bezierCurveTo(76,182,91,121,146,86);ctx.closePath();
+    const boneShade=ctx.createLinearGradient(105,90,270,248);boneShade.addColorStop(0,'#ede0b9');boneShade.addColorStop(1,'#b3a489');ctx.fillStyle=boneShade;ctx.fill();ctx.strokeStyle='#f2e3c1';ctx.lineWidth=2;ctx.stroke();
+    line(ctx,[[178,88],[188,132],[184,181],[195,237]],'#877d69',2);
+    line(ctx,[[123,139],[188,132],[264,143]],'#9a8b71',1.4);line(ctx,[[99,181],[184,181],[280,187]],'#9a8b71',1.4);line(ctx,[[127,220],[191,217],[248,230]],'#9a8b71',1.4);
+    for(let i=0;i<29;i++)circle(ctx,126+(i*67)%119,116+(i*31)%105,.9,'#c2b091');
+    // Ten stem markers in a straight two-row counter, fifth selected.
+    for(let i=0;i<10;i++){let x=325+(i%5)*42,y=185+Math.floor(i/5)*36;dateMarker(ctx,x,y,32,26,i===4&&q>.5);}
+    // Scribe lowers a marked token beside the fifth slot rather than carving a false text.
+    polygon(ctx,[[518,3],[555,25],[handX+33,handY-13],[handX+4,handY-18]],'#a4a88d','#c9c9a8',1.5);
+    oval(ctx,handX+14,handY-2,13,18,-.2,'#d6b38a');line(ctx,[[handX+18,handY-2],[handX+10,handY+9],[handX+8,handY+15]],'#d6b38a',12);for(let i=0;i<3;i++)line(ctx,[[handX+14+i*4,handY+2],[handX+10+i*4,handY+10]],'#a17c5c',1.3);
+    oval(ctx,handX+8,handY+24,13,6,0,'#c8a472');line(ctx,[[handX+4,handY+20],[handX+11,handY+27]],'#8e7151',1.3);
+    if(q>.5&&!subjectOnly){ctx.fillStyle='#f0d59c';ctx.font='bold 18px sans-serif';ctx.textAlign='center';ctx.fillText('5 / 10',426,169);}
+  }
+
   const scenes = {
+    "branch-chou-date": { draw: chouDate },
+    "branch-hai-date": { draw: haiDate },
+    "branch-xu-date": { draw: xuDate },
+    "stem-wu-date": { draw: wuDate },
+    "variant-dun-vessel": { draw: dunGrainVessel },
+    "variant-difficulty": { draw: alarmDifficulty },
+    "variant-display-goods": { draw: spreadMats },
+    "variant-depth": { draw: variantDepth },
+    "variant-daylight": { draw: variantDaylight },
+    mo: { draw: moSunset },
     "field-frontier": { draw: fieldFrontier },
     "lamplit-silk": { draw: lamplitSilk },
     "jade-immersion": { draw: jadeImmersion },

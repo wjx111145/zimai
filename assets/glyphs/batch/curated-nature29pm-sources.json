@@ -1,0 +1,100 @@
+{
+  "records": {
+    "variant-depth-oracle": {
+      "character": "深",
+      "period": 0,
+      "witnessId": "oracle-44_E264",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=44.E264",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-depth-oracle.svg",
+      "sha256": "57e5441b34550a6c12d3b43b14e00ef3e67187ba9c919c55b5d668ed76787c9e",
+      "font": "archive/typography/oracle-8.woff2",
+      "slot": 0,
+      "fontSha256": "a3d173d38934e91258875d8aa13282af99f6fe0db6f036074fd8ca0626f09934"
+    },
+    "variant-depth-bronze": {
+      "character": "深",
+      "period": 1,
+      "witnessId": "bronze-33_EC07",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EC07",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-depth-bronze.svg",
+      "sha256": "577bef01d9237bdae53df622e93c871e5deeb32faec6bf8dcc69a84ae2acfc1e",
+      "font": "archive/typography/bronze-8.woff2",
+      "slot": 0,
+      "fontSha256": "db17ef9b0593431de3fe0eaab3069cae94b672d8b2bb63d9c5ce32b841803ede"
+    },
+    "variant-depth-seal": {
+      "character": "㴱",
+      "period": 2,
+      "witnessId": "seal-27_6DF1",
+      "sourceUrl": "https://www.zdic.net/hans/%E3%B4%B1/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-depth-seal.svg",
+      "sha256": "0942dbe9da5fa0da86a7c6ccdd62a1098bc06c68f9326aa640ea49839b0c75e3",
+      "font": "archive/typography/seal-13.woff2",
+      "slot": 0,
+      "fontSha256": "35209e1d8416816ca447ab97c55a9f151630eda3e69034168022f9ebab1dbae1"
+    },
+    "variant-depth-clerical": {
+      "character": "深",
+      "period": 3,
+      "witnessId": "clerical-93_EF32",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.EF32",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-depth-clerical.svg",
+      "sha256": "e7f2ce886010defea3aab4574f99ce5b41deffd7c13f78085f3beae413b8f1d0",
+      "font": "archive/typography/clerical-11.woff2",
+      "slot": 0,
+      "fontSha256": "9e5df3f78f84279b2575811c4dc66386e9018dcf2ce74f7ff15af642bde99018"
+    },
+    "variant-daylight-oracle": {
+      "character": "晝",
+      "period": 0,
+      "witnessId": "oracle-44_E26B",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%99%9D/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-daylight-oracle.svg",
+      "sha256": "9dbc39b9b40574a4a4e31f3176718a8c026db89aa8a384775766d68a3def80bf",
+      "font": "archive/typography/oracle-22.woff2",
+      "slot": 1,
+      "fontSha256": "b5c78a86bba3de62e55534f68b3d7e44bfcc2c26c5bc26f7fe2b2a0239a91b37"
+    },
+    "variant-daylight-bronze": {
+      "character": "晝",
+      "period": 1,
+      "witnessId": "bronze-31_F135",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.F135",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-daylight-bronze.svg",
+      "sha256": "77ceeefdd4d51397e07629c937e81b2fb38ab0fc435548adf8166a85dc7e5c6b",
+      "font": "archive/typography/bronze-26.woff2",
+      "slot": 0,
+      "fontSha256": "942bda719641a857b0c85d033c22e793f816b9f25bb941d082d83627a6043274"
+    },
+    "variant-daylight-seal": {
+      "character": "𦘘",
+      "period": 2,
+      "witnessId": "seal-27_665D",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A6%98%98/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-daylight-seal.svg",
+      "sha256": "9bbc7b22d4ddb263f7079417888473f179bae296080e9fba8e32bf86e0291b90",
+      "font": "archive/typography/seal-42.woff2",
+      "slot": 0,
+      "fontSha256": "333dbdb87433bfdca875089bce170a9e9677b177de2c271cec2d6c2197130b01"
+    },
+    "variant-daylight-clerical": {
+      "character": "晝",
+      "period": 3,
+      "witnessId": "clerical-91_F186",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.F186",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-daylight-clerical.svg",
+      "sha256": "00034ee96d74e46f11422630973d8c58855e522942cc6a77350970275a7792cd",
+      "font": "archive/typography/clerical-34.woff2",
+      "slot": 0,
+      "fontSha256": "9dc3a9d3b93707ed88ae778a7eeda5013778c4c0b2be08aad1a0bab9609e911e"
+    }
+  }
+}

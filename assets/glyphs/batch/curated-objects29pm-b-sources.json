@@ -1,0 +1,148 @@
+{
+  "records": {
+    "variant-orchid-oracle": {
+      "character": "媚",
+      "period": 0,
+      "witnessId": "oracle-43_ED26",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%AA%9A/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-orchid-oracle.svg",
+      "sha256": "3969a7933e2211925d616ab54ee57c10fc530208108d9a42ea59ff922e548ee6",
+      "font": "archive/typography/oracle-5.woff2",
+      "slot": 1,
+      "fontSha256": "07fa721359d667c86aa4fdff7632b4f932ede8c6e2843249bce95ea88e66c960"
+    },
+    "variant-orchid-bronze": {
+      "character": "𡡾",
+      "period": 1,
+      "witnessId": "bronze-33_F207",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A1%A1%BE/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-orchid-bronze.svg",
+      "sha256": "93274bbd9e70b5522746f54fd34e4fcb6314073c59043e8dd02275efb11d14e3",
+      "font": "archive/typography/bronze-42.woff2",
+      "slot": 0,
+      "fontSha256": "d6372dc217d9e44daa415b62d58a1a632984d95c1007469c46e63a380b3cdaa3"
+    },
+    "variant-orchid-seal": {
+      "character": "𡡾",
+      "period": 2,
+      "witnessId": "seal-27_5A9A",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A1%A1%BE/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-orchid-seal.svg",
+      "sha256": "bb6a0269653cb1a768f3f8e831b3bbe4f7aeb73ef82ec853482e029b13b52aa1",
+      "font": "archive/typography/seal-38.woff2",
+      "slot": 0,
+      "fontSha256": "b8afa40f21d058d0cef1c7b4a15b8ef2d14b4d3ffac5cc5d2fc576d66cd43243"
+    },
+    "variant-orchid-clerical": {
+      "character": "媚",
+      "period": 3,
+      "witnessId": "clerical-93_F760",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F760",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-orchid-clerical.svg",
+      "sha256": "c3583f48ca87ae5beb992b167c98512867171a7cfb6863d4eb74baf8819276f7",
+      "font": "archive/typography/clerical-8.woff2",
+      "slot": 0,
+      "fontSha256": "20a60bab62d9899ad86cbaf8196f2d2b3aacafae1c0da86b6ff6cd48579efc2d"
+    },
+    "variant-admonish-oracle": {
+      "character": "戒",
+      "period": 0,
+      "witnessId": "oracle-41_ED03",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%88%92/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-admonish-oracle.svg",
+      "sha256": "2a2ed25977c251b58fc8cbadf6c0839603676a13351cd5857e7bf66164b00ddd",
+      "font": "archive/typography/oracle-4.woff2",
+      "slot": 1,
+      "fontSha256": "8923a8fd902ec73e902a88519fbd71cef0982f2644189d80f3311f3b4c516a1b"
+    },
+    "variant-admonish-bronze": {
+      "character": "戒",
+      "period": 1,
+      "witnessId": "bronze-31_ED33",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.ED33",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-admonish-bronze.svg",
+      "sha256": "eb9c302cf885da08a3724bf18067afa1ae541ef26b20dfa58dfb160c55117942",
+      "font": "archive/typography/bronze-4.woff2",
+      "slot": 1,
+      "fontSha256": "c9a45cd12254396acd1058b37cfcdc0dc4aab34b2203fef80de51a2bdb4591ac"
+    },
+    "variant-admonish-seal": {
+      "character": "𢌵",
+      "period": 2,
+      "witnessId": "seal-27_6212",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A2%8C%B5/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-admonish-seal.svg",
+      "sha256": "872789936f7af576e309c84bec4a3f0f652e8d90c10a418dadb334e94cc68b0c",
+      "font": "archive/typography/seal-38.woff2",
+      "slot": 0,
+      "fontSha256": "b8afa40f21d058d0cef1c7b4a15b8ef2d14b4d3ffac5cc5d2fc576d66cd43243"
+    },
+    "variant-admonish-clerical": {
+      "character": "戒",
+      "period": 3,
+      "witnessId": "clerical-91_EF6F",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EF6F",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-admonish-clerical.svg",
+      "sha256": "ed8bead73c57fbb67a6d2c1080d2d193154a24eb812d009bdd191abaf93c276d",
+      "font": "archive/typography/clerical-6.woff2",
+      "slot": 0,
+      "fontSha256": "8591bfcab1b6899bcdffd894453379429151fb46574862c1dfff61e7d2bcce51"
+    },
+    "variant-ear-cord-oracle": {
+      "character": "聯",
+      "period": 0,
+      "witnessId": "oracle-43_F122",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%81%AF/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-ear-cord-oracle.svg",
+      "sha256": "77bd7b80f438a63c7b81870fea0498dcdeb2d7471781b8a0cda15544e5747d2a",
+      "font": "archive/typography/oracle-26.woff2",
+      "slot": 1,
+      "fontSha256": "9fd38bf26badb36d6ae2a0dd7834492f25724f1a5f631c3810e523b827b22636"
+    },
+    "variant-ear-cord-bronze": {
+      "character": "聯",
+      "period": 1,
+      "witnessId": "bronze-33_EF07",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EF07",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-ear-cord-bronze.svg",
+      "sha256": "485cc12e21f175a6f751c047b78b98db0ae1511b05457eee2ae7882036aaf31b",
+      "font": "archive/typography/bronze-31.woff2",
+      "slot": 0,
+      "fontSha256": "5e2338c2d0c08bac02a7a0b8a9e32ddb59df68850225bae68c25c5dca5d20984"
+    },
+    "variant-ear-cord-seal": {
+      "character": "䏈",
+      "period": 2,
+      "witnessId": "seal-27_806F",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%8F%88/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-ear-cord-seal.svg",
+      "sha256": "c6df62807f58b900a8e1d925b7a49629bd9c6d4a4931e2e0ed8d747334653cda",
+      "font": "archive/typography/seal-13.woff2",
+      "slot": 0,
+      "fontSha256": "35209e1d8416816ca447ab97c55a9f151630eda3e69034168022f9ebab1dbae1"
+    },
+    "variant-ear-cord-clerical": {
+      "character": "聯",
+      "period": 3,
+      "witnessId": "clerical-93_F4CE",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F4CE",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/variant-ear-cord-clerical.svg",
+      "sha256": "b20e1196b98bd6f5d3935b9a08f64a1e442d25e2124b26de26b83fed62cd52c1",
+      "font": "archive/typography/clerical-43.woff2",
+      "slot": 0,
+      "fontSha256": "e976ff0db5d238e6d176d67ca651d9193507d017e39399ea6b7acf5e0136e57c"
+    }
+  }
+}
