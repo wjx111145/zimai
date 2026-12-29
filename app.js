@@ -96,14 +96,34 @@ function entryCard(entry, match, lazyImage = false) {
 }
 
 function dictionaryCard(record) {
-  const label = record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
+  const label = record.learner ? `辞典释义 · 简编本「${record.sourceHead}」` : record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
   return `<a class="entry-card" href="#/dictionary/${record.id}">
     <div class="card-art" aria-hidden="true"><span class="glyph-character">${escapeHtml(record.head)}</span></div>
     <div class="card-copy"><div class="card-title"><h3>${escapeHtml(record.head)}</h3></div>
       <p>${escapeHtml(label)} · 阅读辞典原文</p></div></a>`;
 }
 
+function learnerDictionaryPage(record, rows) {
+  const fields = ['字詞名','字詞號','部首字','總筆畫數','部首外筆畫數','多音排序','注音一式','變體類型 1:變 2:又音 3:語音 4:讀音','變體注音','漢語拼音','變體漢語拼音','相似詞','相反詞','釋義','多音參見訊息'];
+  const originalDownload = 'https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/dict_concised_download.html';
+  return `<section class="wrap inner" aria-labelledby="dictionary-heading">
+    <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
+    <h1 id="dictionary-heading">${escapeHtml(record.head)}</h1>
+    <p class="inner-desc">现代用字查阅 · 《國語辭典簡編本》 · ${escapeHtml(record.sourceHeads.join('、'))}</p>
+    <section class="archive-definitions" aria-labelledby="dictionary-definition-heading">
+      <h2 id="dictionary-definition-heading">辞典原文</h2>
+      <ul class="archive-definition-list">${rows.map(row => `<li>
+        <h3>${escapeHtml(row[0])}${row[9] ? ` · ${escapeHtml(row[9])}` : ''}</h3>
+        <p class="archive-modern-text">${escapeHtml(row[13].replace(/_x000D_/g,''))}</p>
+        <p>字詞號 ${escapeHtml(row[1])} · ${externalLink('https://dict.concised.moe.edu.tw/', '中華民國教育部《國語辭典簡編本》')}</p>
+        <details><summary>原始资料字段</summary><dl>${fields.map((field,i)=>`<dt>${escapeHtml(field)}</dt><dd class="archive-modern-text">${escapeHtml(row[i] == null ? '' : String(row[i]))}</dd>`).join('')}</dl></details>
+      </li>`).join('')}</ul>
+      <p class="inner-desc">版本 2014_20260929 · ${externalLink(originalDownload, '原始资料下载')} · ${externalLink('https://creativecommons.org/licenses/by-nd/3.0/tw/', 'CC BY-ND 3.0 臺灣')} · ${externalLink('archive/dictionary-learner/MOE-usage.pdf', '原版授权说明')}</p>
+    </section></section>`;
+}
+
 function dictionaryPage(record, rows) {
+  if (record.learner) return learnerDictionaryPage(record, rows);
   const sourceUrl = head => 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=' + encodeURIComponent('=' + head);
   return `<section class="wrap inner" aria-labelledby="dictionary-heading">
     <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
