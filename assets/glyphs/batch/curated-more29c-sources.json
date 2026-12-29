@@ -1,0 +1,128 @@
+{
+  "records": {
+    "above-line-oracle": {
+      "character": "上",
+      "period": 0,
+      "witnessId": "oracle-41_E063",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B8%8A/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/above-line-oracle.svg",
+      "sha256": "54a638e80d381a3620e5a76934ce45e118fb6cbdc3a07417a9fdbd1dd04216c0",
+      "font": "archive/typography/oracle-7.woff2",
+      "slot": 1,
+      "fontSha256": "072fe1190ac6a4c25e219654e34b6d1de3c4c4e8f7f85ef34c020bf0622800e7"
+    },
+    "above-line-bronze": {
+      "character": "上",
+      "period": 1,
+      "witnessId": "bronze-31_E06C",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B8%8A/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/above-line-bronze.svg",
+      "sha256": "fe55f5a24d3a080900eeb7c7453c734e521e482e5ebfb783f2d8b60752766df6",
+      "font": "archive/typography/bronze-8.woff2",
+      "slot": 0,
+      "fontSha256": "db17ef9b0593431de3fe0eaab3069cae94b672d8b2bb63d9c5ce32b841803ede"
+    },
+    "above-line-clerical": {
+      "character": "上",
+      "period": 3,
+      "witnessId": "clerical-91_E04B",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B8%8A/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/above-line-clerical.svg",
+      "sha256": "ca019c655e3a6744e8187d78cf9a12f8100780bd92d830114070893da2db4d36",
+      "font": "archive/typography/clerical-11.woff2",
+      "slot": 1,
+      "fontSha256": "9e5df3f78f84279b2575811c4dc66386e9018dcf2ce74f7ff15af642bde99018"
+    },
+    "above-line-seal": {
+      "character": "上",
+      "period": 2,
+      "sourceId": "NLC131.1-254.13-21-上",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-312002098767-313236_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/above-line-seal.png",
+      "sha256": "e117c538d5e9f9dfae7536b3db19b486f8dbd9c3e8505361e117a629952d72a0",
+      "rawImage": "assets/glyphs/batch/above-line-seal-source.png",
+      "rawSha256": "3dd89cf22e4b554e4831024b356bf294f3c4be71580bdaf48e87e79455bbe1d2",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/9/9f/NLC892-312002098767-313236_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf",
+      "sourcePdfSha256": "70d067cb2024ef027b07c7b979a2f477c19c4f178f36433b2c1cd081425b3935",
+      "pdfPage": 21,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        1645,
+        410,
+        1782,
+        571
+      ],
+      "threshold": 82,
+      "span": 55,
+      "components": 1,
+      "section": "卷一上·丄部"
+    },
+    "below-line-oracle": {
+      "character": "下",
+      "period": 0,
+      "witnessId": "oracle-41_E091",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B8%8B/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/below-line-oracle.svg",
+      "sha256": "9cc623c939a2641cfa3c5fc8a77a100df4d358ac9a5a9a49764b75a0f4bd505c",
+      "font": "archive/typography/oracle-10.woff2",
+      "slot": 1,
+      "fontSha256": "99d796486d6cb97afee3e5ca2e47f660ffbeed4d1f99a7edaa3cea9bfde097f6"
+    },
+    "below-line-bronze": {
+      "character": "下",
+      "period": 1,
+      "witnessId": "bronze-31_E09A",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B8%8B/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/below-line-bronze.svg",
+      "sha256": "6a6560bee80bc67477cecfed0f6bd52a03793ea07239aa1e827883d872360ef2",
+      "font": "archive/typography/bronze-10.woff2",
+      "slot": 2,
+      "fontSha256": "5d98dbf83f3dd70bb0275504f73b6579fd5ed7fd15ba98a935a3c4fa57c087f0"
+    },
+    "below-line-clerical": {
+      "character": "下",
+      "period": 3,
+      "witnessId": "clerical-91_E080",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B8%8B/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/below-line-clerical.svg",
+      "sha256": "46147d34915dd1323c33b53916d218ce2ec60e9060775e2272f1ae899855350b",
+      "font": "archive/typography/clerical-14.woff2",
+      "slot": 0,
+      "fontSha256": "85338c8ebaf6cce0f482df3098141d44d471ca13d5e8cd83686e8ed1de41608c"
+    },
+    "below-line-seal": {
+      "character": "下",
+      "period": 2,
+      "sourceId": "NLC09588-1-10-下",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/below-line-seal.png",
+      "sha256": "ba725087db19abe78d021b7a99f97b2858882355b1032df81813cb7b0b2582d8",
+      "rawImage": "assets/glyphs/batch/below-line-seal-source.png",
+      "rawSha256": "2388f502f0b48035ac1a4c5b0562b38f488711f93b5e1e966ad52124fb946b64",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/d/d4/NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf",
+      "sourcePdfSha256": "520f1b4bf46a3eb74c5c1226dc7cec0d559d89fb93c9f06f692806e2dc78cbe8",
+      "pdfPage": 10,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        2263,
+        724,
+        2363,
+        849
+      ],
+      "threshold": 145,
+      "span": 115,
+      "components": 1,
+      "section": "卷一上·丄部"
+    }
+  }
+}

@@ -1211,6 +1211,336 @@
       for(let i=0;i<3;i++)shape(ctx,'M'+(-68+i*10)+' '+(y+3)+'L'+(-47+i*5)+' '+(y+7),null,'#a47556',1.1);ctx.restore();}
     hand(1);hand(-1);
   }
+  // 29 December: five independently composed educational scenes.
+  const obj29Ease=(t,start,dur)=>{let a=Math.max(0,Math.min(1,(t-start)/dur));return a*a*(3-2*a)};
+  function obj29Sleeve(ctx,x0,y0,x,y,side,color){
+    const h=x+side*22;
+    shape(ctx,`M${x0} ${y0-24} Q${(x0+h)/2} ${y0-15} ${h} ${y-9} L${h} ${y+18} Q${(x0+h)/2} ${y0+31} ${x0} ${y0+34} Z`,color,'#d2c4a2',2);
+    shape(ctx,`M${h} ${y-8} Q${x+side*6} ${y-13} ${x} ${y-5} L${x-side*9} ${y+1} Q${x-side*14} ${y+8} ${x-side*4} ${y+12} L${h} ${y+17} Z`,'#d4ad86','#f1d4a6',1.4);
+    shape(ctx,`M${x+side*10} ${y+6} q${-side*8} 2 ${-side*14} -1`,null,'#92765c',1.5);
+  }
+  function obj29Person(ctx,x,y,side,older,coat) {
+    ctx.save();ctx.translate(x,y);ctx.scale(side,1);
+    shape(ctx,'M-36 30 Q-5 5 30 30 Q44 83 46 133 L-48 133 Q-45 71 -36 30 Z',coat,'#d2b58e',2);
+    shape(ctx,'M-28 25 L7 69 24 24 M5 69 L5 133',null,'#b9ae93',3);
+    shape(ctx,'M-42 99 Q0 110 41 96 L42 107 Q0 119 -42 111 Z','#816d54','#c9ac75',1.5);
+    shape(ctx,'M-10 13 L-10 32 10 36 19 10 Z','#dab18c','#f0d1a9',1.5);
+    shape(ctx,'M-22 -36 Q4 -54 22 -29 L25 -10 36 -3 24 5 Q23 29 5 28 Q-24 26 -25 0 Z','#d9b28e','#eed7af',1.5);
+    shape(ctx,'M-26 3 Q-38 -15 -26 -37 Q-7 -58 13 -44 Q30 -39 24 -25 L9 -32 -6 -19 -16 -3 Z',older?'#b8b5a1':'#51483d');
+    ellipse(ctx,18,-8,2.7,1.8,'#4c4031');
+    shape(ctx,'M24 13 l-9 0',null,'#a77a5d',1.5);
+    if(older)shape(ctx,'M9 22 Q17 30 25 16 Q25 35 15 42 Q3 35 3 25 Z','#c7c6b4','#e0d8be',1);
+    ctx.restore();
+  }
+  function variantChange(ctx,t,scenery=true){
+    const p=obj29Ease(t,.35,1.35),r=obj29Ease(t,1.8,1.15),x=250+p*70;
+    if(scenery){backdrop(ctx);ground(ctx,252);shape(ctx,'M111 53H489 M125 54V225 M480 54V225',null,'#bca78626',5);ellipse(ctx,300,258,230,12,'#101a1688');}
+    obj29Person(ctx,126,117,1,true,'#899783');obj29Person(ctx,474,117,-1,false,'#b69b77');
+    shape(ctx,'M205 220 H395 L375 243 H224 Z','#896f50','#e1c394',2);
+    shape(ctx,'M226 241 L221 262 M372 241 L377 262',null,'#8f795b',9);
+    obj29Sleeve(ctx,147,173,x-12-r*70,178-r*18,-1,'#899783');
+    obj29Sleeve(ctx,452,176,x+31+(1-p)*93,182,1,'#b69b77');
+    // The single tablet visibly transfers to the younger official's palm.
+    ctx.save();ctx.translate(x,173);ctx.rotate(-.10+.18*p);
+    shape(ctx,'M-49 -11 Q-50 -17 -42 -17 L48 -17 Q53 -12 49 12 L-48 12 Z','#c29a69','#eed5a0',2);
+    shape(ctx,'M-28 -7 L-28 7 M-16 -7 L-16 7 M-4 -7 L-4 7 M8 -7 L8 7 M20 -7 L20 7',null,'#6c5439',1.8);
+    ctx.restore();
+  }
+  function obj29Grain(ctx,x,y,scale,fill='#c4a371'){
+    ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);
+    shape(ctx,'M-37 40 Q-49 8 -26 -27 L-17 -40 -28 -51 H27 L15 -37 Q45 5 38 41 Q0 59 -37 40 Z',fill,'#e7c795',2);
+    shape(ctx,'M-23 -39 Q0 -30 23 -39 M-23 -33 Q0 -24 23 -33',null,'#725936',3);
+    shape(ctx,'M-18 -29 Q-31 11 -23 34 M22 -28 Q30 11 23 36',null,'#8f704b',2);
+    ctx.restore();
+  }
+  function variantLevy(ctx,t,scenery=true){
+    const p=obj29Ease(t,.3,1.6),r=obj29Ease(t,1.9,1.0),x=170+102*p,y=177+23*p;
+    if(scenery){backdrop(ctx);ground(ctx,257);ellipse(ctx,300,258,234,10,'#101a1688');}
+    obj29Person(ctx,94,112,1,false,'#a5a98a');
+    obj29Person(ctx,496,112,-1,true,'#a28d72');
+    shape(ctx,'M189 212 H421 L401 236 H209 Z','#846b4e','#d4b486',2);
+    shape(ctx,'M214 236 L208 263 M399 236 L404 263',null,'#927654',9);
+    obj29Grain(ctx,335,173,.72);
+    obj29Grain(ctx,381,182,.56,'#a68b65');
+    obj29Grain(ctx,x,y-32,.84);
+    obj29Sleeve(ctx,113,164,x-30-r*66,y-7-r*14,-1,'#a5a98a');
+    // Register on the desk, and the collector reaches across to acknowledge arrival.
+    shape(ctx,'M376 202 L429 193 446 213 386 220 Z','#b19467','#e2c696',1.5);
+    for(let i=0;i<5;i++)shape(ctx,`M${385+i*8} ${202-i*1.3} l9 10`,null,'#604d35',1.3);
+    obj29Sleeve(ctx,472,167,420-55*r,191,1,'#a28d72');
+  }
+  function variantDrawPattern(ctx,t,scenery=true){
+    const f=obj29Ease(t,.15,2.65),theta=Math.PI*2*f-Math.PI*.6;
+    if(scenery){backdrop(ctx);ellipse(ctx,300,240,232,21,'#0d181399');}
+    // Angled silk painting surface and naturally continuous ink path beneath the brush.
+    shape(ctx,'M90 76 L427 59 519 226 151 252 Z','#a38a64','#d3b58a',3);
+    shape(ctx,'M112 85 L417 70 490 214 163 235 Z','#e5d6af','#f0dfbc',2);
+    shape(ctx,'M160 107 L403 96 452 198 193 215 Z',null,'#bd987052',1.4);
+    const px=a=>300+(95+14*Math.cos(a*5))*Math.cos(a),py=a=>151+(50+7*Math.cos(a*5))*Math.sin(a);
+    ctx.beginPath();
+    for(let i=0;i<=Math.max(1,Math.floor(100*f));i++){
+      const a=-Math.PI*.6+Math.PI*2*i/100,x=px(a),y=py(a);
+      if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+    }
+    ctx.lineWidth=5;ctx.strokeStyle='#3f5e50';ctx.stroke();
+    const x=px(theta),y=py(theta);
+    obj29Sleeve(ctx,530,36,x+40,y-73,1,'#899783');
+    shape(ctx,`M${x+48} ${y-103} L${x+52} ${y-100} L${x+5} ${y-9} L${x} ${y-12} Z`,'#95734e','#e6c38c',1.5);
+    shape(ctx,`M${x+5} ${y-9} Q${x-1} ${y-12} ${x} ${y} Q${x+8} ${y-3} ${x+5} ${y-9} Z`,'#34493c');
+    ellipse(ctx,x+24,y-61,11,6,'#d7ae88');
+  }
+  function variantEquipped(ctx,t,scenery=true){
+    const p=obj29Ease(t,.25,1.55),r=obj29Ease(t,1.75,1.25);
+    if(scenery){backdrop(ctx);ground(ctx,254);ellipse(ctx,300,252,210,14,'#101a1688');}
+    // Everyday readiness: a prepared pack, folded cloth, gourd and secured travel bundle.
+    shape(ctx,'M167 178 L383 159 468 235 224 249 Z','#a18b67','#d9bf8a',2);
+    for(let i=0;i<8;i++)shape(ctx,`M${180+i*18} ${179-i*1.5} L${232+i*22} ${242-i*1.3}`,null,'#68563d',1.1);
+    obj29Grain(ctx,350,146,.77,'#a1ab8e');
+    shape(ctx,'M342 109 Q353 91 365 107 M330 138 Q309 148 314 178 M370 135 Q390 147 382 178',null,'#6b6045',6);
+    let gx=185+82*p,gy=87+103*p;
+    shape(ctx,`M${gx-8} ${gy-35} Q${gx-29} ${gy-25} ${gx-14} ${gy-10} Q${gx-42} ${gy+2} ${gx-21} ${gy+30} Q${gx} ${gy+44} ${gx+21} ${gy+30} Q${gx+42} ${gy+2} ${gx+14} ${gy-10} Q${gx+29} ${gy-25} ${gx+8} ${gy-35} Z`,'#bd9359','#ecc390',2);
+    shape(ctx,`M${gx-12} ${gy-29} Q${gx} ${gy-23} ${gx+13} ${gy-29} M${gx-12} ${gy-33} v-8 h24 v8`,null,'#66533a',3);
+    shape(ctx,'M375 191 L425 182 449 210 399 221 Z','#cfb68b','#ebd4a8',2);
+    shape(ctx,'M382 196 L433 187 M389 204 L441 195',null,'#685941',1.7);
+    obj29Sleeve(ctx,63,87,gx-5-r*65,gy-38-r*48,-1,'#8e9d83');
+    obj29Sleeve(ctx,533,101,383-23*r,132+3*r,1,'#b19c78');
+  }
+  function variantCasket(ctx,t,scenery=true){
+    const p=obj29Ease(t,.25,1.7),r=obj29Ease(t,2.0,1.2);
+    if(scenery){backdrop(ctx);ellipse(ctx,300,241,191,14,'#101a1688');}
+    // Representative mirror casket, a later well attested sense of 函: a containing case.
+    shape(ctx,'M171 153 L403 137 458 203 208 225 Z','#614b37','#d7bb8e',3);
+    shape(ctx,'M184 162 L394 150 438 196 215 213 Z','#302d27','#a98e61',2);
+    shape(ctx,'M171 154 L208 225 458 203 456 227 207 251 170 180 Z','#95764d','#d3b58a',2.4);
+    shape(ctx,'M208 225 L458 203 456 227 207 251 Z','#9a754b','#ebc999',1.6);
+    for(let i=0;i<8;i++)shape(ctx,`M${219+i*28} ${231-i*2.2} l12 -7 10 5 -11 9 Z`, '#c2a06c');
+    let mx=245+61*p,my=50+133*p;
+    // The panel rotates toward the box front; its visible free edge travels downward.
+    const lx=183+25*r,rx=426+32*r,ly=41+184*r,ry=26+177*r;
+    function lid(){
+      shape(ctx,`M171 153 L403 137 ${rx} ${ry} ${lx} ${ly} Z`,'#a18055','#e7c99c',3);
+      shape(ctx,`M187 150 L387 136 ${rx-18} ${ry+9} ${lx+12} ${ly+8} Z`,null,'#d4b085',1.5);
+    }
+    if(r===0)lid();
+    ctx.save();ctx.translate(mx,my);ctx.scale(1,.38+.24*(1-p));
+    ellipse(ctx,0,0,75,75,'#9da996');
+    ellipse(ctx,0,0,69,69,'#718d80');ellipse(ctx,-9,-11,57,53,'#9cafa0');
+    shape(ctx,'M-53 20 Q-4 -43 50 -30 M-40 43 Q17 -19 61 -18',null,'#d1decb',3.5);
+    ctx.restore();
+    obj29Sleeve(ctx,92,72,mx-73-r*45,my-2-r*55,-1,'#849782');
+    if(r>0)lid();
+    obj29Sleeve(ctx,541,63,rx,ry+4,1,'#b1a080');
+  }
+
+  function variantOrchid(ctx,t,scenery=true){
+    const p=obj29Ease(t,.2,1.6),r=obj29Ease(t,1.8,1.2);
+    if(scenery){backdrop(ctx);ground(ctx,252);ellipse(ctx,300,253,188,11,'#101a1688');}
+    obj29Person(ctx,365,115,-1,false,'#b69f82');
+    const x=180+100*p,y=194-52*p;
+    // A flowering orchid held by its stem, praised and worn for its scent in the cited passage.
+    shape(ctx,`M${x} ${y+41} Q${x-14} ${y-15} ${x-3} ${y-74}`,null,'#c0b783',4);
+    for(let i=0;i<4;i++){
+      const h=17+i*14,side=i%2?1:-1,len=35+i*10;
+      shape(ctx,`M${x-6} ${y+28-i*8} Q${x+side*len} ${y+h-53} ${x+side*(len+31)} ${y+4-h} Q${x+side*len} ${y+22-i*6} ${x-6} ${y+28-i*8} Z`,i%2?'#72947d':'#96ac8b','#b9c29a',1);
+    }
+    for(let j=0;j<3;j++){
+      let fx=x-4+(j===1?29:-23),fy=y-75+j*15;
+      shape(ctx,`M${x-3} ${y-71+j*14} Q${fx} ${fy+10} ${fx} ${fy}`,null,'#7c9a80',2.2);
+      for(let k=0;k<5;k++){
+        let a=k*Math.PI*2/5;
+        ctx.save();ctx.translate(fx,fy);ctx.rotate(a);
+        shape(ctx,'M0 0 Q-11 -9 -4 -21 Q0 -26 6 -21 Q12 -9 0 0 Z','#ead9ab','#c29f75',1.1);ctx.restore();
+      }
+      ellipse(ctx,fx,fy,5.5,4,'#c08b61');
+    }
+    obj29Sleeve(ctx,340,171,x+1,y+35,1,'#b69f82');
+    if(r>.15){
+      for(let i=0;i<2;i++)shape(ctx,`M${x+30} ${y-70+i*9} Q${x+39+9*r} ${y-84+i*9} ${x+48+14*r} ${y-71+i*9}`,null,'#cfc7a188',1.3);
+    }
+  }
+  function variantAdmonish(ctx,t,scenery=true){
+    const p=obj29Ease(t,.25,1.45),r=obj29Ease(t,1.75,1.25);
+    if(scenery){backdrop(ctx);ground(ctx,252);ellipse(ctx,300,256,216,10,'#101a1677');}
+    obj29Person(ctx,113,114,1,true,'#8b9980');
+    obj29Person(ctx,490,114,-1,false,'#b19d82');
+    // Open bamboo book on the lectern, warning transmitted through writing.
+    shape(ctx,'M200 194 L402 194 434 226 167 226 Z','#9c805b','#e4c89a',2);
+    shape(ctx,'M184 225 L177 257 M415 225 L422 257',null,'#927657',9);
+    const w=60+140*p;
+    for(let i=0;i<12;i++){
+      if(i*17>w)continue;let xx=202+i*17;
+      shape(ctx,`M${xx} 132 L${xx+13} 132 L${xx+22} 214 L${xx+7} 214 Z`,'#c6ac79','#ead7a7',1.6);
+      for(let j=0;j<4;j++)shape(ctx,`M${xx+4+j*1.8} ${145+j*15} l7 5 -4 3`,null,'#584f3d',1.1);
+    }
+    shape(ctx,`M205 145 L${205+w} 145 M210 202 L${210+w} 202`,null,'#736040',2);
+    obj29Sleeve(ctx,142,158,212+p*93,151-15*r,-1,'#8b9980');
+    // Listener extends one palm, the older speaker gestures to the admonition.
+    obj29Sleeve(ctx,470,175,437-36*r,202,1,'#b19d82');
+    if(r>.45)shape(ctx,`M${159+8*r} 103 q17 -13 27 1 M${166+8*r} 115 q13 -8 23 1`,null,'#c4b999',1.6);
+  }
+  function variantEarCord(ctx,t,scenery=true){
+    const p=obj29Ease(t,.25,1.55),r=obj29Ease(t,1.9,1.05),x=405-119*p,y=104+58*p;
+    if(scenery){backdrop(ctx);ellipse(ctx,290,258,126,10,'#101a1677');}
+    // Close profile, linked ear ornament in view. Thread and pendant travel together.
+    shape(ctx,'M164 276 Q138 222 171 184 Q146 128 181 72 Q224 30 287 39 Q352 48 368 103 L368 124 397 144 371 154 Q373 185 347 205 Q333 223 306 225 L320 276 Z','#cfa782','#ead2ac',2.2);
+    shape(ctx,'M174 190 Q123 120 159 62 Q184 24 249 18 Q329 15 351 75 Q333 64 313 58 Q276 55 268 104 L231 135 Q198 177 191 206 Z','#625745','#a08a6b',2);
+    shape(ctx,'M280 112 Q246 84 223 112 Q204 146 222 176 Q236 192 252 166 Q248 137 272 143 Q283 133 280 112 Z','#d6ae8c','#f0d8b4',2.5);
+    shape(ctx,'M249 119 Q228 113 227 140 Q226 152 238 157 M247 141 Q239 144 241 155',null,'#997355',3);
+    ellipse(ctx,349,121,4,2.5,'#564635');shape(ctx,'M370 174 L354 172',null,'#9d6d50',2);
+    shape(ctx,'M169 260 Q221 239 269 257 L309 277 H164 Z','#9fa98b','#d4c8a4',2);
+    let cy=150+20*p,px=x-48;
+    // A thread loops through the pendant and is brought to the ear.
+    shape(ctx,`M${x} ${y} Q${px-6} ${cy-32} ${px} ${cy} Q${px-12} ${cy+20} ${px} ${cy+26} Q${px+11} ${cy+16} ${px} ${cy} Q${px+16} ${cy-17} ${x} ${y}`,null,'#e4bc85',3.3);
+    const ringY=cy+39;
+    ellipse(ctx,px,ringY,13,15,'#b1c6a1');ellipse(ctx,px,ringY,8,9,'#475b4c');
+    obj29Sleeve(ctx,549,65,x+113*r,y-82*r,1,'#b49e7c');
+  }
+
+  function exactMoonScribe(ctx,t,scenery=true){
+    const p=obj29Ease(t,.12,2.6);
+    if(scenery){backdrop(ctx,true);shape(ctx,'M0 173 L62 122 111 171 Q156 102 206 155 L274 125 340 171 408 113 476 171 531 144 600 188 V300H0 Z','#20372f');ground(ctx,260);ellipse(ctx,401,257,126,10,'#101a1666');}
+    // Waxing illuminated rim changes continuously. An ancient calendrical record is written beneath.
+    const R=59,mx=205,my=91;
+    ellipse(ctx,mx,my,R,R,'#35463d');
+    ctx.save();ctx.beginPath();ctx.arc(mx,my,R,-Math.PI/2,Math.PI/2);
+    for(let i=0;i<=50;i++){let a=Math.PI/2-i*Math.PI/50;ctx.lineTo(mx+(1-1.75*p)*R*Math.cos(a),my+R*Math.sin(a));}
+    ctx.closePath();ctx.fillStyle='#e9d9b3';ctx.fill();ctx.restore();
+    shape(ctx,'M272 188 L473 153 544 230 320 266 Z','#6f5b43','#c6ae83',3);
+    shape(ctx,'M288 186 L466 157 520 225 329 253 Z','#8e7551','#cfb083',2);
+    for(let i=0;i<9;i++){
+      const x=299+i*18,y=188-i*2.5;
+      shape(ctx,`M${x} ${y} l13 -2 40 59 -15 3 Z`,'#cfb17b','#e5c997',1.3);
+      if(i<Math.round(8*p))shape(ctx,`M${x+9} ${y+12} l8 9 -6 2 m11 9 l7 8 -5 2`,null,'#604d35',1.3);
+    }
+    let hx=328+132*p,hy=235-15*p;
+    obj29Sleeve(ctx,551,100,hx+26,hy-56,1,'#a6a68c');
+    shape(ctx,`M${hx+36} ${hy-89} L${hx+40} ${hy-87} L${hx+3} ${hy-5} L${hx} ${hy-8} Z`,'#9a7b51','#d4bc90',1.4);
+    shape(ctx,`M${hx} ${hy-8} Q${hx-1} ${hy-1} ${hx} ${hy} Q${hx+6} ${hy-3} ${hx+3} ${hy-5} Z`,'#26332b');
+  }
+  function exactBedside(ctx,t,scenery=true){
+    const p=obj29Ease(t,.3,1.7),r=obj29Ease(t,1.9,1.0);
+    if(scenery){backdrop(ctx);ground(ctx,264);ellipse(ctx,300,264,218,9,'#101a1677');}
+    shape(ctx,'M87 211 H486 L473 237 H79 Z','#876e4d','#e2c194',2);
+    shape(ctx,'M102 237 L94 263 M464 237 L470 263',null,'#896d4c',12);
+    shape(ctx,'M105 194 L439 192 486 212 H87 Z','#c4b08a','#e4c9a0',2);
+    // A patient reclines on the raised bed and holds the painful belly.
+    shape(ctx,'M144 181 Q181 159 224 152 Q282 128 324 160 L398 183 435 217 H142 Z','#9eab91','#d7cba8',2);
+    shape(ctx,'M141 175 L116 163 Q92 159 90 138 Q85 121 110 110 Q145 102 160 132 L169 142 160 154 Q162 172 145 174 Z','#d5ad86','#e9cea6',2);
+    shape(ctx,'M90 135 Q77 111 108 101 Q138 97 152 121 Q123 111 113 124 L101 143 Z','#625344');
+    shape(ctx,'M133 139 Q141 144 146 138',null,'#85624b',2);
+    shape(ctx,'M116 178 Q141 168 172 180 L185 205 H100 Z','#a38b66','#d8bb8f',2);
+    shape(ctx,`M182 167 Q209 168 ${235+12*p} ${176-7*p} l24 -5 q12 4 0 12 l-27 6 Q202 197 176 182 Z`,'#b4c0a3','#dfd2b0',1.5);
+    ellipse(ctx,264+12*p,174-7*p,12,7,'#d6ab87');
+    shape(ctx,`M338 170 Q310 158 ${286-12*p} ${165+2*p} q-15 3 -8 12 Q313 184 332 183 Z`,'#b3c0a4','#e3d3ad',2);
+    ellipse(ctx,277-12*p,172+2*p,9,6,'#d6ad89');
+    // A concerned attendant comes close to ask about the pain, no treatment demonstration.
+    obj29Person(ctx,474,102,-1,true,'#ad987a');
+    obj29Sleeve(ctx,452,155,413-22*r,177,1,'#ad987a');
+  }
+  function exactFinishedRobe(ctx,t,scenery=true){
+    const p=obj29Ease(t,.25,1.5),r=obj29Ease(t,1.85,1.2);
+    if(scenery){backdrop(ctx);ellipse(ctx,300,254,205,13,'#101a1677');}
+    shape(ctx,'M105 86 L476 86 522 240 78 240 Z','#8f7855','#d2b689',2);
+    shape(ctx,'M117 101 L462 101 495 224 H96 Z','#bdab82','#ddc8a2',1.5);
+    const foldL=145+106*p,foldR=455-106*p,top=110+43*r;
+    shape(ctx,`M258 108 Q278 98 288 109 L312 109 Q325 98 343 108 L${foldR} 135 ${foldR-6} 185 348 171 356 221 H244 L252 171 ${foldL+6} 185 ${foldL} 135 Z`,'#a7b59a','#e2d2af',2.3);
+    shape(ctx,`M258 111 L298 147 342 111 M298 147 L298 ${221-r*61}`,null,'#728b77',3);
+    shape(ctx,`M253 172 Q300 166 347 172 M245 211 H355`,null,'#d6c59d',2);
+    // Crossed seam mark remains visible while sleeves fold in and body folds upward.
+    shape(ctx,`M282 161 l34 32 M316 161 l-34 32`,null,'#76624b',3);
+    if(r>0){
+      shape(ctx,`M244 221 L356 221 L${350-5*r} ${221-74*r} L${250+5*r} ${221-74*r} Z`,'#b6c1a6','#e7d6b2',2);
+      shape(ctx,`M259 ${221-72*r} L340 ${221-72*r}`,null,'#78907d',2.5);
+    }
+    obj29Sleeve(ctx,45,42,foldL+15+5*r,146+51*r,-1,'#a68d70');
+    obj29Sleeve(ctx,555,42,foldR-15-5*r,145+51*r,1,'#899b85');
+  }
+  function exactEndMusic(ctx,t,scenery=true){
+    const p=obj29Ease(t,.2,2.3),r=obj29Ease(t,2.5,.65),x=190+180*p;
+    if(scenery){backdrop(ctx);ground(ctx,263);ellipse(ctx,300,262,215,8,'#101a1677');}
+    // Seated musician plays a guqin, then hands lift away and the last notes subside.
+    obj29Person(ctx,292,86,1,false,'#a2ac93');
+    shape(ctx,'M100 180 Q128 160 181 163 L454 163 Q481 169 491 181 L474 211 H110 Z','#926d4c','#e3c197',2);
+    shape(ctx,'M115 182 Q144 168 173 172 H445 Q467 166 481 181 L468 199 H126 Z','#b68e60','#e4c28e',2);
+    shape(ctx,'M133 211 L130 254 M461 211 L464 254',null,'#806748',10);
+    for(let i=0;i<7;i++){shape(ctx,`M133 ${175+i*3.5} L463 ${175+i*3.5}`,null,'#f5dba4',1.5);ellipse(ctx,126,175+i*3.5,2.3,2,'#4e4737');}
+    for(let i=0;i<13;i++)ellipse(ctx,147+i*24,170,2.1,2.1,'#e9d39c');
+    obj29Sleeve(ctx,263,124,210+16*Math.sin(p*7),183-27*r,-1,'#a2ac93');
+    obj29Sleeve(ctx,328,124,x,193-42*r,1,'#a2ac93');
+    if(r<.95)for(let i=0;i<3;i++){let z=(p*3+i*.33)%1;ctx.globalAlpha=(1-r)*(1-z)*.8;shape(ctx,`M${x+8+z*30} ${167-z*44} q9 -7 15 1`,null,'#e1c58d',2.1);}
+    ctx.globalAlpha=1;
+  }
+
+  function exactKitchenEdge(ctx,t,scenery=true){
+    const p=obj29Ease(t,.25,1.6),r=obj29Ease(t,1.95,.85);
+    if(scenery){backdrop(ctx);ellipse(ctx,299,252,197,14,'#101a1688');}
+    shape(ctx,'M104 148 L438 132 505 225 149 246 Z','#a78a62','#dfc397',3);
+    for(let i=0;i<7;i++)shape(ctx,`M${122+i*44} ${145-i*2} L${172+i*45} ${238-i*2}`,null,'#80684d',1.1);
+    // An everyday food-preparation knife and radish. The highlighted cutting edge gives the character its meaning.
+    shape(ctx,'M174 185 Q161 171 172 152 Q206 140 279 151 Q303 162 296 180 Q250 199 174 185 Z','#d6d0a5','#eadcbb',2);
+    shape(ctx,'M173 166 Q151 163 142 135 Q158 140 178 150 M176 162 Q155 148 173 131 Q191 143 182 157',null,'#87a781',6);
+    if(p>.68){let z=(p-.68)/.32;ellipse(ctx,296+18*z,173,10,20,'#d2cb9e');ellipse(ctx,305+33*z,184+5*z,10,22,'#ede0b2');}
+    let x=304,y=73+78*p-26*r;
+    shape(ctx,`M${x+47} ${y-26} L${x+154} ${y-29} Q${x+164} ${y-18} ${x+153} ${y-4} H${x+44} Z`,'#927550','#dfbd8c',2);
+    shape(ctx,`M${x-97} ${y-23} L${x+46} ${y-23} V${y+40} H${x-82} Q${x-100} ${y+30} ${x-97} ${y-23} Z`,'#a7b6ac','#e0dec5',2);
+    shape(ctx,`M${x-79} ${y+39} H${x+44}`,null,'#f7e5a6',4);
+    obj29Sleeve(ctx,561,44,x+103,y-17,1,'#a8aa8e');
+  }
+  function exactPairedBones(ctx,t,scenery=true){
+    const p=obj29Ease(t,.2,1.6),r=obj29Ease(t,1.9,1.1);
+    if(scenery){backdrop(ctx);ellipse(ctx,301,260,208,9,'#101a1688');}
+    shape(ctx,'M107 89 L487 87 518 248 84 248 Z','#a38a60','#e1bf90',2.5);
+    shape(ctx,'M126 102 L472 100 487 235 112 236 Z','#bead81','#decca0',2);
+    // Clean historical prepared scapulae are arranged as pairs.
+    function shoulder(x,y,a,side){
+      ctx.save();ctx.translate(x,y);ctx.rotate(a);ctx.scale(side*.56,.56);
+      shape(ctx,'M-7 37 Q-16 23 -17 8 L-39 -31 Q-45 -50 -28 -53 Q-11 -50 10 -39 L38 -19 Q44 -9 29 7 L10 24 Q12 38 3 42 Z','#e6d8b5','#f1e1c0',2.1);
+      shape(ctx,'M-2 29 Q-5 0 -31 -36 M8 15 Q14 -5 31 -14',null,'#b7a580',2);
+      ctx.restore();
+    }
+    shape(ctx,'M298 102 V235 M112 171 H486',null,'#8e784f',2);
+    for(const [x,y] of [[175,140],[350,140],[175,207]]){
+      shoulder(x,y,-.1,1);shoulder(x+52,y,.1,-1);
+    }
+    // The fourth pair arrives together, then rests in the vacant bottom-right cell.
+    const x=430-54*p,y=48+158*p;
+    shoulder(x-25,y,0,1);shoulder(x+27,y,0,-1);
+    obj29Sleeve(ctx,556,32,x+38+43*r,y-8-35*r,1,'#99a98c');
+  }
+  function exactOrderScroll(ctx,t,scenery=true){
+    const p=obj29Ease(t,.2,2.5),q=Math.min(2.999,p*3);
+    if(scenery){backdrop(ctx);ground(ctx,256);ellipse(ctx,300,258,224,10,'#101a1688');}
+    // An actual messenger document advances through three hands in order.
+    obj29Person(ctx,82,114,1,false,'#8b9d85');obj29Person(ctx,304,108,1,false,'#ad9b7e');obj29Person(ctx,519,114,-1,true,'#b5a080');
+    shape(ctx,'M108 196 H493 L476 226 H125 Z','#8c724f','#d9ba8a',2);
+    shape(ctx,'M132 226 L126 257 M470 226 L476 257',null,'#9d7f5c',10);
+    const x=154+285*p,y=171-5*Math.sin(Math.PI*q);
+    obj29Sleeve(ctx,106,165,Math.min(x-17,206)-45*obj29Ease(t,1.05,.7),173,-1,'#8b9d85');
+    obj29Sleeve(ctx,281,162,Math.min(346,Math.max(190,x-17))-34*obj29Ease(t,2.05,.65),175,-1,'#ad9b7e');
+    obj29Sleeve(ctx,498,164,Math.max(349,x+17),179,1,'#b5a080');
+    shape(ctx,`M${x-34} ${y-12} Q${x-39} ${y-20} ${x-28} ${y-21} H${x+28} Q${x+37} ${y-21} ${x+35} ${y-12} L${x+30} ${y+16} H${x-31} Z`,'#cdb489','#eed8af',2);
+    for(let j=0;j<5;j++)shape(ctx,`M${x-25+j*11} ${y-14} v21`,null,'#8b704d',1.2);
+    shape(ctx,`M${x-10} ${y-20} v36 M${x+10} ${y-20} v36`,null,'#a26c4f',3);
+  }
+  function exactHearing(ctx,t,scenery=true){
+    const p=obj29Ease(t,.2,1.5),r=obj29Ease(t,1.9,1.1);
+    if(scenery){backdrop(ctx);ground(ctx,255);ellipse(ctx,300,258,205,11,'#101a1688');}
+    // A listener does not turn toward the ringing bell but turns when seeing a friendly gesture.
+    shape(ctx,'M93 55 H232 M106 56 V230 M219 56 V230',null,'#9c835d',8);
+    ctx.save();ctx.translate(164,82);ctx.rotate(Math.sin(t*9)*.15*(1-r));
+    shape(ctx,'M-13 0 Q-5 -9 7 0 L10 10 H-12 Z','#b49d70','#e2c998',2);
+    shape(ctx,'M-17 9 H17 Q31 35 41 74 Q0 88 -41 74 Q-31 33 -17 9 Z','#a48c5d','#e5cb96',2);
+    shape(ctx,'M-30 57 Q0 64 30 57 M-37 70 Q0 80 37 70',null,'#d2b67d',2.2);
+    ellipse(ctx,0,81,6,8,'#c8a878');ctx.restore();
+    if(r<.6)for(let i=0;i<3;i++){const d=24+i*14,alpha=(1-r)*(.6-i*.1);ctx.globalAlpha=alpha;shape(ctx,`M${216+d} ${115-i*10} Q${233+d} 145 ${216+d} ${173+i*10}`,null,'#e4c999',2.2);}ctx.globalAlpha=1;
+    obj29Person(ctx,340,108,1,false,'#a1ad91');
+    obj29Person(ctx,512,109,-1,true,'#af9a79');
+    // Visual communication is effective: the person on the right raises their hand into view.
+    const hx=474-63*r,hy=182-46*r;
+    obj29Sleeve(ctx,486,168,hx,hy,1,'#af9a79');
+    shape(ctx,`M${hx} ${hy+2} q-6 -6 -11 -12 l1 -12 q4 -7 7 2 l2 10 5 -11 q4 -6 7 1 l-2 12 q7 4 5 11 Z`,'#dcb28e','#f0d0a2',1.2);
+  }
+
   function scene(draw) {
     return {
       draw,
@@ -1278,6 +1608,22 @@
     bird: scene(flyingBird),
     shell: scene(rollingShell),
     cauldron: scene(heatedCauldron),
-    boat: scene(rowingBoat)
+    boat: scene(rowingBoat),
+    "variant-change": scene(variantChange),
+    "variant-levy": scene(variantLevy),
+    "variant-drawpattern": scene(variantDrawPattern),
+    "variant-equipped": scene(variantEquipped),
+    "variant-casket": scene(variantCasket),
+    "variant-orchid": scene(variantOrchid),
+    "variant-admonish": scene(variantAdmonish),
+    "variant-ear-cord": scene(variantEarCord),
+    "exact-moonscribe": scene(exactMoonScribe),
+    "exact-bedside": scene(exactBedside),
+    "exact-finishedrobe": scene(exactFinishedRobe),
+    "exact-endmusic": scene(exactEndMusic),
+    "exact-kitchenedge": scene(exactKitchenEdge),
+    "exact-paired-bones": scene(exactPairedBones),
+    "exact-order-scroll": scene(exactOrderScroll),
+    "exact-hearing": scene(exactHearing)
   });
 })();

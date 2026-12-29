@@ -30,6 +30,8 @@ const output=[];
      const entry=w.ANCIENT_ENTRIES.find(e=>e.id===id);
      assert.ok(entry&&w.AncientMeaningCatalog.get(id),id+' authored scene');
      const frames=entry.frames;
+     const openingInFrames=frames[0]?.visual==='meaning-scene';
+     const lastIndex=frames.length-Number(openingInFrames);
      const selected=frames.filter(f=>f.glyph).map(f=>w.ANCIENT_GLYPHS[f.glyph]?.period);
      assert.deepEqual([...new Set(selected)],['甲骨文','金文','小篆','隶书'],id+' actual four-stage sequence');
      assert.ok(frames.at(-1)?.citations?.length,id+' final cited example');
@@ -48,7 +50,7 @@ const output=[];
        assert.equal(s.index,previous+1,JSON.stringify({id,viewport,previous,s}));
        assert.deepEqual(s.active,[s.index],id+' active chapter');
        if(s.index>0){
-        const frame=frames[s.index-1];
+        const frame=frames[s.index-1+Number(openingInFrames)];
         const wanted=[frame.compareWith,frame.glyph].filter(Boolean).map(k=>w.ANCIENT_GLYPHS[k]);
         if(wanted.length){
          await page.waitForFunction(expect=>{const current=document.querySelector('#player-stage .motion-layer.is-current');const imgs=[...current?.querySelectorAll('img.glyph-picture')||[]];return Number(document.querySelector('#frame-range')?.value)===expect.index&&imgs.length===expect.count&&imgs.every(i=>i.complete&&i.naturalWidth>0&&i.getBoundingClientRect().width>0);},{index:s.index,count:wanted.length},{timeout:3500});
@@ -63,11 +65,11 @@ const output=[];
         }
        }
        samples.push({ms:Date.now()-start,...s});previous=s.index;
-       if(s.index===frames.length)break;
+       if(s.index===lastIndex)break;
       }
       await page.waitForTimeout(90);
      }
-     assert.equal(previous,frames.length,id+' automatically reaches final chapter');
+     assert.equal(previous,lastIndex,id+' automatically reaches final chapter');
      assert.deepEqual([...seen],['scene','transform','glyph'],id+' complete opening');
      assert.deepEqual(errors,[],id+' page exceptions');assert.deepEqual(failures,[],id+' failed requests');
      output.push({id,viewport,samples,errors,failures}); console.log('PASS full autoplay',id,viewport.width,samples.map(s=>s.index+':'+s.title).join(' → '));

@@ -1,0 +1,108 @@
+{
+  "records": {
+    "two-standing-oracle": {
+      "character": "竝",
+      "chunk": "c022",
+      "period": 0,
+      "witnessId": "oracle-43_E7AA",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%9D/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/two-standing-oracle.svg",
+      "sha256": "371664ea10eb95afefba8497370d233ed2cf2d6dc481c67d4cf58d312ea4bd4c",
+      "font": "archive/typography/oracle-25.woff2",
+      "slot": 5,
+      "fontSha256": "ecf8a86773c5d565c1a8f74c6e3248e20a910f42ce32a00646083f95191d2363"
+    },
+    "two-standing-bronze": {
+      "character": "竝",
+      "chunk": "c022",
+      "period": 1,
+      "witnessId": "bronze-33_EB3E",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%9D/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/two-standing-bronze.svg",
+      "sha256": "bba817718324c6ad4e6d820c1efe982127d5b3a64883f7c2536c65a30439ff0b",
+      "font": "archive/typography/bronze-30.woff2",
+      "slot": 2,
+      "fontSha256": "4f40b5ca98be9dd680a902e3523b5bf8aa4bf57e8b4957d18e00aa90713baa58"
+    },
+    "two-standing-seal": {
+      "character": "竝",
+      "chunk": "c022",
+      "period": 2,
+      "witnessId": "seal-27_4E26",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%9D/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/two-standing-seal.svg",
+      "sha256": "4a7945c520bfbf4d6f5b69f9ff2bcf5812555f01e4a532da2beee09a89fcd577",
+      "font": "archive/typography/seal-25.woff2",
+      "slot": 0,
+      "fontSha256": "dc537cf613ff7a100e04ab09458dcadcb73e9928622cc2c6a6236c5aa2b82f8f"
+    },
+    "two-standing-clerical": {
+      "character": "竝",
+      "chunk": "c022",
+      "period": 3,
+      "witnessId": "clerical-93_EC27",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%9D/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/two-standing-clerical.svg",
+      "sha256": "d3b24c198604d6a02206ad1d93b37252f442515f5cc619466ba6ee3ed0bd93d1",
+      "font": "archive/typography/clerical-40.woff2",
+      "slot": 2,
+      "fontSha256": "d525e2bf2bdceb9fd264c122eff180086a312603244a854eb6fed3e857fcdf47"
+    },
+    "earthly-third-oracle": {
+      "character": "𡩟",
+      "chunk": "c038",
+      "period": 0,
+      "witnessId": "oracle-43_F816",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A1%A9%9F/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/earthly-third-oracle.svg",
+      "sha256": "b160361afb741d25ca28556e8d2aa722d8f006fbf21672f7c947764401bd69d4",
+      "font": "archive/typography/oracle-32.woff2",
+      "slot": 0,
+      "fontSha256": "cab9f2aef76a6aafd6b41871a746a167e023f3590304ee507d0f28f90ae31b7f"
+    },
+    "earthly-third-bronze": {
+      "character": "𡩟",
+      "chunk": "c038",
+      "period": 1,
+      "witnessId": "bronze-34_E970",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A1%A9%9F/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/earthly-third-bronze.svg",
+      "sha256": "2822ef0feafe3b264d98def70284a6fefc4899b1fe340e0cfbb07e89a5103315",
+      "font": "archive/typography/bronze-42.woff2",
+      "slot": 2,
+      "fontSha256": "d6372dc217d9e44daa415b62d58a1a632984d95c1007469c46e63a380b3cdaa3"
+    },
+    "earthly-third-seal": {
+      "character": "𡩟",
+      "chunk": "c038",
+      "period": 2,
+      "witnessId": "seal-27_5BC5",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A1%A9%9F/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/earthly-third-seal.svg",
+      "sha256": "a99e09994ce8ca2ecd6bcf2bf7a4f89c3b6c68daeff7d026c06ed98574f1805c",
+      "font": "archive/typography/seal-38.woff2",
+      "slot": 0,
+      "fontSha256": "b8afa40f21d058d0cef1c7b4a15b8ef2d14b4d3ffac5cc5d2fc576d66cd43243"
+    },
+    "earthly-third-clerical": {
+      "character": "𡩟",
+      "chunk": "c038",
+      "period": 3,
+      "witnessId": "clerical-94_ED4B",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A1%A9%9F/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/earthly-third-clerical.svg",
+      "sha256": "48d19c8d0e353365bdbc0865e5e3fb650b5de09e2340cf614e3f901f2f941bb0",
+      "font": "archive/typography/clerical-56.woff2",
+      "slot": 1,
+      "fontSha256": "3240280f5fc8c294b6d0fd147eaebc33d8847daccb195c707c169e00aa849dba"
+    }
+  }
+}

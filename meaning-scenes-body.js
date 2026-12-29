@@ -4345,7 +4345,1189 @@
     poseLimb(ctx,[397,139],[379,157],[370,170],13,'#c9b790');ellipse(ctx,368,171,8,5,skin);
   }
 
+  // 2026-12-29: nine separately authored, source-linked variant lessons.
+  function v29Ground(ctx,y=254){shape(ctx,`M45 ${y} Q156 ${y-4} 288 ${y} T555 ${y}`,null,'#a79f7d',1.8);}
+  function v29Walker(ctx,x,y,t,color,scale=1,flag=false,racing=false){
+    ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);
+    const phase=t*5,step=Math.sin(phase),lift=Math.cos(phase),hip=-73;
+    const leg=(s,far)=>{let dx=s*24,fy=-Math.max(0,s*lift)*12;
+      shape(ctx,`M${far?-5:9} ${hip} Q${dx*.5-5} -42 ${dx} ${fy-4}`,null,ink,13);
+      shape(ctx,`M${far?-5:9} ${hip} Q${dx*.5-5} -42 ${dx} ${fy-4}`,null,far?'#9e9176':'#c3ad87',10);
+      shape(ctx,`M${dx-2} ${fy-2} l15 0`,null,'#7a6751',7);};
+    leg(-step,true);leg(step,false);
+    const tilt=racing?.19:0;
+    ctx.save();ctx.translate(0,hip);ctx.rotate(tilt);
+    shape(ctx,'M-21 -62 Q-7 -69 16 -62 L23 -8 Q0 3 -22 -4 Z',color,ink,2);
+    shape(ctx,'M-20 -18 Q0 -13 22 -20 L22 -12 Q0 -6 -20 -10 Z','#b28f63',ink,1);
+    shape(ctx,'M-13 -60 L9 -36 M-12 -7 l-2 -17 M12 -7 l1 -12',null,'#ead8b4',1.7);
+    profileHead(ctx,-2,-85,.78);
+    if(racing)shape(ctx,'M-18 -101 Q-1 -111 15 -100 L17 -94 Q0 -100 -18 -95 Z','#d4a06e',ink,1);
+    if(flag){
+      shape(ctx,'M40 70 V-162',null,'#bd9a68',5);
+      const w=9*Math.sin(t*3);shape(ctx,`M42 -159 Q75 ${-171+w} 111 -154 Q83 -143 43 -131 Z`,'#be8b60','#e9caa0',1.7);
+      shape(ctx,`M45 -151 Q76 ${-158+w} 96 -151`,null,'#e8ba85',1.4);
+      shape(ctx,'M19 -55 Q37 -45 34 -25 L40 -24 L39 -15 L24 -15 L8 -37 Z',color,ink,1.8);ellipse(ctx,39,-22,7,6,skin);
+    }else{
+      const a=17*step;shape(ctx,`M15 -57 Q27 -56 23 -36 L${36+a} -42 L${41+a} -34 Q21 -24 11 -30 L4 -49 Z`,color,ink,1.8);ellipse(ctx,39+a,-38,7,5,skin);
+      shape(ctx,`M-15 -58 Q-28 -49 -27 -28 L${-43+a} -17`,null,'#a49373',10);ellipse(ctx,-43+a,-17,5,5,skin);
+    }
+    ctx.restore();ctx.restore();
+  }
+  function variantTravel(ctx,t,scenery=true){
+    const q=settle(t,3.3);
+    if(scenery){backdrop(ctx);shape(ctx,'M0 211 Q90 148 166 194 Q281 119 393 177 Q518 107 600 190 V300 H0 Z','#3e5545');shape(ctx,'M0 243 Q135 200 286 239 T600 231 V300 H0 Z','#53624a');shape(ctx,'M55 269 Q190 248 304 254 T553 266',null,'#b7ab7e',2);v29Ground(ctx,255);}
+    v29Walker(ctx,142+q*72,239,t+.23,'#a2a991',.83);
+    v29Walker(ctx,240+q*72,251,t+.66,'#d2c3a3',.96);
+    v29Walker(ctx,342+q*72,253,t,'#b5a58a',1,true);
+  }
+  function variantRace(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);shape(ctx,'M68 180 H548 L590 278 H18 Z','#77795b','#ab9b78',2);shape(ctx,'M45 221 H564 M55 187 H546 M26 274 H588',null,'#d7c698',1.8);for(let k=0;k<5;k++)shape(ctx,`M${82+k*111} 184 l-16 34`,null,'#b8ad814e',1.2);}
+    function runner(x,y,scale,time,color,band){
+      ctx.save();ctx.translate(x,y-scale*251);ctx.scale(scale,scale);
+      const pace=74,cycle=.8,phase=time/cycle*Math.PI*2,bodyX=pace*time,hipY=166-3*Math.sin(phase*2)**2;
+      if(scenery)ellipse(ctx,bodyX,251,39,4,'#101b1655');
+      sprintLeg(ctx,bodyX-7,hipY,bodyX,time,.5,'#a99270',true);
+      sprintLeg(ctx,bodyX+1,hipY,bodyX,time,0,'#d5c4a4',false);
+      ctx.save();ctx.translate(bodyX,hipY);ctx.rotate(.25);
+      walkingArm(ctx,.75*Math.sin(phase),'#9d886b',-12);
+      shape(ctx,'M-18 -62 Q-4 -68 12 -57 Q20 -35 23 10 Q-2 18 -25 8 Q-23 -23 -25 -41 Z',color,ink,2);
+      shape(ctx,'M-22 -24 Q-1 -18 19 -25 L20 -18 Q3 -11 -23 -17 Z',copper,ink,1);
+      ctx.save();ctx.translate(7,-51);ctx.rotate(-.9*Math.sin(phase));
+      shape(ctx,'M-8 -8 Q0 -14 9 -8 L12 23 L35 9 L41 17 L19 34 Q8 39 0 30 L-7 15 Z',color,ink,1.6);ellipse(ctx,39,14,7,6,skin);ctx.restore();
+      profileHead(ctx,-3,-92,.82);shape(ctx,'M-18 -111 Q1 -118 16 -109 L17 -103 Q-1 -108 -18 -105 Z',band,ink,1);
+      shape(ctx,`M-16 -107 Q-30 ${-116+4*Math.sin(phase)} -43 -110`,null,band,3);
+      ctx.restore();ctx.restore();
+    }
+    runner(177,213,.79,t+.08,'#9aab91','#c7a775');
+    runner(50,263,.96,t+.32,'#d9c5a0','#ba8a61');
+  }
+  function variantFirewood(ctx,t,scenery=true){
+    const q=settle(Math.max(0,t-.8),1.5),impact=settle(Math.max(0,t-1.58),.55),drop=settle(Math.max(0,t-.15),1.55);
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,261);ellipse(ctx,309,263,180,7,'#101b1377');}
+    // Stable chopping block and split log: exposed end grain remains on the block.
+    shape(ctx,'M208 226 H393 L378 253 H219 Z','#69543d','#bc9a67',2);ellipse(ctx,300,226,92,22,'#b39a6d');ellipse(ctx,300,226,69,16,'#786347');
+    for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(300,226,26+i*16,7+i*4,0,0,Math.PI*2);ctx.strokeStyle='#e7bd835f';ctx.stroke();}
+    const gap=impact*20;
+    shape(ctx,`M${258-gap} 149 L${298-gap} 147 L${293-gap} 227 Q${268-gap} 239 ${248-gap} 226 Z`,'#c8a578','#e6cf98',2);
+    shape(ctx,`M${302+gap} 147 L${345+gap} 154 L${355+gap} 225 Q${330+gap} 239 ${307+gap} 227 Z`,'#a98256','#e0bb81',2);
+    shape(ctx,`M${298-gap} 147 L${293-gap} 227 M${302+gap} 147 L${307+gap} 227`,null,'#f2d4a2',5);
+    for(let i=0;i<4;i++){shape(ctx,`M${257-gap+i*9} 161 l-2 61 M${313+gap+i*8} 162 l4 58`,null,'#765d40',1.2);}
+    // Carpenter's forearm and tool move as one unit, contact shown at the wood.
+    const hx=397-72*drop,hy=50+58*drop,ax=300,ay=89+58*drop;
+    shape(ctx,`M515 30 Q462 35 ${hx+18} ${hy-12} L${hx+17} ${hy+16} Q462 90 520 78 Z`,'#a7ae96',ink,2);
+    shape(ctx,`M${hx+21} ${hy-10} L${hx-6} ${hy-11} Q${hx-18} ${hy} ${hx-6} ${hy+10} L${hx+23} ${hy+12} Z`,skin,ink,1.8);
+    shape(ctx,`M${hx+13} ${hy-1} L${ax} ${ay-14}`,null,'#b59461',9);
+    shape(ctx,`M${ax-19} ${ay-25} L${ax+14} ${ay-25} L${ax+20} ${ay-2} Q${ax} ${ay+11} ${ax-22} ${ay-4} Z`,'#9c9b82','#ded3b2',2);
+    if(q>.5)for(let i=0;i<5;i++){let px=300+(i-2)*9+Math.sin(i)*impact*40,py=164-Math.sin(i+1)*impact*12;shape(ctx,`M${px} ${py} l5 -3 2 6 Z`,'#e3c38f');}
+  }
+  function variantScatter(ctx,t,scenery=true){
+    const left=settle(t,1.12),right=settle(Math.max(0,t-1.5),1.15);if(scenery){backdrop(ctx,true);v29Ground(ctx,248);shape(ctx,'M80 253 Q300 211 505 256',null,'#9b896a',1.3);}
+    // Two heaps of twigs diverge, raked by a hand holding a visible shaft.
+    for(let i=0;i<14;i++){let left=i<7,k=i%7,x=(left?285:315)+(left?-120*settle(t,1.12):116*settle(Math.max(0,t-1.5),1.15))+Math.sin(k*2)*31,y=222+k%3*7;
+      ctx.save();ctx.translate(x,y);ctx.rotate((left?-.5:.5)*(left?settle(t,1.12):settle(Math.max(0,t-1.5),1.15))+(k-3)*.12);
+      shape(ctx,'M-30 7 Q-9 -8 28 -18 M-3 -2 l-7 -16 M12 -9 l3 -16 M-14 1 l-5 -12',null,'#af9469',4);
+      for(let j=0;j<3;j++)ellipse(ctx,-16+j*15,-8-j*4,8,4,'#7c9672');ctx.restore();}
+    const returning=settle(Math.max(0,t-1.12),.38),rx=300-114*left+114*returning+117*right,hx=rx+55,hy=86-31*Math.sin(Math.PI*returning),ry=213-23*Math.sin(Math.PI*returning);
+    shape(ctx,`M591 12 Q535 20 ${hx+12} ${hy-14} L${hx+29} ${hy+9} Q548 64 602 47 Z`,'#c0c4a7',ink,2);
+    shape(ctx,`M${hx+14} ${hy-9} L${hx-10} ${hy-6} Q${hx-21} ${hy+2} ${hx-7} ${hy+11} L${hx+16} ${hy+12} Z`,skin,ink,1.5);
+    shape(ctx,`M${hx-5} ${hy+1} L${rx} ${ry-22}`,null,'#c7a472',8);
+    shape(ctx,`M${rx-28} ${ry-22} H${rx+27}`,null,'#d8bb86',7);
+    for(let j=0;j<6;j++)shape(ctx,`M${rx-26+j*10} ${ry-20} l3 19`,null,'#bd9e72',4);
+  }
+  function v29Grass(ctx,x,y,scale,t,c){
+    ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);const b=3*Math.sin(t*2+x*.02);
+    shape(ctx,`M0 0 Q-13 -31 ${-20+b} -66 Q-2 -49 2 -7 Q6 -40 ${24+b} -58 Q11 -26 4 0 Z`,c,'#a5af7955',.8);
+    shape(ctx,`M0 0 Q2 -37 ${5+b} -84 M1 -48 q-17 -17 -20 -18 M2 -40 q20 -18 21 -20`,null,'#a5ad78',1.5);ctx.restore();
+  }
+  function variantWildgrass(ctx,t,scenery=true){
+    const q=settle(t,3.3),x=177+210*q,y=192;
+    if(scenery){backdrop(ctx);shape(ctx,'M0 217 Q91 175 183 209 Q331 175 440 208 T600 190 V300 H0 Z','#415743');for(let i=0;i<15;i++)v29Grass(ctx,35+i*38,248,.78+(i%3)*.17,t,'#536d4d');}
+    ctx.save();ctx.translate(x,y);const step=Math.sin(t*5);
+    // Dog: neck, muzzle, upright ears, wagging tail, body and four articulated paws.
+    for(let i=0;i<4;i++){const lx=-42+(i%2)*84+(i<2?5:-5),a=(i%2?step:-step)*(i<2?1:-1);shape(ctx,`M${lx} 9 q${a*11} 19 ${a*14} 38 l11 12`,null,i<2?'#9d7f5b':'#c4a574',8);}
+    shape(ctx,'M-67 -9 Q-39 -32 26 -18 Q53 -25 69 -6 L56 24 Q21 32 -18 22 Q-50 32 -64 17 Z','#b79b6b','#e2cda2',2);
+    shape(ctx,`M-63 -7 Q-94 ${-7+step*6} -97 ${-30+step*6} Q-100 -44 -86 -42`,null,'#c2a479',8);
+    shape(ctx,'M37 -14 Q39 -45 52 -50 L64 -33 Q83 -35 91 -15 L111 -11 L113 -2 Q98 13 83 10 L67 2 L59 24 Z','#c7ad7d',ink,2);
+    shape(ctx,'M62 -32 L76 -54 L79 -24 Z','#927554',ink,1.7);ellipse(ctx,84,-21,3,3,ink);ellipse(ctx,110,-8,4,4,ink);
+    shape(ctx,'M90 2 Q102 6 110 1',null,'#785a42',1.8);ctx.restore();
+    for(let i=0;i<9;i++){let px=40+i*63;if(Math.abs(px-x)>45||i%3===0)v29Grass(ctx,px,267,.75+(i%4)*.1,t,'#9cab77');}
+  }
+  function variantStonecook(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,266);ellipse(ctx,300,266,184,8,'#101b157a');}
+    // Low hearth with wood, hot flat stones, vegetables and rising steam.
+    shape(ctx,'M211 242 l99 -33 86 39 M216 251 l119 -29 M270 250 l120 -19',null,'#8d6944',13);
+    for(let i=0;i<5;i++){let px=242+i*26,sy=12*Math.sin(t*4+i);shape(ctx,`M${px-17} 243 Q${px-30} ${216+sy} ${px-4} 195 Q${px-4} ${213+sy} ${px+11} 169 Q${px+28} 211 ${px+17} 243 Z`,'#bd784c','#e9a766',1.3);shape(ctx,`M${px-4} 241 Q${px-15} 226 ${px+3} 208 Q${px+17} 228 ${px+7} 243 Z`,'#f0c582');}
+    shape(ctx,'M150 185 Q177 169 214 177 L221 248 Q184 263 145 247 Z','#777b63','#d2c1a5',2);
+    shape(ctx,'M384 176 Q425 166 449 187 L456 249 Q420 261 383 248 Z','#777b63','#d2c1a5',2);
+    shape(ctx,'M129 169 L462 169 L477 180 L461 196 L146 195 Z','#716a55','#dbc6a4',2.3);shape(ctx,'M129 169 Q305 145 462 169 Q301 191 129 169 Z','#c5b18a','#eddbb3',1.9);
+    for(let k=0;k<6;k++){let x=204+k*36,y=160+Math.sin(k*2)*5;ellipse(ctx,x,y,22,10,k%2?'#9d9870':'#d3a36e');shape(ctx,`M${x-12} ${y} l24 -2 M${x-7} ${y-5} l11 9`,null,'#674b34',1.5);}
+    for(let i=0;i<5;i++){let x=220+i*42,h=27+18*Math.sin(t*2.4+i);shape(ctx,`M${x} 145 Q${x+19} ${127-h} ${x-4} ${115-h} Q${x-17} ${97-h} ${x+9} ${81-h}`,null,'#e7e1c59f',2.7);}
+  }
+  function variantBrushox(ctx,t,scenery=true){
+    const q=(Math.sin(t*2.3)+1)/2,brx=264+106*q,bry=109+4*Math.sin(t*2.3);
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,257);ellipse(ctx,295,258,175,8,'#101a1466');}
+    // Broad ox in profile, legs on the ground; head, horns and cloven feet.
+    for(let i=0;i<4;i++){let x=168+(i%2)*173+(i<2?21:0);shape(ctx,`M${x} 191 L${x+4} 240 L${x-4} 253 L${x+16} 253`,null,i<2?'#8c7859':'#b69a73',13);shape(ctx,`M${x+1} 253 h17`,null,'#4e4c38',7);}
+    shape(ctx,'M141 145 Q182 97 294 113 Q356 115 390 146 L393 189 Q368 220 287 219 Q198 220 153 196 Z','#b39a73','#e4cba0',2.2);
+    shape(ctx,'M157 139 Q201 121 240 126 M164 190 Q218 212 280 205 M322 129 Q348 132 367 145',null,'#d2b88c',2.3);
+    shape(ctx,'M365 145 Q394 119 419 136 L448 160 L454 185 L430 199 L400 190 L389 166 Z','#b79b75',ink,2);
+    shape(ctx,'M395 141 Q380 115 396 92 Q402 119 416 128 M422 137 Q443 115 445 100 Q455 128 437 147',null,'#ded0a4',8);shape(ctx,'M390 146 Q373 134 375 151 Q381 160 396 155 Z','#9d815c',ink,1.3);ellipse(ctx,438,156,3.5,3.5,ink);ellipse(ctx,442,184,9,5,'#735b4c');
+    shape(ctx,`M150 155 Q105 ${157+q*13} 116 ${210+q*5}`,null,'#a28a65',6);
+    // Hand grips a long brush, bristles in contact with the animal's back.
+    const hx=brx-31,hy=bry-44;
+    shape(ctx,`M68 20 Q145 20 ${hx-6} ${hy-9} L${hx+3} ${hy+14} Q153 80 61 59 Z`,'#9caa92',ink,2);
+    shape(ctx,`M${hx-14} ${hy-10} Q${hx+2} ${hy-14} ${hx+15} ${hy-1} L${hx+17} ${hy+12} L${hx-12} ${hy+12} Z`,skin,ink,1.5);
+    shape(ctx,`M${hx+3} ${hy-1} L${brx} ${bry-9}`,null,'#c4a477',7);
+    shape(ctx,`M${brx-18} ${bry-10} H${brx+20} L${brx+24} ${bry+13} H${brx-20} Z`,'#d2c08e','#897448',1.8);
+    for(let i=0;i<9;i++)shape(ctx,`M${brx-17+i*4.6} ${bry+1} l3 11`,null,'#9b8054',1.4);
+    for(let i=0;i<7;i++){let x=brx-16+i*7,y=bry+15+(t*17+i*5)%22;ellipse(ctx,x,y,2,4,'#a4ced0a0');}
+  }
+  function variantLord(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,264);ellipse(ctx,303,265,179,8,'#101b1477');}
+    // A ceremonial target hung from a timber frame. Fluttering fabric is the object.
+    shape(ctx,'M119 39 H484 M142 40 V261 M457 40 V261 M130 257 H159 M444 257 H472',null,'#b1976b',13);
+    shape(ctx,'M130 53 H472 M151 55 L160 245 M449 55 L441 245',null,'#e2c596',2);
+    const a=9*Math.sin(t*2.1),b=13*Math.sin(t*2.1+1);
+    shape(ctx,`M183 64 Q300 ${75+a} 419 64 L419 222 Q300 ${236+b} 183 222 Z`,'#c3b18b','#ead4a4',2.2);
+    for(let i=0;i<7;i++){const x=188+i*37;shape(ctx,`M${x} 67 l0 151`,null,'#d8c49b77',1);shape(ctx,`M${x} 67 l0 -13`,null,'#c09e6b',3);}
+    ctx.save();ctx.translate(0,b*.28);shape(ctx,'M269 113 L333 113 L338 178 L266 178 Z','#a48162','#e0c39a',2);shape(ctx,'M274 119 L328 119 L330 172 L272 172 Z',null,'#7a5b42',1.5);ctx.restore();
+    // A short shaft already embedded in the fabric identifies this as a target.
+    const end=146+b*.28;
+    shape(ctx,`M306 ${end} L363 ${end+24}`,null,'#866642',3.5);
+    shape(ctx,`M353 ${end+20} l12 -3 10 8 -13 4 Z`,'#d9c59b','#806142',1.1);
+    shape(ctx,`M184 221 Q300 ${233+b} 418 221`,null,'#a28962',4);
+    if(scenery){shape(ctx,'M112 43 L146 85 M485 43 L454 85',null,'#c9ad80',5);}
+  }
+  function variantClimb(ctx,t,scenery=true){
+    const q=settle(t,2.8),x=369-16*q,y=208-73*q;
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,267);ellipse(ctx,296,265,170,8,'#101a1466');}
+    shape(ctx,'M271 261 Q285 207 272 158 L234 91 L246 70 L301 130 Q308 114 331 73 L362 42 L375 56 L343 117 Q329 154 332 188 L354 259 L327 271 L292 260 L246 273 Z','#9d8057','#d5b383',2.3);
+    shape(ctx,'M290 252 Q303 191 293 150 L246 87 M320 250 Q317 168 321 138 L356 70',null,'#705a3e',3);
+    shape(ctx,'M284 191 L221 164 L218 150 L287 166 M332 166 L404 126 L413 139 L335 189', '#a58a5f','#d4b68a',2);
+    // Smaller lower branch is a real foothold for the initial step.
+    shape(ctx,'M336 228 L388 213 L397 223 L339 243 Z','#a88d64','#d4b68a',2);
+    for(let i=0;i<6;i++)ellipse(ctx,233+i*22,65+Math.sin(i*1.3)*19,48,26,'#809975');
+    for(let i=0;i<4;i++)ellipse(ctx,367+i*23,55+Math.sin(i)*18,44,27,'#6c906b');
+    const lift=settle(Math.max(0,t-.4),1.55),step=settle(Math.max(0,t-1.4),1.35);
+    // The near foot rests on the lower branch before stepping to the upper
+    // branch; the other foot braces against the trunk. Both hands reach wood.
+    const fx=382-9*step,fy=216-68*step, bx=341-10*lift,by=255-78*lift;
+    shape(ctx,`M${x-11} ${y+12} Q${x-35} ${y+32} ${bx+10} ${by-8} L${bx} ${by}`,null,ink,15);
+    shape(ctx,`M${x-11} ${y+12} Q${x-35} ${y+32} ${bx+10} ${by-8} L${bx} ${by}`,null,'#9e855e',12);
+    shape(ctx,`M${x+14} ${y+11} Q${x+36} ${y+18} ${fx+8} ${fy-7} L${fx} ${fy}`,null,ink,15);
+    shape(ctx,`M${x+14} ${y+11} Q${x+36} ${y+18} ${fx+8} ${fy-7} L${fx} ${fy}`,null,'#c9af86',12);
+    shape(ctx,`M${bx-11} ${by} h17 M${fx-14} ${fy} h20`,null,'#554b38',7);
+    shape(ctx,`M${x-20} ${y-40} Q${x} ${y-45} ${x+19} ${y-34} L${x+21} ${y+13} Q${x} ${y+23} ${x-20} ${y+13} Z`,'#c5c1a3',ink,2);
+    shape(ctx,`M${x-18} ${y+5} L${x+19} ${y+6}`,null,'#b08c62',5);
+    ctx.save();ctx.translate(x,y-61);ctx.scale(-1,1);profileHead(ctx,0,0,.77);ctx.restore();
+    const hx=327+4*q,hy=157-49*q,ex=334+20*q,ey=135-58*q;
+    shape(ctx,`M${x-13} ${y-28} Q${x-40} ${y-14} ${hx+10} ${hy+8} L${hx} ${hy}`,null,'#d0bb96',11);
+    ellipse(ctx,hx,hy,7,6,skin);
+    shape(ctx,`M${x+11} ${y-28} Q${x-4} ${y-49} ${ex+12} ${ey+6} L${ex} ${ey}`,null,'#bdab88',10);ellipse(ctx,ex,ey,7,6,skin);
+  }
+
+  function variantWestnest(ctx,t,scenery=true){
+    const q=Math.min(1,t/2.9),x=475-161*q,y=70+97*q;
+    if(scenery){
+      backdrop(ctx);ellipse(ctx,107,114+38*q,48,48,'#c99869');
+      shape(ctx,'M0 213 Q79 158 157 207 Q213 169 285 211 Q396 164 454 208 Q529 166 600 215 V300 H0 Z','#4b5a43');
+      shape(ctx,'M0 252 Q95 212 186 245 Q251 226 348 249 T600 246 V300 H0 Z','#354b3b');
+    }
+    // The fork of the tree supports the complete woven nest.
+    shape(ctx,'M194 280 Q211 174 182 110 L147 47 L164 43 L212 108 Q234 164 238 190 L301 159 L319 173 L246 218 L239 280 Z','#927755','#c5a77d',2.3);
+    shape(ctx,'M211 278 Q226 206 214 157 L161 58 M229 203 L301 166',null,'#69563f',2.4);
+    shape(ctx,'M202 138 Q246 101 282 64 L297 78 L243 143 L222 173','#987b58','#c7aa80',2.1);
+    for(let k=0;k<7;k++)ellipse(ctx,139+k*23,45+Math.sin(k*1.28)*24,32,18,'#748c68');
+    ellipse(ctx,305,184,74,17,'#8e734d');shape(ctx,'M235 180 Q250 224 307 228 Q361 220 378 180 Q308 211 235 180 Z','#b79a6a','#e0bc86',2);
+    ellipse(ctx,305,181,71,17,'#70593d');ellipse(ctx,305,184,58,12,'#3b4835');
+    // Curving strands woven and interlaced through the rounded walls.
+    for(let k=0;k<7;k++){let a=244+k*17;shape(ctx,`M${a} 187 Q${a-3} 206 ${290+(a-305)*.6} 225 M${a} 194 Q${a+30} 205 ${326+(a-305)*.65} 219`,null,k%2?'#e2c49a':'#a78052',2);}
+    shape(ctx,'M240 181 Q304 168 371 181 M247 190 Q304 209 363 190',null,'#d0ae77',3);
+    ctx.save();ctx.translate(x,y);ctx.scale(-1,1);
+    const flap=q<.86?Math.sin(t*9)*20*(1-q):0, folded=settle(Math.max(0,q-.66),.34);
+    shape(ctx,'M-20 4 L-55 -4 L-47 12 L-28 18 Z','#897858','#d6c29b',1.5);
+    ellipse(ctx,0,0,34,18,'#bfa782');ellipse(ctx,19,-13,13,13,'#bda37b');
+    shape(ctx,'M30 -13 L46 -8 L30 -4 Z','#d6ad69',ink,1.1);ellipse(ctx,23,-15,2.5,2.5,ink);
+    shape(ctx,`M-16 -4 Q-32 ${-32-flap+folded*28} -12 ${-58-flap+folded*53} Q12 ${-36-flap+folded*36} 11 -5 Q-2 8 -16 -4 Z`,'#dbc29b','#776749',1.6);
+    for(let k=0;k<5;k++)shape(ctx,`M${-21+k*6} ${-21-flap*.45+folded*19} l${k*2} ${-17-flap*.3+folded*17}`,null,'#947c58',1.5);
+    if(q>.8)shape(ctx,'M8 13 l6 8 7 -4 m-8 4 l-13 2',null,'#caa366',2.7);
+    ctx.restore();
+  }
+  function v29SideHouse(ctx,x,y,s,color){
+    ctx.save();ctx.translate(x,y);ctx.scale(s,s);
+    shape(ctx,'M-70 -98 H70 V0 H-70 Z',color,'#d5b78d',2);
+    shape(ctx,'M-89 -92 L-64 -135 Q0 -147 62 -135 L91 -92 Q0 -88 -89 -92 Z','#8a694b','#cfaa76',2.6);
+    shape(ctx,'M-79 -103 H78 M-71 -114 H70 M-59 -125 H59',null,'#d2aa75',2);
+    shape(ctx,'M-60 -89 V-2 M61 -89 V-2 M-71 0 H71',null,'#b09366',7);
+    shape(ctx,'M-28 0 V-75 H29 V0 Z','#28392f','#ba9b70',2.4);
+    shape(ctx,'M-58 -67 H-35 V-42 H-58 Z M36 -67 H59 V-42 H36 Z','#7f987c','#d1b991',1.7);
+    shape(ctx,'M-58 -54 H-35 M-46 -67 V-42 M36 -54 H59 M47 -67 V-42',null,'#b39e77',1.2);
+    ctx.restore();
+  }
+  function variantBeside(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);ellipse(ctx,301,269,235,10,'#111c1777');shape(ctx,'M65 267 Q213 244 301 266 T547 267',null,'#cbb78d',2);}
+    // A large main building, and a smaller adjoining dwelling, with separate roofs.
+    v29SideHouse(ctx,210,244,1.21,'#9d8561');
+    v29SideHouse(ctx,405,244,.86,'#b29d79');
+    shape(ctx,'M297 244 Q315 220 339 244',null,'#c7a778',2.2);
+    const q=settle(t,3.1),approach=settle(Math.max(0,t-.18),.85);ctx.save();ctx.translate(405-83*q,231+16*approach);ctx.scale(-(.55+.08*approach),.55+.08*approach);
+    v29Walker(ctx,0,0,t+.4,'#9da991',1);
+    ctx.restore();
+  }
+  function variantPairbags(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);ellipse(ctx,300,245,190,10,'#101b1677');shape(ctx,'M90 255 H508',null,'#b9a680',2);}
+    const q=settle(t,2.8),cy=196-46*(1-q),cx=348+42*(1-q);
+    function sack(x,y,color){
+      ctx.save();ctx.translate(x,y);
+      shape(ctx,'M-23 -70 L-36 -90 Q0 -105 36 -90 L20 -69 Q37 -55 50 -24 Q67 12 44 40 Q0 55 -44 40 Q-66 12 -50 -24 Q-39 -52 -23 -70 Z',color,'#e3c79a',2.2);
+      shape(ctx,'M-33 -89 Q0 -79 33 -89 M-23 -70 Q0 -65 20 -69 M-38 -41 Q-22 -26 -24 12 M38 -41 Q22 -22 23 17',null,'#84694b',2.3);
+      for(let k=0;k<6;k++)shape(ctx,`M${-30+k*12} -64 Q${-39+k*14} -24 ${-34+k*13} 30`,null,'#d0b58b75',1.4);
+      shape(ctx,'M-22 -71 Q0 -79 21 -70 M-21 -65 Q0 -74 21 -65 M4 -69 Q20 -95 29 -72 Q22 -57 4 -69 L31 -52 M4 -69 L10 -48',null,'#725a3d',4);
+      shape(ctx,'M-43 41 Q0 51 43 41',null,'#a18358',3);
+      ctx.restore();
+    }
+    sack(211,196,'#b49b70');sack(cx,cy,'#c5ac83');
+    const release=settle(Math.max(0,t-2.0),1.1),hx=cx+4+110*release,hy=cy-75-78*release;
+    if(release<.995){shape(ctx,`M545 20 Q480 29 ${hx+9} ${hy-8} L${hx+22} ${hy+11} Q480 71 557 63 Z`,'#a7b299',ink,2);
+    shape(ctx,`M${hx+22} ${hy-8} Q${hx+4} ${hy-17} ${hx-9} ${hy-4} L${hx-14} ${hy+6} Q${hx-12} ${hy+13} ${hx-3} ${hy+8} L${hx+4} ${hy+2} Q${hx+4} ${hy+13} ${hx+14} ${hy+11} Z`,skin,ink,1.5);}
+  }
+  function variantMigrate(ctx,t,scenery=true){
+    const q=settle(t,3.5);
+    if(scenery){backdrop(ctx);shape(ctx,'M0 155 Q110 108 195 157 Q282 104 384 154 Q510 84 600 148 V300 H0 Z','#475c48');
+    shape(ctx,'M0 220 Q145 190 256 228 Q380 188 600 215 V300 H0 Z','#657154');
+    shape(ctx,'M0 255 Q137 224 243 253 T600 238 L600 276 Q413 257 247 280 T0 285 Z','#b69e78','#c8b28b',1.5);
+    v29SideHouse(ctx,79,214,.58,'#a28d69');v29SideHouse(ctx,522,191,.48,'#b8a27c');v29SideHouse(ctx,566,190,.39,'#9d926e');}
+    function traveler(x,y,scale,time,col){
+      ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);
+      // Bundle tied to a frame, with the shoulder strap anchored in the waist sash.
+      shape(ctx,'M-50 -125 Q-59 -109 -53 -75 L-33 -64 L-9 -86 L-13 -126 Q-35 -139 -50 -125 Z','#b6a078','#d3bc95',1.8);
+      shape(ctx,'M-50 -124 Q-29 -112 -15 -126 M-45 -131 L-32 -64 M-59 -90 L-13 -87',null,'#84694d',2.3);
+      v29Walker(ctx,0,0,time,col,1);
+      shape(ctx,'M-13 -127 L18 -88 M-17 -114 L-1 -77',null,'#d8c09a',4);
+      ctx.restore();
+    }
+    traveler(137+154*q,249,.78,t+.4,'#a4ae8c');
+    traveler(244+154*q,263,.92,t,'#c6b28a');
+  }
+
+  function variantDiscontinue(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);ellipse(ctx,295,272,214,10,'#101b1666');shape(ctx,'M78 272 H529',null,'#bba780',2);}
+    // Both people begin at the same level; one now descends successive steps.
+    shape(ctx,'M105 190 H330 V210 H380 V230 H430 V250 H498 V270 H105 Z','#a98c63','#e1c39a',2);
+    shape(ctx,'M105 205 H330 M105 221 H380 M105 238 H430 M105 255 H498 M105 265 H498',null,'#826c4f',1.6);
+    // Open stairs are drawn on the side of the plinth: one person moves down.
+    ctx.save();ctx.translate(185,190);v29Walker(ctx,0,0,0,'#a6b198',.78);ctx.restore();
+    const q=Math.min(1,t/2.9),x=274+181*q,foot=x<330?190:x<380?210:x<430?230:250,phase=t*4;
+    ctx.save();ctx.translate(x,foot);ctx.scale(.78,.78);
+    v29Walker(ctx,0,0,phase*.24,'#ceb58b',1);
+    ctx.restore();
+  }
+  function variantYuPipes(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);ellipse(ctx,249,267,137,8,'#101b1666');shape(ctx,'M76 267 H527',null,'#bda77d',1.5);}
+    // A player's lips meet the curved mouthpiece, both arms actually support the multi-pipe instrument.
+    const q=settle(t,2.1),lift=12*q;
+    shape(ctx,'M137 245 Q166 181 210 167 L261 165 L274 251 Q205 265 130 258 Z','#9ca78d','#dfc8a2',2);
+    shape(ctx,'M149 245 Q175 208 207 197 M165 259 L182 221 M239 260 L230 199',null,'#dcccaa',2.5);
+    shape(ctx,'M181 109 Q187 77 211 68 Q258 50 283 81 L279 112 L298 125 L291 135 L277 136 L274 157 Q246 178 225 155 L200 166 Q183 149 181 109 Z',skin,'#e0c29a',2);
+    shape(ctx,'M181 111 Q159 83 180 59 Q208 32 253 48 Q286 60 287 79 L264 88 Q241 96 232 125 Q201 146 184 130 Z','#4a5240','#b2a17c',2);
+    ellipse(ctx,267,111,3,3,ink);shape(ctx,'M285 134 h8',null,'#976e51',2);
+    for(let k=0;k<6;k++)shape(ctx,`M${184+k*12} ${65+Math.sin(k)*8} Q${193+k*13} 85 ${207+k*5} 114`,null,'#7b8060',1.5);
+    ctx.save();ctx.translate(0,-lift);
+    // Reed pipes of differing lengths stand in the curved wind-chest.
+    for(let k=0;k<7;k++){const x=352+k*13,y=67+(6-k)*12;
+      shape(ctx,`M${x} 206 L${x} ${y} L${x+11} ${y} V206 Z`,'#c8b280','#6f6649',1.7);
+      ellipse(ctx,x+5.5,y,5.4,2.5,'#584d34');shape(ctx,`M${x+1} ${y+35} h9 M${x+1} ${y+73} h9`,null,'#8f7955',1.6);}
+    shape(ctx,'M342 174 Q362 171 397 178 L448 178 Q465 195 442 217 Q391 246 345 214 Q331 201 342 174 Z','#b39767','#e1c28d',2);
+    shape(ctx,'M343 190 C323 175 317 160 309 151 L291 151 L291 144 L318 144 Q334 151 353 181 Z','#a58b5c','#e0c193',2);
+    shape(ctx,'M355 215 Q400 231 440 211 M359 188 Q399 198 441 190',null,'#806d4a',2);
+    ctx.restore();
+    // Hands meet the wind-chest and the side of the reed bundle.
+    shape(ctx,`M227 185 Q259 172 315 ${211-lift} L353 ${207-lift} L358 ${220-lift} Q298 ${232-lift} 248 209 Z`,'#b4b99c',ink,2);
+    ellipse(ctx,356,213-lift,12,7,skin);
+    shape(ctx,`M255 174 Q287 164 335 ${167-lift} L371 ${155-lift} L376 ${166-lift} Q326 ${187-lift} 281 191 Z`,'#9eaa8e',ink,2);
+    ellipse(ctx,372,160-lift,11,7,skin);
+  }
+  function variantCovenant(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);ellipse(ctx,302,266,205,9,'#0e191477');
+    shape(ctx,'M76 33 H524 M105 33 V253 M495 33 V253 M85 256 H125 M475 256 H515',null,'#988262',8);
+    shape(ctx,'M65 267 Q270 259 535 267',null,'#bba981',1.5);}
+    // Low ancestral ritual table and bronze vessel stand between the two envoys.
+    shape(ctx,'M236 183 H365 L383 198 H220 Z','#c4a575','#e2c496',2);
+    shape(ctx,'M223 198 H380 V213 H223 Z M232 213 H247 L242 260 H227 Z M356 213 H370 L375 260 H360 Z','#8d714f','#d1b287',1.7);
+    ctx.save();ctx.translate(0,6);shape(ctx,'M270 137 Q281 167 296 171 H315 Q331 167 341 137 Z','#7d9883','#dbc296',2);
+    ellipse(ctx,305,137,36,11,'#c9b589');ellipse(ctx,305,137,28,7,'#354d40');
+    shape(ctx,'M296 169 L295 177 H316 L315 169 M282 155 Q304 161 329 155',null,'#d8bc8d',2.5);ctx.restore();
+    const q=settle(t,2.7),tilt=q*.23;
+    function envoy(x,flip,col,hasSlips){
+      ctx.save();ctx.translate(x,248);ctx.scale(flip,1);
+      shape(ctx,'M-22 -67 Q-30 -27 -38 -5 L-15 6 L29 6 Q45 -6 21 -57 Z','#b8a382',ink,2);
+      shape(ctx,'M-35 4 H-5 M12 4 H34',null,'#695944',9);
+      ctx.save();ctx.translate(0,-65);ctx.rotate(tilt);
+      shape(ctx,'M-26 -80 Q-1 -89 19 -80 L38 -5 Q3 8 -33 -4 Z',col,'#ddc8a5',2.1);
+      shape(ctx,'M-24 -77 L7 -37 L19 -79 M-28 -15 Q6 -7 31 -15',null,'#d6be96',2.5);
+      profileHead(ctx,0,-105,.9);
+      shape(ctx,'M-22 -130 Q0 -140 21 -127 L17 -119 Q0 -128 -23 -121 Z','#9b7952','#d8bb8f',1.7);
+      const hx=45+8*q,hy=-48-20*q;
+      shape(ctx,`M-11 -74 Q15 -77 24 -54 L${hx} ${hy} L${hx-1} ${hy+15} Q6 ${hy+21} -17 -54 Z`,col,ink,2);
+      ellipse(ctx,hx,hy+7,10,7,skin);
+      shape(ctx,`M12 -68 Q31 -67 ${hx+9} ${hy-3}`,null,'#bdac90',10);ellipse(ctx,hx+9,hy-3,7,6,skin);
+      if(hasSlips){ctx.save();ctx.translate(hx+7,hy-8);ctx.rotate(.05);shape(ctx,'M-11 -9 H30 V15 H-11 Z','#cbb181','#725c3d',1.6);
+      for(let k=0;k<6;k++)shape(ctx,`M${-7+k*6} -7 v20`,null,'#806b48',1.1);
+      shape(ctx,'M-10 -2 H30 M-10 7 H30',null,'#816a47',1.6);ctx.restore();}
+      ctx.restore();ctx.restore();
+    }
+    envoy(164+23*q,1,'#c9bb9a',true);envoy(444-23*q,-1,'#9ba990',false);
+  }
+
+  function canonicalHiddenVessels(ctx,t,scenery=true){
+    const q=settle(t,3.1),angle=-1.12+0.82*q;
+    if(scenery){backdrop(ctx);ellipse(ctx,300,263,182,9,'#101b165f');shape(ctx,'M76 265 H531',null,'#c3ae85',1.5);}
+    // A three-dimensional wooden chest, with three separately visible pottery cups.
+    shape(ctx,'M151 135 L203 104 H443 L457 135 L408 158 H146 Z','#aa9166','#d1b58a',2);
+    shape(ctx,'M153 137 L205 113 H439 L406 149 H158 Z','#3a4a39','#725f46',1.5);
+    function vessel(x,y,w,col){
+      shape(ctx,`M${x-w} ${y} Q${x-w*.65} ${y+42} ${x} ${y+45} Q${x+w*.65} ${y+42} ${x+w} ${y} Z`,col,'#d8c19c',1.6);
+      ellipse(ctx,x,y,w,8,'#d0b591');ellipse(ctx,x,y,w-5,5,'#655542');
+      shape(ctx,`M${x-w*.8} ${y+12} Q${x} ${y+22} ${x+w*.8} ${y+12}`,null,'#8b6e53',1.2);
+    }
+    vessel(313,119,31,'#aa8b63');vessel(226,147,37,'#bfa37d');vessel(359,147,39,'#bda17a');
+    shape(ctx,'M148 157 H405 V248 H148 Z M405 157 L455 135 V225 L405 248 Z','#a7855b','#d4b78a',2.4);
+    shape(ctx,'M156 178 H398 M155 211 H399 M155 241 H399 M414 169 L447 149 M414 220 L447 200',null,'#725c40',1.6);
+    shape(ctx,'M265 156 H292 V178 H265 Z','#d2b27c','#735b3e',1.8);ellipse(ctx,278,172,4,4,'#67543b');
+    // Hinge rotation: lid moves toward opening and hides the pots in final frame.
+    ctx.save();ctx.translate(201,104);
+    const reach=65*Math.cos(angle),height=140*Math.sin(angle);
+    shape(ctx,`M0 0 H243 L${207-reach*.2} ${51+height} H${-51-reach*.2} Z`,'#b99c72','#e4c89d',2.4);
+    shape(ctx,`M8 8 H230 L${199-reach*.2} ${43+height} H${-37-reach*.2} Z`,null,'#7b6548',1.8);
+    for(let k=1;k<7;k++)shape(ctx,`M${k*32} 6 L${k*32-38-reach*.2} ${44+height}`,null,'#8a6e4d',1.5);
+    ctx.restore();
+    const hx=380-12*q,hy=154+140*Math.sin(angle);
+    if(q<.99){shape(ctx,`M579 20 Q477 19 ${hx+20} ${hy-6} L${hx+26} ${hy+15} Q473 78 580 61 Z`,'#b2ba9d',ink,2);ellipse(ctx,hx+22,hy+4,17,9,skin);}
+  }
+  function canonicalResoundingValley(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);shape(ctx,'M0 154 L66 100 L129 148 L205 86 L271 138 L362 62 L449 138 L535 94 L600 155 V300 H0 Z','#435943','#738067',1.7);
+    shape(ctx,'M0 226 L69 180 L148 215 L239 162 L339 212 L453 163 L600 211 V300 H0 Z','#53684f');
+    shape(ctx,'M0 252 Q120 210 219 245 Q321 212 600 239 V300 H0 Z','#334c3c');}
+    // Caller in profile, hand cups around open mouth; broadening echo arcs follow gorge.
+    shape(ctx,'M90 258 Q106 210 147 195 L193 193 Q235 210 245 258 Z','#aab49a','#d8c8a9',2);
+    shape(ctx,'M145 187 L143 208 Q169 224 186 209 L191 176','#c39a71',ink,2);
+    shape(ctx,'M130 128 Q122 86 160 67 Q201 49 227 78 L226 115 L245 131 L233 142 L230 151 L241 160 L231 166 L226 181 Q206 194 188 177 L170 191 Q145 173 130 128 Z',skin,'#d9bf9d',2.2);
+    shape(ctx,'M130 138 Q111 109 127 79 Q154 44 194 53 Q231 56 231 82 L218 93 Q190 84 177 127 Q150 151 132 142 Z','#48533e','#ad9e7b',2);
+    ellipse(ctx,220,116,3,3,ink);
+    shape(ctx,'M231 150 Q247 157 230 164 Z','#4f3d31');
+    shape(ctx,'M160 221 Q192 204 222 169 L249 157 L253 169 Q235 191 208 218 L177 240 Z','#c2c6ab',ink,2);
+    shape(ctx,'M246 162 Q250 147 260 142 Q272 141 270 152 L261 164 Q266 168 258 176 L249 180 Z',skin,ink,1.6);
+    for (let k=0;k<4;k++){
+      const a=((t*.55+k*.25)%1),r=22+a*193,x=255+r*.35,y=154;
+      ctx.save();ctx.globalAlpha=.7*(1-a);shape(ctx,`M${x} ${y-r*.55} Q${x+r*.65} ${y} ${x} ${y+r*.55}`,null,'#e0c79b',2.2+a*1.8);ctx.restore();
+    }
+  }
+  function canonicalFineRain(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);shape(ctx,'M0 156 Q95 112 184 155 Q270 112 355 158 Q465 116 600 150 V300 H0 Z','#405749');
+    shape(ctx,'M0 202 Q140 176 300 204 T600 198 V300 H0 Z','#567a6d');
+    for(let i=0;i<12;i++){const x=(i*113+33)%560,y=209+i%5*16;shape(ctx,`M${x} ${y} q18 -3 42 0`,null,'#a9c3ad70',1.3);}}
+    // Foreground lotus leaves reveal scale: very small drops, not a thunderstorm.
+    shape(ctx,'M161 277 Q169 215 193 147 M343 287 Q340 216 351 167 M457 285 Q469 242 478 212',null,'#75976b',6);
+    function leaf(x,y,k){ctx.save();ctx.translate(x,y);ctx.scale(k,k);
+      shape(ctx,'M-86 1 Q-62 -48 0 -25 Q67 -49 91 -1 Q64 36 15 38 L0 4 L-17 38 Q-67 31 -86 1 Z','#8ba777','#c3ca96',1.7);
+      for(let j=0;j<7;j++)shape(ctx,`M0 4 L${-65+j*21} ${Math.abs(j-3)*-6-13}`,null,'#b8c698',1.2);
+      for(let j=0;j<6;j++){const a=(t*.45+j*.13)%1,xx=-56+j*20,yy=-10+8*Math.sin(j);
+      ellipse(ctx,xx,yy,2.5+a,1.8+a*.4,'#c8ded0');}
+      ctx.restore();
+    }
+    leaf(193,149,1.11);leaf(351,168,.83);leaf(478,211,.61);
+    for(let j=0;j<34;j++){const x=22+(j*137)%555,y=8+((j*57+t*42)%211);shape(ctx,`M${x} ${y} l-2 6`,null,'#c3d4c45c',1);}
+    for(let j=0;j<8;j++){const f=(j*.23+t*.65)%1,x=45+(j*91)%510,y=235+j%3*17;ctx.beginPath();ctx.ellipse(x,y,2+f*10,1+f*3,0,0,Math.PI*2);ctx.strokeStyle=`rgba(204,226,209,${(1-f)*.72})`;ctx.lineWidth=1.1;ctx.stroke();}
+  }
+
+  function variantLongHair(ctx,t,scenery=true) {
+    const p=settle(t,2.5),x=246+69*p,bob=1.1*Math.sin(t*5.8),lift=Math.cos(t*4.1)*2;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,x+17,259,90,7,'#121f1877');shape(ctx,'M56 254 Q260 239 530 255 M70 277 Q270 260 550 274',null,'#897c5a',1.5);}
+    ctx.save();ctx.translate(x,173+bob);
+    // Rear locks contrast against collar and shoulder; the split tips remain visible.
+    shape(ctx,`M-7 -105 Q-43 -111 -46 -71 Q-46 -34 -63 ${-2+lift} Q-47 -14 -37 -29 Q-39 -9 -50 9 Q-22 -5 -17 -35 Q-7 -11 -14 8 Q5 -9 4 -39 L13 -96 Z`,'#b6b7aa',ink,1.7);
+    walkingLeg(ctx,.16*Math.sin(t*5),.04,'#a99478');ctx.save();ctx.translate(-17,0);walkingLeg(ctx,-.15*Math.sin(t*5),.05,'#c4b599');ctx.restore();
+    shape(ctx,'M-23 -67 Q-9 -89 11 -67 Q30 -54 25 -22 L36 20 Q2 32 -28 19 L-35 -36 Z','#caba9d',ink,2);
+    shape(ctx,'M-29 -55 L13 -23 L-20 21 M-29 -12 Q-1 0 27 -4',null,'#8f7b5e',2);
+    shape(ctx,'M-28 -7 Q-2 4 27 0 L27 8 Q0 17 -29 7 Z','#9d7751',ink,1.5);
+    profileHead(ctx,19,-95,1.02,true);
+    shape(ctx,`M-7 -119 Q-31 -119 -35 -76 Q-46 -32 -58 ${3+lift} Q-40 -13 -31 -43 M-11 -116 Q-15 -70 -31 -20 M-1 -115 Q-4 -73 -15 -31`,null,'#f2e9d0',2.5);
+    // Hand and staff physically overlap. Plant the staff foot at ground level.
+    const handX=65+4*Math.sin(t*3),handY=-36,footX=80;
+    shape(ctx,`M${footX} ${82-bob} Q${handX+5} 20 ${handX} -45 Q${handX-3} -56 ${handX-15} -50`,null,'#a58352',8);
+    shape(ctx,`M3 -62 Q18 -53 31 -36 L${handX} -44 L${handX+2} -28 L28 -19 Q17 -19 -4 -44 Z`, '#e0cfaf',ink,2);
+    ellipse(ctx,handX,handY,8,8,skin);shape(ctx,`M${handX-3} -38 l8 2 m-9 3 l8 2`,null,'#9e7756',1.25);
+    ctx.restore();
+  }
+
+  function variantDroopingHair(ctx,t,scenery=true) {
+    const q=settle(t,2.5),w=7*Math.sin(t*3.2)*(1-q);
+    if(scenery){backdrop(ctx);ellipse(ctx,300,268,168,12,'#14221966');}
+    // Portrait of a luxuriant soft beard. Its combed locks fall in two distinct arcs.
+    shape(ctx,'M156 265 Q188 211 234 206 H365 Q411 216 451 265 Z','#b29a75',ink,2);
+    shape(ctx,'M220 214 L291 252 L381 211 M293 252 L293 265',null,'#d6bf96',3);
+    shape(ctx,'M279 173 L321 173 L330 211 Q300 233 270 211 Z',skin,ink,2);
+    shape(ctx,'M251 72 Q299 29 349 72 L363 111 Q371 111 367 129 Q365 145 353 144 Q346 180 300 199 Q257 186 247 144 Q232 149 232 129 Q232 113 244 111 Z',skin,ink,2);
+    shape(ctx,'M245 112 Q230 72 264 52 Q299 28 336 52 Q369 75 357 112 L337 86 Q309 83 300 69 Q287 86 262 91 Z','#514c41',ink,2);
+    shape(ctx,'M263 108 Q272 101 281 107 M319 107 Q331 101 338 109 M273 116 h8 M320 116 h8 M299 115 l-5 14 q4 4 9 0',null,'#4d3d31',2.5);
+    shape(ctx,'M290 145 Q300 149 310 145',null,'#815b4a',2);
+    const y=198+45*q;
+    // Two beard locks are joined to the cheeks; individual strands follow gravity.
+    shape(ctx,`M248 136 Q264 154 289 153 Q295 191 ${280+w} ${y+12} Q264 ${y+7} 255 ${y-2} Q242 188 248 136 Z`,'#685f50',ink,2);
+    shape(ctx,`M352 136 Q336 154 311 153 Q305 191 ${320-w} ${y+12} Q336 ${y+7} 345 ${y-2} Q358 188 352 136 Z`,'#716755',ink,2);
+    shape(ctx,`M286 152 Q300 141 314 152 Q324 160 313 178 Q300 190 287 178 Q277 162 286 152 Z`,'#5c5549',ink,1.8);
+    for(let i=0;i<5;i++){
+      shape(ctx,`M${251+i*8} ${151+i*2} Q${255+i*8} 185 ${264+i*4+w} ${y-3+i*2}`,null,'#c0ae88',1.8);
+      shape(ctx,`M${349-i*8} ${151+i*2} Q${345-i*8} 185 ${336-i*4-w} ${y-3+i*2}`,null,'#c0ae88',1.8);
+    }
+    // Fingers comb the trailing beard from cheek to end in a single downward motion.
+    const hx=357+1*q,hy=149+79*q;
+    shape(ctx,`M471 271 Q452 205 ${hx+19} ${hy+3} L${hx+14} ${hy-20} Q466 216 498 265 Z`,'#c9b697',ink,2);
+    shape(ctx,`M${hx+19} ${hy+2} Q${hx+9} ${hy+10} ${hx-1} ${hy-3} L${hx-22} ${hy-12} Q${hx-29} ${hy-19} ${hx-21} ${hy-20} L${hx-7} ${hy-17} Q${hx+4} ${hy-24} ${hx+20} ${hy-18} Z`,skin,ink,1.8);
+    shape(ctx,`M${hx-14} ${hy-13} l12 5 m-11 2 l12 5`,null,'#a57b58',1.3);
+  }
+
+  function variantEyeInspect(ctx,t,scenery=true) {
+    const q=settle(t,2.55);
+    if(scenery){backdrop(ctx,true);shape(ctx,'M67 260 Q294 237 551 258',null,'#9b8966',2);ellipse(ctx,311,250,181,15,'#151e1877');}
+    // A viewer bends to inspect a seedling; the gaze and hand converge on the leaves.
+    ctx.save();ctx.translate(217+24*q,153+13*q);
+    shape(ctx,'M-102 94 Q-74 21 -53 -5 L2 -15 Q19 -13 39 18 L37 62 L-16 99 Z','#bcad90',ink,2);
+    shape(ctx,'M-74 42 Q-41 43 -18 79 L-36 101 H-92',null,'#8f785c',2);
+    shape(ctx,'M-72 95 L-87 110 L-25 110 L-21 97 M-35 98 L-35 112 H13 Q23 108 9 101 Z','#a88a63',ink,1.8);
+    ctx.save();ctx.rotate(.11+.2*q);profileHead(ctx,32,-51,1.55);ctx.restore();
+    // Sleeve and hand reach just below the leaf instead of covering the plant.
+    const hx=97+42*q,hy=55-20*q;
+    shape(ctx,`M12 -4 Q35 -1 52 14 L${hx+3} ${hy-8} L${hx-5} ${hy+11} L43 35 Q14 15 2 6 Z`,'#e0cfaf',ink,2);
+    shape(ctx,`M${hx} ${hy-7} Q${hx+13} ${hy-11} ${hx+20} ${hy-5} L${hx+15} ${hy} L${hx+4} ${hy+5} L${hx-6} ${hy+8} Z`,skin,ink,1.5);
+    ctx.restore();
+    shape(ctx,'M388 256 Q433 243 467 264 Q447 279 383 272 Z','#766449','#bba47d',1.5);
+    const tips=6*Math.sin(t*2)*(1-q);
+    shape(ctx,`M424 258 Q421 215 430 167 M426 224 Q404 200 ${389+tips} 193 M426 206 Q452 185 469 179 M427 181 Q422 156 420 142`,null,'#a2b690',3.8);
+    shape(ctx,`M426 223 Q395 217 ${389+tips} 193 Q411 192 426 223 M426 207 Q443 181 469 179 Q459 202 426 207 M427 183 Q410 166 420 142 Q434 157 427 183 Z`,'#8da37e','#b2c29b',1.5);
+    // Eye detail remains anchored to the face as an expanded educational inset.
+    shape(ctx,'M310 99 L364 63',null,'#a89573',1.4);if(scenery)ellipse(ctx,409,59,58,32,'#394d40');
+    shape(ctx,'M364 60 Q409 25 454 60 Q409 89 364 60 Z',bone,copper,2);ellipse(ctx,416,59,16,19,'#947454');ellipse(ctx,420,59,8,10,ink);ellipse(ctx,415,54,3.4,3.4,bone);
+  }
+
+  function variantGirdle(ctx,t,scenery=true) {
+    const q=settle(t,2.3),pull=settle(t,1.2),hx=334+30*pull,hy=154+15*pull;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,305,273,146,9,'#14231a77');}
+    // The generous waist sash is part of the dressed body, with woven border and two hanging ends.
+    shape(ctx,'M248 75 Q265 61 285 57 H321 Q345 62 360 77 L390 261 Q333 281 211 261 Z','#c7b99b',ink,2.5);
+    shape(ctx,'M273 65 L332 112 L278 145 L255 264 M332 112 L351 261',null,'#83735b',2.5);
+    shape(ctx,'M213 263 Q305 276 390 262',null,'#e8d5ac',3);
+    profileHead(ctx,300,41,.75);
+    shape(ctx,'M229 149 Q304 160 372 149 L376 173 Q304 185 225 172 Z','#a76a4c','#e9b98c',2);
+    shape(ctx,'M230 155 Q300 167 373 155 M229 166 Q302 179 374 166',null,'#e5b989',1.9);
+    shape(ctx,`M305 168 Q332 164 347 176 L${338+52*(1-q)} ${196+63*q} Q${324+51*(1-q)} ${205+63*q} ${305+53*(1-q)} ${193+64*q} L305 181 Z`,'#a96f51','#e9b98c',2);
+    shape(ctx,`M302 169 Q285 177 275 195 L${268-35*(1-q)} ${249+7*q} L${289-35*(1-q)} ${256+8*q} L309 181 Z`,'#bf8a61','#e9b98c',2);
+    shape(ctx,`M${320+51*(1-q)} ${198+62*q} L${333+51*(1-q)} ${199+61*q} M${272-35*(1-q)} ${243+7*q} l17 7`,null,'#f0cfa1',2);
+    shape(ctx,'M289 163 Q304 155 318 165 L321 177 Q302 186 288 177 Z','#d0a277','#8d563e',2);
+    // Sleeves and visible fingers hold opposite ends, pulling the sash taut.
+    shape(ctx,`M245 79 Q213 88 188 133 Q182 145 199 156 L270 181 L277 161 Q244 146 222 132 L257 100 Z`,'#dbceb2',ink,2);
+    shape(ctx,'M266 160 Q275 156 287 162 L300 165 L297 176 L283 180 L268 176 Z',skin,ink,1.6);
+    shape(ctx,`M353 78 Q390 90 419 126 Q429 144 416 157 L${hx+9} ${hy+9} L${hx-1} ${hy-6} Q391 138 370 126 L342 100 Z`,'#dfd0ae',ink,2);
+    ellipse(ctx,hx,hy,12,8,skin);shape(ctx,`M${hx-4} ${hy-4} l10 3 m-10 2 l10 3`,null,'#9f7554',1.4);
+  }
+
+  function variantMourning(ctx,t,scenery=true) {
+    const bow=settle(t,2.2),breath=Math.sin(t*3.5)*1.4;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,299,260,196,9,'#16251a77');shape(ctx,'M149 62 H455 L479 82 H125 Z','#6a6b56','#a89873',1.4);shape(ctx,'M157 80 V245 M448 80 V245',null,'#87795f',6);}
+    // Covered memorial bier and hanging cloth; no remains are shown.
+    shape(ctx,'M226 171 L237 128 H367 L379 172 Z','#a38f71',ink,2.5);
+    shape(ctx,'M237 128 L255 113 H348 L367 128 Z','#d2c3a4','#b4a185',2);
+    shape(ctx,'M234 130 Q300 143 370 130 L379 181 Q300 191 226 181 Z','#cbbfa5',ink,2);
+    shape(ctx,'M242 140 Q300 153 361 141 M274 146 L272 176 M337 147 L339 179',null,'#f0dfb9',2.1);
+    shape(ctx,'M210 181 H396 L406 194 H201 Z','#8b7251','#c5ad85',2);
+    shape(ctx,'M216 194 H229 L224 244 H211 Z M377 194 H390 L394 244 H381 Z','#886d4e',ink,2);
+    // Two separated mourning figures bow gently, covering their lowered faces with bare sleeves.
+    function mourner(x,flip){
+      ctx.save();ctx.translate(x,234);ctx.scale(flip,1);
+      shape(ctx,'M-44 1 Q-31 -28 -9 -32 Q16 -30 28 -4 L51 18 Q8 31 -52 16 Z','#beb195',ink,2);
+      shape(ctx,'M-21 13 L12 14 L18 23 H-34 Z','#a18d70',ink,1.4);
+      ctx.save();ctx.rotate(.14+bow*.44);ctx.translate(0,-52+breath);
+      shape(ctx,'M-30 -26 Q-10 -43 13 -23 Q35 -8 34 32 L-34 36 Q-25 2 -30 -26 Z','#d3c8ae',ink,2);
+      profileHead(ctx,16,-49,.93);shape(ctx,'M-7 -80 Q16 -90 35 -71 L39 -65 Q13 -74 -7 -69 Z','#e1d5be',ink,1.4);
+      shape(ctx,'M3 -24 Q18 -24 29 -35 L38 -49 L47 -43 Q39 -11 10 -4 Z','#ded1b9',ink,2);
+      ellipse(ctx,43,-46,7,6.5,skin);shape(ctx,'M44 -43 l-7 3',null,'#94684c',1.3);
+      shape(ctx,'M14 -39 Q28 -18 37 -16',null,'#9a8a70',2);
+      ctx.restore();ctx.restore();
+    }
+    mourner(127,1);mourner(475,-1);
+  }
+  function variantOfficialHolding(ctx,t,scenery=true) {
+    const q=settle(t,2.4),hy=179-49*q;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,300,268,106,8,'#15251e77');shape(ctx,'M74 247 H146 M454 247 H526 M83 253 V263 M516 253 V263',null,'#9b8b6a',3);}
+    // An official rises the wood tablet in two hands as a concrete example of 執事.
+    shape(ctx,'M236 79 Q269 62 284 64 H318 Q346 65 367 79 L387 264 Q306 282 214 263 Z','#a7ad92',ink,2.5);
+    shape(ctx,'M268 69 L326 119 L275 154 L269 259 M326 119 L352 261',null,'#798568',2.5);
+    shape(ctx,'M221 164 Q303 180 373 164 L377 179 Q301 195 218 178 Z','#b18a63','#dfb88b',1.8);
+    profileHead(ctx,300,44,.87);shape(ctx,'M280 16 Q300 -3 318 18 L320 30 Q298 25 281 29 Z','#514f40','#ae9d7b',2);
+    // The straight rectangular writing tablet has visible vertical grain, not a detached sign.
+    shape(ctx,`M285 ${hy-60} Q300 ${hy-65} 315 ${hy-60} L316 ${hy+33} Q301 ${hy+37} 284 ${hy+33} Z`,'#c7a77b','#eadaad',2);
+    shape(ctx,`M290 ${hy-51} L290 ${hy+28} M309 ${hy-51} L307 ${hy+28}`,null,'#98754c',1.3);
+    for(let i=0;i<5;i++)shape(ctx,`M297 ${hy-45+i*13} l7 1 m-6 3 l4 0`,null,'#6c5a3c',1.8);
+    shape(ctx,`M239 86 Q217 98 202 ${hy+5} Q202 ${hy+19} 220 ${hy+26} L283 ${hy+19} L283 ${hy-3} L240 ${hy+1} L260 101 Z`,'#c2c3a7',ink,2);
+    shape(ctx,`M363 87 Q385 104 398 ${hy+5} Q399 ${hy+19} 381 ${hy+26} L316 ${hy+19} L317 ${hy-3} L360 ${hy+1} L343 101 Z`,'#c2c3a7',ink,2);
+    shape(ctx,`M280 ${hy-3} Q288 ${hy-8} 297 ${hy-1} L298 ${hy+15} Q290 ${hy+23} 280 ${hy+19} Z M319 ${hy-3} Q311 ${hy-8} 303 ${hy-1} L302 ${hy+15} Q309 ${hy+23} 319 ${hy+19} Z`,skin,ink,1.8);
+    shape(ctx,`M288 ${hy} l6 4 m-7 1 l6 4 m14 -9 l-5 4 m6 1 l-6 4`,null,'#99704e',1.4);
+  }
+
+  function variantOpeningDoor(ctx,t,scenery=true) {
+    const q=settle(Math.max(0,t-.35),2.2),edge=428-129*q,handleX=edge-22,handleY=169+9*q;
+    if(scenery){backdrop(ctx);shape(ctx,'M53 264 H544 M83 278 H514',null,'#8d7c5c',2.1);ellipse(ctx,307,255,205,10,'#101c1477');}
+    // The doorway is seen close from inside, with a side-hinged wooden leaf opening to a sunlit courtyard.
+    shape(ctx,'M205 51 H445 V256 H205 Z','#434a37','#a69a76',2);
+    if(scenery){
+      shape(ctx,`M223 68 H428 V240 H223 Z`,'#cab98c');
+      shape(ctx,`M223 68 H428 V168 Q372 151 333 170 Q270 149 223 171 Z`,'#b4b899');
+      shape(ctx,'M224 168 Q321 131 429 166 L429 240 H224 Z','#a1a184');
+      shape(ctx,'M315 165 L362 133 L412 165 Z','#777d63','#ac9b77',1.6);
+      shape(ctx,'M328 165 H401 V213 H328 Z','#c2ac80','#a18c63',1.5);
+      shape(ctx,'M351 213 V182 H379 V213', '#6d7660','#8c7955',1.8);
+      shape(ctx,'M224 229 Q314 211 428 221',null,'#eee0a4',3);
+    }
+    shape(ctx,'M188 36 H462 V56 H188 Z M190 56 H210 V260 H190 Z M441 56 H459 V260 H441 Z','#ab9068',ink,2.3);
+    shape(ctx,'M196 64 V248 M451 66 V248 M197 43 H453',null,'#e0c79a',3);
+    shape(ctx,`M213 66 L${edge} ${71+21*q} L${edge} ${239-5*q} L213 244 Z`,'#956b46','#d4af7d',2.7);
+    for(let j=1;j<=5;j++){let x=213+(edge-213)*j/6,y=66+(5+21*q)*j/6;shape(ctx,`M${x} ${y} L${x} ${244-(5+5*q)*j/6}`,null,'#d2a775',1.6);}
+    shape(ctx,`M220 116 L${edge-4} ${123+15*q} L${edge-4} ${138+15*q} L220 132 Z M220 202 L${edge-4} ${200-2*q} L${edge-4} ${215-2*q} L220 216 Z`,'#b38c5b',ink,2);
+    shape(ctx,'M213 107 h15 M213 207 h15',null,'#5b513f',5.5);
+    ellipse(ctx,handleX,handleY,8,12,'#b9a679');shape(ctx,`M${handleX-4} ${handleY-8} q11 -6 11 7 q-2 10 -9 8`,null,'#6d573e',3);
+    // Long sleeve and palm track the actual moving handle.
+    shape(ctx,`M555 229 Q504 208 ${handleX+23} ${handleY-8} L${handleX+20} ${handleY+15} Q495 256 568 272 Z`,'#c8b99b',ink,2);
+    shape(ctx,`M${handleX+26} ${handleY-8} Q${handleX+11} ${handleY-15} ${handleX-4} ${handleY-7} L${handleX-9} ${handleY+2} Q${handleX-7} ${handleY+8} ${handleX} ${handleY+7} L${handleX+8} ${handleY+3} Q${handleX+8} ${handleY+13} ${handleX+22} ${handleY+15} Z`,skin,ink,1.7);
+    shape(ctx,`M${handleX-4} ${handleY-3} l9 -2 m-8 7 l8 -2`,null,'#946d4c',1.4);
+  }
+
+  function sealextraPageHead(ctx,t,scenery=true) {
+    const q=settle(t,2.5),angle=.06+.99*q;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,299,257,128,9,'#12201877');shape(ctx,'M152 249 L450 249 L473 260 H127 Z','#746a50','#b5a17a',1.8);}
+    // Bent legs stay on the mat while the torso and enlarged head bow forward.
+    shape(ctx,'M209 204 Q188 233 218 247 Q266 260 318 249 L355 241 Q369 232 355 226 L283 211 Z','#968368',ink,2.2);
+    shape(ctx,'M220 247 L201 249 L187 256 H257 L263 249 M329 237 Q352 234 371 247 L371 253 H313 L300 245 Z','#c1aa85',ink,1.8);
+    ctx.save();ctx.translate(263,199-3*q);ctx.rotate(angle);
+    shape(ctx,'M-49 -39 Q-36 -91 -7 -92 Q26 -87 44 -32 L49 21 Q23 46 -39 30 L-50 4 Z','#bfb397',ink,2.8);
+    shape(ctx,'M-38 -75 L20 -17 L-11 31 M-45 2 Q9 19 52 11',null,'#88765b',2.8);
+    profileHead(ctx,22,-112,1.57);
+    shape(ctx,'M-12 -160 Q-39 -152 -25 -108 Q-16 -93 -7 -105 M-11 -151 Q-1 -142 -20 -125 M5 -151 Q5 -141 -9 -126',null,'#7a8871',3);
+    ctx.restore();
+    const pt=(x,y)=>[263+x*Math.cos(angle)-y*Math.sin(angle),199-3*q+x*Math.sin(angle)+y*Math.cos(angle)];
+    const [sx,sy]=pt(25,-58),[hx,hy]=[340+49*q,178+64*q],elx=(sx+hx)/2-18,ely=(sy+hy)/2+30;
+    // Arms follow the descending upper body; the palms come to rest on the mat below the head.
+    ctx.save();ctx.lineCap='round';ctx.lineJoin='round';
+    let arm=`M${sx} ${sy} Q${elx} ${ely} ${hx-11} ${hy-2}`;
+    shape(ctx,arm,null,ink,24);shape(ctx,arm,null,'#dccaab',20);ctx.restore();
+    ellipse(ctx,hx,hy,12,6.7,skin);shape(ctx,`M${hx-5} ${hy+1} l12 -1 m-11 4 l10 -1`,null,'#987453',1.4);
+    const [cx,cy]=pt(22,-112);
+    if(scenery){ctx.strokeStyle='#e9bc8b88';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(cx,cy,67,51,angle,0,Math.PI*2);ctx.stroke();}
+  }
+  function sealextraSeven(ctx,t,scenery=true) {
+    const duration=.42,count=Math.min(7,Math.floor(t/duration)),p=Math.min(1,(t-count*duration)/duration),release=settle(Math.max(0,t-duration*7),.4);
+    if(scenery){backdrop(ctx);ellipse(ctx,285,239,216,21,'#141e1870');}
+    // Seven cowry counters are organised four above and three below so that counting is visible.
+    shape(ctx,'M125 92 Q296 77 434 96 L473 226 Q294 270 98 225 Z','#8a7454','#d6ba89',2.7);
+    shape(ctx,'M134 107 Q294 92 424 107 L448 217 Q294 247 123 217 Z','#a18d69','#e2c89e',2);
+    shape(ctx,'M140 165 Q293 157 433 169',null,'#d1bd95',2);
+    const positions=[[181,135],[251,135],[321,135],[391,135],[216,199],[286,199],[356,199]];
+    function shell(x,y,s=1){
+      ctx.save();ctx.translate(x,y);ctx.rotate(-.11);ctx.scale(s,s);
+      ellipse(ctx,0,0,19,12,'#776340');ellipse(ctx,0,-2,18,11,'#e6d3ad');ellipse(ctx,0,-3,15,8,'#c7ad80');
+      shape(ctx,'M-13 -1 Q0 -7 13 -1 Q0 5 -13 -1 Z','#69553c');for(let n=0;n<6;n++)shape(ctx,`M${-10+n*4} -4 l1 4 m-1 2 l1 -4`,null,'#f1debf',1.2);
+      ctx.restore();
+    }
+    // Remaining counters stay in a pile; one travels visibly in the fingers to each empty position.
+    for(let i=count+1;i<7;i++)shell(485+(i-count-1)%2*23,225-Math.floor((i-count-1)/2)*15,.8);
+    for(let i=0;i<count;i++)shell(...positions[i]);
+    const target=positions[Math.min(count,6)],move=settle(p,1),mx=count===7?target[0]:485+(target[0]-485)*move,my=count===7?target[1]:225+(target[1]-225)*move-26*Math.sin(move*Math.PI);
+    if(count<7)shell(mx,my);
+    const hx=mx+13+release*61,hy=my-7-release*63;
+    shape(ctx,`M553 34 Q491 45 ${hx+15} ${hy-9} L${hx+19} ${hy+12} Q497 91 557 75 Z`,'#c7b597',ink,2);
+    shape(ctx,`M${hx+21} ${hy-9} Q${hx+4} ${hy-17} ${hx-9} ${hy-8} L${hx-15} ${hy+2} Q${hx-14} ${hy+9} ${hx-7} ${hy+6} L${hx+2} ${hy+1} Q${hx-2} ${hy+12} ${hx+11} ${hy+12} L${hx+22} ${hy+11} Z`,skin,ink,1.6);
+    shape(ctx,`M${hx-6} ${hy-7} l8 2 m-7 5 l8 2`,null,'#9d7653',1.3);
+  }
+
+
+  // Offering in an ancient ritual: two hands lower a bronze bowl of food
+  // to the altar, then withdraw. The glyph itself comes from the real facsimile.
+  function ritualRecommend(ctx,t,scenery=true){
+    const q=settle(Math.max(0,t-.25),2.0), release=settle(Math.max(0,t-2.35),.9);
+    const x=300, y=75+83*q;
+    if(scenery){
+      backdrop(ctx,true);
+      ellipse(ctx,300,263,210,13,'#101b1488');
+      shape(ctx,'M90 248 H510 M145 255 H454',null,'#9a876c',1.4);
+      // Two distant hall columns establish a ritual setting, not a modern table.
+      shape(ctx,'M81 37 V232 M519 37 V232 M73 35 H527',null,'#726d5090',12);
+      shape(ctx,'M93 48 Q300 26 507 48',null,'#b69b7066',2.4);
+    }
+
+    // Two kneeling officiants face the altar. Their raised near arms support
+    // the bowl; their other hands rest at their laps.
+    for(const dir of [-1,1]){
+      ctx.save();ctx.translate(300+dir*181,0);ctx.scale(-dir,1);
+      const lean=8*q;
+      ellipse(ctx,0,263,42,7,scenery?'#101b1488':'#17231e55');
+      shape(ctx,'M-22 191 Q-45 212 -35 242 L-6 258 H45 Q58 251 46 243 L13 232 L14 199 Z','#9c8d71',ink,2);
+      shape(ctx,'M-7 241 Q9 226 38 239 L47 248 Q48 257 36 257 H0 Z','#b4a587',ink,2);
+      shape(ctx,`M${-21+lean} 107 Q${lean} 102 ${17+lean} 124 L23 187 Q20 212 -13 214 L-35 192 L-35 141 Z`,'#c2c2a7',ink,2);
+      shape(ctx,`M${-16+lean} 111 L${7+lean} 145 L17 129 M-29 180 Q-4 184 22 177`,null,'#8d805f',3);
+      profileHead(ctx,lean,85,.87);
+      shape(ctx,'M-22 146 Q-35 176 -14 195 L8 204 L13 196 L-1 185 L-4 153 Z','#b1b194',ink,2);
+      ellipse(ctx,12,200,8,5,skin);
+      ctx.restore();
+    }
+    // Heavy wooden altar with perspective top and feet on the floor.
+    shape(ctx,'M200 166 L400 166 L435 195 L165 195 Z','#ba9868','#e8c798',2.5);
+    shape(ctx,'M165 195 H435 V215 H165 Z','#876340','#d9ae77',2.3);
+    shape(ctx,'M181 215 H207 L199 264 H185 Z M393 215 H419 L415 264 H401 Z','#91714b','#d1ad7d',2.4);
+    shape(ctx,'M207 234 H393 V242 H207 Z','#b19164','#d2ae7b',2);
+    shape(ctx,'M178 199 H422 M209 175 H392 M219 180 H397',null,'#eac99466',1.6);
+    // Footed bronze offering bowl. Its bottom meets the table at q=1.
+    if(scenery&&q>.7)ellipse(ctx,x,184,64*q,7,'#60492a55');
+    shape(ctx,`M${x-49} ${y+5} Q${x-42} ${y+30} ${x-15} ${y+32} L${x-16} ${y+37} H${x+16} L${x+15} ${y+32} Q${x+42} ${y+30} ${x+49} ${y+5} Z`,'#778e77','#c0b888',2.2);
+    ellipse(ctx,x,y+5,49,13,'#a9a781');
+    ellipse(ctx,x,y+5,40,9,'#574b38');
+    for(let i=0;i<11;i++){
+      const a=(i%6)*12-30,b=Math.floor(i/6)*8;
+      ellipse(ctx,x+a,y-1+b,8,5,['#dbbd82','#dfd09a','#c5a66f'][i%3]);
+    }
+    shape(ctx,`M${x-48} ${y+11} Q${x} ${y+32} ${x+48} ${y+11} M${x-18} ${y+36} H${x+18}`,null,'#ddd1a0',2.3);
+    for(let i=0;i<6;i++){const k=x-35+i*14;
+      shape(ctx,`M${k} ${y+15} l5 4 -5 4 -5 -4 Z`,null,'#567569',1.2);
+    }
+    // Hands support both sides while lowering. On release, they move outward,
+    // with clearly visible palms and fingers, revealing the bowl on the altar.
+    for(const dir of [-1,1]){
+      ctx.save();ctx.translate(x,y);ctx.scale(dir,1);
+      const hx=45+58*release,hy=18+43*release;
+      const elbowX=127+16*release,elbowY=137-y+18*release;
+      shape(ctx,`M168 ${132-y} Q${elbowX} ${elbowY} ${hx+15} ${hy+8}`,null,ink,35);
+      shape(ctx,`M168 ${132-y} Q${elbowX} ${elbowY} ${hx+15} ${hy+8}`,null,'#c2c2a7',31);
+      shape(ctx,`M${hx+25} ${hy+2} Q${hx+9} ${hy-4} ${hx+1} ${hy+2} L${hx-14} ${hy+8} Q${hx-17} ${hy+13} ${hx-6} ${hy+13} L${hx+12} ${hy+12} Q${hx+17} ${hy+19} ${hx+26} ${hy+11} Z`,skin,ink,1.5);
+      shape(ctx,`M${hx-7} ${hy+9} l10 -1 m-7 4 l9 -1`,null,'#a47b57',1.2);
+      ctx.restore();
+    }
+  }
+
+
+  // Two people dig cavities along different levels of an earth bank.
+  // The stepped slope and distinct bent postures echo the excavating sense.
+  function digEarthCaves(ctx,t,scenery=true){
+    const progress=settle(Math.max(0,t-.25),2.65);
+    if(scenery){backdrop(ctx,true);ellipse(ctx,325,265,231,9,'#101b1488');shape(ctx,'M38 265 H563',null,'#9a8666',2);}
+    const hill='M66 62 Q129 32 196 48 L218 62 L218 143 L325 143 L325 257 L66 257 Z';
+    shape(ctx,hill,'#95704c','#d0aa73',2.4);
+    shape(ctx,'M66 62 Q129 32 196 48 L218 62 V72 Q132 50 66 78 Z','#b7a16b','#d0b684',1.8);
+    shape(ctx,'M66 92 Q138 79 217 95 M66 124 Q142 117 218 127 M66 184 Q180 169 324 185 M66 227 Q195 212 324 222',null,'#6a523b',2);
+    shape(ctx,'M218 143 H325 V155 H218 Z M66 253 H325', '#ac895b','#d4b580',1.9);
+    // Each dark arch is recessed in the earth section and becomes wider as
+    // the workers remove a few clods, with dirt remaining visible at the rim.
+    const d1=19+13*progress,d2=27+21*progress;
+    shape(ctx,`M${218-d1} 140 V${108-9*progress} Q${218-d1} 91 218 91 L218 140 Z`,'#3e3529','#c1a071',2);
+    shape(ctx,`M${325-d2} 253 V${219-12*progress} Q${325-d2} 188 325 188 L325 253 Z`,'#3e3529','#c1a071',2);
+    for(let i=0;i<11;i++){
+      const x=78+(i*37)%128,y=81+(i*43)%161;
+      shape(ctx,`M${x} ${y} l6 -3 5 3 -8 3 Z`,'#b68f62');
+    }
+    function worker(x,floor,scale,offset){
+      ctx.save();ctx.translate(x,floor);ctx.scale(scale,scale);
+      const cycle=Math.sin((t+offset)*3.6),scoop=cycle*.5+.5;
+      // Knees and feet visibly rest on the terrace; body bends toward cavity.
+      shape(ctx,'M1 -33 Q14 -25 22 -12 L16 1 H-19 Q-27 -4 -16 -12 L-5 -21 L-15 -28 Z','#ab9071',ink,2);
+      shape(ctx,'M12 -21 Q34 -15 39 -2 H18 L6 -8 Z','#75684f',ink,2);
+      shape(ctx,'M-3 -66 Q-31 -80 -48 -56 L-31 -28 Q-9 -21 12 -36 L10 -52 Z','#babd9d',ink,2);
+      shape(ctx,'M-31 -62 L-8 -43 M-24 -29 Q-6 -35 9 -38',null,'#8b7857',2);
+      ctx.save();ctx.translate(-56,-66+3*scoop);ctx.scale(-1,1);ctx.rotate(-.23);profileHead(ctx,0,0,.72);ctx.restore();
+      const hx=-56-21*scoop,hy=-20-11*scoop;
+      // Both hands make contact with a short digging implement; working end
+      // enters the cave mouth on the outward movement.
+      shape(ctx,`M-32 -57 Q-35 -31 ${hx+6} ${hy-5} L${hx} ${hy}`,null,'#9d9f85',12);
+      shape(ctx,`M-21 -56 Q-27 -24 ${hx+21} ${hy+3}`,null,'#caccab',12);
+      shape(ctx,`M${hx+28} ${hy-7} L${hx-32} ${hy+16}`,null,'#ad8659',4.6);
+      ellipse(ctx,hx,hy,6.2,4.5,skin);ellipse(ctx,hx+20,hy-4,6,4.4,skin);
+      shape(ctx,`M${hx-31} ${hy+15} l-14 1 -4 8 19 -3 4 -5 Z`,'#c6ab78','#7c674a',1.5);
+      // Clods ride on the scoop before dropping back to the earth pile.
+      for(let i=0;i<3;i++){const ox=hx-37+i*5,oy=hy+14-i%2*3;
+        shape(ctx,`M${ox-3} ${oy} l4 -3 5 3 -6 3 Z`,'#ba9464','#8d6a45',.7);
+      }
+      ctx.restore();
+    }
+    // Upper and lower workers are at visibly different elevations.
+    worker(278,143,.83,.0);
+    worker(412,257,1.13,.6);
+    // Small growing piles of excavated soil remain on the platform.
+    shape(ctx,`M225 142 Q226 ${139-3*progress} 232 ${139-4*progress} Q239 ${132-4*progress} 244 ${139-2*progress} Q252 ${136-2*progress} 258 142 Z`,'#be9764','#80623f',1.3);
+    shape(ctx,`M336 257 Q340 ${251-6*progress} 347 ${253-6*progress} Q354 ${244-7*progress} 359 ${250-4*progress} Q371 ${248-4*progress} 380 257 Z`,'#b99060','#80623f',1.6);
+    shape(ctx,'M232 138 l3 -4 4 2 M345 251 l5 -4 4 3 M358 245 l5 3',null,'#d5b182',1.1);
+  }
+
+
+  // 叀 is interpreted as a spinning whorl gathering three strands of silk.
+  // This is the earlier form of 惠; the later witnessed forms add the heart.
+  function huiThreadWhorl(ctx,t,scenery=true){
+    const q=settle(t,2.8),rot=t*4.8,cx=294;
+    if(scenery){
+      backdrop(ctx,true);ellipse(ctx,302,264,218,10,'#101b1488');
+      shape(ctx,'M72 264 H536 M81 271 H500',null,'#a89575',1.6);
+    }
+    // Low wooden rack keeps the three hanks separated above the central whorl.
+    shape(ctx,'M150 32 H423 M164 36 V253 M410 36 V253 M145 254 H430',null,'#ba956b',9);
+    shape(ctx,'M147 32 H425 M165 43 V247 M411 44 V247',null,'#f0cfa0',1.9);
+    shape(ctx,'M146 250 H191 L195 262 H141 Z M392 250 H434 L439 262 H388 Z','#856745','#c9a776',2);
+    const colors=['#e9d7a9','#d8c2a0','#f0e0bd'];
+    for(let i=0;i<3;i++){
+      const x=222+i*72;
+      shape(ctx,`M${x} 35 V47`,null,'#ba956b',2.8);
+      ellipse(ctx,x,54,7,4,'#ad8960');
+      // Distinct looped skeins, not geometric spare wheels.
+      for(let j=0;j<5;j++){
+        const dx=(j-2)*3.3;
+        shape(ctx,`M${x+dx} 50 C${x-30+dx} 62 ${x-20+dx} 90 ${x+dx} 104 C${x+20+dx} 90 ${x+30+dx} 62 ${x+dx} 50 Z`,null,colors[i],1.75);
+      }
+      shape(ctx,`M${x-14} 77 H${x+14}`,null,'#b68f64',3);
+    }
+    // Axle and weighted face; rotating decorated face makes winding obvious.
+    shape(ctx,`M${cx-5} 118 H${cx+5} V243 L${cx} 253 L${cx-5} 243 Z`,'#ad8359','#e8c99a',1.8);
+    ellipse(ctx,cx,185,58,13,'#916e4d');
+    ellipse(ctx,cx,181,58,13,'#bc9a6d');
+    ellipse(ctx,cx,181,43,8,'#d9b98b');
+    for(let k=0;k<8;k++){const a=rot+k*Math.PI/4;
+      ellipse(ctx,cx+Math.cos(a)*48,181+Math.sin(a)*9,3.4,1.6,'#715938');
+    }
+    const convergence=137+12*q;
+    for(let i=0;i<3;i++){
+      const x=222+i*72,tw=3*Math.sin(t*4+i);
+      shape(ctx,`M${x} 104 C${x} 118 ${cx+(i-1)*22+tw} 129 ${cx+(i-1)*2.2} ${convergence}`,null,colors[i],2.2);
+      shape(ctx,`M${cx+(i-1)*2.2} ${convergence} Q${cx+5*Math.sin(rot+i)} 165 ${cx+(i-1)*3} 180`,null,colors[i],2.3);
+    }
+    for(let i=0;i<Math.floor(6+9*q);i++){const y=193+i*3.1;
+      shape(ctx,`M${cx-10} ${y} Q${cx+6*Math.sin(rot+i)} ${y-3} ${cx+10} ${y}`,null,colors[i%3],1.7);
+    }
+    // A kneeling spinner guides the joining threads and turns the axle with
+    // the other hand. Hands remain attached to the tools as the rack is still.
+    ctx.save();ctx.translate(442,0);ctx.scale(-1,1);
+    shape(ctx,'M8 198 Q-21 209 -25 243 L-2 260 H58 Q63 252 46 245 L20 234 L23 202 Z','#a18d70',ink,2);
+    shape(ctx,'M1 244 Q23 227 46 242 Q61 248 54 257 H7 Z','#beac8a',ink,2);
+    shape(ctx,'M-24 127 Q2 117 19 137 L32 197 Q18 220 -21 211 L-31 186 Z','#c4c6a6',ink,2);
+    shape(ctx,'M-19 131 L15 161 M-27 188 Q0 194 28 186',null,'#978465',3);
+    profileHead(ctx,9,102,.86);
+    ctx.restore();
+    const gx=cx+8,gy=convergence-2,tx=cx+12,ty=212+2*Math.sin(rot);
+    shape(ctx,`M419 144 Q403 163 384 165 Q353 159 ${gx+16} ${gy+6} L${gx} ${gy}`,null,ink,19);
+    shape(ctx,`M419 144 Q403 163 384 165 Q353 159 ${gx+16} ${gy+6} L${gx} ${gy}`,null,'#b5b79a',16);ellipse(ctx,gx,gy,6.2,4.8,skin);shape(ctx,`M${gx-2} ${gy-3} l-6 3 m6 2 l-6 2`,null,skin,2.3);
+    shape(ctx,`M431 157 Q422 201 394 218 Q364 228 ${tx+16} ${ty+5} L${tx} ${ty}`,null,ink,19);
+    shape(ctx,`M431 157 Q422 201 394 218 Q364 228 ${tx+16} ${ty+5} L${tx} ${ty}`,null,'#c0c2a3',16);
+    ellipse(ctx,tx,ty,7,5.4,skin);shape(ctx,`M${tx-6} ${ty-1} l-5 3 m5 2 l-6 2`,null,skin,2.5);
+  }
+
+  function more29NeckHigh(ctx,t,scenery=true){
+    let q=settle(t,2.6);
+    if(scenery){backdrop(ctx);ellipse(ctx,300,269,161,9,'#10191277');shape(ctx,'M68 260 Q170 217 285 251 T532 258',null,'#9d9671',1.3);}
+    // A close shoulder-and-head study, with a real neck between shoulders and jaw.
+    shape(ctx,'M113 294 Q135 236 170 207 Q205 179 254 179 L319 172 Q355 183 380 208 Q404 237 459 293 Z','#a8ac91','#d4c7a3',2);
+    shape(ctx,'M173 213 Q200 236 244 249 L300 298 M353 200 Q326 242 295 254',null,'#d7c49b',6);
+    shape(ctx,'M247 167 L236 211 Q279 254 318 211 L315 158 Z',skin,ink,2);
+    ctx.save();ctx.translate(282,164);ctx.rotate(-q*.47-.03);ctx.scale(2.2,2.2);profileHead(ctx,0,-25,1.0);ctx.restore();
+    // Neck contour, jaw shadow and sternomastoid stay attached through tilt.
+    shape(ctx,`M250 175 Q${258+q*12} ${190-q*13} 291 214 M312 173 Q${307+q*14} 191 303 215`,null,'#a17b59',2.3);
+    if(scenery){shape(ctx,'M80 182 H112 M82 189 H104',null,'#a5a18755',1.5);}
+  }
+  function more29Calendar(ctx,t,scenery=true){
+    const q=settle(t,2.85),selected=6,top=83;
+    if(scenery){backdrop(ctx);shape(ctx,'M56 54 Q296 44 544 54 L560 263 H40 Z','#71644b','#af9870',2);ellipse(ctx,305,261,255,8,'#0f17115e');}
+    // Ten distinct bamboo tally slips, seventh progressively illuminated.
+    for(let i=0;i<10;i++){const x=90+i*45,active=i===selected;
+      shape(ctx,`M${x} ${top} Q${x+15} 75 ${x+31} ${top} L${x+33} 248 Q${x+16} 255 ${x} 248 Z`,active?'#e6c383':'#b49c69','#e6d3a7',1.7);
+      shape(ctx,`M${x+3} 94 V237 M${x+28} 94 V237`,null,'#826a48',.9);
+      ellipse(ctx,x+15,100,3,3,'#776344');for(let j=0;j<=i%5;j++)shape(ctx,`M${x+8} ${130+j*11} h15`,null,'#6a5941',1.7);
+      if(i<=Math.min(selected,Math.floor(q*7))&&(!active||q>.74)){shape(ctx,`M${x+10} 219 l5 5 9 -13`,null,active?'#6d3e2e':'#786747',2.8);}
+    }
+    const x=90+45*Math.min(6,Math.floor(q*7))+15,y=203+21*Math.sin(q*3);
+    // Writer's hand and brush nib touch the corresponding slip.
+    shape(ctx,`M522 12 Q489 20 ${x+36} ${y-89} L${x+50} ${y-58} Q497 70 552 65 Z`,'#9aab94',ink,2);
+    shape(ctx,`M${x+45} ${y-84} Q${x+26} ${y-80} ${x+16} ${y-64} Q${x+6} ${y-47} ${x+20} ${y-46} L${x+43} ${y-61} Z`,skin,ink,2);
+    shape(ctx,`M${x+26} ${y-83} L${x-2} ${y-10}`,null,'#caa572',8);
+    shape(ctx,`M${x-5} ${y-13} Q${x-9} ${y+1} ${x-2} ${y+6} Q${x+3} ${y-4} ${x+5} ${y-11} Z`,'#3d4234',ink,1.5);
+    shape(ctx,'M76 112 H542 M76 237 H542',null,'#7c5c3d',2);
+  }
+  function more29BigTalk(ctx,t,scenery=true){
+    const q=settle(t,2.3),wave=Math.sin(t*4);
+    if(scenery){backdrop(ctx,true);ellipse(ctx,288,259,213,7,'#131d1377');shape(ctx,'M100 250 L488 250 520 265 H78 Z','#857656','#c9b28a',1.2);}
+    function sitting(x,flip,scale,color,voice){
+      ctx.save();ctx.translate(x,258);ctx.scale(flip*scale,scale);
+      shape(ctx,'M-34 -44 Q-37 -64 5 -68 L40 -42 Q66 -29 79 -14 Q74 -2 45 -3 L-29 -8 Q-45 -15 -34 -44 Z','#a38e6e',ink,2);
+      shape(ctx,'M1 -21 Q35 -33 45 -12 L75 -10 L76 -2 H12 Z','#6f644f',ink,1.8);
+      shape(ctx,'M-32 -126 Q-4 -143 28 -120 L40 -49 Q4 -32 -43 -56 L-45 -93 Z',color,ink,2);
+      shape(ctx,'M-30 -124 L5 -97 18 -127 M-37 -56 Q4 -42 31 -54',null,'#d8c49d',3);
+      ctx.save();ctx.translate(6,-161);ctx.rotate(voice?-q*.1:.06);profileHead(ctx,0,0,1.1);if(voice)ellipse(ctx,21,14,4+Math.abs(wave)*2,3.2,'#3a3025');ctx.restore();
+      let hx=voice?65+12*wave:46,hy=voice?-113-21*q-8*wave:-58;
+      shape(ctx,`M20 -117 Q40 -117 39 -85 Q43 ${hy+10} ${hx} ${hy} L${hx+5} ${hy+12} Q39 -65 20 -76 L10 -111 Z`,color,ink,2);
+      ellipse(ctx,hx+4,hy+2,8,6,skin);
+      shape(ctx,'M-32 -114 Q-47 -93 -26 -66 L12 -60 L15 -70 -12 -82 -13 -115 Z',color,ink,1.8);ellipse(ctx,14,-65,8,5,skin);
+      if(voice){for(let i=0;i<3;i++){let sx=42+i*14+q*4;shape(ctx,`M${sx} -157 q${7+i*3} 5 0 ${18+i*6}`,null,'#dfc49d',2.5);}}
+      ctx.restore();
+    }
+    sitting(185,1,1.02,'#a4ae96',true);sitting(430,-1,.94,'#c5af8b',false);
+  }
+  function more29LuoRiver(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);shape(ctx,'M0 158 L55 73 107 111 158 22 224 93 270 54 330 112 390 39 456 102 510 52 600 121 V300 H0Z','#475e4b');shape(ctx,'M0 190 L72 114 130 137 180 94 247 150 314 118 378 166 452 109 528 142 600 101 V300 H0Z','#64745a');shape(ctx,'M0 206 Q123 177 212 198 T407 197 Q535 157 600 184 V300 H0Z','#89916b');}
+    // A broad meandering river with connected tributary, stone banks and continuous ripples.
+    shape(ctx,'M303 67 Q274 102 300 123 Q350 150 266 172 Q175 195 248 222 Q313 249 188 300 H375 Q444 251 379 221 Q329 196 374 180 Q426 157 358 122 Q328 90 342 67 Z','#668e8a','#c5c8ab',2.2);
+    shape(ctx,'M430 94 Q465 113 417 137 Q380 156 371 165 L385 179 Q416 158 443 145 Q495 121 459 94 Z','#719797','#c4cbb0',1.5);
+    shape(ctx,'M303 67 Q277 101 301 122 Q347 148 266 171 Q176 196 248 222 Q310 250 190 300 M342 67 Q329 91 359 123 Q425 157 373 179 Q329 196 380 222 Q444 251 375 300',null,'#ddd0a4',2.4);
+    for(let i=0;i<11;i++){let y=80+(i*23+t*22)%206,x=320+22*Math.sin(y*.052),width=13+(y-80)*.17;
+      if(y>179)x=300+38*Math.sin(y*.06);shape(ctx,`M${x-width} ${y} q${width} 4 ${2*width} -1`,null,'#d9e6c4a0',1.6);}
+    for(let i=0;i<6;i++){let x=446-i*9,y=102+i*9;shape(ctx,`M${x-9} ${y} q9 3 18 1`,null,'#c9e1c6',1.2);}
+    if(scenery){for(let i=0;i<8;i++){let x=40+i*24,y=226+i%3*13;shape(ctx,`M${x} ${y} q-3 -24 -8 -33 m8 33 q3 -18 12 -31`,null,'#acb57d',3);}
+      for(let i=0;i<6;i++){let x=446+i*22,y=207+i%3*16;shape(ctx,`M${x} ${y} q-2 -22 -12 -31 m12 31 q5 -27 13 -35`,null,'#bac08c',2.3);}
+      for(let i=0;i<4;i++){let y=223+i*14;shape(ctx,`M28 ${y} Q97 ${y-13} 160 ${y}`,null,'#bbaf7d',1.7);}}
+  }
+  function more29Lead(ctx,t,scenery=true){
+    const q=settle(t,3.05),leadX=360+55*q,followX=206+55*q,ground=248,lift=6*Math.sin(t*5);
+    if(scenery){backdrop(ctx,true);shape(ctx,'M0 205 Q116 143 202 193 Q359 148 600 184 V300 H0 Z','#4f614c');shape(ctx,'M55 248 L148 235 248 252 338 230 448 250 560 238',null,'#baa57b',2);for(let j=0;j<7;j++)ellipse(ctx,130+j*66,260+j%2*4,6,3,'#a59c77');}
+    function walker(x,flip,faceBack,color,step){
+      ctx.save();ctx.translate(x,ground);
+      let s=Math.sin(t*5+step),leg=19*s;for(let j=0;j<2;j++){let dx=(j?leg:-leg),hy=-Math.max(0,(j?1:-1)*Math.cos(t*5+step))*9;shape(ctx,`M${j?9:-10} -76 Q${dx*.7} -39 ${dx} ${hy-4}`,null,ink,15);shape(ctx,`M${j?9:-10} -76 Q${dx*.7} -39 ${dx} ${hy-4}`,null,j?'#c9af85':'#a39a78',11);shape(ctx,`M${dx-4} ${hy-3} h14`,null,'#736048',7);}
+      shape(ctx,'M-28 -145 Q1 -155 28 -139 L35 -77 Q1 -61 -35 -76 Z',color,ink,2);
+      shape(ctx,'M-25 -142 L5 -120 17 -145 M-28 -83 Q0 -75 31 -84',null,'#d2bf92',3);
+      ctx.save();ctx.translate(0,-175);ctx.scale(faceBack?-1:1,1);profileHead(ctx,0,0,1);ctx.restore();
+      const other=flip*24;shape(ctx,`M${other} -135 q${flip*17} 15 ${flip*12} 41 l${flip*15} 18`,null,ink,15);shape(ctx,`M${other} -135 q${flip*17} 15 ${flip*12} 41 l${flip*15} 18`,null,color,12);ellipse(ctx,other+flip*27,-76,7,6,skin);
+      ctx.restore();
+    }
+    walker(leadX,1,true,'#bcae8b',0);walker(followX,-1,false,'#a3ae95',1.2);
+    const handX=(leadX+followX)/2,handY=ground-118+lift;
+    shape(ctx,`M${followX+18} ${ground-135} Q${followX+52} ${ground-128} ${handX} ${handY}`,null,ink,17);shape(ctx,`M${followX+18} ${ground-135} Q${followX+52} ${ground-128} ${handX} ${handY}`,null,'#a3ae95',13);
+    shape(ctx,`M${leadX-18} ${ground-135} Q${leadX-53} ${ground-128} ${handX} ${handY}`,null,ink,17);shape(ctx,`M${leadX-18} ${ground-135} Q${leadX-53} ${ground-128} ${handX} ${handY}`,null,'#bcae8b',13);
+    ellipse(ctx,handX-3,handY,10,6,skin);ellipse(ctx,handX+4,handY+2,8,6,'#c89973');
+    shape(ctx,`M${handX-3} ${handY-4} l9 5 m-5 2 l7 0`,null,'#8f6e50',1.5);
+  }
+  function more29Frontier(ctx,t,scenery=true){
+    const q=settle(t,3.15);
+    if(scenery){backdrop(ctx);shape(ctx,'M0 182 Q81 94 182 149 Q234 104 302 156 Q401 85 600 142 V300 H0Z','#4c624e');shape(ctx,'M0 209 Q94 159 179 194 T395 184 T600 169 V300 H0Z','#687858');}
+    // The distant walled town is separate from the granary beside its surrounding fields.
+    shape(ctx,'M58 99 H213 V161 H58Z','#9a896d','#c9b397',1.8);
+    for(let x=61;x<212;x+=26){shape(ctx,`M${x} 98 v-10 h17 v10`,null,'#c7ad83',5);}
+    shape(ctx,'M115 161 V132 Q135 104 156 132 V161 Z','#29382e','#bca27b',2);
+    for(let y=113;y<158;y+=14)shape(ctx,`M62 ${y} H114 M157 ${y} H211`,null,'#736a55',1.2);
+    shape(ctx,'M335 116 L471 116 485 235 H321 Z','#ba9b6f','#e0c597',2);shape(ctx,'M310 116 L400 58 498 116 L486 127 399 80 322 129 Z','#876e4b','#d0ae77',2.3);
+    for(let i=0;i<7;i++)shape(ctx,`M${341+i*19} 133 V213`,null,'#806a49',1.8);
+    shape(ctx,'M322 215 H485 V234 H322 Z M337 233 H349 V262 H337 Z M461 233 H473 V262 H461 Z','#806a4c','#ba9d70',2);
+    shape(ctx,'M382 148 H431 V203 H382 Z','#403c2e','#b29a73',2);shape(ctx,'M366 233 H441 L461 244 H350Z','#a28b64','#c6b08a',1.6);
+    if(scenery){for(let i=0;i<5;i++){let y=200+i*15;shape(ctx,`M22 ${y} Q117 ${y-24} 231 ${y} T321 ${y-14}`,null,'#b7a97a',1.6);for(let j=0;j<5;j++){let x=28+j*45;shape(ctx,`M${x} ${y} l-5 -12 m5 12 l6 -11`,null,'#c6bb82',1.2);}}}
+    let x=234+65*q,y=258;
+    ctx.save();ctx.translate(x,y);let step=Math.sin(t*5);shape(ctx,`M-8 -52 Q-13 -26 ${-18*step} 0 M5 -52 Q18 -24 ${18*step} 0`,null,'#c3ac89',9);
+    shape(ctx,'M-18 -103 Q5 -109 23 -95 L27 -56 Q1 -45 -25 -57 Z','#a1ab8f',ink,1.6);ctx.save();profileHead(ctx,0,-121,.75);ctx.restore();
+    // Woven basket with ears of grain held by both forearms.
+    shape(ctx,'M28 -92 H74 L67 -58 Q52 -49 36 -58 Z','#b89b65','#e2cca0',1.7);for(let i=0;i<5;i++)shape(ctx,`M${34+i*8} -93 l-4 -22 m4 22 l8 -26`,null,'#c7b878',2.2);
+    for(let i=0;i<4;i++)shape(ctx,`M34 ${-83+i*6} H69`,null,'#7b6947',1.2);shape(ctx,'M13 -100 Q29 -94 32 -77 L62 -73 M-17 -97 Q-21 -76 8 -65 L43 -64',null,'#c4b18e',9);ellipse(ctx,62,-73,6,5,skin);ellipse(ctx,43,-64,6,5,skin);ctx.restore();
+  }
+  function more29Stairs(ctx,t,scenery=true){
+    const q=settle(t,3.3),stepW=61,stepH=21,baseX=140,baseY=264;
+    if(scenery){backdrop(ctx);shape(ctx,'M0 239 Q113 167 224 216 Q348 120 600 176 V300 H0 Z','#4b604b');ellipse(ctx,301,269,231,9,'#141e135e');}
+    // Masonry stair treads and risers seen from the side, with a shallow perspective lip.
+    let d=`M${baseX} ${baseY}`;for(let i=0;i<5;i++)d+=` h${stepW} v${-stepH}`;d+=' h86 v105 Z';
+    shape(ctx,d,'#a4987a','#ded0a8',2);for(let i=0;i<5;i++){let x=baseX+i*stepW,y=baseY-i*stepH;shape(ctx,`M${x} ${y} l22 -10 h${stepW} l-22 10 Z`,'#c5b38f','#e5d0a6',1.5);shape(ctx,`M${x+stepW} ${y} v${-stepH}`,null,'#746b54',2);shape(ctx,`M${x+stepW-2} ${y+8} H${x+3}`,null,'#87785e',1);}
+    // Walking uphill, each foot moves from one tread to the next without passing through the steps.
+    let progress=q*3.95,i=Math.min(3,Math.floor(progress)),f=progress-i;
+    const rearX=baseX+stepW*i+21,rearY=baseY-i*stepH,frontX=rearX+stepW,frontY=rearY-stepH;
+    let bodyX=rearX+23+f*46,bodyY=rearY-66-f*stepH;
+    const footX=rearX+f*stepW,footY=rearY-f*stepH-14*Math.sin(f*Math.PI);
+    shape(ctx,`M${bodyX-8} ${bodyY} Q${bodyX-23} ${bodyY+35} ${footX} ${footY-4}`,null,ink,14);shape(ctx,`M${bodyX-8} ${bodyY} Q${bodyX-23} ${bodyY+35} ${footX} ${footY-4}`,null,'#a99b79',10);
+    shape(ctx,`M${bodyX+7} ${bodyY} Q${bodyX+24} ${bodyY+25} ${frontX} ${frontY-4}`,null,ink,15);shape(ctx,`M${bodyX+7} ${bodyY} Q${bodyX+24} ${bodyY+25} ${frontX} ${frontY-4}`,null,'#d3b38e',11);
+    shape(ctx,`M${footX-3} ${footY-3} h15 M${frontX-3} ${frontY-3} h15`,null,'#64513b',7);
+    ctx.save();ctx.translate(bodyX,bodyY);shape(ctx,'M-24 -55 Q4 -70 27 -50 L33 4 Q2 18 -32 1 Z','#9eac93',ink,2);
+    shape(ctx,'M-21 -56 L4 -34 17 -56 M-25 2 Q4 10 28 2',null,'#d8c39c',2.5);profileHead(ctx,0,-65,.67);
+    shape(ctx,'M19 -49 Q39 -42 31 -22 L49 -13',null,ink,14);shape(ctx,'M19 -49 Q39 -42 31 -22 L49 -13',null,'#a9b19a',10);ellipse(ctx,50,-13,6,5,skin);ctx.restore();
+  }
+
+  function more29Sprout(ctx,t,scenery=true){
+    const q=settle(t,3),tipY=198-124*q,tipX=300+32*q;
+    if(scenery){backdrop(ctx);shape(ctx,'M0 202 Q118 186 231 198 Q347 211 600 193 V300H0Z','#675d42');for(let i=0;i<12;i++){let x=33+i*47;ellipse(ctx,x,208+(i%4)*19,6,3,'#8d7b55');}}
+    // Split seed casing below ground, thread-like roots and a bending living shoot.
+    ellipse(ctx,284,224,25,14,'#b7a06a');shape(ctx,'M263 219 Q284 204 306 220 L285 229 Z','#d4bd7e','#ebd39e',1.8);
+    shape(ctx,'M280 232 Q271 256 246 273 M288 231 Q307 258 317 280 M273 248 l-11 5 -9 13 M301 252 l13 -5 8 7',null,'#c4ae81',2.8);
+    shape(ctx,`M283 219 Q258 194 288 ${190-44*q} Q${tipX+18} ${tipY+36} ${tipX} ${tipY}`,null,'#3c634a',13);
+    shape(ctx,`M283 219 Q258 194 288 ${190-44*q} Q${tipX+18} ${tipY+36} ${tipX} ${tipY}`,null,'#a9b97c',8);
+    ctx.save();ctx.translate(tipX,tipY);ctx.rotate(-.22*q);ctx.scale(.5+.5*q,.5+.5*q);
+    shape(ctx,'M0 10 Q-33 -9 -41 -35 Q-10 -45 4 -1 Z','#78996c','#b1c48a',1.5);shape(ctx,'M-1 5 Q7 -34 48 -44 Q42 -10 4 11 Z','#8ead72','#c6cc97',1.5);shape(ctx,'M0 8 l-29 -32 M0 8 l32 -32',null,'#d9dfa3',1.2);ctx.restore();
+    if(scenery){shape(ctx,'M55 199 Q143 192 241 199 M359 198 Q465 191 550 195',null,'#c1ac72',1.6);for(let i=0;i<4;i++)shape(ctx,`M${240+i*40} 204 l8 -8 15 4`,null,'#d3b884',2);}
+  }
+  function more29Coil(ctx,t,scenery=true){
+    const q=settle(t,2.8),cx=290,cy=187;
+    if(scenery){backdrop(ctx);shape(ctx,'M68 238 Q303 213 551 236',null,'#a99467',2);ellipse(ctx,cx,247,177,7,'#111a1266');}
+    // Loose fibre rope pulled into repeated curves; contact at both ends is maintained.
+    const a=42+q*34,x0=124,y0=143,x1=470-18*q,y1=132+q*20;
+    let rope=`M${x0} ${y0} C${152+q*31} ${138-25*q} ${160+q*25} ${148+62*q} 208 ${146+52*q} S${265+q*14} ${139-60*q} 316 ${140-20*q} S${355+q*20} ${146+84*q} 406 ${144+63*q} Q438 ${142+50*q} ${x1} ${y1}`;
+    shape(ctx,rope,null,'#6b563a',16);shape(ctx,rope,null,'#c9b17c',10);shape(ctx,rope,null,'#ebd5a1',2.2);
+    if(scenery)for(let i=0;i<7;i++)ellipse(ctx,206+i*27,239+Math.sin(i)*3,3,1.5,'#b39b67');
+    // Fingers grasp the ends instead of floating beside the cord.
+    shape(ctx,'M0 60 Q69 59 118 119 L130 146 106 157 Q55 122 0 110 Z','#a1ae92',ink,2);shape(ctx,'M114 122 Q130 119 140 133 L137 151 Q127 158 115 148 L104 137 Z',skin,ink,1.5);shape(ctx,'M120 135 l15 4 m-16 5 l12 4',null,'#936a4d',1.5);
+    shape(ctx,`M600 44 Q534 73 ${x1+15} ${y1-19} L${x1+24} ${y1+13} Q552 126 600 93 Z`,'#b2b9a0',ink,2);shape(ctx,`M${x1+20} ${y1-16} Q${x1+3} ${y1-23} ${x1-10} ${y1-5} Q${x1-16} ${y1+4} ${x1-3} ${y1+10} L${x1+14} ${y1+11} Z`,skin,ink,1.5);shape(ctx,`M${x1-3} ${y1-1} l13 3 m-12 4 l11 2`,null,'#936a4d',1.5);
+  }
+  function more29Snake(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);shape(ctx,'M0 202 Q173 149 312 195 T600 167 V300H0 Z','#50674b');for(let i=0;i<10;i++){let x=18+i*58,y=265-(i%3)*9;shape(ctx,`M${x} ${y} q-13 -28 -20 -41 m20 41 q3 -31 14 -54`,null,'#9eae70',3);}}
+    let q=settle(t,3.25),points=[];
+    // A continuous undulating body that naturally tightens into a resting spiral.
+    for(let i=0;i<45;i++){let u=i/44,a=(u*2.42+.25)*Math.PI*2,r=100-78*u;let x0=88+405*u,y0=192+45*Math.sin(u*Math.PI*3+t*2.0);let x1=300+r*Math.cos(a),y1=182+r*.72*Math.sin(a);points.push([x0*(1-q)+x1*q,y0*(1-q)+y1*q]);}
+    const p='M'+points.map(([x,y])=>x+' '+y).join(' L');shape(ctx,p,null,'#585a3b',18);shape(ctx,p,null,'#b9a46d',13);shape(ctx,p,null,'#d4c68d',3.5);
+    for(let i=4;i<points.length-4;i+=3){let [x,y]=points[i];ellipse(ctx,x,y,2.1,2.1,'#726d47');}
+    let [hx,hy]=points.at(-1),[px,py]=points.at(-3);
+    ctx.save();ctx.translate(hx,hy);ctx.rotate(Math.atan2(hy-py,hx-px));shape(ctx,'M-7 -9 Q8 -14 22 -7 L28 0 Q20 9 5 10 Q-7 7 -7 -9 Z','#c2af77',ink,1.5);ellipse(ctx,14,-5,2.1,2.1,ink);ellipse(ctx,14,5,2.1,2.1,ink);ctx.restore();
+  }
+  function more29AncestorRen(ctx,t,scenery=true){
+    const q=settle(t,2.65),x=247+44*q,y=111+45*q;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,305,266,199,8,'#10191566');shape(ctx,'M101 253 Q296 249 502 253',null,'#ad9e75',1.3);}
+    // Ancestral table and wood tablet; a ritual bowl is set down on it.
+    shape(ctx,'M181 210 H445 L461 228 H166Z','#c0a174','#ebd2a0',2);shape(ctx,'M171 228 H457 V244 H171Z M194 241 H207 V271 H194Z M424 241 H437 V271 H424Z','#876c4d','#c6ac78',1.7);
+    shape(ctx,'M347 111 H387 L389 209 H345 Z','#9a7e52','#d7bb83',2);shape(ctx,'M341 205 H394 V213 H341 Z','#826a4a','#c7a474',1.5);
+    shape(ctx,'M357 134 h19 m-10 2 v34 m-9 1 h19',null,'#e1ca99',2.2);
+    ctx.save();ctx.translate(x,y);
+    shape(ctx,'M-58 4 Q-59 47 -22 47 L22 47 Q59 47 58 4Z','#71938a','#d9cda8',2);ellipse(ctx,0,3,58,15,'#556c5c');ellipse(ctx,0,5,49,11,'#d6bd86');
+    for(let i=0;i<11;i++)ellipse(ctx,-39+i*8,4+3*Math.sin(i),4,2.8,'#ebd3a1');
+    shape(ctx,'M-20 46 L-22 55 H22 L20 46 Z','#65847b','#c0b99a',1.7);shape(ctx,'M-59 9 Q-79 7 -76 25 Q-72 35 -56 27 M59 9 Q79 7 76 25 Q72 35 56 27',null,'#a4b49a',6);ctx.restore();
+    if(q<.96){let hx=x-62,hy=y+19;shape(ctx,`M0 70 Q55 69 ${hx} ${hy-9} L${hx+10} ${hy+9} Q52 132 0 111Z`,'#a7b198',ink,2);ellipse(ctx,hx+2,hy,12,8,skin);}
+    else if(scenery&&t<2.85){let retreat=settle((t-1.7)*.7,1);let end=109-105*retreat;shape(ctx,`M0 85 Q53 86 ${end} 139 L${end+9} 151 Q62 127 0 116 Z`,'#a7b198',ink,2);if(end>16)ellipse(ctx,end+4,144,10,6,skin);}
+  }
+  function more29Platform(ctx,t,scenery=true){
+    const q=settle(t,2.85),x=303,y=38+75*q;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,300,264,189,8,'#121c1666');shape(ctx,'M78 263 H518',null,'#ae9d73',1.6);}
+    // Broad carved stand with an inset bed, braces, and planted feet.
+    shape(ctx,'M178 172 L423 172 450 194 H150Z','#c9aa73','#e5cda1',2.2);ellipse(ctx,302,176,116,17,'#826c4c');ellipse(ctx,302,176,86,13,'#b49b6b');
+    shape(ctx,'M154 194 H446 L434 210 H165Z M185 209 H209 L203 259 H174Z M393 209 H417 L429 259 H400Z','#8d6f4a','#caad78',2);
+    shape(ctx,'M197 218 L263 252 H341 L403 218 M211 213 H392',null,'#a38a5e',12);shape(ctx,'M182 258 H210 M394 258 H425',null,'#dfc398',3);
+    ctx.save();ctx.translate(x,y);
+    shape(ctx,'M-72 1 Q-79 39 -30 58 H30 Q79 39 72 1 Z','#bdb69a','#e9d7ae',2);ellipse(ctx,0,0,73,19,'#7a7f68');ellipse(ctx,0,1,61,12,'#b0b69a');shape(ctx,'M-24 56 H24 L30 62 H-30Z','#a6a78a','#e4d5aa',1.5);for(let j=0;j<4;j++)shape(ctx,`M-60 ${14+j*7} Q0 ${35+j*6} 60 ${14+j*7}`,null,'#d9d1ab',1.3);ctx.restore();
+    let hx=x+65,hy=y+12; if(q<.9){shape(ctx,`M589 13 Q515 29 ${hx+15} ${hy-14} L${hx+15} ${hy+13} Q506 88 599 62Z`,'#a2ad93',ink,2);ellipse(ctx,hx+5,hy,14,10,skin);}else if(scenery&&t<2.85){let w=settle((q-.9)*10,1);shape(ctx,`M600 38 Q548 53 ${hx+60+155*w} ${hy-12} L${hx+62+155*w} ${hy+14} Q549 88 600 73Z`,'#a2ad93',ink,2);if(hx+54+155*w<605)ellipse(ctx,hx+54+155*w,hy,10,7,skin);}
+  }
+  function more29WoodChisel(ctx,t,scenery=true){
+    let q=settle(t,2.8),pulse=Math.abs(Math.sin(t*3.9)),tipY=163+17*pulse;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,296,266,199,7,'#121b1366');}
+    shape(ctx,'M123 190 H472 L493 223 H101Z','#c4a36d','#e8d0a0',2);shape(ctx,'M103 223 H486 V245 H103 Z M126 244 H149 V270 H126 Z M440 244 H462 V270 H440Z','#856c47','#c1a06d',2);
+    shape(ctx,'M163 178 L412 178 428 207 H143Z','#b79868','#dac18a',1.7);shape(ctx,'M143 207 H428 V217 H143Z','#876b47','#cba675',1.4);
+    for(let i=0;i<4;i++)shape(ctx,`M${171+i*13} 188 Q290 ${181+i*4} ${402-i*4} 193`,null,'#8c7048',1.2);
+    shape(ctx,'M275 184 L302 182 318 198 289 200 Z','#67583e','#d7be8e',1.5);
+    ctx.save();ctx.translate(292,tipY);ctx.rotate(-.18);
+    shape(ctx,'M-7 -70 H7 V7 L0 18 -7 7 Z','#b1b9a6','#e8e0b9',1.7);shape(ctx,'M-13 -119 Q1 -128 13 -119 L12 -59 H-12 Z','#9d7951','#d5b485',1.5);ctx.restore();
+    const hx=282,hy=tipY-73;shape(ctx,`M104 36 Q155 23 ${hx-15} ${hy-15} L${hx+3} ${hy+15} Q166 84 92 80Z`,'#a0ad93',ink,2);shape(ctx,`M${hx-17} ${hy-12} Q${hx-2} ${hy-19} ${hx+13} ${hy-5} L${hx+9} ${hy+11} Q${hx-6} ${hy+19} ${hx-17} ${hy+5} Z`,skin,ink,1.7);shape(ctx,`M${hx-2} ${hy-7} h15 m-16 6 h13`,null,'#9d7353',1.2);
+    for(let i=0;i<6;i++){let x=300+(i-2)*12+Math.sin(i+t*5)*7,y=182-q*Math.sin(i+1)*12;shape(ctx,`M${x} ${y} l8 -4 4 5 Z`,'#ead1a0');}
+  }
+  function more29RecordDate(ctx,t,scenery=true){
+    const q=settle(t,3),stroke=3*Math.sin(t*4);
+    if(scenery){backdrop(ctx);shape(ctx,'M70 76 Q300 59 536 80 L555 258 H41 Z','#6f634b','#ad9871',2);}
+    // A clean bone facsimile with incised crack pattern, and adjacent date record.
+    shape(ctx,'M115 111 Q142 95 187 103 L238 118 Q273 154 261 218 Q235 248 173 245 Q123 232 101 192 Q92 145 115 111Z','#d6c39a','#eee0ba',2);shape(ctx,'M125 119 Q169 109 218 125 M111 190 Q143 222 199 232',null,'#b6a177',1.5);
+    shape(ctx,'M164 128 L161 216 M161 165 l-26 -16 m26 39 l39 -18 M213 151 l21 25 -22 28',null,'#7f6e51',2);ellipse(ctx,211,176,5,4,'#ae9770');
+    for(let i=0;i<3;i++){let x=304+i*53;shape(ctx,`M${x} 101 Q${x+18} 92 ${x+42} 101 V243 H${x}Z`,'#c2a775','#e3c99d',1.6);shape(ctx,`M${x+7} 111 V232 M${x+35} 111 V232`,null,'#937c58',1);}
+    // Abstract date tally; no invented ancient written characters.
+    shape(ctx,'M316 138 h18 M324 146 v23 M314 174 h20 M369 139 l12 13 -10 14',null,'#564b35',2.8);
+    let hx=391,hy=141+52*q,penx=373+stroke;
+    shape(ctx,`M600 21 Q517 32 ${hx+21} ${hy-63} L${hx+34} ${hy-34} Q505 86 600 70Z`,'#a4af95',ink,2);
+    shape(ctx,`M${hx+13} ${hy-55} Q${hx+1} ${hy-56} ${hx-10} ${hy-36} Q${hx-16} ${hy-21} ${hx-2} ${hy-26} L${hx+22} ${hy-39} Z`,skin,ink,1.8);
+    shape(ctx,`M${hx+1} ${hy-64} L${penx} ${hy-2}`,null,'#ba9865',7);shape(ctx,`M${penx-3} ${hy-5} q-4 10 2 14 l6 -13 Z`,'#3f4032',ink,1.1);
+    shape(ctx,`M371 183 l${12*q} ${4*q}`,null,'#544b36',2.5);
+  }
+  function more29Utter(ctx,t,scenery=true){
+    const q=settle(t,1.8),mouth=Math.abs(Math.sin(t*5))*.65+q*.35;
+    if(scenery){backdrop(ctx);shape(ctx,'M58 245 Q186 233 268 241',null,'#a58d6c',1.2);ellipse(ctx,210,276,100,7,'#101b1466');}
+    // Close side profile shows the actual opening lips/chin and a separate stream of voice.
+    shape(ctx,'M50 300 Q78 234 117 216 Q161 197 184 186 L239 190 Q266 218 282 277 L313 300Z','#a4ae95','#d4c39d',2);
+    shape(ctx,'M138 173 L130 230 Q175 249 205 222 L207 181 Z',skin,ink,2);
+    shape(ctx,`M112 87 Q109 38 158 24 Q213 19 239 66 L239 102 259 117 247 129 Q246 138 247 141 L232 145 L248 ${145+13*mouth} Q242 ${180+12*mouth} 215 188 Q178 194 155 169 L127 152 Z`,skin,ink,2);
+    shape(ctx,'M112 124 Q78 80 117 39 Q153 6 194 21 Q232 26 239 63 L214 58 Q186 77 158 86 L141 126 Z','#34473a',ink,2);
+    shape(ctx,`M221 100 h12 M143 107 Q128 100 128 117 Q132 131 143 122 M232 145 L248 ${145+13*mouth} L236 160 Z`,null,'#5c4532',2.2);
+    shape(ctx,`M232 145 L248 ${145+13*mouth} L238 158 Q228 155 232 145 Z`,'#53372b',ink,1.3);
+    for(let i=0;i<5;i++){let x=269+i*36+q*9,y=145+Math.sin(t*4-i)*6;shape(ctx,`M${x} ${y-12-i*3} q${12+i*2} 8 0 ${24+i*6}`,null,'#e6cc9f',2.6);}
+  }
+  function more29Meet(ctx,t,scenery=true){
+    const q=settle(t,3.1),x1=98+125*q,x2=500-125*q;
+    if(scenery){backdrop(ctx);shape(ctx,'M0 190 Q116 119 234 179 Q359 101 600 163 V300 H0Z','#4e644e');shape(ctx,'M0 256 Q140 216 300 245 Q450 213 600 254 V300H0Z','#958c65');shape(ctx,'M25 267 Q161 236 299 264 T579 268',null,'#ded0a0',2);}
+    function traveler(x,dir,color){
+      ctx.save();ctx.translate(x,260);ctx.scale(dir,1);
+      let s=Math.sin(t*5)*(1-q),dx=22*s;
+      for(let i=0;i<2;i++){let fx=i?dx:-dx,fy=-7*Math.max(0,(i?1:-1)*Math.cos(t*5)*(1-q));shape(ctx,`M${i?8:-8} -78 Q${fx*.7} -40 ${fx} ${fy-5}`,null,ink,14);shape(ctx,`M${i?8:-8} -78 Q${fx*.7} -40 ${fx} ${fy-5}`,null,i?'#c4ae88':'#9c9074',10);shape(ctx,`M${fx-3} ${fy-3} h16`,null,'#6f5d45',7);}
+      shape(ctx,'M-29 -143 Q-8 -159 26 -142 L35 -80 Q0 -64 -36 -80Z',color,ink,2);
+      shape(ctx,'M-26 -141 L3 -115 15 -144 M-31 -88 Q0 -76 30 -85',null,'#d8c5a0',2.7);profileHead(ctx,0,-174,.96);
+      shape(ctx,'M-33 -130 Q-67 -122 -61 -80 L-32 -76 L-26 -108Z','#907d5c','#d0bd8f',2);shape(ctx,'M-28 -130 L9 -87',null,'#dbc393',3);
+      let hy=-93-45*q,hx=45+17*q;shape(ctx,`M20 -135 Q42 -128 38 -103 L${hx} ${hy} `,null,ink,16);shape(ctx,`M20 -135 Q42 -128 38 -103 L${hx} ${hy}`,null,color,12);ellipse(ctx,hx,hy,8,7,skin);shape(ctx,`M${hx} ${hy} l8 -8 m-6 8 l9 -3`,null,skin,4);
+      ctx.restore();
+    }
+    traveler(x1,1,'#9fac93');traveler(x2,-1,'#c4b08a');
+  }
+
+  function more29Above(ctx,t,scenery=true){
+    const q=settle(t,3.2),x=117+188*q,y=214-107*q-45*Math.sin(Math.PI*q),flap=(1-q)*Math.sin(t*9);
+    if(scenery){backdrop(ctx);shape(ctx,'M0 218 Q114 125 200 181 Q321 112 410 167 T600 128V300H0Z','#4a5d48');shape(ctx,'M0 245 Q102 207 196 238 T412 221 Q521 174 600 222V300H0Z','#617354');}
+    // Strong branch is the physical reference line. A bird lands with feet gripping it.
+    shape(ctx,'M501 300 Q509 226 502 155 Q499 106 530 56 L558 47 Q535 120 546 191 L557 300 Z','#806745','#bfaa79',2);
+    shape(ctx,'M499 143 Q430 128 330 143 Q231 148 116 137 L123 151 Q217 166 330 159 Q428 153 509 164 Z','#9d8254','#d1b583',2.2);
+    shape(ctx,'M313 148 Q349 126 367 111 Q380 99 404 96 M217 148 Q183 123 158 119',null,'#a48c5e',7);
+    for(let j=0;j<5;j++){let xx=360+j*11,yy=105+j%2*8;ellipse(ctx,xx,yy,16,7,'#91a479');}
+    for(let j=0;j<3;j++)ellipse(ctx,151+j*15,117+j%2*5,14,6,'#a0b27c');
+    ctx.save();ctx.translate(x,y);
+    shape(ctx,'M-52 2 L-81 16 -55 21 -31 13 Z','#8b7551','#d6bb86',1.3);
+    ellipse(ctx,-7,2,40,27,'#c5ab79');shape(ctx,'M-39 -4 Q-13 -24 19 -9 Q13 8 -5 17 Q-26 15 -39 -4 Z','#9b855e','#e2c695',1.4);
+    ellipse(ctx,24,-17,18,20,'#cfb98c');shape(ctx,'M36 -19 L56 -13 38 -5 Z','#bb9362',ink,1.4);ellipse(ctx,31,-19,3,3,ink);
+    // Wing changes from wide flight to a folded feather group.
+    let a=31*(1-q),u=-flap*17;
+    shape(ctx,`M-19 -4 Q-48 ${-19-a+u} -73 ${-29-a+u} Q-61 ${13+u} -18 18 Q5 15 11 1 Z`,'#b49a6b','#e2cda2',1.6);
+    for(let j=0;j<4;j++)shape(ctx,`M${-48+j*9} ${-19-a+u+j*3} Q${-33+j*4} ${0+u} ${-17+j*4} 9`,null,'#8a7954',1.2);
+    let leg=9+q*16;
+    shape(ctx,`M-12 20 l-3 ${leg} m19 -22 l3 ${leg}`,null,'#c89d69',3);
+    if(q>.82){shape(ctx,`M-16 ${20+leg} q-3 8 5 8 m-5 -4 l-8 1 M7 ${18+leg} q2 8 10 6 m-8 -4 l-5 2`,null,'#c89d69',2.8);}
+    ctx.restore();
+    if(scenery&&q>.85)ellipse(ctx,x-3,146,42,3,'#433e2990');
+  }
+  function more29Below(ctx,t,scenery=true){
+    const q=settle(t,3.2),x=180+220*q,y=183+45*q,swim=Math.sin(t*5)*9;
+    if(scenery){backdrop(ctx);shape(ctx,'M0 120 Q110 113 201 122 T414 116 T600 120 V300 H0Z','#416965');shape(ctx,'M0 120 Q110 113 201 122 T414 116 T600 120',null,'#dce0b2',2.4);shape(ctx,'M0 92 Q126 23 225 82 Q335 19 455 70 Q526 40 600 75 V119H0Z','#526952');}
+    // The floating vessel makes the water surface an unmistakable horizontal reference.
+    shape(ctx,'M208 94 Q278 116 359 87 Q345 124 318 128 H236 Q212 117 208 94 Z','#b99a69','#e2c99b',2);
+    shape(ctx,'M217 99 Q275 120 349 95',null,'#7e6645',2);shape(ctx,'M274 101 V49',null,'#b49766',5);shape(ctx,'M274 49 L325 86 H277 Z','#c3ba94','#e8d6ae',1.8);
+    if(scenery){for(let i=0;i<6;i++){let xx=28+i*100;shape(ctx,`M${xx} ${128+Math.sin(i+t)*3} q35 7 70 1`,null,'#9dbcb0',1.5);}for(let j=0;j<7;j++){let xx=35+j*84,yy=277-(j%2)*6;shape(ctx,`M${xx} ${yy} Q${xx-20} ${yy-33} ${xx-8} ${yy-60} M${xx} ${yy} Q${xx+24} ${yy-27} ${xx+15} ${yy-43}`,null,'#7d9271',3.1);}}
+    // Fish body remains underwater even while the tail undulates.
+    ctx.save();ctx.translate(x,y);ctx.rotate(.08*q);
+    shape(ctx,`M-48 1 L${-86-swim} -36 Q-79 1 ${-85-swim} 34 L-48 14 Z`,'#a58d62','#d9c59b',2.1);
+    shape(ctx,'M-59 0 Q-29 -34 13 -31 Q42 -29 59 -2 Q40 27 2 28 Q-35 28 -59 0 Z','#c3ab7d','#e1d0ae',2.2);
+    shape(ctx,'M-24 -28 L-4 -49 22 -29 M-12 22 L15 43 28 21','#a89469','#dfc79d',1.5);
+    ellipse(ctx,38,-7,4,4,ink);shape(ctx,'M29 -22 Q20 1 29 20 M49 4 l11 -2',null,'#8a7757',1.7);
+    for(let i=0;i<4;i++){let xx=-33+i*15;shape(ctx,`M${xx} -12 q10 4 0 10 q10 4 0 10`,null,'#a08c62',1.7);}ctx.restore();
+    for(let i=0;i<4;i++){let xx=x+66+i*5,yy=y-12-(t*15+i*17)%47;ctx.beginPath();ctx.arc(xx,yy,3+i%2,0,Math.PI*2);ctx.strokeStyle='#b4d5cc';ctx.lineWidth=1.4;ctx.stroke();}
+  }
+
+  // Five separately drawn meanings. Original scene -> transparent subject transition.
+  function seal29Standing(ctx,t,scenery=true) {
+    const q=settle(t,2.8);
+    if(scenery){backdrop(ctx,true);shape(ctx,'M0 222 Q120 199 300 218 T600 218 V300 H0 Z','#64735a');shape(ctx,'M65 256 Q300 242 542 256',null,'#b8a47a',2);ellipse(ctx,300,266,204,10,'#17271b88');}
+    function stand(x,c,step){
+      ctx.save();ctx.translate(x,258);
+      const k=(1-q)*Math.sin(t*5+step)*12;
+      for(let j of [-1,1]){const foot=j*18+k*j;shape(ctx,`M${j*12} -83 Q${foot*.5} -46 ${foot} -9`,null,ink,18);shape(ctx,`M${j*12} -83 Q${foot*.5} -46 ${foot} -9`,null,'#bea27c',13);shape(ctx,`M${foot-j*5} -5 h${j*19}`,null,'#665c45',9);}
+      shape(ctx,'M-31 -150 Q0 -160 31 -150 L43 -81 Q0 -69 -43 -81 Z',c,ink,2.2);shape(ctx,'M-28 -148 L4 -117 18 -151 M-40 -89 Q0 -81 40 -89',null,'#e0c99b',3.2);shape(ctx,'M4 -117 V-83',null,'#82745a',1.2);
+      for(let j of [-1,1]){let end=j*(62+7*q);shape(ctx,`M${j*27} -144 Q${j*45} -128 ${end} -104`,null,ink,18);shape(ctx,`M${j*27} -144 Q${j*45} -128 ${end} -104`,null,c,13);ellipse(ctx,end,-102,7,8,skin);}
+      ellipse(ctx,0,-188,24,31,skin,ink,2);shape(ctx,'M-23 -190 Q-31 -218 -3 -223 Q28 -222 25 -193 Q14 -205 -2 -203 Q-14 -204 -23 -190 Z','#584c37',ink,2);ellipse(ctx,-8,-189,1.7,2.8,ink);ellipse(ctx,8,-189,1.7,2.8,ink);shape(ctx,'M-3 -174 Q1 -170 6 -174',null,'#8b6950',1.6);
+      ctx.restore();
+    }
+    stand(170+43*q,'#b4a27e',0);stand(430-43*q,'#9da68b',2.2);
+  }
+  function seal29EarthlyThird(ctx,t,scenery=true) {
+    const q=settle(t,3.0);
+    if(scenery){backdrop(ctx);shape(ctx,'M45 67 Q300 48 555 67 L558 262 H42 Z','#6d5e47','#c0a475',2);ellipse(ctx,300,264,246,8,'#11211988');}
+    const labels=['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
+    for(let i=0;i<labels.length;i++){let x=58+i*40,y=107-(i===2?q*43:0),active=i===2;
+      shape(ctx,`M${x} ${y} Q${x+19} ${y-5} ${x+34} ${y} l1 124 Q${x+17} ${y+129} ${x} ${y+123} Z`,active?'#e7c989':'#b7a173','#e5d9b3',1.5);
+      shape(ctx,`M${x+4} ${y+12} v101 M${x+30} ${y+12} v102`,null,'#8b734f',.8);
+      // Each slip carries a numbered tally as a visual counting cue even if an installed CJK font is unavailable.
+      ctx.font='22px serif';ctx.fillStyle='#4f4536';ctx.textAlign='center';ctx.fillText(labels[i],x+17,y+54);ellipse(ctx,x+17,y+12,2.8,3.0,'#67583f');
+      for(let j=0;j<=i;j++){let cx=x+9+(j%3)*8,cy=y+71+Math.floor(j/3)*10;shape(ctx,`M${cx} ${cy} v6`,null,active?'#493d2e':'#786447',active?2.6:1.7);}
+    }
+    shape(ctx,'M51 122 H134 M175 122 H540 M51 217 H134 M175 217 H540',null,'#866f48',2.5);
+    let x=155,y=110-43*q;shape(ctx,`M110 7 Q123 18 ${x+7} ${y-48} L${x-14} ${y-30} Q105 38 77 26 Z`,'#adb398',ink,2);
+    shape(ctx,`M${x+5} ${y-49} Q${x+20} ${y-36} ${x+6} ${y-11} L${x+2} ${y+5} Q${x-4} ${y+15} ${x-9} ${y+3} L${x-14} ${y-23} Q${x-19} ${y-36} ${x+5} ${y-49}Z`,skin,ink,2);
+  }
+  function seal29RitualSeat(ctx,t,scenery=true) {
+    const q=settle(t,2.5),y=225;
+    if(scenery){backdrop(ctx);shape(ctx,'M65 48 H535 L511 72 H88 Z','#6c654a','#ae9b6c',2);shape(ctx,'M115 72 V248 M487 72 V248',null,'#aa946d',13);shape(ctx,'M75 266 H525',null,'#b3a47b',2);ellipse(ctx,300,268,206,12,'#15231b88');}
+    // A low wooden stool and prepared offerings, seated proxy with feet grounded.
+    shape(ctx,'M170 211 L321 211 339 226 H151 Z','#b9a073',ink,2);shape(ctx,'M177 225 L172 264 H192 L202 225 M296 225 L305 264 H326 L318 225 Z','#8b7452',ink,2);
+    shape(ctx,'M351 202 H521 L531 218 H341 Z','#bc9e6f',ink,2);shape(ctx,'M357 218 V265 H372 V218 M508 218 V265 H522 V218', '#8b7250',ink,2);
+    ellipse(ctx,434,189,41,10,'#ccbd8f',ink,1.6);shape(ctx,'M394 188 Q398 207 434 206 Q469 207 473 188','#9a8b6c',ink,2);ellipse(ctx,434,185,32,8,'#d7c6a0');
+    let sy=209-(1-q)*18;
+    shape(ctx,`M215 ${sy-34} Q250 ${sy-36} 286 ${sy-4} Q313 ${sy+11} 301 237 L280 258 H273 Q261 251 274 237 L270 ${sy+15} L219 ${sy+4} Z`,'#ad9870',ink,2);
+    shape(ctx,'M218 237 Q231 241 254 254 L281 255 L281 263 H232 Q216 262 209 254 Z','#7e6a48',ink,2);
+    shape(ctx,`M224 ${sy-115} Q251 ${sy-125} 270 ${sy-110} L286 ${sy-34} Q264 ${sy-6} 215 ${sy-31} L207 ${sy-89} Z`,'#a8ad93',ink,2);
+    shape(ctx,`M225 ${sy-115} L253 ${sy-91} 266 ${sy-113} M218 ${sy-35} Q249 ${sy-24} 281 ${sy-36}`,null,'#d2c39f',3);
+    ctx.save();ctx.translate(246,sy-144);profileHead(ctx,0,0,1.05);ctx.restore();
+    shape(ctx,`M268 ${sy-100} Q295 ${sy-73} 299 ${sy-44} L286 ${sy-29}`,null,ink,18);shape(ctx,`M268 ${sy-100} Q295 ${sy-73} 299 ${sy-44} L286 ${sy-29}`,null,'#a8ad93',14);ellipse(ctx,286,sy-28,8,6,skin);
+  }
+  function seal29Birdnet(ctx,t,scenery=true) {
+    const q=settle(t,2.5),sway=Math.sin(t*2)*4;
+    if(scenery){backdrop(ctx,true);shape(ctx,'M0 222 Q114 196 255 224 T600 216 V300 H0 Z','#5c735a');shape(ctx,'M41 267 H560',null,'#9fa67a',2);for(let i=0;i<7;i++)shape(ctx,`M${50+i*73} 258 q-4 -18 -11 -27 m11 27 q4 -17 10 -24`,null,'#b8b283',2);}
+    // An empty hanging bird net. No catching mechanism or injury.
+    shape(ctx,'M102 261 L113 37 L125 37 L124 262 Z','#a38b61',ink,2);shape(ctx,'M476 262 L468 38 L481 38 L491 263 Z','#a38b61',ink,2);
+    shape(ctx,`M119 65 Q300 ${58+sway} 475 65 M121 227 Q300 ${236+sway} 479 227`,null,'#d1b580',4);
+    for(let i=0;i<=9;i++){const xx=124+i*38;shape(ctx,`M${xx} ${65+sway*Math.sin(i*.4)} Q${xx+3} 148 ${xx-2} ${227+sway*Math.sin(i*.4)}`,null,'#c6bb94',1.8);}
+    for(let i=0;i<=5;i++){let yy=65+i*32;shape(ctx,`M124 ${yy} Q299 ${yy+sway} 474 ${yy}`,null,'#c6bb94',1.9);}
+    let bx=186+q*117,by=171-24*Math.sin(q*Math.PI),wing=Math.sin(t*7)*29*(1-q);
+    ctx.save();ctx.translate(bx,by);
+    shape(ctx,'M-34 11 L-63 26 -51 5 -63 -10 -30 -4Z','#bbb19a',ink,2);ellipse(ctx,-1,0,35,21,'#d3c7a1',ink,2);
+    shape(ctx,`M-12 -7 Q${-19-6*q} ${-35+q*28-wing} ${-52+q*18} ${-48+q*44-wing} Q${-49+q*25} ${-12+q*24-wing*.4} -28 3 L9 12 Z`,'#c1b794',ink,2);
+    ellipse(ctx,30,-14,17,14,'#cabd97',ink,2);shape(ctx,'M45 -18 L65 -12 44 -8 Z','#b99b6c',ink,1.2);ellipse(ctx,34,-17,3,3,ink);
+    shape(ctx,'M-13 16 l-4 12 m23 -12 l4 12',null,'#b49d77',2);ctx.restore();
+    // The bird comes to rest at the middle of the soft mesh, its wing folded.
+    // A few foreground strands gently overlap the lower contour so the net reads
+    // as supporting it (rather than the bird appearing to fly through the mesh).
+    if(q>.68){ctx.save();ctx.globalAlpha=Math.min(1,(q-.68)/.26);shape(ctx,'M274 193 Q306 194 336 193 M311 164 Q309 181 311 193',null,'#9e8c69',2.3);ellipse(ctx,311,193,3,3,'#9e8c69');ctx.restore();}
+  }
+  function seal29Valley(ctx,t,scenery=true) {
+    if(scenery){backdrop(ctx);shape(ctx,'M0 131 L72 78 165 130 225 90 300 152 365 92 434 125 538 70 600 122 V300 H0 Z','#4e614e');}
+    // Two separate, flanking mountains visibly form a low passage between them.
+    shape(ctx,'M0 284 L0 151 61 123 114 60 165 98 199 156 244 199 278 257 276 300 H0 Z','#8e9170','#cdc19b',2);
+    shape(ctx,'M600 284 V145 L543 122 485 53 427 112 397 155 351 199 322 253 320 300 H600 Z','#7d8568','#c9bd99',2);
+    shape(ctx,'M14 270 L109 94 160 126 135 154 92 235 M122 75 L174 129 215 198 243 248 M585 260 L490 87 443 126 469 158 521 240 M482 71 L418 136 380 195 352 249',null,'#b9ae89',2.2);
+    shape(ctx,'M299 143 Q285 176 302 190 Q329 215 281 244 Q263 258 239 300 H366 Q386 274 344 249 Q315 227 336 206 Q348 186 313 143 Z','#80a3a0','#c4c6a2',2);
+    for(let i=0;i<7;i++){let y=151+(i*28+t*21)%148,x=304+Math.sin((y-143)*.041)*16,l=5+(y-143)*.16;shape(ctx,`M${x-l} ${y} q${l} 4 ${l*2} 1`,null,'#deead0aa',1.8);}
+    for(let i=0;i<8;i++){let x=45+i*26,y=258+i%3*7;shape(ctx,`M${x} ${y} q-3 -20 -12 -30 m12 30 q4 -16 10 -25`,null,'#b8ad82',2.4);}
+    for(let i=0;i<7;i++){let x=405+i*25,y=252+i%3*12;shape(ctx,`M${x} ${y} q-5 -21 -11 -30 m11 30 q4 -15 12 -23`,null,'#a9b185',2.5);}
+  }
+
   Object.assign(window.ANCIENT_MEANING_SCENES, {
+    "canonical-hidden-vessels": scene(canonicalHiddenVessels),
+    "canonical-resounding-valley": scene(canonicalResoundingValley),
+    "canonical-fine-rain": scene(canonicalFineRain),
+    "variant-discontinue": scene(variantDiscontinue),
+    "variant-yu-pipes": scene(variantYuPipes),
+    "variant-covenant": scene(variantCovenant),
+    "variant-westnest": scene(variantWestnest),
+    "variant-beside": scene(variantBeside),
+    "variant-pairbags": scene(variantPairbags),
+    "variant-migrate": scene(variantMigrate),
+    "sealextra-pagehead": scene(sealextraPageHead),
+    "sealextra-seven": scene(sealextraSeven),
+    "variant-openingdoor": scene(variantOpeningDoor),
+    "variant-mourning": scene(variantMourning),
+    "variant-officialholding": scene(variantOfficialHolding),
+    "variant-longhair": scene(variantLongHair),
+    "variant-droopinghair": scene(variantDroopingHair),
+    "variant-eyeinspect": scene(variantEyeInspect),
+    "variant-girdle": scene(variantGirdle),
+    "hui-thread-whorl": scene(huiThreadWhorl),
+    "dig-earth-caves": scene(digEarthCaves),
+    "ritual-recommend": scene(ritualRecommend),
+    "neck-high": scene(more29NeckHigh),
+    "stem-calendar": scene(more29Calendar),
+    "big-speaking": scene(more29BigTalk),
+    "luo-river": scene(more29LuoRiver),
+    "lead-by-hand": scene(more29Lead),
+    "frontier-village": scene(more29Frontier),
+    "stone-stairs": scene(more29Stairs),
+    "sprout-curve": scene(more29Sprout),
+    "coil-cord": scene(more29Coil),
+    "coiled-serpent": scene(more29Snake),
+    "stem-nine": scene(more29AncestorRen),
+    "platform-base": scene(more29Platform),
+    "wood-chisel": scene(more29WoodChisel),
+    "stem-cycle-end": scene(more29RecordDate),
+    "utter-word": scene(more29Utter),
+    "meet-traveler": scene(more29Meet),
+    "above-line": scene(more29Above),
+    "below-line": scene(more29Below),
+    "two-standing": scene(seal29Standing),
+    "earthly-third": scene(seal29EarthlyThird),
+    "ritual-seat": scene(seal29RitualSeat),
+    "open-birdnet": scene(seal29Birdnet),
+    "mountain-valley": scene(seal29Valley),
+    "variant-travel": scene(variantTravel),
+    "variant-firewood": scene(variantFirewood),
+    "variant-scatter": scene(variantScatter),
+    "variant-race": scene(variantRace),
+    "variant-wildgrass": scene(variantWildgrass),
+    "variant-stonecook": scene(variantStonecook),
+    "variant-brushox": scene(variantBrushox),
+    "variant-lord": scene(variantLord),
+    "variant-climb": scene(variantClimb),
+
     auspiciousBeast: scene(auspiciousBeast),
 
     handBump: scene(handBump),

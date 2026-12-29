@@ -1,0 +1,148 @@
+{
+  "records": {
+    "canonical-hidden-vessels-oracle": {
+      "character": "區",
+      "period": 0,
+      "witnessId": "oracle-45_E3D9",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%8D%80/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-hidden-vessels-oracle.svg",
+      "sha256": "6401253d889d331f63eac35640ca05199766308fe0d123b95bb205a7a6e2aed3",
+      "font": "archive/typography/oracle-19.woff2",
+      "slot": 1,
+      "fontSha256": "fd985b1a83a96c070c3f978639e84dca6b91d7ae9c19b40fd5a8f6c4059e41d6"
+    },
+    "canonical-hidden-vessels-bronze": {
+      "character": "區",
+      "period": 1,
+      "witnessId": "bronze-33_F553",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%8D%80/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-hidden-vessels-bronze.svg",
+      "sha256": "8ccfa7095dac36dd98a68ad5509c59e5a22a36ad3458673132ffea9c8467d21d",
+      "font": "archive/typography/bronze-21.woff2",
+      "slot": 0,
+      "fontSha256": "8ecca0c95b378c08984c3f9b147f29e77e9f94e7d0b67cad38e5ee66b8710892"
+    },
+    "canonical-hidden-vessels-seal": {
+      "character": "區",
+      "period": 2,
+      "witnessId": "seal-27_5340",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%8D%80/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-hidden-vessels-seal.svg",
+      "sha256": "aa3885b0377366b035c2a4ac9518b21f44ec2f6d4f47878d40e23db7fd48a26d",
+      "font": "archive/typography/seal-16.woff2",
+      "slot": 0,
+      "fontSha256": "ae74db187c9573a2e4be189a77d78d4696df2075f0bf20c1b4e22abbf9c0903d"
+    },
+    "canonical-hidden-vessels-clerical": {
+      "character": "區",
+      "period": 3,
+      "witnessId": "clerical-94_E09D",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%8D%80/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-hidden-vessels-clerical.svg",
+      "sha256": "b5f870f9feeb770c452b8417c774b4f6c9b6d950363eea4fb413c934b29b7058",
+      "font": "archive/typography/clerical-29.woff2",
+      "slot": 1,
+      "fontSha256": "e52f4a22baaa775935ce463c4daa8ae5503bc50090e7f9b0f5bff8b61c9461bb"
+    },
+    "canonical-resounding-valley-oracle": {
+      "character": "弘",
+      "period": 0,
+      "witnessId": "oracle-41_E646",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BC%98/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-resounding-valley-oracle.svg",
+      "sha256": "183a54c82d8b7be8736fded790fda20119d4be58251d2af365d8d68151a79026",
+      "font": "archive/typography/oracle-3.woff2",
+      "slot": 1,
+      "fontSha256": "855f053304b5c16ff2de6e39da983df8cf64eda95ef5a0d3aaa73f0676a38d64"
+    },
+    "canonical-resounding-valley-bronze": {
+      "character": "弘",
+      "period": 1,
+      "witnessId": "bronze-33_F610",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BC%98/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-resounding-valley-bronze.svg",
+      "sha256": "20fcbf60fb4ac9c13fad7eb606fff5c3e949f39db42598295c026d52fe9e082d",
+      "font": "archive/typography/bronze-3.woff2",
+      "slot": 0,
+      "fontSha256": "8b0265ea3d99c7465d3c93cb665f7d692ca844c48944e4ac356cf42c1a1b8f85"
+    },
+    "canonical-resounding-valley-seal": {
+      "character": "弘",
+      "period": 2,
+      "witnessId": "seal-27_5F18",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BC%98/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-resounding-valley-seal.svg",
+      "sha256": "6b1c85db6c1cb1d923e82265759710a5c0043c68afa6295400bc9a7d5bdd6792",
+      "font": "archive/typography/seal-1.woff2",
+      "slot": 0,
+      "fontSha256": "575805766b1bf55f967ea8e5423a9bfc03ecf6f012bb9fa6a72c1098d91a26fb"
+    },
+    "canonical-resounding-valley-clerical": {
+      "character": "弘",
+      "period": 3,
+      "witnessId": "clerical-94_E137",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BC%98/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-resounding-valley-clerical.svg",
+      "sha256": "50a6cd7f82e466618168d995defd856c1d352f5831dc407ff1180ea6d47c9513",
+      "font": "archive/typography/clerical-4.woff2",
+      "slot": 0,
+      "fontSha256": "db246ac0861327dbfd2dc9cfe5571d5293fcd5ca8965c371015e2f76d857ce1c"
+    },
+    "canonical-fine-rain-oracle": {
+      "character": "蔑",
+      "period": 0,
+      "witnessId": "oracle-41_F7DF",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%94%91/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-fine-rain-oracle.svg",
+      "sha256": "3b31daf21b214e2c79694742c00f68453808d8caaa712f2e8a5fbfd396e58a38",
+      "font": "archive/typography/oracle-6.woff2",
+      "slot": 1,
+      "fontSha256": "d0c9dcb647cfd099ae13b8170aa4d25f04bf5ea57d37ded2281e472ca606908f"
+    },
+    "canonical-fine-rain-bronze": {
+      "character": "蔑",
+      "period": 1,
+      "witnessId": "bronze-31_F629",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%94%91/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-fine-rain-bronze.svg",
+      "sha256": "58e70820a7f767ad82517305d0a22d89922488d21a2544f23ce97d56b39a0d52",
+      "font": "archive/typography/bronze-6.woff2",
+      "slot": 1,
+      "fontSha256": "0b3d081565642ead659d2f325c38c03129a846114dfb1ef7feccfc72c48d7640"
+    },
+    "canonical-fine-rain-seal": {
+      "character": "蔑",
+      "period": 2,
+      "witnessId": "seal-27_8511",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%94%91/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-fine-rain-seal.svg",
+      "sha256": "71c579b170f1051b8c624eb76f27af1e1ed38c2293b8393ba7e130db9fb134f5",
+      "font": "archive/typography/seal-3.woff2",
+      "slot": 0,
+      "fontSha256": "c164b390751f7136d54d7744ee6d14ec18933d58d2d6062d1bfbbe058294b5fd"
+    },
+    "canonical-fine-rain-clerical": {
+      "character": "蔑",
+      "period": 3,
+      "witnessId": "clerical-91_F4D4",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%94%91/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/canonical-fine-rain-clerical.svg",
+      "sha256": "6650d612895275b5db9db64530d729345fe8cb1476a9cc4f6331c6182c93d61f",
+      "font": "archive/typography/clerical-8.woff2",
+      "slot": 0,
+      "fontSha256": "20a60bab62d9899ad86cbaf8196f2d2b3aacafae1c0da86b6ff6cd48579efc2d"
+    }
+  }
+}
