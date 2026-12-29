@@ -498,5 +498,14 @@ window.ANCIENT_RADICALS = {
   "sealextra-buy": ["貝", 154],
   "sealextra-feast": ["邑", 163],
   "sealextra-guard": ["行", 144],
-  "sealextra-clerk": ["口", 30]
+  "sealextra-clerk": ["口", 30],
+  "variant-travel": ["方",70],
+  "variant-firewood": ["斤",69],
+  "variant-scatter": ["攴",66],
+  "variant-race": ["立",117],
+  "variant-wildgrass": ["艸",140],
+  "variant-stonecook": ["广",53],
+  "variant-brushox": ["人",9],
+  "variant-lord": ["人",9],
+  "variant-climb": ["丿",4]
 };

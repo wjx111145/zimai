@@ -4345,7 +4345,198 @@
     poseLimb(ctx,[397,139],[379,157],[370,170],13,'#c9b790');ellipse(ctx,368,171,8,5,skin);
   }
 
+  // 2026-12-29: nine separately authored, source-linked variant lessons.
+  function v29Ground(ctx,y=254){shape(ctx,`M45 ${y} Q156 ${y-4} 288 ${y} T555 ${y}`,null,'#a79f7d',1.8);}
+  function v29Walker(ctx,x,y,t,color,scale=1,flag=false,racing=false){
+    ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);
+    const phase=t*5,step=Math.sin(phase),lift=Math.cos(phase),hip=-73;
+    const leg=(s,far)=>{let dx=s*24,fy=-Math.max(0,s*lift)*12;
+      shape(ctx,`M${far?-5:9} ${hip} Q${dx*.5-5} -42 ${dx} ${fy-4}`,null,ink,13);
+      shape(ctx,`M${far?-5:9} ${hip} Q${dx*.5-5} -42 ${dx} ${fy-4}`,null,far?'#9e9176':'#c3ad87',10);
+      shape(ctx,`M${dx-2} ${fy-2} l15 0`,null,'#7a6751',7);};
+    leg(-step,true);leg(step,false);
+    const tilt=racing?.19:0;
+    ctx.save();ctx.translate(0,hip);ctx.rotate(tilt);
+    shape(ctx,'M-21 -62 Q-7 -69 16 -62 L23 -8 Q0 3 -22 -4 Z',color,ink,2);
+    shape(ctx,'M-20 -18 Q0 -13 22 -20 L22 -12 Q0 -6 -20 -10 Z','#b28f63',ink,1);
+    shape(ctx,'M-13 -60 L9 -36 M-12 -7 l-2 -17 M12 -7 l1 -12',null,'#ead8b4',1.7);
+    profileHead(ctx,-2,-85,.78);
+    if(racing)shape(ctx,'M-18 -101 Q-1 -111 15 -100 L17 -94 Q0 -100 -18 -95 Z','#d4a06e',ink,1);
+    if(flag){
+      shape(ctx,'M40 70 V-162',null,'#bd9a68',5);
+      const w=9*Math.sin(t*3);shape(ctx,`M42 -159 Q75 ${-171+w} 111 -154 Q83 -143 43 -131 Z`,'#be8b60','#e9caa0',1.7);
+      shape(ctx,`M45 -151 Q76 ${-158+w} 96 -151`,null,'#e8ba85',1.4);
+      shape(ctx,'M19 -55 Q37 -45 34 -25 L40 -24 L39 -15 L24 -15 L8 -37 Z',color,ink,1.8);ellipse(ctx,39,-22,7,6,skin);
+    }else{
+      const a=17*step;shape(ctx,`M15 -57 Q27 -56 23 -36 L${36+a} -42 L${41+a} -34 Q21 -24 11 -30 L4 -49 Z`,color,ink,1.8);ellipse(ctx,39+a,-38,7,5,skin);
+      shape(ctx,`M-15 -58 Q-28 -49 -27 -28 L${-43+a} -17`,null,'#a49373',10);ellipse(ctx,-43+a,-17,5,5,skin);
+    }
+    ctx.restore();ctx.restore();
+  }
+  function variantTravel(ctx,t,scenery=true){
+    const q=settle(t,3.3);
+    if(scenery){backdrop(ctx);shape(ctx,'M0 211 Q90 148 166 194 Q281 119 393 177 Q518 107 600 190 V300 H0 Z','#3e5545');shape(ctx,'M0 243 Q135 200 286 239 T600 231 V300 H0 Z','#53624a');shape(ctx,'M55 269 Q190 248 304 254 T553 266',null,'#b7ab7e',2);v29Ground(ctx,255);}
+    v29Walker(ctx,142+q*72,239,t+.23,'#a2a991',.83);
+    v29Walker(ctx,240+q*72,251,t+.66,'#d2c3a3',.96);
+    v29Walker(ctx,342+q*72,253,t,'#b5a58a',1,true);
+  }
+  function variantRace(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx);shape(ctx,'M68 180 H548 L590 278 H18 Z','#77795b','#ab9b78',2);shape(ctx,'M45 221 H564 M55 187 H546 M26 274 H588',null,'#d7c698',1.8);for(let k=0;k<5;k++)shape(ctx,`M${82+k*111} 184 l-16 34`,null,'#b8ad814e',1.2);}
+    function runner(x,y,scale,time,color,band){
+      ctx.save();ctx.translate(x,y-scale*251);ctx.scale(scale,scale);
+      const pace=74,cycle=.8,phase=time/cycle*Math.PI*2,bodyX=pace*time,hipY=166-3*Math.sin(phase*2)**2;
+      if(scenery)ellipse(ctx,bodyX,251,39,4,'#101b1655');
+      sprintLeg(ctx,bodyX-7,hipY,bodyX,time,.5,'#a99270',true);
+      sprintLeg(ctx,bodyX+1,hipY,bodyX,time,0,'#d5c4a4',false);
+      ctx.save();ctx.translate(bodyX,hipY);ctx.rotate(.25);
+      walkingArm(ctx,.75*Math.sin(phase),'#9d886b',-12);
+      shape(ctx,'M-18 -62 Q-4 -68 12 -57 Q20 -35 23 10 Q-2 18 -25 8 Q-23 -23 -25 -41 Z',color,ink,2);
+      shape(ctx,'M-22 -24 Q-1 -18 19 -25 L20 -18 Q3 -11 -23 -17 Z',copper,ink,1);
+      ctx.save();ctx.translate(7,-51);ctx.rotate(-.9*Math.sin(phase));
+      shape(ctx,'M-8 -8 Q0 -14 9 -8 L12 23 L35 9 L41 17 L19 34 Q8 39 0 30 L-7 15 Z',color,ink,1.6);ellipse(ctx,39,14,7,6,skin);ctx.restore();
+      profileHead(ctx,-3,-92,.82);shape(ctx,'M-18 -111 Q1 -118 16 -109 L17 -103 Q-1 -108 -18 -105 Z',band,ink,1);
+      shape(ctx,`M-16 -107 Q-30 ${-116+4*Math.sin(phase)} -43 -110`,null,band,3);
+      ctx.restore();ctx.restore();
+    }
+    runner(177,213,.79,t+.08,'#9aab91','#c7a775');
+    runner(50,263,.96,t+.32,'#d9c5a0','#ba8a61');
+  }
+  function variantFirewood(ctx,t,scenery=true){
+    const q=settle(Math.max(0,t-.8),1.5),impact=settle(Math.max(0,t-1.58),.55),drop=settle(Math.max(0,t-.15),1.55);
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,261);ellipse(ctx,309,263,180,7,'#101b1377');}
+    // Stable chopping block and split log: exposed end grain remains on the block.
+    shape(ctx,'M208 226 H393 L378 253 H219 Z','#69543d','#bc9a67',2);ellipse(ctx,300,226,92,22,'#b39a6d');ellipse(ctx,300,226,69,16,'#786347');
+    for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(300,226,26+i*16,7+i*4,0,0,Math.PI*2);ctx.strokeStyle='#e7bd835f';ctx.stroke();}
+    const gap=impact*20;
+    shape(ctx,`M${258-gap} 149 L${298-gap} 147 L${293-gap} 227 Q${268-gap} 239 ${248-gap} 226 Z`,'#c8a578','#e6cf98',2);
+    shape(ctx,`M${302+gap} 147 L${345+gap} 154 L${355+gap} 225 Q${330+gap} 239 ${307+gap} 227 Z`,'#a98256','#e0bb81',2);
+    shape(ctx,`M${298-gap} 147 L${293-gap} 227 M${302+gap} 147 L${307+gap} 227`,null,'#f2d4a2',5);
+    for(let i=0;i<4;i++){shape(ctx,`M${257-gap+i*9} 161 l-2 61 M${313+gap+i*8} 162 l4 58`,null,'#765d40',1.2);}
+    // Carpenter's forearm and tool move as one unit, contact shown at the wood.
+    const hx=397-72*drop,hy=50+58*drop,ax=300,ay=89+58*drop;
+    shape(ctx,`M515 30 Q462 35 ${hx+18} ${hy-12} L${hx+17} ${hy+16} Q462 90 520 78 Z`,'#a7ae96',ink,2);
+    shape(ctx,`M${hx+21} ${hy-10} L${hx-6} ${hy-11} Q${hx-18} ${hy} ${hx-6} ${hy+10} L${hx+23} ${hy+12} Z`,skin,ink,1.8);
+    shape(ctx,`M${hx+13} ${hy-1} L${ax} ${ay-14}`,null,'#b59461',9);
+    shape(ctx,`M${ax-19} ${ay-25} L${ax+14} ${ay-25} L${ax+20} ${ay-2} Q${ax} ${ay+11} ${ax-22} ${ay-4} Z`,'#9c9b82','#ded3b2',2);
+    if(q>.5)for(let i=0;i<5;i++){let px=300+(i-2)*9+Math.sin(i)*impact*40,py=164-Math.sin(i+1)*impact*12;shape(ctx,`M${px} ${py} l5 -3 2 6 Z`,'#e3c38f');}
+  }
+  function variantScatter(ctx,t,scenery=true){
+    const left=settle(t,1.12),right=settle(Math.max(0,t-1.5),1.15);if(scenery){backdrop(ctx,true);v29Ground(ctx,248);shape(ctx,'M80 253 Q300 211 505 256',null,'#9b896a',1.3);}
+    // Two heaps of twigs diverge, raked by a hand holding a visible shaft.
+    for(let i=0;i<14;i++){let left=i<7,k=i%7,x=(left?285:315)+(left?-120*settle(t,1.12):116*settle(Math.max(0,t-1.5),1.15))+Math.sin(k*2)*31,y=222+k%3*7;
+      ctx.save();ctx.translate(x,y);ctx.rotate((left?-.5:.5)*(left?settle(t,1.12):settle(Math.max(0,t-1.5),1.15))+(k-3)*.12);
+      shape(ctx,'M-30 7 Q-9 -8 28 -18 M-3 -2 l-7 -16 M12 -9 l3 -16 M-14 1 l-5 -12',null,'#af9469',4);
+      for(let j=0;j<3;j++)ellipse(ctx,-16+j*15,-8-j*4,8,4,'#7c9672');ctx.restore();}
+    const returning=settle(Math.max(0,t-1.12),.38),rx=300-114*left+114*returning+117*right,hx=rx+55,hy=86-31*Math.sin(Math.PI*returning),ry=213-23*Math.sin(Math.PI*returning);
+    shape(ctx,`M591 12 Q535 20 ${hx+12} ${hy-14} L${hx+29} ${hy+9} Q548 64 602 47 Z`,'#c0c4a7',ink,2);
+    shape(ctx,`M${hx+14} ${hy-9} L${hx-10} ${hy-6} Q${hx-21} ${hy+2} ${hx-7} ${hy+11} L${hx+16} ${hy+12} Z`,skin,ink,1.5);
+    shape(ctx,`M${hx-5} ${hy+1} L${rx} ${ry-22}`,null,'#c7a472',8);
+    shape(ctx,`M${rx-28} ${ry-22} H${rx+27}`,null,'#d8bb86',7);
+    for(let j=0;j<6;j++)shape(ctx,`M${rx-26+j*10} ${ry-20} l3 19`,null,'#bd9e72',4);
+  }
+  function v29Grass(ctx,x,y,scale,t,c){
+    ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);const b=3*Math.sin(t*2+x*.02);
+    shape(ctx,`M0 0 Q-13 -31 ${-20+b} -66 Q-2 -49 2 -7 Q6 -40 ${24+b} -58 Q11 -26 4 0 Z`,c,'#a5af7955',.8);
+    shape(ctx,`M0 0 Q2 -37 ${5+b} -84 M1 -48 q-17 -17 -20 -18 M2 -40 q20 -18 21 -20`,null,'#a5ad78',1.5);ctx.restore();
+  }
+  function variantWildgrass(ctx,t,scenery=true){
+    const q=settle(t,3.3),x=177+210*q,y=192;
+    if(scenery){backdrop(ctx);shape(ctx,'M0 217 Q91 175 183 209 Q331 175 440 208 T600 190 V300 H0 Z','#415743');for(let i=0;i<15;i++)v29Grass(ctx,35+i*38,248,.78+(i%3)*.17,t,'#536d4d');}
+    ctx.save();ctx.translate(x,y);const step=Math.sin(t*5);
+    // Dog: neck, muzzle, upright ears, wagging tail, body and four articulated paws.
+    for(let i=0;i<4;i++){const lx=-42+(i%2)*84+(i<2?5:-5),a=(i%2?step:-step)*(i<2?1:-1);shape(ctx,`M${lx} 9 q${a*11} 19 ${a*14} 38 l11 12`,null,i<2?'#9d7f5b':'#c4a574',8);}
+    shape(ctx,'M-67 -9 Q-39 -32 26 -18 Q53 -25 69 -6 L56 24 Q21 32 -18 22 Q-50 32 -64 17 Z','#b79b6b','#e2cda2',2);
+    shape(ctx,`M-63 -7 Q-94 ${-7+step*6} -97 ${-30+step*6} Q-100 -44 -86 -42`,null,'#c2a479',8);
+    shape(ctx,'M37 -14 Q39 -45 52 -50 L64 -33 Q83 -35 91 -15 L111 -11 L113 -2 Q98 13 83 10 L67 2 L59 24 Z','#c7ad7d',ink,2);
+    shape(ctx,'M62 -32 L76 -54 L79 -24 Z','#927554',ink,1.7);ellipse(ctx,84,-21,3,3,ink);ellipse(ctx,110,-8,4,4,ink);
+    shape(ctx,'M90 2 Q102 6 110 1',null,'#785a42',1.8);ctx.restore();
+    for(let i=0;i<9;i++){let px=40+i*63;if(Math.abs(px-x)>45||i%3===0)v29Grass(ctx,px,267,.75+(i%4)*.1,t,'#9cab77');}
+  }
+  function variantStonecook(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,266);ellipse(ctx,300,266,184,8,'#101b157a');}
+    // Low hearth with wood, hot flat stones, vegetables and rising steam.
+    shape(ctx,'M211 242 l99 -33 86 39 M216 251 l119 -29 M270 250 l120 -19',null,'#8d6944',13);
+    for(let i=0;i<5;i++){let px=242+i*26,sy=12*Math.sin(t*4+i);shape(ctx,`M${px-17} 243 Q${px-30} ${216+sy} ${px-4} 195 Q${px-4} ${213+sy} ${px+11} 169 Q${px+28} 211 ${px+17} 243 Z`,'#bd784c','#e9a766',1.3);shape(ctx,`M${px-4} 241 Q${px-15} 226 ${px+3} 208 Q${px+17} 228 ${px+7} 243 Z`,'#f0c582');}
+    shape(ctx,'M150 185 Q177 169 214 177 L221 248 Q184 263 145 247 Z','#777b63','#d2c1a5',2);
+    shape(ctx,'M384 176 Q425 166 449 187 L456 249 Q420 261 383 248 Z','#777b63','#d2c1a5',2);
+    shape(ctx,'M129 169 L462 169 L477 180 L461 196 L146 195 Z','#716a55','#dbc6a4',2.3);shape(ctx,'M129 169 Q305 145 462 169 Q301 191 129 169 Z','#c5b18a','#eddbb3',1.9);
+    for(let k=0;k<6;k++){let x=204+k*36,y=160+Math.sin(k*2)*5;ellipse(ctx,x,y,22,10,k%2?'#9d9870':'#d3a36e');shape(ctx,`M${x-12} ${y} l24 -2 M${x-7} ${y-5} l11 9`,null,'#674b34',1.5);}
+    for(let i=0;i<5;i++){let x=220+i*42,h=27+18*Math.sin(t*2.4+i);shape(ctx,`M${x} 145 Q${x+19} ${127-h} ${x-4} ${115-h} Q${x-17} ${97-h} ${x+9} ${81-h}`,null,'#e7e1c59f',2.7);}
+  }
+  function variantBrushox(ctx,t,scenery=true){
+    const q=(Math.sin(t*2.3)+1)/2,brx=264+106*q,bry=109+4*Math.sin(t*2.3);
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,257);ellipse(ctx,295,258,175,8,'#101a1466');}
+    // Broad ox in profile, legs on the ground; head, horns and cloven feet.
+    for(let i=0;i<4;i++){let x=168+(i%2)*173+(i<2?21:0);shape(ctx,`M${x} 191 L${x+4} 240 L${x-4} 253 L${x+16} 253`,null,i<2?'#8c7859':'#b69a73',13);shape(ctx,`M${x+1} 253 h17`,null,'#4e4c38',7);}
+    shape(ctx,'M141 145 Q182 97 294 113 Q356 115 390 146 L393 189 Q368 220 287 219 Q198 220 153 196 Z','#b39a73','#e4cba0',2.2);
+    shape(ctx,'M157 139 Q201 121 240 126 M164 190 Q218 212 280 205 M322 129 Q348 132 367 145',null,'#d2b88c',2.3);
+    shape(ctx,'M365 145 Q394 119 419 136 L448 160 L454 185 L430 199 L400 190 L389 166 Z','#b79b75',ink,2);
+    shape(ctx,'M395 141 Q380 115 396 92 Q402 119 416 128 M422 137 Q443 115 445 100 Q455 128 437 147',null,'#ded0a4',8);shape(ctx,'M390 146 Q373 134 375 151 Q381 160 396 155 Z','#9d815c',ink,1.3);ellipse(ctx,438,156,3.5,3.5,ink);ellipse(ctx,442,184,9,5,'#735b4c');
+    shape(ctx,`M150 155 Q105 ${157+q*13} 116 ${210+q*5}`,null,'#a28a65',6);
+    // Hand grips a long brush, bristles in contact with the animal's back.
+    const hx=brx-31,hy=bry-44;
+    shape(ctx,`M68 20 Q145 20 ${hx-6} ${hy-9} L${hx+3} ${hy+14} Q153 80 61 59 Z`,'#9caa92',ink,2);
+    shape(ctx,`M${hx-14} ${hy-10} Q${hx+2} ${hy-14} ${hx+15} ${hy-1} L${hx+17} ${hy+12} L${hx-12} ${hy+12} Z`,skin,ink,1.5);
+    shape(ctx,`M${hx+3} ${hy-1} L${brx} ${bry-9}`,null,'#c4a477',7);
+    shape(ctx,`M${brx-18} ${bry-10} H${brx+20} L${brx+24} ${bry+13} H${brx-20} Z`,'#d2c08e','#897448',1.8);
+    for(let i=0;i<9;i++)shape(ctx,`M${brx-17+i*4.6} ${bry+1} l3 11`,null,'#9b8054',1.4);
+    for(let i=0;i<7;i++){let x=brx-16+i*7,y=bry+15+(t*17+i*5)%22;ellipse(ctx,x,y,2,4,'#a4ced0a0');}
+  }
+  function variantLord(ctx,t,scenery=true){
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,264);ellipse(ctx,303,265,179,8,'#101b1477');}
+    // A ceremonial target hung from a timber frame. Fluttering fabric is the object.
+    shape(ctx,'M119 39 H484 M142 40 V261 M457 40 V261 M130 257 H159 M444 257 H472',null,'#b1976b',13);
+    shape(ctx,'M130 53 H472 M151 55 L160 245 M449 55 L441 245',null,'#e2c596',2);
+    const a=9*Math.sin(t*2.1),b=13*Math.sin(t*2.1+1);
+    shape(ctx,`M183 64 Q300 ${75+a} 419 64 L419 222 Q300 ${236+b} 183 222 Z`,'#c3b18b','#ead4a4',2.2);
+    for(let i=0;i<7;i++){const x=188+i*37;shape(ctx,`M${x} 67 l0 151`,null,'#d8c49b77',1);shape(ctx,`M${x} 67 l0 -13`,null,'#c09e6b',3);}
+    ctx.save();ctx.translate(0,b*.28);shape(ctx,'M269 113 L333 113 L338 178 L266 178 Z','#a48162','#e0c39a',2);shape(ctx,'M274 119 L328 119 L330 172 L272 172 Z',null,'#7a5b42',1.5);ctx.restore();
+    // A short shaft already embedded in the fabric identifies this as a target.
+    const end=146+b*.28;
+    shape(ctx,`M306 ${end} L363 ${end+24}`,null,'#866642',3.5);
+    shape(ctx,`M353 ${end+20} l12 -3 10 8 -13 4 Z`,'#d9c59b','#806142',1.1);
+    shape(ctx,`M184 221 Q300 ${233+b} 418 221`,null,'#a28962',4);
+    if(scenery){shape(ctx,'M112 43 L146 85 M485 43 L454 85',null,'#c9ad80',5);}
+  }
+  function variantClimb(ctx,t,scenery=true){
+    const q=settle(t,2.8),x=369-16*q,y=208-73*q;
+    if(scenery){backdrop(ctx,true);v29Ground(ctx,267);ellipse(ctx,296,265,170,8,'#101a1466');}
+    shape(ctx,'M271 261 Q285 207 272 158 L234 91 L246 70 L301 130 Q308 114 331 73 L362 42 L375 56 L343 117 Q329 154 332 188 L354 259 L327 271 L292 260 L246 273 Z','#9d8057','#d5b383',2.3);
+    shape(ctx,'M290 252 Q303 191 293 150 L246 87 M320 250 Q317 168 321 138 L356 70',null,'#705a3e',3);
+    shape(ctx,'M284 191 L221 164 L218 150 L287 166 M332 166 L404 126 L413 139 L335 189', '#a58a5f','#d4b68a',2);
+    // Smaller lower branch is a real foothold for the initial step.
+    shape(ctx,'M336 228 L388 213 L397 223 L339 243 Z','#a88d64','#d4b68a',2);
+    for(let i=0;i<6;i++)ellipse(ctx,233+i*22,65+Math.sin(i*1.3)*19,48,26,'#809975');
+    for(let i=0;i<4;i++)ellipse(ctx,367+i*23,55+Math.sin(i)*18,44,27,'#6c906b');
+    const lift=settle(Math.max(0,t-.4),1.55),step=settle(Math.max(0,t-1.4),1.35);
+    // The near foot rests on the lower branch before stepping to the upper
+    // branch; the other foot braces against the trunk. Both hands reach wood.
+    const fx=382-9*step,fy=216-68*step, bx=341-10*lift,by=255-78*lift;
+    shape(ctx,`M${x-11} ${y+12} Q${x-35} ${y+32} ${bx+10} ${by-8} L${bx} ${by}`,null,ink,15);
+    shape(ctx,`M${x-11} ${y+12} Q${x-35} ${y+32} ${bx+10} ${by-8} L${bx} ${by}`,null,'#9e855e',12);
+    shape(ctx,`M${x+14} ${y+11} Q${x+36} ${y+18} ${fx+8} ${fy-7} L${fx} ${fy}`,null,ink,15);
+    shape(ctx,`M${x+14} ${y+11} Q${x+36} ${y+18} ${fx+8} ${fy-7} L${fx} ${fy}`,null,'#c9af86',12);
+    shape(ctx,`M${bx-11} ${by} h17 M${fx-14} ${fy} h20`,null,'#554b38',7);
+    shape(ctx,`M${x-20} ${y-40} Q${x} ${y-45} ${x+19} ${y-34} L${x+21} ${y+13} Q${x} ${y+23} ${x-20} ${y+13} Z`,'#c5c1a3',ink,2);
+    shape(ctx,`M${x-18} ${y+5} L${x+19} ${y+6}`,null,'#b08c62',5);
+    ctx.save();ctx.translate(x,y-61);ctx.scale(-1,1);profileHead(ctx,0,0,.77);ctx.restore();
+    const hx=327+4*q,hy=157-49*q,ex=334+20*q,ey=135-58*q;
+    shape(ctx,`M${x-13} ${y-28} Q${x-40} ${y-14} ${hx+10} ${hy+8} L${hx} ${hy}`,null,'#d0bb96',11);
+    ellipse(ctx,hx,hy,7,6,skin);
+    shape(ctx,`M${x+11} ${y-28} Q${x-4} ${y-49} ${ex+12} ${ey+6} L${ex} ${ey}`,null,'#bdab88',10);ellipse(ctx,ex,ey,7,6,skin);
+  }
+
   Object.assign(window.ANCIENT_MEANING_SCENES, {
+    "variant-travel": scene(variantTravel),
+    "variant-firewood": scene(variantFirewood),
+    "variant-scatter": scene(variantScatter),
+    "variant-race": scene(variantRace),
+    "variant-wildgrass": scene(variantWildgrass),
+    "variant-stonecook": scene(variantStonecook),
+    "variant-brushox": scene(variantBrushox),
+    "variant-lord": scene(variantLord),
+    "variant-climb": scene(variantClimb),
+
     auspiciousBeast: scene(auspiciousBeast),
 
     handBump: scene(handBump),

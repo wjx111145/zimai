@@ -534,6 +534,18 @@ window.AncientMeaningCatalog = (() => {
     ['holding', 'holding-oracle', '执持', '手伸向禾秆，握住并提起', '构形', 'form-and-meaning']
   ]);
 
+  group('meaning-scenes-body.js', [
+    ["variant-travel","variant-travel-oracle","军旅；随行；旅行。","旗帜下三人相随，布旗迎风飘扬","构形示意","form-and-meaning"],
+    ["variant-firewood","variant-firewood-oracle","新鲜、初有；古义为砍木取薪。","木柴被劈开，露出新鲜的木质断面","构形示意","form-and-meaning"],
+    ["variant-scatter","variant-scatter-oracle","分开；散开；不集中。古文字有清除草木之说。","手持木耙将成簇枝叶向两侧分开","构形示意","form-and-meaning"],
+    ["variant-race","variant-race-oracle","竞争；争先。学者有并肩竞逐的构形解释。","两个头戴饰带的人并肩奔跑","构形示意","form-and-meaning"],
+    ["variant-wildgrass","variant-wildgrass-oracle","草莽、野草；广阔；粗率。","犬穿行在高低层叠的野草之间","构形示意","form-and-meaning"],
+    ["variant-stonecook","variant-stonecook-oracle","众多；庶民；古义与烹煮有关。","火焰加热石板，石板上的食物冒出热气","构形示意","form-and-meaning"],
+    ["variant-brushox","variant-brushox-oracle","侵入；逐渐进逼。早期构形有刷洗牛的解释。","人物用刷帚沿牛背轻轻刷洗，水滴落下","构形示意","form-and-meaning"],
+    ["variant-lord","variant-lord-oracle","诸侯；侯爵。古义为射侯，即供射礼使用的靶。","架上垂下张布箭靶，布面随风轻动","构形示意","form-and-meaning"],
+    ["variant-climb","variant-climb-oracle","登上；乘坐；四匹马牵引的车为一乘。","人物攀上树杈，双脚踏住粗枝","构形示意","form-and-meaning"]
+  ]);
+
   function loadScript(path) {
     if (!requests.has(path)) {
       const script = document.createElement('script');
