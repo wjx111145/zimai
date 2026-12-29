@@ -97,8 +97,13 @@ if(fs.existsSync(dictionaryIndex)){
   result.dictionaryLearnerAdditional=learnerEligible.length;
   result.directWithDictionary+=learnerEligible.length;
  }
-
-
+ const bilingualIndex=path.join(__dirname,'../archive/dictionary-bilingual/index.js');
+ if(fs.existsSync(bilingualIndex)){
+  load('archive/dictionary-bilingual/index.js');
+  const bilingualEligible=raw.filter(r=>w.ZimaiDictionaryBilingualIndex?.[r.h]&&!w.ZimaiDictionaryIndex?.[r.h]&&!w.ZimaiDictionaryXrefIndex?.[r.h]&&!w.ZimaiDictionaryLearnerIndex?.[r.h]&&!r.exact&&!r.directModern&&!r.directGloss&&!r.directExplanation&&!exactCurated.has(r.h)&&!aliases.has(r.h));
+  result.dictionaryBilingualAdditional=bilingualEligible.length;
+  result.directWithDictionary+=bilingualEligible.length;
+ }
 }
 fs.writeFileSync(path.join(sources,'baseline.json'),JSON.stringify(result,null,2));
 console.log(JSON.stringify({...result,missing:undefined,rows:undefined,scenes:undefined},null,2));

@@ -60,4 +60,4 @@ python -m http.server 8000
 ## 开源许可说明
 
 - 本站原创前端代码、样式与工具脚本采用 [MIT License](LICENSE)。
-- 第三方字形摹本、矢量数据集、辞典释文、字体与 Unicode 数据各自沿用原始许可（CC0 1.0 / CC BY 4.0 / CC BY-ND 3.0 台湾 / Apache 2.0 / MIT / Unicode License），具体归属与链接见 [archive/README.md](archive/README.md) 及站点内 `#/sources` 页面。
+- 第三方字形摹本、矢量数据集、辞典释文、字体与 Unicode 数据各自沿用原始许可（CC0 1.0 / CC BY 4.0 / CC BY-SA 4.0 / CC BY-ND 3.0 台湾 / Apache 2.0 / MIT / Unicode License），具体归属与链接见 [archive/README.md](archive/README.md) 及站点内 `#/sources` 页面。
