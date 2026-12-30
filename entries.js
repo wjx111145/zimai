@@ -116553,3 +116553,1028 @@ window.ANCIENT_ENTRIES.push({
     }
   ]
 });
+
+// 30 December afternoon source-backed courses
+window.ANCIENT_ENTRIES.push(
+{
+  "id": "hold-implement",
+  "title": "兵",
+  "pinyin": "bīng",
+  "shortGloss": "古指兵器；也指士兵、军队。",
+  "summary": "甲骨文和金文中有双手持斤形的写法，古字书释作兵械。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "古指兵器；也指士兵、军队。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "占问出兵是否顺利。此处的兵指军队。",
+      "frame": 4,
+      "highlight": "貞：出兵若",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "兵",
+    "bīng"
+  ],
+  "parts": [
+    "八"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "hold-implement-oracle",
+    "hold-implement-bronze",
+    "hold-implement-seal",
+    "hold-implement-clerical"
+  ],
+  "materialIds": [
+    "佚729 賓組 · 合7204",
+    "西周中期 · 戈冬簋 · 集成4322",
+    "《说文解字》卷三上·廾部 · 宋元重修本第2册 PDF 第10页",
+    "西漢 · 孫子15"
+  ],
+  "frames": [
+    {
+      "id": "glyph-hold-implement-oracle",
+      "title": "甲骨文里的「兵」",
+      "phase": "构形",
+      "description": "甲骨形上部象斤，下部两手相持。",
+      "visual": "character",
+      "glyph": "hold-implement-oracle",
+      "evidence": "佚729 賓組 · 合7204",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "hold-implement-oracle",
+        "ratio": 0.45323217290022,
+        "boxes": [
+          {
+            "label": "上部斤形",
+            "x": 1,
+            "y": 0,
+            "w": 97,
+            "h": 47
+          },
+          {
+            "label": "两手形",
+            "x": 15,
+            "y": 48,
+            "w": 82,
+            "h": 52
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-hold-implement-bronze",
+      "title": "金文里的「兵」",
+      "phase": "字形",
+      "description": "戈冬簋铭中的兵仍有上部器形和下部手形。",
+      "visual": "character",
+      "glyph": "hold-implement-bronze",
+      "evidence": "西周中期 · 戈冬簋 · 集成4322",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "hold-implement-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-hold-implement-seal",
+      "title": "小篆里的「兵」",
+      "phase": "字形",
+      "description": "《说文》廾部正篆，保留上部斤形、下部双手形。",
+      "visual": "character",
+      "glyph": "hold-implement-seal",
+      "evidence": "《说文解字》卷三上·廾部 · 宋元重修本第2册 PDF 第10页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "hold-implement-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-hold-implement-clerical",
+      "title": "隶书里的「兵」",
+      "phase": "字形",
+      "description": "孙子简15所见兵，横画趋平直。",
+      "visual": "character",
+      "glyph": "hold-implement-clerical",
+      "evidence": "西漢 · 孫子15",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "hold-implement-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「兵」",
+      "phase": "字义",
+      "description": "占问出兵是否顺利。此处的兵指军队。",
+      "display": "貞：出兵若",
+      "visual": "text",
+      "highlightChar": "兵",
+      "evidence": "《甲骨文合集》7204",
+      "citations": [
+        {
+          "label": "《甲骨文合集》7204",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "貞：出兵若",
+      "citation": "《甲骨文合集》7204",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "貞：出兵若"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 兵",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%85%B5",
+      "note": "形义解释及历史材料。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》7204",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%85%B5",
+      "note": "引文及释读见该字条。"
+    },
+    {
+      "id": "witness-0",
+      "label": "佚729 賓組 · 合7204",
+      "url": "https://www.zdic.net/hans/%E5%85%B5/jiaguwen",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（oracle-0.woff2，slot 3），档案归字兵。"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 戈冬簋 · 集成4322",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.ED34",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（bronze-0.woff2，slot 0），档案归字兵。"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷三上·廾部 · 宋元重修本第2册 PDF 第10页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+      "note": "国家图书馆善本09588公版宋元重修本，原扫描裁片及墨像轮廓。"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 孫子15",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EF7D",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（clerical-0.woff2，slot 1），档案归字兵。"
+    }
+  ]
+},
+{
+  "id": "standing-upright",
+  "title": "立",
+  "pinyin": "lì",
+  "shortGloss": "站立；竖立；建立。",
+  "summary": "甲金文像人双足站在地面上，从大、从一。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "站立；竖立；建立。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "这里的立读作位，表示臣与君的位置。",
+      "frame": 4,
+      "highlight": "臣主易立（位）",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "立",
+    "lì"
+  ],
+  "parts": [
+    "立"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "standing-upright-oracle",
+    "standing-upright-bronze",
+    "standing-upright-seal",
+    "standing-upright-clerical"
+  ],
+  "materialIds": [
+    "甲820 歷組 · 合33402",
+    "戰國晚期 · 中山王昔壺 · 集成9735",
+    "《说文解字》卷十下·立部 · 宋元重修本第4册 PDF 第48页",
+    "西漢 · 天文雜占1.4"
+  ],
+  "frames": [
+    {
+      "id": "glyph-standing-upright-oracle",
+      "title": "甲骨文里的「立」",
+      "phase": "构形",
+      "description": "人形的两臂向外伸展，两足立于横线。",
+      "visual": "character",
+      "glyph": "standing-upright-oracle",
+      "evidence": "甲820 歷組 · 合33402",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "standing-upright-oracle",
+        "ratio": 0.5179531693271796,
+        "boxes": [
+          {
+            "label": "站立的人形",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 89
+          },
+          {
+            "label": "地面横线",
+            "x": 0,
+            "y": 88,
+            "w": 100,
+            "h": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-standing-upright-bronze",
+      "title": "金文里的「立」",
+      "phase": "字形",
+      "description": "中山王方壶的立仍可见横向地面线；此铭借作位。",
+      "visual": "character",
+      "glyph": "standing-upright-bronze",
+      "evidence": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "standing-upright-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-standing-upright-seal",
+      "title": "小篆里的「立」",
+      "phase": "字形",
+      "description": "《说文》立部正篆，从大立一之上。",
+      "visual": "character",
+      "glyph": "standing-upright-seal",
+      "evidence": "《说文解字》卷十下·立部 · 宋元重修本第4册 PDF 第48页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "standing-upright-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-standing-upright-clerical",
+      "title": "隶书里的「立」",
+      "phase": "字形",
+      "description": "《天文杂占》1.4的立呈现隶变后平直的笔画。",
+      "visual": "character",
+      "glyph": "standing-upright-clerical",
+      "evidence": "西漢 · 天文雜占1.4",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "standing-upright-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「立」",
+      "phase": "字义",
+      "description": "这里的立读作位，表示臣与君的位置。",
+      "display": "臣主易立（位）",
+      "visual": "text",
+      "highlightChar": "立",
+      "evidence": "中山王方壶（集成9735）",
+      "citations": [
+        {
+          "label": "中山王方壶（集成9735）",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "臣主易立（位）",
+      "citation": "中山王方壶（集成9735）",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "臣主易立（位）"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 立",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%AB%8B",
+      "note": "形义解释及历史材料。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "中山王方壶（集成9735）",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%AB%8B",
+      "note": "引文及释读见该字条。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲820 歷組 · 合33402",
+      "url": "https://www.zdic.net/hans/%E7%AB%8B/jiaguwen",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（oracle-5.woff2，slot 1），档案归字立。"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EB24",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（bronze-5.woff2，slot 2），档案归字立。"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷十下·立部 · 宋元重修本第4册 PDF 第48页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "note": "国家图书馆善本09588公版宋元重修本，原扫描裁片及墨像轮廓。"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 天文雜占1.4",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.EBFE",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（clerical-7.woff2，slot 1），档案归字立。"
+    }
+  ]
+},
+{
+  "id": "restless-dog",
+  "title": "狂",
+  "pinyin": "kuáng",
+  "shortGloss": "古指犬狂躁；引申指失常、猛烈、狂放。",
+  "summary": "早期字形从犬、㞷（声符），隶楷声符写作王旁。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "古指犬狂躁；引申指失常、猛烈、狂放。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "这里的狂修饰犬，指其发狂。",
+      "frame": 4,
+      "highlight": "狂犬齧人",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "狂",
+    "kuáng"
+  ],
+  "parts": [
+    "犬"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "restless-dog-oracle",
+    "restless-dog-bronze",
+    "restless-dog-seal",
+    "restless-dog-clerical"
+  ],
+  "materialIds": [
+    "後1.14.8 無名組 · 合29234",
+    "西周早期 · 孟員鼎 · NA697 (考古89.6)",
+    "說文‧犬部",
+    "马王堆帛书 · 五十二病方.目錄"
+  ],
+  "frames": [
+    {
+      "id": "glyph-restless-dog-oracle",
+      "title": "甲骨文里的「狂」",
+      "phase": "构形",
+      "description": "早期甲骨文见㞷与犬形，曾借作邇。",
+      "visual": "character",
+      "glyph": "restless-dog-oracle",
+      "evidence": "後1.14.8 無名組 · 合29234",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "restless-dog-oracle",
+        "ratio": 0.7342718446601941,
+        "boxes": [
+          {
+            "label": "左部㞷形",
+            "x": 0,
+            "y": 0,
+            "w": 55,
+            "h": 100
+          },
+          {
+            "label": "右部犬形",
+            "x": 50,
+            "y": 0,
+            "w": 50,
+            "h": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-restless-dog-bronze",
+      "title": "金文里的「狂」",
+      "phase": "字形",
+      "description": "孟员鼎金文中的此字写作人名，仍可见㞷和犬形。",
+      "visual": "character",
+      "glyph": "restless-dog-bronze",
+      "evidence": "西周早期 · 孟員鼎 · NA697 (考古89.6)",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "restless-dog-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-restless-dog-seal",
+      "title": "小篆·𤝵（狂）",
+      "phase": "字形",
+      "description": "《说文》犬部正篆，档案以𤝵收录，犬旁与㞷声符分明。",
+      "visual": "character",
+      "glyph": "restless-dog-seal",
+      "evidence": "說文‧犬部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "restless-dog-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-restless-dog-clerical",
+      "title": "隶书里的「狂」",
+      "phase": "字形",
+      "description": "《五十二病方》目录中的隶书狂，左右构件笔画已趋隶化。",
+      "visual": "character",
+      "glyph": "restless-dog-clerical",
+      "evidence": "马王堆帛书 · 五十二病方.目錄",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "restless-dog-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「狂」",
+      "phase": "字义",
+      "description": "这里的狂修饰犬，指其发狂。",
+      "display": "狂犬齧人",
+      "visual": "text",
+      "highlightChar": "狂",
+      "evidence": "马王堆汉帛书《五十二病方》第56行",
+      "citations": [
+        {
+          "label": "马王堆汉帛书《五十二病方》第56行",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "狂犬齧人",
+      "citation": "马王堆汉帛书《五十二病方》第56行",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "狂犬齧人"
+    }
+  ],
+  "relations": [
+    {
+      "type": "历史字形",
+      "label": "𤝵",
+      "note": "早期从犬㞷，隶楷声符通常改写为王旁。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 狂",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%8B%82",
+      "note": "形义解释及历史材料。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "马王堆汉帛书《五十二病方》第56行",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%8B%82",
+      "note": "引文及释读见该字条。"
+    },
+    {
+      "id": "witness-0",
+      "label": "後1.14.8 無名組 · 合29234",
+      "url": "https://www.zdic.net/hans/%E7%8B%82/jiaguwen",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（oracle-4.woff2，slot 1），档案归字狂。"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 孟員鼎 · NA697 (考古89.6)",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=38.E1B7",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（bronze-5.woff2，slot 0），档案归字狂。"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧犬部",
+      "url": "https://www.zdic.net/hans/%F0%A4%9D%B5/xiaozhuan",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（seal-40.woff2，slot 0），档案归字𤝵。"
+    },
+    {
+      "id": "witness-3",
+      "label": "马王堆帛书 · 五十二病方.目錄",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E924",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（clerical-7.woff2，slot 0），档案归字狂。"
+    }
+  ]
+},
+{
+  "id": "leave-seat",
+  "title": "退",
+  "pinyin": "tuì",
+  "shortGloss": "向后移动；离开、退出。",
+  "summary": "甲骨文有盛食器物与往外的足形，陈秉新释作退席；金文加彳或辵。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "向后移动；离开、退出。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "从朝廷覲见毕后退下，并与诸侯会同。",
+      "frame": 4,
+      "highlight": "退與諸侯齒長於會同",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "退",
+    "tuì"
+  ],
+  "parts": [
+    "辵"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "leave-seat-oracle",
+    "leave-seat-bronze",
+    "leave-seat-seal",
+    "leave-seat-clerical"
+  ],
+  "materialIds": [
+    "甲2123 賓組 · 合557",
+    "戰國晚期 · 中山王昔壺 · 集成9735",
+    "說文‧彳部",
+    "西漢 · 孫子78"
+  ],
+  "frames": [
+    {
+      "id": "glyph-leave-seat-oracle",
+      "title": "甲骨文里的「退」",
+      "phase": "构形",
+      "description": "此甲骨形有皀形及向外的足形，示意离开席位。",
+      "visual": "character",
+      "glyph": "leave-seat-oracle",
+      "evidence": "甲2123 賓組 · 合557",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "leave-seat-oracle",
+        "ratio": 0.4511627906976744,
+        "boxes": [
+          {
+            "label": "上方食器形",
+            "x": 0,
+            "y": 0,
+            "w": 95,
+            "h": 48
+          },
+          {
+            "label": "下方足形",
+            "x": 0,
+            "y": 49,
+            "w": 100,
+            "h": 51
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-leave-seat-bronze",
+      "title": "金文里的「退」",
+      "phase": "字形",
+      "description": "中山王方壶金文加行动形符，字形纵长。",
+      "visual": "character",
+      "glyph": "leave-seat-bronze",
+      "evidence": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "leave-seat-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-leave-seat-seal",
+      "title": "小篆·𢓴（退）",
+      "phase": "字形",
+      "description": "《说文》彳部正篆写作𢓴，古文写退。",
+      "visual": "character",
+      "glyph": "leave-seat-seal",
+      "evidence": "說文‧彳部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "leave-seat-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-leave-seat-clerical",
+      "title": "隶书里的「退」",
+      "phase": "字形",
+      "description": "《孙子》简78的隶书退，线条较篆书平直。",
+      "visual": "character",
+      "glyph": "leave-seat-clerical",
+      "evidence": "西漢 · 孫子78",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "leave-seat-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「退」",
+      "phase": "字义",
+      "description": "从朝廷覲见毕后退下，并与诸侯会同。",
+      "display": "退與諸侯齒長於會同",
+      "visual": "text",
+      "highlightChar": "退",
+      "evidence": "中山王方壶（集成9735）",
+      "citations": [
+        {
+          "label": "中山王方壶（集成9735）",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "退與諸侯齒長於會同",
+      "citation": "中山王方壶（集成9735）",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "退與諸侯齒長於會同"
+    }
+  ],
+  "relations": [
+    {
+      "type": "正篆",
+      "label": "𢓴",
+      "note": "《说文》彳部正篆𢓴，退为古文从辵的写法。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 退",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%80%80",
+      "note": "形义解释及历史材料。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "中山王方壶（集成9735）",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%80%80",
+      "note": "引文及释读见该字条。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲2123 賓組 · 合557",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.E9FB",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（oracle-9.woff2，slot 0），档案归字退。"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國晚期 · 中山王昔壺 · 集成9735",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.E950",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（bronze-9.woff2，slot 0），档案归字退。"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧彳部",
+      "url": "https://www.zdic.net/hans/%F0%A2%93%B4/xiaozhuan",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（seal-39.woff2，slot 0），档案归字𢓴。"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 孫子78",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EAE1",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（clerical-13.woff2，slot 0），档案归字退。"
+    }
+  ]
+},
+{
+  "id": "boundary-plant",
+  "title": "丰",
+  "pinyin": "fēng",
+  "shortGloss": "草木丰茂，丰姿；古文字丰也可作封的初文。现代“丰富”的丰另是豐的简化字。",
+  "summary": "甲金文丰有植木标界或草木茂盛的解释，属于封的早期字形之一；与豐另有历史归字。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "草木丰茂，丰姿；古文字丰也可作封的初文。现代“丰富”的丰另是豐的简化字。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "称赞人的容貌丰美。此处以丰为丰盈美好义。",
+      "frame": 4,
+      "highlight": "子之丰兮",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "丰",
+    "fēng"
+  ],
+  "parts": [
+    "丨"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "boundary-plant-oracle",
+    "boundary-plant-bronze",
+    "boundary-plant-seal",
+    "boundary-plant-clerical"
+  ],
+  "materialIds": [
+    "甲2902 組 · 合20576",
+    "西周早期 · 康侯丰鼎 · 集成2153",
+    "說文‧生部",
+    "马王堆帛书 · 五十二病方234"
+  ],
+  "frames": [
+    {
+      "id": "glyph-boundary-plant-oracle",
+      "title": "甲骨文里的「丰」",
+      "phase": "构形",
+      "description": "甲骨文上部枝柯伸展，下部较粗，古文字有植木定界与植物肥大两说。",
+      "visual": "character",
+      "glyph": "boundary-plant-oracle",
+      "evidence": "甲2902 組 · 合20576",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "boundary-plant-oracle",
+        "ratio": 0.4682429745038608,
+        "boxes": [
+          {
+            "label": "上部枝干",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 53
+          },
+          {
+            "label": "下部根形",
+            "x": 5,
+            "y": 52,
+            "w": 95,
+            "h": 48
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-boundary-plant-bronze",
+      "title": "金文里的「丰」",
+      "phase": "字形",
+      "description": "康侯丰鼎铭以丰为人名，字形保留枝干与下部结构。",
+      "visual": "character",
+      "glyph": "boundary-plant-bronze",
+      "evidence": "西周早期 · 康侯丰鼎 · 集成2153",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "boundary-plant-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-boundary-plant-seal",
+      "title": "小篆·𡴀（丰）",
+      "phase": "字形",
+      "description": "《说文》生部的丰正篆档案归𡴀，枝干与横画相接。",
+      "visual": "character",
+      "glyph": "boundary-plant-seal",
+      "evidence": "說文‧生部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "boundary-plant-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-boundary-plant-clerical",
+      "title": "隶书里的「丰」",
+      "phase": "字形",
+      "description": "《五十二病方》234的丰，横画与竖画平直。",
+      "visual": "character",
+      "glyph": "boundary-plant-clerical",
+      "evidence": "马王堆帛书 · 五十二病方234",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3"
+      ],
+      "compareWith": "boundary-plant-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「丰」",
+      "phase": "字义",
+      "description": "称赞人的容貌丰美。此处以丰为丰盈美好义。",
+      "display": "子之丰兮",
+      "visual": "text",
+      "highlightChar": "丰",
+      "evidence": "《诗经·郑风·丰》",
+      "citations": [
+        {
+          "label": "《诗经·郑风·丰》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "子之丰兮",
+      "citation": "《诗经·郑风·丰》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "子之丰兮"
+    }
+  ],
+  "relations": [
+    {
+      "type": "历史字形",
+      "label": "𡴀",
+      "note": "《说文》生部丰的相关归字；保持原档案字头。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》· 丰",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%B0",
+      "note": "形义解释及历史材料。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《诗经·郑风·丰》",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%B8%B0",
+      "note": "引文及释读见该字条。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲2902 組 · 合20576",
+      "url": "https://www.zdic.net/hans/%E4%B8%B0/jiaguwen",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（oracle-2.woff2，slot 4），档案归字丰。"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 康侯丰鼎 · 集成2153",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.EC2F",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（bronze-2.woff2，slot 0），档案归字丰。"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧生部",
+      "url": "https://www.zdic.net/hans/%F0%A1%B4%80/xiaozhuan",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（seal-38.woff2，slot 0），档案归字𡴀。"
+    },
+    {
+      "id": "witness-3",
+      "label": "马王堆帛书 · 五十二病方234",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.EA17",
+      "note": "汉典/中研院小學堂字形资料；識印固定版本字体轮廓（clerical-3.woff2，slot 0），档案归字丰。"
+    }
+  ]
+}
+);

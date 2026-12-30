@@ -658,6 +658,26 @@ window.AncientMeaningCatalog = (() => {
   ]);
 
   group('meaning-scenes-body.js', [
+    ["hold-implement", "hold-implement-oracle", "古指兵器；也指士兵、军队。", "双手从架上捧起一件古代仪仗器物，示意手持兵械的古义。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["standing-upright", "standing-upright-oracle", "站立；竖立；建立。", "蹲着的人缓缓起身，将身体站直、两脚踏在地面上、双臂舒展。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["restless-dog", "restless-dog-oracle", "古指犬狂躁；引申指失常、猛烈、狂放。", "一只犬在空地上惊躁地来回走动，尾巴和耳朵姿态不断变化。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["leave-seat", "leave-seat-oracle", "向后移动；离开、退出。", "一位宾客在低食案前起身，离开席垫，走向厅门。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["boundary-plant", "boundary-plant-oracle", "草木丰茂，丰姿；古文字丰也可作封的初文。现代“丰富”的丰另是豐的简化字。", "界线上两株小树，枝上渐生叶片，呈丰茂之状。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
     ["bone-support","bone-support-oracle","骨头；支撑身体的坚硬组织。","骨骼模型弯曲手臂，右侧放大显示两端骨节相互支撑。","构形示意","form-and-meaning"]
   ]);
 

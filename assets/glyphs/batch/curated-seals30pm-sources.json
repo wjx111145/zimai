@@ -1,0 +1,130 @@
+{
+  "records": {
+    "hold-implement-oracle": {
+      "character": "兵",
+      "chunk": "c005",
+      "period": 0,
+      "witnessId": "oracle-41_ED0B",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%85%B5/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hold-implement-oracle.svg",
+      "sha256": "828343b2f48009086792c0ee6931027c348d990c97de8cfa3329b652285d5a9a",
+      "font": "archive/typography/oracle-0.woff2",
+      "slot": 3,
+      "fontSha256": "294ae49e6f55c102d50abb5d6af4efa7dbcf641c64ee79cab7d103fccc44b35b"
+    },
+    "hold-implement-bronze": {
+      "character": "兵",
+      "chunk": "c005",
+      "period": 1,
+      "witnessId": "bronze-31_ED34",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.ED34",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hold-implement-bronze.svg",
+      "sha256": "cc6da5ae281c3d6acfa794d4d9216650974cf16f9938f9048ce56822a96f6335",
+      "font": "archive/typography/bronze-0.woff2",
+      "slot": 0,
+      "fontSha256": "4c5a88d8bf3e98d9c493c5a411a0ec23a280cc4a7fc624f46d14b979e394e7ef"
+    },
+    "hold-implement-clerical": {
+      "character": "兵",
+      "chunk": "c005",
+      "period": 3,
+      "witnessId": "clerical-91_EF7D",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EF7D",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hold-implement-clerical.svg",
+      "sha256": "cbc0c12d12df073b842d93c8002e616285fcdf2fbdc79b22d105b512eb743269",
+      "font": "archive/typography/clerical-0.woff2",
+      "slot": 1,
+      "fontSha256": "57ea98c43379aff8a2506eaef30d7bd191ae31a6c698d82c28b6f79b66f28d5a"
+    },
+    "hold-implement-seal": {
+      "character": "兵",
+      "period": 2,
+      "sourceId": "NLC09588-2-10-兵",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/hold-implement-seal.png",
+      "sha256": "6ccdd50e93bcd0c052b8b595d6b614d6077cc7f402a2db3d5452a853269dd7a9",
+      "rawImage": "assets/glyphs/batch/hold-implement-seal-source.png",
+      "rawSha256": "820709a5e5850c43d70e196b1fff3545dbda912ee4905ddfb8ec717c79bfc192",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+      "sourcePdfSha256": "4a95d8a7f4ba7c30b9080045814c2ec126a4ba01465026c4d619aff462ba3f43",
+      "pdfPage": 10,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        2371,
+        586,
+        2451,
+        710
+      ],
+      "components": 5,
+      "section": "卷三上·廾部"
+    },
+    "standing-upright-oracle": {
+      "character": "立",
+      "chunk": "c022",
+      "period": 0,
+      "witnessId": "oracle-43_E78A",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%8B/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/standing-upright-oracle.svg",
+      "sha256": "7f1619ce72c45a9f3db16ca2c4d3d02d74868526b53b6f9e9b0dda702316e108",
+      "font": "archive/typography/oracle-5.woff2",
+      "slot": 1,
+      "fontSha256": "07fa721359d667c86aa4fdff7632b4f932ede8c6e2843249bce95ea88e66c960"
+    },
+    "standing-upright-bronze": {
+      "character": "立",
+      "chunk": "c022",
+      "period": 1,
+      "witnessId": "bronze-33_EB24",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EB24",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/standing-upright-bronze.svg",
+      "sha256": "c49acb4eb42b35943dd538c323a53b6f2d4f092a9c510e4856528eacca172e20",
+      "font": "archive/typography/bronze-5.woff2",
+      "slot": 2,
+      "fontSha256": "1b44d5a89b9a7c11f545ac32e8c69bfb784d39bbb0e0867fe4a9e486d260fe53"
+    },
+    "standing-upright-clerical": {
+      "character": "立",
+      "chunk": "c022",
+      "period": 3,
+      "witnessId": "clerical-93_EBFE",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.EBFE",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/standing-upright-clerical.svg",
+      "sha256": "a76d757dffeb43cdc2f847b6d461ec6ca170852a91a6db9d60dedb0f3a8ffcc9",
+      "font": "archive/typography/clerical-7.woff2",
+      "slot": 1,
+      "fontSha256": "960657f8e92bb002fd8b9f621dd107280bfc8d47c5c9e6b0bc30dec51533e818"
+    },
+    "standing-upright-seal": {
+      "character": "立",
+      "period": 2,
+      "sourceId": "NLC09588-4-48-立",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/standing-upright-seal.png",
+      "sha256": "1f2ae6bfe706612ca9ddad85f9c3f287b415dffdbbcf5840b450e0e8137d3cd1",
+      "rawImage": "assets/glyphs/batch/standing-upright-seal-source.png",
+      "rawSha256": "536e6b037ba8762b66f222f07a85a24965eb32889a37c17c5b95bc91266ba17e",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "sourcePdfSha256": "a5313114f58a8458e3f9ac17ac9541699d7dcfe7bd18d67f7fa00c8ee19c2881",
+      "pdfPage": 48,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        2283,
+        575,
+        2378,
+        686
+      ],
+      "components": 1,
+      "section": "卷十下·立部"
+    }
+  }
+}

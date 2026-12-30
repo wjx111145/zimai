@@ -25958,3 +25958,233 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END GENERATED CURATED HU SEAL30 GLYPHS
+
+// BEGIN GENERATED CURATED SEALS30PM GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "hold-implement-oracle": {
+    "image": "assets/glyphs/batch/hold-implement-oracle.svg",
+    "period": "甲骨文",
+    "label": "佚729 賓組 · 合7204",
+    "source": "中研院小學堂字形资料 · 佚729 賓組 · 合7204 · 字形 41_ED0B；識印固定版本字体轮廓（oracle-0.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E5%85%B5/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-0.woff2",
+    "alt": "佚729 賓組 · 合7204「兵」字形",
+    "witnessId": "oracle-41_ED0B"
+  },
+  "hold-implement-bronze": {
+    "image": "assets/glyphs/batch/hold-implement-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 戈冬簋 · 集成4322",
+    "source": "中研院小學堂字形资料 · 西周中期 · 戈冬簋 · 集成4322 · 字形 31_ED34；識印固定版本字体轮廓（bronze-0.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.ED34",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "西周中期 · 戈冬簋 · 集成4322「兵」字形",
+    "witnessId": "bronze-31_ED34"
+  },
+  "hold-implement-clerical": {
+    "image": "assets/glyphs/batch/hold-implement-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫子15",
+    "source": "中研院小學堂字形资料 · 西漢 · 孫子15 · 字形 91_EF7D；識印固定版本字体轮廓（clerical-0.woff2，slot 1）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EF7D",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-0.woff2",
+    "alt": "西漢 · 孫子15「兵」字形",
+    "witnessId": "clerical-91_EF7D"
+  },
+  "hold-implement-seal": {
+    "image": "assets/glyphs/batch/hold-implement-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》卷三上·廾部 · 宋元重修本第2册 PDF 第10页",
+    "source": "中国国家图书馆善本09588 · 《说文解字》卷三上·廾部 · 宋元重修本第2册 PDF 第10页；据原墨像素分离，原裁片存档",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf",
+    "license": "Public domain",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-008432440-83592_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC2%E5%86%8A.pdf#page=10",
+    "alt": "《说文解字》卷三上·廾部 · 宋元重修本第2册 PDF 第10页「兵」正篆字形",
+    "externalSourceId": "NLC09588-2-10-兵"
+  },
+  "standing-upright-oracle": {
+    "image": "assets/glyphs/batch/standing-upright-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲820 歷組 · 合33402",
+    "source": "中研院小學堂字形资料 · 甲820 歷組 · 合33402 · 字形 43_E78A；識印固定版本字体轮廓（oracle-5.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%AB%8B/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-5.woff2",
+    "alt": "甲820 歷組 · 合33402「立」字形",
+    "witnessId": "oracle-43_E78A"
+  },
+  "standing-upright-bronze": {
+    "image": "assets/glyphs/batch/standing-upright-bronze.svg",
+    "period": "金文",
+    "label": "戰國晚期 · 中山王昔壺 · 集成9735",
+    "source": "中研院小學堂字形资料 · 戰國晚期 · 中山王昔壺 · 集成9735 · 字形 33_EB24；識印固定版本字体轮廓（bronze-5.woff2，slot 2）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EB24",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-5.woff2",
+    "alt": "戰國晚期 · 中山王昔壺 · 集成9735「立」字形",
+    "witnessId": "bronze-33_EB24"
+  },
+  "standing-upright-clerical": {
+    "image": "assets/glyphs/batch/standing-upright-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 天文雜占1.4",
+    "source": "中研院小學堂字形资料 · 西漢 · 天文雜占1.4 · 字形 93_EBFE；識印固定版本字体轮廓（clerical-7.woff2，slot 1）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.EBFE",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-7.woff2",
+    "alt": "西漢 · 天文雜占1.4「立」字形",
+    "witnessId": "clerical-93_EBFE"
+  },
+  "standing-upright-seal": {
+    "image": "assets/glyphs/batch/standing-upright-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》卷十下·立部 · 宋元重修本第4册 PDF 第48页",
+    "source": "中国国家图书馆善本09588 · 《说文解字》卷十下·立部 · 宋元重修本第4册 PDF 第48页；据原墨像素分离，原裁片存档",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+    "license": "Public domain",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf#page=48",
+    "alt": "《说文解字》卷十下·立部 · 宋元重修本第4册 PDF 第48页「立」正篆字形",
+    "externalSourceId": "NLC09588-4-48-立"
+  }
+});
+// END GENERATED CURATED SEALS30PM GLYPHS
+
+// BEGIN GENERATED CURATED VARIANTS30PM GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "restless-dog-oracle": {
+    "image": "assets/glyphs/batch/restless-dog-oracle.svg",
+    "period": "甲骨文",
+    "label": "後1.14.8 無名組 · 合29234",
+    "source": "汉典字形资料 · 後1.14.8 無名組 · 合29234 · 字形 43_E4C0；識印固定版本字体轮廓（oracle-4.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%8B%82/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-4.woff2",
+    "alt": "後1.14.8 無名組 · 合29234中的「狂」甲骨文字形",
+    "witnessId": "oracle-43_E4C0"
+  },
+  "restless-dog-bronze": {
+    "image": "assets/glyphs/batch/restless-dog-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 孟員鼎 · NA697 (考古89.6)",
+    "source": "汉典字形资料 · 西周早期 · 孟員鼎 · NA697 (考古89.6) · 字形 38_E1B7；識印固定版本字体轮廓（bronze-5.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=38.E1B7",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-5.woff2",
+    "alt": "西周早期 · 孟員鼎 · NA697 (考古89.6)中的「狂」金文字形",
+    "witnessId": "bronze-38_E1B7"
+  },
+  "restless-dog-seal": {
+    "image": "assets/glyphs/batch/restless-dog-seal.svg",
+    "period": "小篆",
+    "label": "說文‧犬部",
+    "source": "汉典字形资料 · 說文‧犬部 · 字形 27_72C2；識印固定版本字体轮廓（seal-40.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%F0%A4%9D%B5/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-40.woff2",
+    "alt": "說文‧犬部中的「𤝵」小篆字形",
+    "witnessId": "seal-27_72C2"
+  },
+  "restless-dog-clerical": {
+    "image": "assets/glyphs/batch/restless-dog-clerical.svg",
+    "period": "隶书",
+    "label": "马王堆帛书 · 五十二病方.目錄",
+    "source": "汉典字形资料 · 马王堆帛书 · 五十二病方.目錄 · 字形 93_E924；識印固定版本字体轮廓（clerical-7.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E924",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-7.woff2",
+    "alt": "马王堆帛书 · 五十二病方.目錄中的「狂」隶书字形",
+    "witnessId": "clerical-93_E924"
+  },
+  "leave-seat-oracle": {
+    "image": "assets/glyphs/batch/leave-seat-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2123 賓組 · 合557",
+    "source": "汉典字形资料 · 甲2123 賓組 · 合557 · 字形 42_E9FB；識印固定版本字体轮廓（oracle-9.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=42.E9FB",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "甲2123 賓組 · 合557中的「退」甲骨文字形",
+    "witnessId": "oracle-42_E9FB"
+  },
+  "leave-seat-bronze": {
+    "image": "assets/glyphs/batch/leave-seat-bronze.svg",
+    "period": "金文",
+    "label": "戰國晚期 · 中山王昔壺 · 集成9735",
+    "source": "汉典字形资料 · 戰國晚期 · 中山王昔壺 · 集成9735 · 字形 31_E950；識印固定版本字体轮廓（bronze-9.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.E950",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+    "alt": "戰國晚期 · 中山王昔壺 · 集成9735中的「退」金文字形",
+    "witnessId": "bronze-31_E950"
+  },
+  "leave-seat-seal": {
+    "image": "assets/glyphs/batch/leave-seat-seal.svg",
+    "period": "小篆",
+    "label": "說文‧彳部",
+    "source": "汉典字形资料 · 說文‧彳部 · 字形 27_E197；識印固定版本字体轮廓（seal-39.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%F0%A2%93%B4/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-39.woff2",
+    "alt": "說文‧彳部中的「𢓴」小篆字形",
+    "witnessId": "seal-27_E197"
+  },
+  "leave-seat-clerical": {
+    "image": "assets/glyphs/batch/leave-seat-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 孫子78",
+    "source": "汉典字形资料 · 西漢 · 孫子78 · 字形 91_EAE1；識印固定版本字体轮廓（clerical-13.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.EAE1",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "西漢 · 孫子78中的「退」隶书字形",
+    "witnessId": "clerical-91_EAE1"
+  },
+  "boundary-plant-oracle": {
+    "image": "assets/glyphs/batch/boundary-plant-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2902 組 · 合20576",
+    "source": "汉典字形资料 · 甲2902 組 · 合20576 · 字形 42_EC70；識印固定版本字体轮廓（oracle-2.woff2，slot 4）",
+    "url": "https://www.zdic.net/hans/%E4%B8%B0/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-2.woff2",
+    "alt": "甲2902 組 · 合20576中的「丰」甲骨文字形",
+    "witnessId": "oracle-42_EC70"
+  },
+  "boundary-plant-bronze": {
+    "image": "assets/glyphs/batch/boundary-plant-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 康侯丰鼎 · 集成2153",
+    "source": "汉典字形资料 · 西周早期 · 康侯丰鼎 · 集成2153 · 字形 32_EC2F；識印固定版本字体轮廓（bronze-2.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=32.EC2F",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "西周早期 · 康侯丰鼎 · 集成2153中的「丰」金文字形",
+    "witnessId": "bronze-32_EC2F"
+  },
+  "boundary-plant-seal": {
+    "image": "assets/glyphs/batch/boundary-plant-seal.svg",
+    "period": "小篆",
+    "label": "說文‧生部",
+    "source": "汉典字形资料 · 說文‧生部 · 字形 27_4E30；識印固定版本字体轮廓（seal-38.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%F0%A1%B4%80/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-38.woff2",
+    "alt": "說文‧生部中的「𡴀」小篆字形",
+    "witnessId": "seal-27_4E30"
+  },
+  "boundary-plant-clerical": {
+    "image": "assets/glyphs/batch/boundary-plant-clerical.svg",
+    "period": "隶书",
+    "label": "马王堆帛书 · 五十二病方234",
+    "source": "汉典字形资料 · 马王堆帛书 · 五十二病方234 · 字形 92_EA17；識印固定版本字体轮廓（clerical-3.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.EA17",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-3.woff2",
+    "alt": "马王堆帛书 · 五十二病方234中的「丰」隶书字形",
+    "witnessId": "clerical-92_EA17"
+  }
+});
+// END GENERATED CURATED VARIANTS30PM GLYPHS

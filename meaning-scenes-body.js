@@ -5064,6 +5064,93 @@
   }
 
 
+  // The objects and gestures below illustrate the attested sense, using the
+  // same palette and original scene/subject interface as the other courses.
+  function holdImplement(ctx,t,scenery=true){
+    const q=settle(t,2.7),y=176-72*q,x=325;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,302,264,214,9,'#111e16aa');shape(ctx,'M230 237 H429 M253 237 V258 M405 237 V258',null,'#bc9b72',8);}
+    profileHead(ctx,205,76,1.2);
+    shape(ctx,'M169 122 Q205 108 241 125 L262 205 Q213 230 165 205 Z','#a9b39b',ink,2.8);
+    shape(ctx,'M181 204 L168 248 H198 L213 209 M220 211 L238 248 H270 L254 204','#aa9775',ink,2.3);
+    shape(ctx,'M162 247 H200 L207 258 H150 Z M234 247 H272 L284 258 H231 Z','#cbb48c',ink,2.1);
+    shape(ctx,`M233 139 Q267 151 ${x+5} ${y+47} M246 165 Q285 194 ${x+13} ${y+70}`,null,ink,25);
+    shape(ctx,`M233 139 Q267 151 ${x+5} ${y+47} M246 165 Q285 194 ${x+13} ${y+70}`,null,'#c0c3a6',19);
+    // A displayed ancient ceremonial object rises with the two supporting hands.
+    ctx.save();ctx.translate(x,y);ctx.rotate(-.14+.08*q);
+    shape(ctx,'M-5 -30 H5 L7 58 L3 104 H-5 Z','#b39168','#402e24',2.5);
+    shape(ctx,'M-10 -43 Q19 -53 43 -40 L56 -13 Q36 5 -10 -7 Z','#9da9a0','#e1d6b5',2.4);
+    shape(ctx,'M-1 -37 Q24 -40 43 -31 L46 -20 Q27 -12 0 -16',null,'#d7ddc7',2);
+    ctx.restore();
+    ellipse(ctx,x+5,y+47,10,7,skin);ellipse(ctx,x+13,y+70,10,7,skin);
+    shape(ctx,`M${x-2} ${y+45} l11 4 m10 18 l11 4`,null,'#846649',1.9);
+  }
+  function standingUpright(ctx,t,scenery=true){
+    const u=Math.min(1,t/2.85),q=u*u*(3-2*u),headY=127-65*q,h=202-65*q;
+    if(scenery){backdrop(ctx);ellipse(ctx,295,260,145,10,'#101c15aa');shape(ctx,'M75 255 H525 M92 261 H510',null,'#c8ab7b',3);}
+    // Feet stay in place during the upward movement, then both arms open.
+    shape(ctx,`M269 ${h+45} Q238 ${218-24*q} 242 244 H273 L294 ${h+32} M301 ${h+32} Q345 ${218-24*q} 346 244 H320 L295 ${h+47}`,'#a29475',ink,2.4);
+    shape(ctx,'M239 243 H274 L281 255 H225 Z M319 243 H350 L365 255 H316 Z','#cbb28e',ink,2);
+    shape(ctx,`M287 ${headY+18} H303 V${h-30} H287 Z`,skin,ink,1.6);
+    shape(ctx,`M264 ${h-32} Q293 ${h-46} 326 ${h-32} L339 ${h+40} Q300 ${h+57} 253 ${h+40}Z`,'#b4bda0',ink,2.5);
+    ellipse(ctx,295,headY,20,25,skin);shape(ctx,`M276 ${headY-5} Q266 ${headY-34} 301 ${headY-31} Q324 ${headY-25} 314 ${headY-5} L308 ${headY-16} Q293 ${headY-10} 277 ${headY-5}Z`,'#334539',ink,2);
+    ellipse(ctx,287,headY+1,2,1.6,ink);ellipse(ctx,303,headY+1,2,1.6,ink);shape(ctx,`M291 ${headY+11} Q295 ${headY+13} 301 ${headY+11}`,null,'#765e45',1.3);
+    const xl=245-76*q,xr=345+76*q,hy=h+20-36*q;
+    shape(ctx,`M267 ${h-22} Q240 ${h} ${xl} ${hy} M323 ${h-22} Q350 ${h} ${xr} ${hy}`,null,ink,24);
+    shape(ctx,`M267 ${h-22} Q240 ${h} ${xl} ${hy} M323 ${h-22} Q350 ${h} ${xr} ${hy}`,null,'#bfc4a7',19);
+    ellipse(ctx,xl,hy,10,6,skin);ellipse(ctx,xr,hy,10,6,skin);
+    shape(ctx,'M221 255 H368',null,'#dfc291',3);
+  }
+  function restlessDog(ctx,t,scenery=true){
+    const f=Math.sin(t*2.4),x=302+75*f,dir=Math.cos(t*2.4)>0?1:-1,step=Math.sin(t*11)*15;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,302,259,218,9,'#101c15aa');shape(ctx,'M80 256 H515 M85 226 Q98 205 113 225 M489 223 Q503 198 517 223',null,'#a5ae8b',2.2);}
+    ctx.save();ctx.translate(x,180);ctx.scale(dir,1);
+    // Four articulated legs, full muzzle, tail and ears read as a dog.
+    shape(ctx,`M-68 -18 Q-48 -44 27 -33 Q54 -27 60 -8 L47 26 Q9 41 -52 27Z`,'#bc9970',ink,2.8);
+    shape(ctx,`M-44 15 L-52 45 L${-59+step} 70 H${-38+step} L-32 47 -26 22 M26 17 L34 44 L${25-step} 70 H${47-step} L56 45 46 16`,'#a27e58',ink,2.1);
+    shape(ctx,`M-25 20 L-21 45 L${-28-step} 68 H${-7-step} L-3 44 0 20 M44 12 L53 45 L${53+step} 69 H${73+step} L70 44 62 8`,'#cba77c',ink,2.2);
+    shape(ctx,'M42 -29 Q59 -58 79 -53 L101 -39 111 -17 90 -8 75 8 49 -4Z','#c7a77e',ink,2.5);
+    shape(ctx,`M60 -47 L54 ${-82+7*f} L80 -56 M80 -53 L90 ${-76-7*f} L100 -44`,'#8d6a48',ink,2.4);
+    ellipse(ctx,88,-34,3.8,3.4,ink);ellipse(ctx,109,-19,4,4,ink);shape(ctx,'M88 -13 Q101 -10 108 -14 L102 -3 Q95 3 89 -5Z','#785c45',ink,1.3);ellipse(ctx,100,-4,5,3,'#d0a18b');
+    shape(ctx,`M-65 -14 Q-108 -35 -94 ${-67+17*f} Q-86 -84 -74 -69`,null,ink,12);shape(ctx,`M-65 -14 Q-108 -35 -94 ${-67+17*f} Q-86 -84 -74 -69`,null,'#b9986f',8);
+    ctx.restore();
+    if(scenery)for(let i=0;i<3;i++)shape(ctx,`M${x-dir*(105+i*15)} ${236+i*4} l${-dir*9} 3`,null,'#dbc18c80',1.8);
+  }
+  function leaveSeat(ctx,t,scenery=true){
+    const q=settle(Math.max(0,t-.4),2.6),x=265+195*q,headY=143-45*q;
+    if(scenery){backdrop(ctx,true);shape(ctx,'M66 68 H533 M91 68 V252 M510 68 V252 M465 108 H510 V250',null,'#ba9e74',5);ellipse(ctx,296,260,218,9,'#101b15aa');}
+    shape(ctx,'M78 217 H290 L306 236 H66Z','#8f7755','#cdb486',2.4);
+    for(let i=0;i<9;i++)shape(ctx,`M${86+i*22} 220 l10 13`,null,'#b79c74',1.2);
+    shape(ctx,'M88 165 H209 L219 185 H79 Z M94 185 V220 M203 185 V220','#a88d63','#d3b582',2.2);
+    shape(ctx,'M120 135 Q145 140 171 135 L163 160 Q145 167 128 160Z','#b9a27c',ink,2);ellipse(ctx,145,136,25,5,'#766348');
+    ellipse(ctx,183,155,13,5,'#bca37b');shape(ctx,'M171 155 L176 166 H190 L196 155','#9d845c',ink,1.6);
+    profileHead(ctx,x,headY,1.08);
+    shape(ctx,`M${x-26} ${headY+40} Q${x} ${headY+28} ${x+27} ${headY+42} L${x+38} ${headY+99} Q${x} ${headY+120} ${x-36} ${headY+96}Z`,'#abb69a',ink,2.6);
+    const step=Math.sin(t*8)*15*q; const legStart=headY+94;
+    shape(ctx,`M${x-23} ${legStart-10} L${x-44*(1-q)-29*q+step} ${230+16*q} H${x-7+step} L${x+5} ${legStart} M${x+8} ${legStart} L${x+18*(1-q)+20*q-step} ${230+16*q} H${x+43-step} L${x+27} ${legStart-10}`,'#aa9676',ink,2.1);
+    shape(ctx,`M${x-28+step} ${229+16*q} h24 l10 9 h-39 Z M${x+20-step} ${229+16*q} h23 l10 9 h-39 Z`,'#d0b58f',ink,1.8);
+    shape(ctx,`M${x+17} ${headY+47} Q${x+27} ${headY+73} ${x+20} ${headY+93}`,null,ink,19);shape(ctx,`M${x+17} ${headY+47} Q${x+27} ${headY+73} ${x+20} ${headY+93}`,null,'#c1c5ab',15);ellipse(ctx,x+20,headY+93,7,5,skin);
+  }
+  function boundaryPlant(ctx,t,scenery=true){
+    const q=settle(t,2.8);
+    if(scenery){backdrop(ctx);shape(ctx,'M25 224 Q115 195 227 217 T578 225 L600 300 H0 Z','#41523c');shape(ctx,'M35 248 Q192 222 300 250 T573 241 M44 266 Q185 242 313 267 T558 262',null,'#8a916a',2.2);}
+    function tree(x,y,k){
+      ctx.save();ctx.translate(x,y);ctx.scale(k,k);
+      shape(ctx,'M-20 4 Q-7 -6 -5 -51 Q-9 -79 -32 -100 L-23 -105 -1 -83 4 -144 14 -145 12 -85 44 -118 52 -111 15 -69 18 -11 35 4Z','#a98d60','#352b1e',2.7);
+      shape(ctx,'M5 -9 Q3 -52 7 -79 M0 -82 L-26 -101 M10 -84 L48 -112',null,'#d1b27e',2);
+      const branches=[[-28,-100],[-15,-78],[10,-141],[32,-100],[49,-115],[21,-67],[-4,-118]];
+      for(const [i,[bx,by]] of branches.entries()){
+        const r=8+10*q,dy=i%2?6:-5;
+        ctx.save();ctx.translate(bx,by);ctx.rotate((i%3-1)*.45);
+        ellipse(ctx,-r*.56,dy-r*.3,r*.8,r*.46,'#9eaf78');ellipse(ctx,r*.52,dy+r*.25,r*.79,r*.48,'#81975f');ellipse(ctx,0,-4,r*.45,r*.9,'#c2c793');ctx.restore();
+      }
+      ctx.restore();
+    }
+    shape(ctx,'M70 245 Q205 224 302 241 T531 238',null,'#c9ae7d',3.2);
+    for(const x of [102,298,495])shape(ctx,`M${x-6} 223 L${x+4} 217 L${x+9} 247 L${x-8} 248Z`,'#b89c73',ink,1.6);
+    tree(197,239,1.04);tree(398,240,.94);
+    for(let i=0;i<5;i++){const x=145+i*57;shape(ctx,`M${x} 252 q-4 -8 -10 -9 m10 9 q4 -11 10 -10`,null,'#a9b67b',1.7);}
+  }
+
   function callHu(ctx,t,scenery=true){
     const v=Math.max(0,Math.min(1,(t-.65)/2.45)),q=v*v*(3-2*v);
     if(scenery){
@@ -5660,6 +5747,11 @@
     "single-clan": scene(singleClan),
     "court-govern": scene(courtGovern),
     "call-hu": scene(callHu),
+    "hold-implement": scene(holdImplement),
+    "standing-upright": scene(standingUpright),
+    "restless-dog": scene(restlessDog),
+    "leave-seat": scene(leaveSeat),
+    "boundary-plant": scene(boundaryPlant),
     "bone-support": scene(boneSupport),
     "hui-thread-whorl": scene(huiThreadWhorl),
     "dig-earth-caves": scene(digEarthCaves),
