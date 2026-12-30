@@ -104,6 +104,13 @@ if(fs.existsSync(dictionaryIndex)){
   result.dictionaryBilingualAdditional=bilingualEligible.length;
   result.directWithDictionary+=bilingualEligible.length;
  }
+ const classicalIndex=path.join(__dirname,'../archive/dictionary-classical/index.js');
+ if(fs.existsSync(classicalIndex)){
+  load('archive/dictionary-classical/index.js');
+  const classicalEligible=raw.filter(r=>w.ZimaiDictionaryClassicalIndex?.[r.h]&&!w.ZimaiDictionaryIndex?.[r.h]&&!w.ZimaiDictionaryXrefIndex?.[r.h]&&!w.ZimaiDictionaryLearnerIndex?.[r.h]&&!w.ZimaiDictionaryBilingualIndex?.[r.h]&&!r.exact&&!r.directModern&&!r.directGloss&&!r.directExplanation&&!exactCurated.has(r.h)&&!aliases.has(r.h));
+  result.dictionaryClassicalAdditional=classicalEligible.length;
+  result.directWithDictionary+=classicalEligible.length;
+ }
 }
 fs.writeFileSync(path.join(sources,'baseline.json'),JSON.stringify(result,null,2));
 console.log(JSON.stringify({...result,missing:undefined,rows:undefined,scenes:undefined},null,2));

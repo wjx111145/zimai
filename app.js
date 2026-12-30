@@ -96,11 +96,11 @@ function entryCard(entry, match, lazyImage = false) {
 }
 
 function dictionaryCard(record) {
-  const label = record.bilingual ? `现代释义 · CC-CEDICT「${record.sourceHead}」` : record.learner ? `辞典释义 · 简编本「${record.sourceHead}」` : record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
+  const label = record.classical ? `古今字义 · 对应字头「${record.sourceHead}」` : record.bilingual ? `现代释义 · CC-CEDICT「${record.sourceHead}」` : record.learner ? `辞典释义 · 简编本「${record.sourceHead}」` : record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
   return `<a class="entry-card" href="#/dictionary/${record.id}">
     <div class="card-art" aria-hidden="true"><span class="glyph-character">${escapeHtml(record.head)}</span></div>
     <div class="card-copy"><div class="card-title"><h3>${escapeHtml(record.head)}</h3></div>
-      <p>${escapeHtml(label)} · ${record.bilingual ? "白话释读与原文" : "阅读辞典原文"}</p></div></a>`;
+      <p>${escapeHtml(label)} · ${(record.bilingual || record.classical) ? "白话释读与原文" : "阅读辞典原文"}</p></div></a>`;
 }
 
 function learnerDictionaryPage(record, rows) {
@@ -141,7 +141,29 @@ function bilingualDictionaryPage(record, data) {
     </section></section>`;
 }
 
+function classicalDictionaryPage(record, data) {
+  return `<section class="wrap inner" aria-labelledby="dictionary-heading">
+    <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
+    <h1 id="dictionary-heading">${escapeHtml(record.head)}</h1>
+    <p class="inner-desc">古今字义 · ${escapeHtml(record.sourceHead)}</p>
+    <section class="archive-definitions" aria-labelledby="dictionary-definition-heading">
+      <h2 id="dictionary-definition-heading">白话释读</h2>
+      <ul class="archive-definition-list">${data.glosses.map(([reading,kind,text]) => `<li>
+        <h3>${escapeHtml(record.head)} · ${escapeHtml(reading)} · ${escapeHtml(kind)}</h3>
+        <p class="archive-modern-text">${escapeHtml(text)}</p>
+      </li>`).join('')}</ul>
+      <h2>出处</h2>
+      <ul class="archive-definition-list dictionary-classical-sources">${data.sources.map(([label,url,quote,kind])=>`<li>
+        <h3>${externalLink(url,label)}</h3>
+        ${quote ? `<p class="archive-modern-text">${escapeHtml(quote)}</p>` : ''}
+        <p>${escapeHtml(kind)}</p>
+      </li>`).join('')}</ul>
+      <p class="inner-desc">${externalLink('archive/dictionary-classical/SOURCES.md','来源与整理说明')}</p>
+    </section></section>`;
+}
+
 function dictionaryPage(record, rows) {
+  if (record.classical) return classicalDictionaryPage(record, rows);
   if (record.bilingual) return bilingualDictionaryPage(record, rows);
   if (record.learner) return learnerDictionaryPage(record, rows);
   const sourceUrl = head => 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=' + encodeURIComponent('=' + head);
