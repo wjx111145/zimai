@@ -212,6 +212,7 @@ window.ZimaiArchiveView = (() => {
         </div>
         ${curator || !hasDefinition ? `<p class="archive-entry-status">${curator ? `<a href="${curator}" class="text-link">查看讲解</a>` : definitions.definitionsUnavailable ? '字库释义暂时无法载入' : '字库释义待补'}</p>` : ''}
       </header>
+      ${options.modernRelated ? `<p class="archive-entry-status"><a class="text-link" href="#/dictionary/${escape(options.modernRelated.id)}">查看现代字义 · 卤（鹵、滷）</a></p>` : ''}
       ${definitionsMarkup(definitions, explanation, reading)}
       ${explanationMarkup(explanation, record.title)}
       ${representativesMarkup(sampleGlyphs, record.title)}

@@ -14,17 +14,25 @@ window.ZimaiDictionaryOnly = (() => {
     if (learner) return { head, sourceHeads: learner[0], sourceHead: learner[0].join('、'), chunk: learner[1], id: idFor(head), learner: true };
     const bilingual = window.ZimaiDictionaryBilingualIndex?.[head];
     if (bilingual) return { head, sourceHeads: bilingual[0], sourceHead: bilingual[0].join('、'), chunk: bilingual[1], id: idFor(head), bilingual: true };
+    const classical = window.ZimaiDictionaryClassicalIndex?.[head];
+    if (classical) return { head, sourceHead: classical[0], chunk: classical[1], id: idFor(head), classical: true, relatedModern: classical[2] === 'related-modern' };
   }
   function lookup(query, catalog, curated) {
     const head = String(query ?? '').trim();
     if (!catalog) return;
     const record = recordFor(head);
-    if (!record) return;
+    if (!record || record.relatedModern) return;
     // New real archive or curated head always takes precedence.
     if (catalog.byId.has('u' + idFor(head)) ||
         curated.some(e => e.kind !== 'material' && (e.title === head || e.relations.some(r => r.type === '繁体' && r.label === head)))) return;
     if (catalog.searchable.some(e => e.lookupAliases?.includes(head))) return;
     return record;
+  }
+  // Specific, reviewed homograph: keep the historical archive entry first.
+  function modernRelated(query, catalog) {
+    const h = String(query ?? '').trim();
+    const r = recordFor(h);
+    if (r?.relatedModern && catalog?.byId.has('u' + r.id)) return r;
   }
   function fromRoute(id) {
     if (!/^[0-9a-f]{4,6}$/u.test(id ?? '')) return;
@@ -34,15 +42,32 @@ window.ZimaiDictionaryOnly = (() => {
   }
   async function rows(record) {
     const chunk = record.chunk;
-    if (!(record.bilingual ? /^m[0-9a-f]{2}$/u : record.learner ? /^l[0-9a-f]{2}$/u : record.reference ? /^x[0-9a-f]{2}$/u : /^d[0-9a-f]{2}$/u).test(chunk)) throw new Error('Invalid dictionary chunk');
+    if (!(record.classical ? /^h[0-9a-f]{2}$/u : record.bilingual ? /^m[0-9a-f]{2}$/u : record.learner ? /^l[0-9a-f]{2}$/u : record.reference ? /^x[0-9a-f]{2}$/u : /^d[0-9a-f]{2}$/u).test(chunk)) throw new Error('Invalid dictionary chunk');
     if (!requests.has(chunk)) requests.set(chunk, new Promise((resolve, reject) => {
       const tag = document.createElement('script');
-      tag.src = (record.bilingual ? 'archive/dictionary-bilingual/' : record.learner ? 'archive/dictionary-learner/' : record.reference ? 'archive/dictionary-xref/' : 'archive/dictionary-only/') + chunk + '.js';
+      tag.src = (record.classical ? 'archive/dictionary-classical/' : record.bilingual ? 'archive/dictionary-bilingual/' : record.learner ? 'archive/dictionary-learner/' : record.reference ? 'archive/dictionary-xref/' : 'archive/dictionary-only/') + chunk + '.js';
       tag.onload = resolve;
       tag.onerror = () => { requests.delete(chunk); tag.remove(); reject(new Error('Dictionary data load failed')); };
       document.head.append(tag);
     }));
     await requests.get(chunk);
+    if (record.classical) {
+      const found = window.ZimaiDictionaryClassicalRows?.[chunk]?.[record.head];
+      const nonempty = value => typeof value === 'string' && value.trim().length > 0;
+      const goodGloss = row => Array.isArray(row) && row.length === 3 &&
+        row.every(nonempty) && ['古义','今义'].includes(row[1]);
+      const goodSource = row => Array.isArray(row) && row.length === 4 &&
+        nonempty(row[0]) && typeof row[1] === 'string' && /^https:\/\//u.test(row[1]) &&
+        typeof row[2] === 'string' && ['公版古籍','现代辞书参考'].includes(row[3]) &&
+        (row[3] !== '公版古籍' || nonempty(row[2]));
+      if (!found?.glosses?.length || !found.glosses.every(goodGloss) ||
+          !found?.sources?.length || !found.sources.every(goodSource) ||
+          !found.sources.some(row=>row[3]==='公版古籍')) {
+        requests.delete(chunk);
+        throw new Error('Missing source-backed dictionary data');
+      }
+      return found;
+    }
     if (record.bilingual) {
       const found = window.ZimaiDictionaryBilingualRows?.[chunk]?.[record.head];
       const validSource = line => {
@@ -74,5 +99,5 @@ window.ZimaiDictionaryOnly = (() => {
     }
     return found;
   }
-  return { lookup, fromRoute, rows };
+  return { lookup, modernRelated, fromRoute, rows };
 })();
