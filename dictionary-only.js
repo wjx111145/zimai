@@ -15,18 +15,24 @@ window.ZimaiDictionaryOnly = (() => {
     const bilingual = window.ZimaiDictionaryBilingualIndex?.[head];
     if (bilingual) return { head, sourceHeads: bilingual[0], sourceHead: bilingual[0].join('、'), chunk: bilingual[1], id: idFor(head), bilingual: true };
     const classical = window.ZimaiDictionaryClassicalIndex?.[head];
-    if (classical) return { head, sourceHead: classical[0], chunk: classical[1], id: idFor(head), classical: true };
+    if (classical) return { head, sourceHead: classical[0], chunk: classical[1], id: idFor(head), classical: true, relatedModern: classical[2] === 'related-modern' };
   }
   function lookup(query, catalog, curated) {
     const head = String(query ?? '').trim();
     if (!catalog) return;
     const record = recordFor(head);
-    if (!record) return;
+    if (!record || record.relatedModern) return;
     // New real archive or curated head always takes precedence.
     if (catalog.byId.has('u' + idFor(head)) ||
         curated.some(e => e.kind !== 'material' && (e.title === head || e.relations.some(r => r.type === '繁体' && r.label === head)))) return;
     if (catalog.searchable.some(e => e.lookupAliases?.includes(head))) return;
     return record;
+  }
+  // Specific, reviewed homograph: keep the historical archive entry first.
+  function modernRelated(query, catalog) {
+    const h = String(query ?? '').trim();
+    const r = recordFor(h);
+    if (r?.relatedModern && catalog?.byId.has('u' + r.id)) return r;
   }
   function fromRoute(id) {
     if (!/^[0-9a-f]{4,6}$/u.test(id ?? '')) return;
@@ -93,5 +99,5 @@ window.ZimaiDictionaryOnly = (() => {
     }
     return found;
   }
-  return { lookup, fromRoute, rows };
+  return { lookup, modernRelated, fromRoute, rows };
 })();

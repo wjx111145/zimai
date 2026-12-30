@@ -12,7 +12,12 @@ const server=http.createServer((req,res)=>{let p=decodeURIComponent(new URL(req.
  for(const [head,[heads,chunk]] of Object.entries(w.ZimaiDictionaryClassicalIndex)){
  const id=head.codePointAt(0).toString(16),data=w.ZimaiDictionaryClassicalRows[chunk][head];
  await page.goto(base+'/#/catalog?q='+encodeURIComponent(head),{waitUntil:'domcontentloaded'});
- const link=page.locator('a[href="#/dictionary/'+id+'"]');await link.waitFor({state:'visible',timeout:15000});await link.click();
+ const link=page.locator('a[href="#/dictionary/'+id+'"]');await link.waitFor({state:'visible',timeout:15000});
+ if(head==='卤'){
+  assert.equal(await page.locator('.catalog-results a.entry-card').first().getAttribute('href'),'#/entry/u5364');
+  await page.locator('a[href="#/entry/u5364"]').first().click();
+  const related=page.locator('a[href="#/dictionary/5364"]');await related.waitFor({state:'visible'});await related.click();
+ }else await link.click();
  await page.locator('#dictionary-heading').waitFor({state:'visible'});assert.equal(await page.locator('#dictionary-heading').textContent(),head);
  const mainList=page.locator('.archive-definitions > .archive-definition-list:not(.dictionary-classical-sources) > li');
  assert.equal(await mainList.count(),data.glosses.length);
@@ -35,6 +40,7 @@ const server=http.createServer((req,res)=>{let p=decodeURIComponent(new URL(req.
  await page.goto(base+'/#/catalog?q='+encodeURIComponent('斌')+'&period='+encodeURIComponent('甲骨文'),{waitUntil:'domcontentloaded'});
  await page.locator('.catalog-results').waitFor({state:'attached'});
  assert.equal(await page.locator('a[href="#/dictionary/658c"]').count(),0);
+ await page.goto(base+'/#/catalog?q='+encodeURIComponent('卤')+'&period='+encodeURIComponent('甲骨文'),{waitUntil:'domcontentloaded'});await page.locator('.catalog-results').waitFor({state:'attached'});assert.equal(await page.locator('a[href="#/dictionary/5364"]').count(),0);
  assert.deepEqual(errors,[]);assert.deepEqual(failures,[]);await c.close();return {viewport:viewport.width,count};
  }));console.log('PASS actual dictionary search and source pages',JSON.stringify(results));
  }finally{await b.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1;server.close()});

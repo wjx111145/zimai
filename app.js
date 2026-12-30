@@ -96,7 +96,7 @@ function entryCard(entry, match, lazyImage = false) {
 }
 
 function dictionaryCard(record) {
-  const label = record.classical ? `古今字义 · 对应字头「${record.sourceHead}」` : record.bilingual ? `现代释义 · CC-CEDICT「${record.sourceHead}」` : record.learner ? `辞典释义 · 简编本「${record.sourceHead}」` : record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
+  const label = record.relatedModern ? `现代字义 · 「${record.sourceHead}」` : record.classical ? `古今字义 · 对应字头「${record.sourceHead}」` : record.bilingual ? `现代释义 · CC-CEDICT「${record.sourceHead}」` : record.learner ? `辞典释义 · 简编本「${record.sourceHead}」` : record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
   return `<a class="entry-card" href="#/dictionary/${record.id}">
     <div class="card-art" aria-hidden="true"><span class="glyph-character">${escapeHtml(record.head)}</span></div>
     <div class="card-copy"><div class="card-title"><h3>${escapeHtml(record.head)}</h3></div>
@@ -145,7 +145,7 @@ function classicalDictionaryPage(record, data) {
   return `<section class="wrap inner" aria-labelledby="dictionary-heading">
     <p><a class="text-link" href="${escapeHtml(routeCatalog({q: record.head}))}">回查字结果</a></p>
     <h1 id="dictionary-heading">${escapeHtml(record.head)}</h1>
-    <p class="inner-desc">古今字义 · ${escapeHtml(record.sourceHead)}</p>
+    <p class="inner-desc">${record.relatedModern ? "现代用字参考" : "古今字义"} · ${escapeHtml(record.sourceHead)}</p>
     <section class="archive-definitions" aria-labelledby="dictionary-definition-heading">
       <h2 id="dictionary-definition-heading">白话释读</h2>
       <ul class="archive-definition-list">${data.glosses.map(([reading,kind,text]) => `<li>
@@ -489,11 +489,12 @@ function renderCatalog(params) {
     const matched = catalogIndex.query({ q: input.value, radical: radical.value, part: part.value, period: period.value });
     const dictionaryRecord = !radical.value && !part.value && !period.value
       ? window.ZimaiDictionaryOnly?.lookup(input.value, archive.data, entries) : undefined;
+    const relatedModern = !radical.value && !part.value && !period.value ? window.ZimaiDictionaryOnly?.modernRelated?.(input.value, archive.data) : undefined;
     const heads = matched.filter(({ entry }) => entry.kind !== 'material');
     const recordCount = matched.length - heads.length;
     const found = radical.value ? [radicalGroups.get(radical.value)] : [];
     found.push(`${heads.length} 个字头`);
-    if (dictionaryRecord) found.push('1 个辞典释义入口');
+    if (dictionaryRecord || relatedModern) found.push('1 个辞典释义入口');
     if (recordCount) found.push(`${recordCount} 条材料记录`);
     count.textContent = found.join(' · ');
     const representative = radical.value && (
@@ -507,7 +508,7 @@ function renderCatalog(params) {
     const visible = matched.slice(start, start + catalogPageSize);
     const materialHits = visible.filter(({ entry }) => entry.kind === 'material');
     const resultCard = ({ entry, match }) => entryCard(entry, match, true);
-    results.innerHTML = (dictionaryRecord && page === 1 ? dictionaryCard(dictionaryRecord) : '') + visible.filter(({ entry }) => entry.kind !== 'material').map(resultCard).join('');
+    results.innerHTML = (dictionaryRecord && page === 1 ? dictionaryCard(dictionaryRecord) : '') + visible.filter(({ entry }) => entry.kind !== 'material').map(resultCard).join('') + (relatedModern && page === 1 ? dictionaryCard(relatedModern) : '');
     materials.hidden = materialHits.length === 0;
     materials.querySelector('.material-results').innerHTML = materialHits.map(resultCard).join('');
     pagination.hidden = totalPages === 1;
@@ -1146,6 +1147,7 @@ async function renderRoute({ focus = false } = {}) {
       main.innerHTML = window.ZimaiArchiveView.entry(archiveEntry, witnesses, {
         selectedWitness, curatorUrl: curated && entryLink(curated.id), backUrl: routeCatalog(),
         representatives: archive.representatives(archiveEntry.title), definitions, explanation, witnessFonts,
+        modernRelated: window.ZimaiDictionaryOnly?.modernRelated?.(archiveEntry.title, archive.data),
         comparisonStages: archive.comparisonStages(archiveEntry, witnesses, witnessFonts)
       });
       stopCurrentPlayback = window.ZimaiArchiveMotion.mount(main, archiveEntry.id, explanation);
