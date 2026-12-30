@@ -1,0 +1,12 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..'),ctx=vm.createContext({window:{addEventListener(){}},URLSearchParams,document:{querySelector:()=>({addEventListener(){}}),getElementById:()=>({addEventListener(){}}),createElement:()=>({}),head:{append(tag){if(tag.src&&fs.existsSync(path.join(root,tag.src)))load(tag.src);tag.onload();}}}});
+const load=f=>vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx,{filename:f});
+for(const f of ['entries.js','glyphs.js','batch-glyphs.js','batch-nature.js','batch-body.js','batch-objects.js','batch-catalog.js','radicals.js','catalog-search.js','archive-catalog.js','archive/index.js','archive/common-search-aliases.js'])load(f);
+const w=ctx.window;
+(async()=>{const catalog=await w.ZimaiArchive.load(w.ANCIENT_ENTRIES);const search=w.AncientCatalogSearch.create(catalog.searchable,w.ANCIENT_GLYPHS,{...catalog.radicalMap,...w.ANCIENT_RADICALS});
+assert.equal(search.query({q:'骨'})[0]?.entry.id,'bone-support');assert.equal(search.query({q:'骨',radical:'188'})[0]?.entry.id,'bone-support');assert.equal(catalog.byId.get('u9aa8').curatedId,'bone-support');
+assert.equal(search.query({q:'冎'})[0]?.entry.id,'u518e');assert.equal(catalog.byId.get('u518e').title,'冎');assert.notEqual(catalog.byId.get('u518e').curatedId,'bone-support');
+assert.equal(search.query({q:'乎'})[0]?.entry.id,'call-hu');assert.equal(search.query({q:'呼'})[0]?.entry.id,'u547c');assert.notEqual(catalog.byId.get('u547c').curatedId,'call-hu');
+assert.equal(search.query({q:'单'})[0]?.entry.id,'single-clan');assert.equal(search.query({q:'單'})[0]?.entry.id,'single-clan');
+console.log('PASS 骨 exact-first and independent 冎 historical archive retained');})().catch(e=>{console.error(e);process.exitCode=1});

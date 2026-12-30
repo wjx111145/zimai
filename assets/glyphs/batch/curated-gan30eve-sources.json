@@ -1,0 +1,56 @@
+{
+  "records": {
+    "gan-riverbank-oracle": {
+      "character": "干",
+      "period": 0,
+      "witnessId": "oracle-41_EB9F",
+      "archiveLabel": "前2.27.5 黃組 · 合37473",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B9%B2/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gan-riverbank-oracle.svg",
+      "sha256": "8afca4f9472414196ac06ca817aa0a50f2e8559e60088578e6af06d871bd91de",
+      "font": "archive/typography/oracle-2.woff2",
+      "slot": 1,
+      "fontSha256": "f71cc022564aef347670e0a64bcc22ee0a8a01e1e24d1298c4157b9211a947c6"
+    },
+    "gan-riverbank-bronze": {
+      "character": "干",
+      "period": 1,
+      "witnessId": "bronze-31_EAD7",
+      "archiveLabel": "西周晚期 · 毛公鼎 · 集成2841",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B9%B2/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gan-riverbank-bronze.svg",
+      "sha256": "34b2c4fe9e207e9cf6ca41122d2075a584bfcf55a20871bc2df775ff9f9dbf16",
+      "font": "archive/typography/bronze-2.woff2",
+      "slot": 2,
+      "fontSha256": "150bbb6db123d54da84bb669e7296d72a9761f144e96c818f9e0a5442710c77f"
+    },
+    "gan-riverbank-seal": {
+      "character": "干",
+      "period": 2,
+      "witnessId": "seal-27_5E72",
+      "archiveLabel": "說文‧干部",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B9%B2/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gan-riverbank-seal.svg",
+      "sha256": "83ee838baf79808f01827beac922d28ad83b71e7e2246decc63a5cb406950376",
+      "font": "archive/typography/seal-1.woff2",
+      "slot": 0,
+      "fontSha256": "575805766b1bf55f967ea8e5423a9bfc03ecf6f012bb9fa6a72c1098d91a26fb"
+    },
+    "gan-riverbank-clerical": {
+      "character": "干",
+      "period": 3,
+      "witnessId": "clerical-91_EC2A",
+      "archiveLabel": "西漢 · 天文雜占末.下",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B9%B2/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/gan-riverbank-clerical.svg",
+      "sha256": "5823b9b6f270d91207ebf1c823bf98247736332f24b8f7ddfd0d7608ad4537b6",
+      "font": "archive/typography/clerical-3.woff2",
+      "slot": 0,
+      "fontSha256": "5f249f406af3ece4f91cd9184b937ac204325414a6c7c9087dd11b51c3ce045d"
+    }
+  }
+}

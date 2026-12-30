@@ -1,0 +1,56 @@
+{
+  "records": {
+    "bone-support-oracle": {
+      "character": "冎",
+      "period": 0,
+      "witnessId": "oracle-42_E22B",
+      "archiveLabel": "掇1.432 歷組 · 合32770",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%86%8E/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bone-support-oracle.svg",
+      "sha256": "ab109304afdbd3e1d019f26243fafe7153f90a3a109c964339da2a0a5517c6d9",
+      "font": "archive/typography/oracle-19.woff2",
+      "slot": 2,
+      "fontSha256": "fd985b1a83a96c070c3f978639e84dca6b91d7ae9c19b40fd5a8f6c4059e41d6"
+    },
+    "bone-support-bronze": {
+      "character": "冎",
+      "period": 1,
+      "witnessId": "bronze-34_F002",
+      "archiveLabel": "商代晚期 · 冎父□斝 · 集成9221",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%86%8E/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bone-support-bronze.svg",
+      "sha256": "fa8eb4ab0e1d8e5c2049691c67116dc267941d7fc5b95f292726ec2bf60ad727",
+      "font": "archive/typography/bronze-21.woff2",
+      "slot": 0,
+      "fontSha256": "8ecca0c95b378c08984c3f9b147f29e77e9f94e7d0b67cad38e5ee66b8710892"
+    },
+    "bone-support-seal": {
+      "character": "骨",
+      "period": 2,
+      "witnessId": "seal-27_9AA8",
+      "archiveLabel": "說文‧骨部",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%AA%A8/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bone-support-seal.svg",
+      "sha256": "ee889a5f9feb019f9adc6f6e54bbe3553947d03e52d5b8642b7457ef2af7935d",
+      "font": "archive/typography/seal-1.woff2",
+      "slot": 0,
+      "fontSha256": "575805766b1bf55f967ea8e5423a9bfc03ecf6f012bb9fa6a72c1098d91a26fb"
+    },
+    "bone-support-clerical": {
+      "character": "骨",
+      "period": 3,
+      "witnessId": "clerical-91_F687",
+      "archiveLabel": "東漢 · 武威醫簡14",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%AA%A8/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/bone-support-clerical.svg",
+      "sha256": "39e330f21d9786404344177e17f698a4b197fdf50e06a8bfd61405709f9a3239",
+      "font": "archive/typography/clerical-4.woff2",
+      "slot": 2,
+      "fontSha256": "db246ac0861327dbfd2dc9cfe5571d5293fcd5ca8965c371015e2f76d857ce1c"
+    }
+  }
+}

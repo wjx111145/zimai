@@ -642,6 +642,46 @@ window.AncientMeaningCatalog = (() => {
   ]);
 
   group('meaning-scenes-body.js', [
+    ["shield-display", "shield-display-oracle", "盾牌；古代用于遮护身体的器具。", "人物从木架上取下方盾，转至身前，显示盾面遮护身体。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["single-clan", "single-clan-oracle", "一个；单独。古文字单也用作族名、国名。", "从一排陶器中拿出一件，单独摆放，示意单独、一个的义项。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["court-govern", "court-govern-oracle", "古义有治理、君主、官长、法则；也表示罪刑。今亦读pì，如开辟。", "厅堂内官长坐于案前听取来人陈报，接过文书审阅，示意治理。", "文例示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["call-hu", "call-hu-oracle", "古义为呼叫、召唤；后来多用作语气助词，表示疑问、感叹等。", "一人手拢在嘴边高声呼唤，远处的听者回身并走近。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["hold-implement", "hold-implement-oracle", "古指兵器；也指士兵、军队。", "双手从架上捧起一件古代仪仗器物，示意手持兵械的古义。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["standing-upright", "standing-upright-oracle", "站立；竖立；建立。", "蹲着的人缓缓起身，将身体站直、两脚踏在地面上、双臂舒展。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["restless-dog", "restless-dog-oracle", "古指犬狂躁；引申指失常、猛烈、狂放。", "一只犬在空地上惊躁地来回走动，尾巴和耳朵姿态不断变化。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["leave-seat", "leave-seat-oracle", "向后移动；离开、退出。", "一位宾客在低食案前起身，离开席垫，走向厅门。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["boundary-plant", "boundary-plant-oracle", "草木丰茂，丰姿；古文字丰也可作封的初文。现代“丰富”的丰另是豐的简化字。", "界线上两株小树，枝上渐生叶片，呈丰茂之状。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["bone-support","bone-support-oracle","骨头；支撑身体的坚硬组织。","骨骼模型弯曲手臂，右侧放大显示两端骨节相互支撑。","构形示意","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
     ["hui-thread-whorl","hui-thread-whorl-oracle","仁爱、恩惠；给予好处。初文「叀」有纺轮的构形解释。","三股丝线逐渐在纺轮轴上收束，示意惠的初文「叀」","构形示意","whorl-form"]
   ]);
 
@@ -680,6 +720,17 @@ window.AncientMeaningCatalog = (() => {
     ["mountain-valley", "mountain-valley-oracle", "山谷，两山之间的低地；引申为水流汇聚之处。", "高低两座山之间形成低狭谷地，细泉沿谷口流出。", "本义", "form-and-meaning"]
   ]);
 
+  group('meaning-scenes-body.js', [
+    ["auspicious-ram", "auspicious-ram-oracle", "吉祥、福善；古形由羊与示组成。", "羊在祭台旁，礼者把盛物的铜器安放于祭台上，表现祈福之意。", "构形示意", "form-and-meaning"],
+    ["cooperative-lift", "cooperative-lift-oracle", "起身、兴起；兴旺；兴致。繁体为興。", "两人俯身握住木桶，两双手共同托举，木桶随人起身而升高。", "构形示意", "form-and-meaning"],
+    ["linked-hook", "linked-hook-oracle", "勾连、弯曲；后又表示句子。", "手提铜铃，将铃上弯钩与上方悬钩勾连，松手后铜铃挂起。", "本义", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["distinct-appearance", "distinct-appearance-oracle", "不同、殊异；感到惊讶。今简化为「异」。", "两旁人物正面站立，中间人物的面貌有别，两手缓缓上举，表现特异。", "构形示意", "form-and-meaning"],
+    ["gan-riverbank","gan-riverbank-oracle","古义之一：河岸。","木料轻放在河边岸上，清水在岸旁泛起细波。","文例示意","ancient-example"]
+  ]);
+
   function loadScript(path) {
     if (!requests.has(path)) {
       const script = document.createElement('script');
@@ -696,6 +747,25 @@ window.AncientMeaningCatalog = (() => {
     }
     return requests.get(path);
   }
+
+  group('meaning-scenes-body.js', [
+  [
+    "ceremonial-arrival",
+    "ceremonial-arrival-oracle",
+    "武事；勇武。与文相对；也是古代君王的谥号。",
+    "古代礼仪陈设旁，一位来客向前行走，继而止步；示意戈与足两个古文字构件。",
+    "构形示意",
+    "form-and-meaning"
+  ],
+  [
+    "ritual-display",
+    "ritual-display-oracle",
+    "古指兵器，后引申为武事、军旅；也用于古族名。",
+    "展陈中的古器物逐渐显露，分别示意戈、盾的形象及戎的两个构件。",
+    "构形示意",
+    "form-and-meaning"
+  ]
+]);
 
   async function load(id) {
     await Promise.all([loadScript('meaning-scene-player.js'), loadScript(scenes.get(id).bundle)]);

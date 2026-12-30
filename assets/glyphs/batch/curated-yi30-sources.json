@@ -1,0 +1,52 @@
+{
+  "records": {
+    "distinct-appearance-oracle": {
+      "character": "異",
+      "period": 0,
+      "witnessId": "oracle-41_ED68",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%95%B0/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/distinct-appearance-oracle.svg",
+      "sha256": "dc8281637cabc9fe1a938105a6edbf1864946c21e88928c81dfe03db5eca9be8",
+      "font": "archive/typography/oracle-25.woff2",
+      "slot": 2,
+      "fontSha256": "ecf8a86773c5d565c1a8f74c6e3248e20a910f42ce32a00646083f95191d2363"
+    },
+    "distinct-appearance-bronze": {
+      "character": "異",
+      "period": 1,
+      "witnessId": "bronze-31_ED94",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%95%B0/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/distinct-appearance-bronze.svg",
+      "sha256": "0e67a92c147bb2915167b36952fb73e41810fc2269a864d7146d3913c77aa949",
+      "font": "archive/typography/bronze-29.woff2",
+      "slot": 1,
+      "fontSha256": "04bf190273b954a84fa090118b0c7894bfc2dadbfc86f1477fe1ad22d1a8e075"
+    },
+    "distinct-appearance-seal": {
+      "character": "異",
+      "period": 2,
+      "witnessId": "seal-27_7570",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%95%B0/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/distinct-appearance-seal.svg",
+      "sha256": "b91dc7e5faab3dff5538c9dcf5daaa30e7f49c01d8572a3f191f2049532d5d29",
+      "font": "archive/typography/seal-24.woff2",
+      "slot": 0,
+      "fontSha256": "8cf1ab0a49ea6d4576872d77fc608571164cf263b0bfefdae19841bf8232091b"
+    },
+    "distinct-appearance-clerical": {
+      "character": "異",
+      "period": 3,
+      "witnessId": "clerical-91_EFAA",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%95%B0/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/distinct-appearance-clerical.svg",
+      "sha256": "c921f5eb5e817c82446ee6532d7e6571dafd0ac281b771c79afc00223853071e",
+      "font": "archive/typography/clerical-39.woff2",
+      "slot": 0,
+      "fontSha256": "d07a5abb40eaf3377f5d9e17ae69e47c72d25bf07dae1c783b5c35ca577b5fe5"
+    }
+  }
+}

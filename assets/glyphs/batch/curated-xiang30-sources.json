@@ -1,0 +1,78 @@
+{
+  "datasetCommit": "4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+  "datasetHashes": {
+    "data.json": "b504b0d4e7a0126d494c161f5445c5ee4225659ff5e94182685fce35d261aa19",
+    "main.json": "17db8ffebf246571dd004c5ef7c42316e6c6dde74210fbdab466a4067c45de6e",
+    "facsimile.zip": "b1544e34ee1a6a34fc0a83475a227fd2141a67293f795eaa3c52760fedb50b0e",
+    "LICENSE": "e576994f883eb8533005f1547f8805cb66e778784b2f05402b097c4a3bcc7312"
+  },
+  "records": {
+    "auspicious-ram-oracle": {
+      "character": "祥",
+      "period": 0,
+      "sourceRecord": "H104",
+      "originalPath": "facsimile/h00104.jpg",
+      "group": "InscriptionSentence1",
+      "order": 0,
+      "label": "fzv0acj6pa",
+      "bbox": [
+        390,
+        196,
+        88,
+        110
+      ],
+      "crop": [
+        390,
+        196,
+        478,
+        306
+      ],
+      "sourceUrl": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "license": "CC-BY-4.0",
+      "facsimile": "archive/obimd/h00104.jpg",
+      "facsimileSha256": "7cfa92f3c2f3724e535c6611f203e3efbb74d0b765f0281a81df12a1bd9a159f",
+      "rawCrop": "archive/obimd/h00104-xiang-crop.png",
+      "rawCropSha256": "be6bc71bf32ce399eef24c5808bcd446f13ec55690209e748511f90c05e88540",
+      "image": "assets/glyphs/batch/auspicious-ram-oracle.svg",
+      "sha256": "1413ca31aea35fbe1f17c212659dc18238c9ec8848564af5536d0f56f38d02f3",
+      "inkImage": "assets/glyphs/batch/auspicious-ram-oracle.png",
+      "inkSha256": "7675f89058c8948c1313ae5554dfe4f94dfdcc5688df4118e93d307549e1dc7e"
+    },
+    "auspicious-ram-bronze": {
+      "character": "祥",
+      "period": 1,
+      "witnessId": "bronze-35_E108",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%A5%A5/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/auspicious-ram-bronze.svg",
+      "sha256": "ab361c10f0375906f3241cf8bda2783c8951ce9b9e175afac7d595c9a87764fc",
+      "font": "archive/typography/bronze-10.woff2",
+      "slot": 1,
+      "fontSha256": "5d98dbf83f3dd70bb0275504f73b6579fd5ed7fd15ba98a935a3c4fa57c087f0"
+    },
+    "auspicious-ram-seal": {
+      "character": "祥",
+      "period": 2,
+      "witnessId": "seal-27_7965",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%A5%A5/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/auspicious-ram-seal.svg",
+      "sha256": "f8e2628472885d756551deaa5aa7e74fe02144cd52a2b98af6afaaa939557e52",
+      "font": "archive/typography/seal-5.woff2",
+      "slot": 0,
+      "fontSha256": "7d56e069244b4b8782818798786b0ac82921898dd03f1c9b2f0eeba751cb1a6f"
+    },
+    "auspicious-ram-clerical": {
+      "character": "祥",
+      "period": 3,
+      "witnessId": "clerical-91_E0C4",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%A5%A5/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/auspicious-ram-clerical.svg",
+      "sha256": "66c6b691b8eb101e7a7c7e95d927cd941f2870535da3e6b2132d23f9cbda243a",
+      "font": "archive/typography/clerical-14.woff2",
+      "slot": 1,
+      "fontSha256": "85338c8ebaf6cce0f482df3098141d44d471ca13d5e8cd83686e8ed1de41608c"
+    }
+  }
+}
