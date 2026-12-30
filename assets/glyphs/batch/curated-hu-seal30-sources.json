@@ -1,0 +1,67 @@
+{
+  "records": {
+    "call-hu-oracle": {
+      "character": "乎",
+      "chunk": "c003",
+      "period": 0,
+      "witnessId": "oracle-42_E455",
+      "sourceUrl": "https://www.zdic.net/hans/%E4%B9%8E/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/call-hu-oracle.svg",
+      "sha256": "e7477e6eee759fe1f37530dec961d323ff4830e83be97fc5c7a3aae64c3a7bd7",
+      "font": "archive/typography/oracle-3.woff2",
+      "slot": 2,
+      "fontSha256": "855f053304b5c16ff2de6e39da983df8cf64eda95ef5a0d3aaa73f0676a38d64"
+    },
+    "call-hu-bronze": {
+      "character": "乎",
+      "chunk": "c003",
+      "period": 1,
+      "witnessId": "bronze-31_EBE5",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=31.EBE5",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/call-hu-bronze.svg",
+      "sha256": "f110cb5c2f8ff6d6823ae6dd6273704a4b3f68bb88d31ba73152fd45d944d883",
+      "font": "archive/typography/bronze-3.woff2",
+      "slot": 0,
+      "fontSha256": "8b0265ea3d99c7465d3c93cb665f7d692ca844c48944e4ac356cf42c1a1b8f85"
+    },
+    "call-hu-clerical": {
+      "character": "乎",
+      "chunk": "c003",
+      "period": 3,
+      "witnessId": "clerical-92_E247",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=92.E247",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/call-hu-clerical.svg",
+      "sha256": "413d4a4882578fce2d684356237ed5413ca26f2011f2ce649dff39e1b697217b",
+      "font": "archive/typography/clerical-5.woff2",
+      "slot": 1,
+      "fontSha256": "d93f2887d5f9705ccdb67be6ab7dd010b954369c32064713b9c46c448a07b08c"
+    },
+    "call-hu-seal": {
+      "character": "乎",
+      "period": 2,
+      "sourceId": "NLC09588-3-6-乎",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83621_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC3%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/call-hu-seal.png",
+      "sha256": "e047c53ca2916dc4253d97af8249045709f9f070133228896f97ad925582b12c",
+      "rawImage": "assets/glyphs/batch/call-hu-seal-source.png",
+      "rawSha256": "54e8600d047269677339aa6fcdeeb8588dffffccebd1dee83031daf2453628f9",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC892-008432440-83621_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC3%E5%86%8A.pdf",
+      "sourcePdfSha256": "84777a55a3ba61f75f5576277d1adcbef6b21d11c8e0f682a3def459d60dba26",
+      "pdfPage": 6,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        687,
+        1584,
+        784,
+        1698
+      ],
+      "components": 2,
+      "section": "卷五上·兮部"
+    }
+  }
+}

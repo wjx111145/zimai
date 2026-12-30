@@ -5064,6 +5064,170 @@
   }
 
 
+  function callHu(ctx,t,scenery=true){
+    const v=Math.max(0,Math.min(1,(t-.65)/2.45)),q=v*v*(3-2*v);
+    if(scenery){
+      backdrop(ctx,true);ellipse(ctx,303,262,240,10,'#101b15aa');
+      shape(ctx,'M50 217 H248 V248 H50 Z','#9c815d','#d4b482',2.8);
+      shape(ctx,'M222 229 H254 V242 H279 V250 H301',null,'#bf9e72',5);
+      shape(ctx,'M56 250 H543 M314 257 H485',null,'#bda87d',1.5);
+    }
+    // Caller on a low platform, cup the hand at the mouth. The listener
+    // turns towards him and approaches along the courtyard.
+    profileHead(ctx,155,70,1.1);
+    shape(ctx,'M125 109 Q154 98 182 113 L203 177 Q170 199 115 185 Z','#b7bda0',ink,2.5);
+    shape(ctx,'M128 181 L118 215 H145 L158 183 M170 184 L179 215 H208 L192 178','#a7a085',ink,2.2);
+    shape(ctx,'M114 213 H147 L153 222 H106 Z M177 213 H208 L218 222 H173 Z','#c5b18b',ink,2);
+    const hy=83,go=settle(t,1.25);
+    const handX=174+15*go,handY=129-41*go;
+    shape(ctx,`M178 121 Q210 138 214 116 L${handX} ${handY}`,null,ink,23);
+    shape(ctx,`M178 121 Q210 138 214 116 L${handX} ${handY}`,null,'#b4b99b',19);ellipse(ctx,handX,handY,9,6,skin);
+    shape(ctx,`M${handX-4} ${handY-4} l7 -5 m-4 7 l9 -4`,null,skin,2.4);
+    for(let i=0;i<3;i++){const a=(t*.9+i*.24)%1,x=203+a*108,y=82-22*a;
+      ctx.globalAlpha=(1-a)*.85;shape(ctx,`M${x} ${y-12-11*a} Q${x+15+12*a} ${y} ${x} ${y+14+11*a}`,null,'#e1ca9b',2.2);ctx.globalAlpha=1;
+    }
+    const x=478-130*q;
+    ctx.save();ctx.translate(x,105);ctx.scale(-1.02,1.02);profileHead(ctx,0,0,1);ctx.restore();
+    shape(ctx,`M${x-24} 144 Q${x} 135 ${x+24} 146 L${x+33} 208 Q${x} 226 ${x-34} 208 Z`,'#c6ad85',ink,2.6);
+    const swing=Math.sin(t*7)*(1-q)*9;
+    shape(ctx,`M${x-17} 201 L${x-28+swing} 247 H${x-8+swing} L${x+2} 207 M${x+7} 207 L${x+20-swing} 247 H${x+42-swing} L${x+25} 201`,'#ac9a79',ink,2.2);
+    shape(ctx,`M${x-27+swing} 246 h20 l-5 9 h-30 Z M${x+19-swing} 246 h21 l9 9 h-34 Z`,'#d4bd94',ink,2);
+    const ax=x-44-14*q,ay=195-30*q;
+    shape(ctx,`M${x-21} 151 Q${x-30} 177 ${ax} ${ay}`,null,ink,18);shape(ctx,`M${x-21} 151 Q${x-30} 177 ${ax} ${ay}`,null,'#b9ab89',14);ellipse(ctx,ax,ay,7,6,skin);
+  }
+
+  function shieldDisplay(ctx,t,scenery=true){
+    const q=settle(t,2.7),x=157+145*q,y=175-13*q;
+    if(scenery){
+      backdrop(ctx,true);ellipse(ctx,256,264,214,10,'#111e16aa');
+      shape(ctx,'M91 52 H217 V249 H91 Z',null,'#b39b78',6);
+      shape(ctx,'M83 249 H126 M183 249 H228',null,'#b39b78',6);
+      shape(ctx,'M94 58 H215 M95 245 H210',null,'#e4c998',1.5);
+    }
+    // Front-facing person reaches with both arms, then draws the board
+    // in front of the torso; the lower hands remain behind the front face.
+    ctx.save();ctx.translate(353,70);ctx.scale(-1.1,1.1);profileHead(ctx,0,0,1);ctx.restore();
+    shape(ctx,'M322 112 Q350 100 380 115 L402 203 Q358 235 312 205 Z','#a7b49a',ink,2.7);
+    shape(ctx,'M325 200 L313 251 L342 251 L352 208 M359 210 L377 251 H405 L388 203','#9c9375',ink,2);
+    shape(ctx,'M308 250 L344 250 347 260 H299 Z M374 250 H407 L421 260 H373 Z','#c6b390',ink,2);
+    ctx.save();ctx.lineCap='round';
+    shape(ctx,`M323 126 Q293 150 ${x+42} ${y-17} M380 128 Q385 169 ${x+39} ${y+28}`,null,ink,24);
+    shape(ctx,`M323 126 Q293 150 ${x+42} ${y-17} M380 128 Q385 169 ${x+39} ${y+28}`,null,'#aeb79c',19);
+    ctx.restore();
+    ctx.save();ctx.translate(x,y);ctx.rotate(-.08*(1-q));
+    shape(ctx,'M-64 -96 Q0 -107 64 -96 L62 85 Q0 101 -62 85 Z','#a37d57',ink,4);
+    shape(ctx,'M-56 -87 Q0 -96 56 -87 L54 79 Q0 91 -54 79 Z','#c9a778','#e9cb95',2.8);
+    for(let i=-45;i<49;i+=15)shape(ctx,`M${i} -84 L${i} 81`,null,'#9a7956',1.2);
+    shape(ctx,'M0 -90 V86 M-54 -4 H54',null,'#826f50',7);
+    shape(ctx,'M-46 -79 H46 V69 H-46 Z',null,'#e4ca9b',2.2);
+    for(let i of [-42,42])for(let j of [-72,64])ellipse(ctx,i,j,3,3,'#795f44');
+    ctx.restore();
+  }
+
+  // One vessel is set apart from a row of others: the familiar later sense of 單.
+  // The early implement-shaped glyph is discussed separately in the evidence chapter.
+  function singleClan(ctx,t,scenery=true){
+    const v=Math.min(1,t/2.75),q=v*v*(3-2*v),x=300+114*q,y=205-23*Math.sin(Math.PI*q);
+    if(scenery){
+      backdrop(ctx,true);ellipse(ctx,301,252,225,9,'#111c15aa');
+      shape(ctx,'M77 239 H524 L509 262 H91 Z','#8f7352','#d0b181',2.5);
+      shape(ctx,'M93 244 H510',null,'#e3c795',2);
+    }
+    function jar(cx,cy,shade=0){
+      ctx.save();ctx.translate(cx,cy);
+      const fill=shade?'#8a967d':'#c6a477';
+      shape(ctx,'M-13 -38 H13 L12 -27 Q34 -14 27 20 Q22 31 0 34 Q-22 31 -27 20 Q-34 -14 -12 -27 Z',fill,ink,2.4);
+      ellipse(ctx,0,-37,15,6,'#645841');ellipse(ctx,0,-38,10,3,'#28382d');
+      shape(ctx,'M-25 -5 Q0 4 25 -5 M-25 5 Q0 14 25 5 M-19 21 Q0 28 19 21',null,'#ead0a0',1.6);
+      shape(ctx,'M-18 -12 Q-22 4 -14 20',null,'#e5c399',1.8);
+      ctx.restore();
+    }
+    for(const j of [105,169,233])jar(j,205,1);
+    ctx.save();ctx.translate(500,72);ctx.scale(-.95,.95);profileHead(ctx,0,0,1);ctx.restore();
+    shape(ctx,'M477 111 Q501 100 526 114 L547 222 Q514 239 471 224 Z','#a2ab8d',ink,2.2);
+    shape(ctx,'M478 217 L473 263 H494 L505 225 M513 225 L526 263 H548 L536 217','#a8a184',ink,2.1);
+    // A hand grips the rim and sets the selected vessel by itself.
+    const hx=x+4,hy=y-43;
+    shape(ctx,`M483 119 Q465 131 446 137 Q${hx+55} ${hy-13} ${hx+7} ${hy}`,null,ink,27);
+    shape(ctx,`M483 119 Q465 131 446 137 Q${hx+55} ${hy-13} ${hx+7} ${hy}`,null,'#b4b99b',23);
+    ellipse(ctx,hx+6,hy,10,8,skin);
+    jar(x,y,0);
+    shape(ctx,`M${hx-3} ${hy-4} q-10 4 -11 12 m15 -8 q-10 4 -9 13 m14 -10 q-9 5 -8 12`,null,skin,3.8);
+    if(scenery&&q>.73){const a=Math.min(.48,(q-.73)*2);ctx.strokeStyle='rgba(233,199,143,'+a+')';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(x,205,44,60,0,0,Math.PI*2);ctx.stroke();}
+  }
+
+  function courtGovern(ctx,t,scenery=true){
+    const q=settle(t,2.6),bookX=255+72*q,bookY=158+14*q;
+    if(scenery){
+      backdrop(ctx,true);shape(ctx,'M77 64 H523 M108 64 V250 M492 64 V250 M67 250 H540',null,'#c7a776',4.5);
+      shape(ctx,'M84 58 L300 25 519 58 Z','#827055','#d9bd89',2);
+      ellipse(ctx,307,259,224,9,'#101c15aa');
+    }
+    // Seated official, messenger kneels with a document, both arms
+    // move with the same shared document during the handover.
+    ctx.save();ctx.translate(393,86);ctx.scale(-1.15,1.15);profileHead(ctx,0,0,1);ctx.restore();
+    shape(ctx,'M365 74 L379 48 412 52 420 76 Z','#827154','#d3b681',2.3);
+    shape(ctx,'M362 117 Q393 105 420 119 L450 199 386 220 348 184 Z','#b7b59b',ink,2.4);
+    shape(ctx,'M367 194 Q410 186 431 216 L448 239 H367 Q347 232 349 220 Z','#9e9b7c',ink,2);
+    profileHead(ctx,199,111,1.05);
+    shape(ctx,'M172 143 Q197 133 221 147 L238 201 Q208 224 164 201 Z','#9ea68b',ink,2.5);
+    shape(ctx,'M166 196 Q141 222 158 243 H227 Q238 235 213 228 L194 218 L215 202 Z','#bba480',ink,2);
+    shape(ctx,`M219 151 Q235 177 ${bookX-22} ${bookY+4} M367 131 Q362 155 ${bookX+27} ${bookY+5}`,null,ink,21);
+    shape(ctx,`M219 151 Q235 177 ${bookX-22} ${bookY+4} M367 131 Q362 155 ${bookX+27} ${bookY+5}`,null,'#b9bca2',16);
+    ellipse(ctx,bookX-22,bookY+4,8,6,skin);ellipse(ctx,bookX+27,bookY+5,8,6,skin);
+    if(q>.78)shape(ctx,`M190 165 Q205 182 212 194`,null,'#b9bca2',12);
+    ctx.save();ctx.translate(bookX,bookY);ctx.rotate(.15-.25*q);
+    shape(ctx,'M-26 -19 H26 V17 H-26 Z','#d5b784',ink,2.3);
+    for(let i=-21;i<25;i+=6){shape(ctx,`M${i} -16 V14`,null,'#9c7b50',.9);for(let j=-11;j<10;j+=7)shape(ctx,`M${i+1} ${j} l3 1`,null,'#5b543e',1.1);}
+    ctx.restore();
+    shape(ctx,'M285 201 H456 L465 213 H278 Z','#a2845e','#e4c18a',2.5);
+    shape(ctx,'M292 213 V250 M449 213 V250',null,'#ae936c',9);
+  }
+
+  // A jointed teaching model: the right arm flexes while the adjacent
+  // bone ends keep contact. The enlarged joint shows the supporting bones.
+  function boneSupport(ctx,t,scenery=true){
+    const q=settle(t,2.9),angle=-1.26*q;
+    if(scenery){
+      backdrop(ctx);ellipse(ctx,210,274,135,10,'#101b1488');
+      ellipse(ctx,440,158,125,122,'#31463b');
+      shape(ctx,'M330 65 Q405 19 492 49 M529 216 Q475 282 384 262',null,'#d3bc902e',2);
+    }
+    const ivory='#e7ddc1',edge='#625f4d',lit='#fff2d5',joint='#b3a382';
+    function longBone(x1,y1,x2,y2,w){
+      const d=Math.hypot(x2-x1,y2-y1);
+      ctx.save();ctx.translate(x1,y1);ctx.rotate(Math.atan2(y2-y1,x2-x1)-Math.PI/2);
+      shape(ctx,`M0 -5 C-${w*1.35} -10 -${w*1.65} 1 -${w*.56} 9 L-${w*.35} ${d-10} C-${w*1.6} ${d-3} -${w*1.1} ${d+8} 0 ${d+5} C${w*1.1} ${d+8} ${w*1.6} ${d-3} ${w*.35} ${d-10} L${w*.56} 9 C${w*1.65} 1 ${w*1.35} -10 0 -5Z`,ivory,edge,1.5);
+      shape(ctx,`M-${w*.25} 12 L-${w*.18} ${d-13}`,null,lit,1.8);
+      ctx.restore();
+    }
+    // Anatomical model in profile-front view.
+    ellipse(ctx,200,44,22,26,ivory);shape(ctx,'M185 45 Q200 53 215 45 M189 59 L191 68 Q200 76 209 68 L211 59',ivory,edge,1.6);
+    ellipse(ctx,192,41,5,4,edge);ellipse(ctx,208,41,5,4,edge);shape(ctx,'M198 49 L202 49 200 53Z',edge);
+    longBone(200,73,200,159,5);
+    for(let i=0;i<6;i++){
+      let y=84+i*8,w=29-i*1.1;
+      shape(ctx,`M200 ${y} Q${200-w} ${y-7} ${200-w} ${y+6} Q${200-w} ${y+16} 200 ${y+11} Q${200+w} ${y+16} ${200+w} ${y+6} Q${200+w} ${y-7} 200 ${y}`,null,ivory,3.5);
+    }
+    shape(ctx,'M176 148 Q181 142 200 154 Q219 142 224 148 L229 167 Q222 183 211 178 L200 170 189 178 Q178 183 171 167 Z',ivory,edge,2);
+    ellipse(ctx,183,164,7,8,'#465448');ellipse(ctx,217,164,7,8,'#465448');
+    longBone(182,175,175,217,7);longBone(218,175,225,217,7);
+    longBone(174,220,169,263,6);longBone(226,220,231,263,6);
+    shape(ctx,'M167 261 L157 268 Q153 273 177 273 L181 267 M231 261 L241 268 Q245 273 222 273 L219 267',ivory,edge,1.7);
+    longBone(171,82,144,132,6);longBone(144,134,132,181,5);ellipse(ctx,129,185,7,10,ivory);
+    longBone(229,82,264,135,7);
+    const handX=264+Math.sin(-angle)*56,handY=135+Math.cos(angle)*56;
+    longBone(264,135,handX,handY,6);ellipse(ctx,264,135,9,8,joint);ellipse(ctx,handX,handY,7,10,ivory);
+    // Enlargement: the humerus and forearm meet and pivot at the elbow.
+    if(scenery)shape(ctx,'M275 130 Q318 113 343 112 M277 147 Q313 199 344 213',null,'#c3ae7990',1.7);
+    const ex=430,ey=155;
+    longBone(374,64,ex,ey,15);
+    const fx=ex+Math.sin(-angle)*92,fy=ey+Math.cos(angle)*92;
+    longBone(ex-4,ey+5,fx-8,fy+3,11);
+    longBone(ex+7,ey+5,fx+6,fy,7);
+    ellipse(ctx,ex,ey,15,13,joint);ellipse(ctx,ex-3,ey-2,10,8,'#f1dfb4');shape(ctx,`M${ex-11} ${ey+9} Q${ex} ${ey+16} ${ex+12} ${ey+7}`,null,edge,2.4);
+  }
+
   // 叀 is interpreted as a spinning whorl gathering three strands of silk.
   // This is the earlier form of 惠; the later witnessed forms add the heart.
   function huiThreadWhorl(ctx,t,scenery=true){
@@ -5492,6 +5656,11 @@
     "variant-droopinghair": scene(variantDroopingHair),
     "variant-eyeinspect": scene(variantEyeInspect),
     "variant-girdle": scene(variantGirdle),
+    "shield-display": scene(shieldDisplay),
+    "single-clan": scene(singleClan),
+    "court-govern": scene(courtGovern),
+    "call-hu": scene(callHu),
+    "bone-support": scene(boneSupport),
     "hui-thread-whorl": scene(huiThreadWhorl),
     "dig-earth-caves": scene(digEarthCaves),
     "ritual-recommend": scene(ritualRecommend),

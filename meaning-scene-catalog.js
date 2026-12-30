@@ -642,6 +642,26 @@ window.AncientMeaningCatalog = (() => {
   ]);
 
   group('meaning-scenes-body.js', [
+    ["shield-display", "shield-display-oracle", "盾牌；古代用于遮护身体的器具。", "人物从木架上取下方盾，转至身前，显示盾面遮护身体。", "构形示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["single-clan", "single-clan-oracle", "一个；单独。古文字单也用作族名、国名。", "从一排陶器中拿出一件，单独摆放，示意单独、一个的义项。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["court-govern", "court-govern-oracle", "古义有治理、君主、官长、法则；也表示罪刑。今亦读pì，如开辟。", "厅堂内官长坐于案前听取来人陈报，接过文书审阅，示意治理。", "文例示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["call-hu", "call-hu-oracle", "古义为呼叫、召唤；后来多用作语气助词，表示疑问、感叹等。", "一人手拢在嘴边高声呼唤，远处的听者回身并走近。", "字义示意", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["bone-support","bone-support-oracle","骨头；支撑身体的坚硬组织。","骨骼模型弯曲手臂，右侧放大显示两端骨节相互支撑。","构形示意","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
     ["hui-thread-whorl","hui-thread-whorl-oracle","仁爱、恩惠；给予好处。初文「叀」有纺轮的构形解释。","三股丝线逐渐在纺轮轴上收束，示意惠的初文「叀」","构形示意","whorl-form"]
   ]);
 
