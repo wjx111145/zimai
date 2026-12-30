@@ -720,6 +720,17 @@ window.AncientMeaningCatalog = (() => {
     ["mountain-valley", "mountain-valley-oracle", "山谷，两山之间的低地；引申为水流汇聚之处。", "高低两座山之间形成低狭谷地，细泉沿谷口流出。", "本义", "form-and-meaning"]
   ]);
 
+  group('meaning-scenes-body.js', [
+    ["auspicious-ram", "auspicious-ram-oracle", "吉祥、福善；古形由羊与示组成。", "羊在祭台旁，礼者把盛物的铜器安放于祭台上，表现祈福之意。", "构形示意", "form-and-meaning"],
+    ["cooperative-lift", "cooperative-lift-oracle", "起身、兴起；兴旺；兴致。繁体为興。", "两人俯身握住木桶，两双手共同托举，木桶随人起身而升高。", "构形示意", "form-and-meaning"],
+    ["linked-hook", "linked-hook-oracle", "勾连、弯曲；后又表示句子。", "手提铜铃，将铃上弯钩与上方悬钩勾连，松手后铜铃挂起。", "本义", "form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["distinct-appearance", "distinct-appearance-oracle", "不同、殊异；感到惊讶。今简化为「异」。", "两旁人物正面站立，中间人物的面貌有别，两手缓缓上举，表现特异。", "构形示意", "form-and-meaning"],
+    ["gan-riverbank","gan-riverbank-oracle","古义之一：河岸。","木料轻放在河边岸上，清水在岸旁泛起细波。","文例示意","ancient-example"]
+  ]);
+
   function loadScript(path) {
     if (!requests.has(path)) {
       const script = document.createElement('script');
@@ -736,6 +747,25 @@ window.AncientMeaningCatalog = (() => {
     }
     return requests.get(path);
   }
+
+  group('meaning-scenes-body.js', [
+  [
+    "ceremonial-arrival",
+    "ceremonial-arrival-oracle",
+    "武事；勇武。与文相对；也是古代君王的谥号。",
+    "古代礼仪陈设旁，一位来客向前行走，继而止步；示意戈与足两个古文字构件。",
+    "构形示意",
+    "form-and-meaning"
+  ],
+  [
+    "ritual-display",
+    "ritual-display-oracle",
+    "古指兵器，后引申为武事、军旅；也用于古族名。",
+    "展陈中的古器物逐渐显露，分别示意戈、盾的形象及戎的两个构件。",
+    "构形示意",
+    "form-and-meaning"
+  ]
+]);
 
   async function load(id) {
     await Promise.all([loadScript('meaning-scene-player.js'), loadScript(scenes.get(id).bundle)]);

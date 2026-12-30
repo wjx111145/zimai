@@ -1,0 +1,130 @@
+{
+  "records": {
+    "ceremonial-arrival-oracle": {
+      "character": "武",
+      "chunk": "c016",
+      "period": 0,
+      "witnessId": "oracle-43_EF58",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%AD%A6/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ceremonial-arrival-oracle.svg",
+      "sha256": "65acbf2665555b91300e9c2b4d190583bacfb17a080ea885e1a67834e9b2aa32",
+      "font": "archive/typography/oracle-9.woff2",
+      "slot": 7,
+      "fontSha256": "501b65d92890d72dc161139ebb6f9116f834435ec6c24d7327751804ebf73d6b"
+    },
+    "ceremonial-arrival-bronze": {
+      "character": "武",
+      "chunk": "c016",
+      "period": 1,
+      "witnessId": "bronze-33_F3DE",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.F3DE",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ceremonial-arrival-bronze.svg",
+      "sha256": "93daf32ec5f44f0646d1894178d5883f25db467f2dcf4b553a8f60cee453cd73",
+      "font": "archive/typography/bronze-10.woff2",
+      "slot": 0,
+      "fontSha256": "5d98dbf83f3dd70bb0275504f73b6579fd5ed7fd15ba98a935a3c4fa57c087f0"
+    },
+    "ceremonial-arrival-clerical": {
+      "character": "武",
+      "chunk": "c016",
+      "period": 3,
+      "witnessId": "clerical-94_E038",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=94.E038",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ceremonial-arrival-clerical.svg",
+      "sha256": "2f5306a2e8d13c9b56637511635bbfa93d4653de6713afbc678b23f214796df2",
+      "font": "archive/typography/clerical-14.woff2",
+      "slot": 4,
+      "fontSha256": "85338c8ebaf6cce0f482df3098141d44d471ca13d5e8cd83686e8ed1de41608c"
+    },
+    "ceremonial-arrival-seal": {
+      "character": "武",
+      "period": 2,
+      "sourceId": "NLC313237-7-30-武",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-312002098767-313237_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC7%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/ceremonial-arrival-seal.png",
+      "sha256": "2cae9bdba8c9e99fb8c959e3c8689c8b6b91ba1ff7f27183f749110318fd9a41",
+      "rawImage": "assets/glyphs/batch/ceremonial-arrival-seal-source.png",
+      "rawSha256": "a42ae664690b5242c1e90062e061778cbc3956603421d3e84c287cdedc53e725",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NLC892-312002098767-313237_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC7%E5%86%8A.pdf",
+      "sourcePdfSha256": "7790594d5bd667e2c0dc2c46e2944254610f56d6b65b34ed681b5a21c3845978",
+      "pdfPage": 30,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        190,
+        1590,
+        340,
+        1785
+      ],
+      "components": 2,
+      "section": "卷十二下·戈部"
+    },
+    "ritual-display-oracle": {
+      "character": "戎",
+      "chunk": "c012",
+      "period": 0,
+      "witnessId": "oracle-43_EECC",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%88%8E/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ritual-display-oracle.svg",
+      "sha256": "6991cfe3283cce524cf701c869e4eea5f13e1466ed88d63e5871f87609ca4502",
+      "font": "archive/typography/oracle-7.woff2",
+      "slot": 0,
+      "fontSha256": "072fe1190ac6a4c25e219654e34b6d1de3c4c4e8f7f85ef34c020bf0622800e7"
+    },
+    "ritual-display-bronze": {
+      "character": "戎",
+      "chunk": "c012",
+      "period": 1,
+      "witnessId": "bronze-33_F38C",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.F38C",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ritual-display-bronze.svg",
+      "sha256": "0436e1e171efe4b79e08deecb4e34a45c7653371efb69b7cac2aeb1f7dce88c6",
+      "font": "archive/typography/bronze-8.woff2",
+      "slot": 0,
+      "fontSha256": "db17ef9b0593431de3fe0eaab3069cae94b672d8b2bb63d9c5ce32b841803ede"
+    },
+    "ritual-display-clerical": {
+      "character": "戎",
+      "chunk": "c012",
+      "period": 3,
+      "witnessId": "clerical-93_F833",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.F833",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/ritual-display-clerical.svg",
+      "sha256": "d57511ed99b07a9b1307b12465d05450606cd3a16bac001571d385a0e7d69510",
+      "font": "archive/typography/clerical-11.woff2",
+      "slot": 3,
+      "fontSha256": "9e5df3f78f84279b2575811c4dc66386e9018dcf2ce74f7ff15af642bde99018"
+    },
+    "ritual-display-seal": {
+      "character": "戎",
+      "period": 2,
+      "sourceId": "NLC313237-7-30-戎",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-312002098767-313237_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC7%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/ritual-display-seal.png",
+      "sha256": "7bafdfdcd8867d7a6c7697e311b33ceb25417619eafa664cf206bed243821c79",
+      "rawImage": "assets/glyphs/batch/ritual-display-seal-source.png",
+      "rawSha256": "4c0338e1b8a0e43cb31450b983e40b8b3353b81e67c2c51bac7516e34b3e3fa7",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NLC892-312002098767-313237_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC7%E5%86%8A.pdf",
+      "sourcePdfSha256": "7790594d5bd667e2c0dc2c46e2944254610f56d6b65b34ed681b5a21c3845978",
+      "pdfPage": 30,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        2185,
+        1838,
+        2355,
+        2055
+      ],
+      "components": 2,
+      "section": "卷十二下·戈部"
+    }
+  }
+}

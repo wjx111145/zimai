@@ -209,6 +209,87 @@
     ctx.save();ctx.translate(hx,hy);ctx.rotate(-.05+.05*q);shape(ctx,'M8 0 L-39 0',null,'#be9566',4);ellipse(ctx,-45,0,12,6,'#b9976d');ellipse(ctx,-45,-1,8,3,'#e9c78b');ctx.restore();
     if(q<.8){for(let i=0;i<3;i++)ellipse(ctx,hx-49+i*4,hy-2,2.2,1.6,'#e0c48c');}
   }
+  function auspiciousRam(ctx,t,scenery=true) {
+    const q=settle(t,2.35), lowered=settle(Math.max(0,t-.35),1.8);
+    if(scenery){
+      backdrop(ctx,true);
+      ellipse(ctx,294,261,220,10,'#10191477');
+      shape(ctx,'M77 246 Q213 235 284 244 T520 246',null,'#ac9d7e88',2.2);
+      for(let j=0;j<8;j++)shape(ctx,`M${90+j*21} 254 l-4 -10 m4 10 l6 -13`,null,'#a6a481',1.2);
+    }
+    // A living ram approaches the offering stand, takes a small step, then raises its head.
+    ctx.save();ctx.translate(156+30*q,181);
+    const phase=t*5,step=Math.sin(phase)*(1-q);
+    for(let j=0;j<4;j++){
+      const x=-48+j*31,s=(j%2?1:-1)*step,foot=66-Math.max(0,s)*8;
+      shape(ctx,`M${x} 20 L${x+s*9} 46 L${x+s*12+5} ${foot}`,null,'#b6a68b',9);
+      shape(ctx,`M${x+s*12+2} ${foot} l11 0`,null,'#463e32',8);
+    }
+    shape(ctx,'M-74 -11 Q-84 -35 -63 -39 Q-53 -59 -27 -48 Q-8 -59 14 -48 Q41 -58 61 -36 Q83 -33 81 -8 Q93 14 64 33 Q39 49 12 35 Q-14 53 -40 34 Q-73 43 -78 20 Q-89 7 -74 -11 Z','#e7ddbe','#9a9c80',2);
+    for(let j=0;j<16;j++){let x=-60+(j%8)*17,y=-30+Math.floor(j/8)*40+4*Math.sin(j);shape(ctx,`M${x} ${y} q-10 -8 2 -14 q13 -3 10 11`,null,'#b1a88c',1.4);}
+    shape(ctx,'M-77 -17 q-27 -13 -27 5 q8 17 29 10 Z','#ded2ad','#9a9c80',2);
+    ctx.save();ctx.translate(66,-20-14*q);ctx.rotate(.24*(1-q)-.12*q);
+    shape(ctx,'M-7 -23 Q11 -40 31 -22 L37 4 Q32 22 14 24 L-4 14 Z','#bdab90',ink,1.8);
+    shape(ctx,'M3 -24 Q-13 -40 -33 -25 Q-43 -10 -30 0 Q-13 10 -5 -4 Q-1 -14 -10 -18 Q-18 -23 -23 -15 Q-26 -7 -19 -3',null,'#a17d52',8);
+    shape(ctx,'M2 -21 Q-15 -33 -33 -20 Q-33 -7 -24 -3',null,'#e8cfa3',2.5);
+    shape(ctx,'M-7 -9 l-18 -10 2 12 15 6 Z','#dbbf93',ink,1.4);ellipse(ctx,24,-8,2.8,2.8,ink);
+    shape(ctx,'M31 13 l-7 -2',null,'#655742',1.8);ctx.restore();ctx.restore();
+    // Bronze vessel lowered with both hands onto a ritual stand, stable support at the final pose.
+    shape(ctx,'M303 198 H408 L424 214 H289 Z','#bfa47b','#ddcca8',2);
+    shape(ctx,'M294 214 H418 V226 H294 Z M308 226 H321 L315 262 H303 Z M389 226 H402 L405 262 H393 Z','#8d7552','#cbb28c',1.8);
+    const y=96+86*lowered, cx=355;
+    ellipse(ctx,cx,y,43,10,'#d7c79e');
+    shape(ctx,`M${cx-39} ${y+2} Q${cx-30} ${y+18} ${cx} ${y+17} Q${cx+31} ${y+18} ${cx+39} ${y+2} L${cx+32} ${y+1} L${cx-32} ${y+1} Z`,'#718579','#c5b486',2);
+    ellipse(ctx,cx,y-2,34,6,'#b9a46a');for(let j=0;j<8;j++)ellipse(ctx,cx-22+j*6,y-3+(j%2)*2,3,2,'#e6ce93');
+    // Figure bends to lower the vessel, with hands gripping both sides of its rim.
+    const py=103+17*lowered;
+    shape(ctx,'M451 183 Q447 209 440 244 L453 258 H473 L478 214 L493 255 H514 L512 211 L496 184 Z','#c0a98a',ink,1.7);
+    shape(ctx,'M440 252 l-10 7 q7 9 38 4 l4 -9 Z M491 252 l-2 12 h30 l-5 -11 Z','#504c3d','#d5c3a5',1.5);
+    shape(ctx,`M462 ${py-6} Q481 ${py-14} 497 ${py+6} L511 192 Q481 212 441 191 L442 147 Z`,'#a4ab93',ink,2);
+    shape(ctx,`M463 ${py+2} L480 ${py+24} L486 ${py+7} M447 185 Q474 193 505 185`,null,'#d7c4a0',2.3);
+    ctx.save();ctx.translate(455,py-20);ctx.scale(-.95,.95);profileHead(ctx,0,0,1);ctx.restore();
+    // Back arm reaches around the bowl, nearer arm supports its side; both contacts move with the vessel.
+    shape(ctx,`M485 ${py+11} Q473 ${py+40} 449 ${py+35} L${cx+39} ${y+2} L${cx+34} ${y-10} L441 ${py+17} L460 ${py+1} Z`,'#bdc4ac',ink,1.6);
+    ellipse(ctx,cx+37,y-3,12,7,skin);
+    shape(ctx,`M451 ${py+8} L425 ${py+20} L${cx-33} ${y+8} L${cx-36} ${y-3} L410 ${py+6} L439 ${py-6} Z`,'#879280',ink,1.5);
+    ellipse(ctx,cx-33,y+2,11,7,skin);
+  }
+
+  function distinctAppearance(ctx,t,scenery=true){
+    const q=settle(t,2.5);
+    if(scenery){backdrop(ctx,true);ellipse(ctx,300,265,198,12,'#10191477');}
+    function figure(x,y,s,marked,raise){
+      ctx.save();ctx.translate(x,y);ctx.scale(s,s);
+      const coat=marked?'#b59b71':'#939f88', trim=marked?'#efc997':'#d3c3a6';
+      shape(ctx,'M-20 36 L-31 81 L-46 124 L-31 133 L2 85 L10 43 Z','#bca78e',ink,1.7);
+      shape(ctx,'M11 38 L19 84 L29 126 L44 128 L43 82 L37 41 Z','#d0ba9a',ink,1.7);
+      shape(ctx,'M-46 125 Q-60 129 -56 137 L-27 137 L-28 127 Z M27 126 Q43 122 50 135 L45 140 H27 Z','#4e493c',trim,1.35);
+      shape(ctx,'M-20 -68 Q0 -79 21 -68 L40 25 Q18 49 -35 27 L-38 -17 Z',coat,ink,2);
+      shape(ctx,'M-17 -68 L0 -40 L18 -68 M-34 20 Q4 31 38 20',null,trim,2.1);
+      const faceY=-97, headW=marked?32:23;
+      // A tall, ornamented face in front view, not a hat being held or worn.
+      shape(ctx,`M${-headW} ${faceY+4} Q${-headW-5} ${faceY-30} 0 ${faceY-33} Q${headW+5} ${faceY-31} ${headW} ${faceY+5} Q${headW+2} ${faceY+28} 0 ${faceY+31} Q${-headW-3} ${faceY+24} ${-headW} ${faceY+4} Z`,marked?'#d3b081':'#c9a483',ink,2.2);
+      shape(ctx,`M${-headW} ${faceY-3} Q${-headW+2} ${faceY-24} 0 ${faceY-25} Q${headW-2} ${faceY-24} ${headW} ${faceY-3} L${headW-3} ${faceY-16} Q0 ${faceY-43} ${-headW+2} ${faceY-15} Z`,'#39483b',ink,1.5);
+      if(marked){
+        shape(ctx,`M-22 ${faceY-10} Q-13 ${faceY-17} -4 ${faceY-9} M4 ${faceY-9} Q13 ${faceY-17} 22 ${faceY-10} M-21 ${faceY+8} l11 4 m31 -4 l-11 4`,null,'#925c46',3.1);
+        shape(ctx,`M0 ${faceY-20} L0 ${faceY+1} M-7 ${faceY+20} Q0 ${faceY+23} 7 ${faceY+20}`,null,'#925c46',2.3);
+      }
+      ellipse(ctx,-headW*.42,faceY-3,3.1,2.3,ink);ellipse(ctx,headW*.42,faceY-3,3.1,2.3,ink);
+      shape(ctx,`M0 ${faceY} L-3 ${faceY+8} L3 ${faceY+9} M-8 ${faceY+15} Q0 ${faceY+18} 8 ${faceY+15}`,null,'#765449',1.4);
+      for(const sign of [-1,1]){
+        const wristX=sign*(48+18*raise),wristY=-2-116*raise, elbowX=sign*(48+12*raise),elbowY=4-57*raise;
+        const arm=`M${sign*25} -58 Q${sign*35} -37 ${elbowX} ${elbowY} L${wristX} ${wristY}`;
+        shape(ctx,arm,null,ink,20);shape(ctx,arm,null,coat,16);
+        ctx.save();ctx.translate(wristX,wristY);ctx.rotate(sign*(.1-.35*raise));
+        ellipse(ctx,0,-3,9,11,skin);for(let j=0;j<4;j++)shape(ctx,`M${-6+j*4} -8 l${j<2?-1:1} -8`,null,skin,3.4);
+        ctx.restore();
+      }
+      ctx.restore();
+    }
+    if(scenery){figure(145,145,.83,false,0);figure(455,145,.83,false,0);}
+    figure(300,146,.93,true,q);
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -5066,6 +5147,52 @@
 
   // The objects and gestures below illustrate the attested sense, using the
   // same palette and original scene/subject interface as the other courses.
+  // A visitor halts beside a museum-style ancient object display. The
+  // scene only evokes the historical graphic components, not combat.
+  function ceremonialArrival(ctx,t,scenery=true){
+    const u=Math.min(1,t/2.45),q=u*u*(3-2*u),x=135+145*q,stride=Math.sin(u*4*Math.PI)*20*Math.sin(Math.PI*u);
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M62 66 H540 M77 66 V254 M523 66 V254 M80 255 H525',null,'#bfa57b',3);
+      ellipse(ctx,300,264,218,10,'#121c17aa');
+      for(let i=0;i<5;i++)shape(ctx,`M${92+i*86} 248 h50`,null,'#9b9775',1.1);
+    }
+    // Stationary artifact in a lit niche, never handled by the visitor.
+    shape(ctx,'M390 218 H492 L508 240 H377Z M390 240 V257 H409 V240 M479 240 V257 H497 V240','#a78c63','#d0b88c',2.2);
+    shape(ctx,'M440 91 V219',null,'#b2b7a2',8);
+    shape(ctx,'M432 85 Q447 78 466 76 L480 81 Q464 104 434 114 L433 100 Q424 94 432 85Z','#a7b1a0','#ede5ce',2);
+    profileHead(ctx,x,91,1.07);
+    shape(ctx,`M${x-29} 125 Q${x-1} 116 ${x+27} 128 L${x+32} 194 Q${x} 208 ${x-35} 194Z`,'#b3bda2',ink,2.6);
+    shape(ctx,`M${x-25} 192 L${x-39+stride} 247 H${x-12+stride} L${x-3} 199 M${x+3} 199 L${x+11-stride} 247 H${x+41-stride} L${x+25} 192`,'#ac9672',ink,2.4);
+    shape(ctx,`M${x-41+stride} 244 H${x-13+stride} l10 10 h-41Z M${x+11-stride} 244 H${x+39-stride} l11 10 h-41Z`,'#d8c099',ink,2);
+    shape(ctx,`M${x+13} 139 Q${x+35} 157 ${x+29-stride*.4} 180`,null,ink,22);shape(ctx,`M${x+13} 139 Q${x+35} 157 ${x+29-stride*.4} 180`,null,'#c4c7a9',17);ellipse(ctx,x+29-stride*.4,181,8,6,skin);
+    shape(ctx,`M${x-18} 130 Q${x-11} 158 ${x-13} 188 M${x-32} 182 Q${x} 195 ${x+28} 184`,null,'#7f8d72',2);
+    if(scenery&&q>.86)ellipse(ctx,x+13,257,49,3,'#e8cf9d82');
+  }
+  function ritualDisplay(ctx,t,scenery=true){
+    const q=settle(Math.max(0,t-.25),2.45),left=186,right=414;
+    if(scenery){backdrop(ctx,true);shape(ctx,'M68 62 H532 M84 62 V259 M515 62 V259 M71 257 H530',null,'#bca47c',3);ellipse(ctx,300,263,215,9,'#111c17aa');}
+    // Two fixed archaeological display mounts are gradually revealed.
+    function stand(x){shape(ctx,`M${x-61} 221 H${x+61} L${x+75} 241 H${x-75}Z M${x-60} 241 V257 H${x+60} V241`,'#947c59','#cbb58b',2);}
+    stand(left);stand(right);
+    ctx.save();ctx.translate(left,157);
+    shape(ctx,'M0 -70 Q-43 -67 -55 -37 L-49 40 Q-21 61 0 67 Q25 58 49 37 L54 -35 Q44 -64 0 -70Z','#ad9468','#e4cda0',3);
+    shape(ctx,'M0 -53 Q-32 -50 -38 -24 L-34 30 Q0 56 34 29 L38 -24 Q31 -50 0 -53Z','#796d51','#d2b88a',2);
+    ellipse(ctx,0,-1,21,22,'#b4b7a0');ellipse(ctx,0,-1,12,13,'#8e968a');shape(ctx,'M-21 -41 Q0 -34 21 -41 M-23 40 Q0 34 23 40',null,'#d7bd8d',2);
+    ctx.restore();
+    ctx.save();ctx.translate(right,156);
+    // Stylized silhouette as seen in a static collection; no assembly detail.
+    shape(ctx,'M-1 -66 V60',null,'#b6c0ad',8);
+    shape(ctx,'M-7 -72 Q14 -81 47 -81 L56 -75 Q42 -55 -8 -40 L-5 -54 Q-16 -62 -7 -72Z','#929f90','#dedcc2',2.5);
+    ctx.restore();
+    // Gallery linen raises above each exhibit; no objects are moved or handled.
+    if(q<.98){for(const x of [left,right]){const bottom=216-172*q;if(bottom>65){
+      shape(ctx,`M${x-60} 64 H${x+60} L${x+55} ${bottom} Q${x} ${bottom+7} ${x-55} ${bottom}Z`,'#c3b18c','#e2c79b',2);
+      for(let i=1;i<5;i++){const xx=x-50+20*i;shape(ctx,`M${xx} 67 L${xx+(i%2?2:-2)} ${bottom-3}`,null,'#9c835c',1.5);}
+    }}}
+    if(scenery){const alpha=.4+.6*q;ctx.globalAlpha=alpha;shape(ctx,`M${left-75} 269 H${left+75} M${right-75} 269 H${right+75}`,null,'#e3c89a',2);ctx.globalAlpha=1;}
+  }
+
   function holdImplement(ctx,t,scenery=true){
     const q=settle(t,2.7),y=176-72*q,x=325;
     if(scenery){backdrop(ctx,true);ellipse(ctx,302,264,214,9,'#111e16aa');shape(ctx,'M230 237 H429 M253 237 V258 M405 237 V258',null,'#bc9b72',8);}
@@ -5084,6 +5211,74 @@
     ellipse(ctx,x+5,y+47,10,7,skin);ellipse(ctx,x+13,y+70,10,7,skin);
     shape(ctx,`M${x-2} ${y+45} l11 4 m10 18 l11 4`,null,'#846649',1.9);
   }
+  function cooperativeLift(ctx,t,scenery=true){
+    const reach=settle(Math.max(0,t-.2),1),lift=settle(Math.max(0,t-1.15),1.8),cy=197-75*lift;
+    if(scenery){backdrop(ctx,true);shape(ctx,'M65 251 H535 M85 257 H515',null,'#c6ad835e',2.4);ellipse(ctx,300,250,206,9,'#101b1588');shape(ctx,'M92 65 H508 M116 65 V246 M484 65 V246',null,'#a68b6540',5);}
+    // Each figure's feet remain planted while he bends to take two handles and then straightens.
+    // Draw far arms and bodies before the vessel so the hands grasp its side from behind.
+    for(const side of [-1,1]){
+      ctx.save();ctx.translate(300+side*136,0);ctx.scale(-side,1);
+      const hip=184-37*lift,head=102-41*lift,lean=13*(1-lift);
+      crossedLeg(ctx,[-18,hip],[-20+17*(1-lift),220],[-16,250],'#927e61','#746247');
+      crossedLeg(ctx,[18,hip],[19+13*(1-lift),214],[21,250],'#c3b295','#897458');
+      shape(ctx,`M-17 ${head+24} Q7 ${head+13} 22 ${head+30} L33 ${hip+20} Q10 ${hip+36} -35 ${hip+19} L-29 ${head+47}Z`,side<0?'#a9b79c':'#c3b49a',ink,2);
+      shape(ctx,`M-20 ${head+24} l22 28 l18 -22 M-28 ${hip+8} Q5 ${hip+16} 28 ${hip+9}`,null,'#d8c6a1',2.5);
+      profileHead(ctx,lean,head,.95);
+      // Far arm reaches the upper handle; closer arm approaches the lower end.
+      const upperX=72-25*(1-reach),upperY=cy-35-44*(1-reach),lowerX=82-28*(1-reach),lowerY=cy+20-38*(1-reach);
+      const far=`M10 ${head+28} Q44 ${head+43} 47 ${upperY+13} L${upperX} ${upperY}`;
+      shape(ctx,far,null,ink,21);shape(ctx,far,null,side<0?'#85947d':'#a18f73',17);
+      ellipse(ctx,upperX,upperY,10,7,skin);
+      const near=`M-6 ${head+40} Q25 ${head+87} 41 ${lowerY-6} L${lowerX} ${lowerY}`;
+      shape(ctx,near,null,ink,26);shape(ctx,near,null,side<0?'#c3c7ab':'#d4c5a4',21);
+      ellipse(ctx,lowerX,lowerY,13,8,skin);
+      ctx.restore();
+    }
+    // A wood-stave bucket with two side grips; the weight rises only when both people are holding it.
+    ctx.save();ctx.translate(300,cy);
+    shape(ctx,'M-59 -42 Q-55 21 -46 44 Q0 60 46 44 Q55 20 59 -42Z','#a67c4c',ink,2.2);
+    for(let k=-3;k<=3;k++){const x=k*15;shape(ctx,`M${x*1.1} -39 Q${x} 12 ${x*.8} 46`,null,'#795a39',1.6);}
+    ellipse(ctx,0,-42,59,14,'#dfbf85');ellipse(ctx,0,-42,50,9,'#64513a');
+    shape(ctx,'M-53 -17 Q0 -7 53 -17 L51 -8 Q0 3 -51 -8Z M-49 28 Q0 42 49 28 L47 35 Q0 49 -47 35Z','#c9a169','#61482e',1.5);
+    shape(ctx,'M-58 -35 Q-78 -40 -75 -24 L-62 -18 M58 -35 Q78 -40 75 -24 L62 -18 M-51 20 Q-70 15 -70 32 L-48 36 M51 20 Q70 15 70 32 L48 36',null,'#d8b77c',8);
+    ctx.restore();
+    // Foreground hands cover the edges of the handles, making all four grasp contacts visible.
+    for(const side of [-1,1]){
+      const hx=300+side*(64+25*(1-reach)),hy=cy-35-44*(1-reach),lx=300+side*(54+28*(1-reach)),ly=cy+20-38*(1-reach);
+      ellipse(ctx,hx,hy,10,7,skin);ellipse(ctx,lx,ly,12,8,skin);
+      shape(ctx,`M${hx-3} ${hy-3} l${-side*6} 2 m${side*6} 3 l${-side*5} 2 M${lx-3} ${ly-4} l${-side*7} 2 m${side*7} 3 l${-side*6} 2`,null,'#9d7657',1.2);
+    }
+    if(scenery&&lift>.2){shape(ctx,`M230 ${cy+65} Q300 ${cy+70} 370 ${cy+65}`,null,'#e6c08852',1.6);}
+  }
+
+  function linkedHook(ctx,t,scenery=true){
+    const raise=settle(Math.max(0,t-.35),1.4),release=settle(Math.max(0,t-1.95),1.1);
+    // The suspended lower bronze bell rises and then hangs from the arched upper hook.
+    // Both hooks are visibly linked before the fingers open and withdraw.
+    const x=345-30*raise,y=108-65*raise+2*Math.sin(t*5)*release;
+    if(scenery){backdrop(ctx,true);ellipse(ctx,300,251,145,8,'#101b1599');shape(ctx,'M178 39 H422 L437 49 H163 Z','#a48961','#d1ad7d',2.2);shape(ctx,'M176 50 V247 M424 50 V247',null,'#a48961',9);shape(ctx,'M176 55 V246 M424 55 V246',null,'#d1ad7d6b',2);}
+    // Fixed hanging hook, always included in the subject mask.  The lower end curls back.
+    const fixed='M300 36 V84 Q300 110 322 112 Q346 113 346 96 Q346 82 334 83';
+    shape(ctx,fixed,null,ink,16);shape(ctx,fixed,null,'#c5a574',12);shape(ctx,'M297 40 V84 Q297 106 317 109',null,'#e8d3a2',2.3);
+    ctx.save();ctx.translate(x,y);ctx.scale(.84,.84);
+    // Lower counter-hook and bell move together. Counter-hook engages fixed hook as it rises.
+    const hook='M12 119 Q13 102 4 93 Q-14 79 -7 61 Q0 49 14 54 Q28 60 25 74';
+    shape(ctx,hook,null,ink,13);shape(ctx,hook,null,'#c8ab78',9);shape(ctx,'M10 114 Q10 102 2 96 Q-15 81 -6 65',null,'#eedcaa',1.6);
+    shape(ctx,'M-27 123 Q-51 148 -53 186 L-68 196 Q0 218 68 196 L53 186 Q51 148 27 123Z','#779380','#ccad78',2.4);
+    shape(ctx,'M-28 126 Q0 139 28 126 L36 137 Q0 152 -36 137Z','#52685d','#d3b686',2);
+    for(let i=0;i<5;i++){const xx=-32+i*16;ellipse(ctx,xx,157,4.5,5,'#c8aa78');ellipse(ctx,xx*.92,174,3.5,4,'#b99d72');}
+    shape(ctx,'M-56 187 Q0 205 56 187 M-50 182 Q0 194 50 182',null,'#d9bb89',2.2);ellipse(ctx,0,197,58,13,'#52675b');ellipse(ctx,0,200,51,9,'#354a40');
+    shape(ctx,'M0 194 V205',null,'#dfb97d',4);ellipse(ctx,0,207,5,4,'#cfab73');
+    ctx.restore();
+    // Arm brings the counter-hook to the fixed hook, then opens fingers and retreats.
+    if (!scenery&&release>.97) return;
+    const hx=x+14+245*release,hy=y+76-37*release;
+    const arm=`M631 119 Q${(631+hx)/2} ${133+20*(1-release)} ${hx} ${hy}`;
+    shape(ctx,arm,null,ink,31);shape(ctx,arm,null,'#c6b58f',26);
+    shape(ctx,`M${hx+18} ${hy-13} Q${hx-5} ${hy-16} ${hx-20} ${hy-7} Q${hx-27} ${hy+1} ${hx-17} ${hy+7} L${hx+4} ${hy+6} L${hx+22} ${hy}Z`,skin,ink,1.8);
+    shape(ctx,`M${hx-17} ${hy-7} l${-8*release} -5 M${hx-11} ${hy-2} l-8 ${4+9*release}`,null,'#a07b53',1.7);
+  }
+
   function standingUpright(ctx,t,scenery=true){
     const u=Math.min(1,t/2.85),q=u*u*(3-2*u),headY=127-65*q,h=202-65*q;
     if(scenery){backdrop(ctx);ellipse(ctx,295,260,145,10,'#101c15aa');shape(ctx,'M75 255 H525 M92 261 H510',null,'#c8ab7b',3);}
@@ -5130,6 +5325,37 @@
     shape(ctx,`M${x-28+step} ${229+16*q} h24 l10 9 h-39 Z M${x+20-step} ${229+16*q} h23 l10 9 h-39 Z`,'#d0b58f',ink,1.8);
     shape(ctx,`M${x+17} ${headY+47} Q${x+27} ${headY+73} ${x+20} ${headY+93}`,null,ink,19);shape(ctx,`M${x+17} ${headY+47} Q${x+27} ${headY+73} ${x+20} ${headY+93}`,null,'#c1c5ab',15);ellipse(ctx,x+20,headY+93,7,5,skin);
   }
+
+  function ganRiverbank(ctx,t,scenery=true){
+    const q=settle(t,2.5);
+    if(scenery){backdrop(ctx,true);shape(ctx,'M18 152 Q151 126 246 152 Q318 185 600 166 L600 300 H0 Z','#426a65');
+      for(let i=0;i<5;i++){const x=45+70*i+16*Math.sin(t*2+i);shape(ctx,`M${x} ${187+18*i} q24 -8 50 -1 q24 7 55 -1`,null,'#8fb6ad',2);}
+      shape(ctx,'M320 172 Q358 154 416 161 T600 140 V300 H278 Q315 264 320 172Z','#8d7e57','#c2b486',2.3);
+      shape(ctx,'M335 189 Q398 180 450 186 T587 171 M326 263 Q407 251 492 261 T588 249',null,'#a6a074',3);
+      for(let i=0;i<6;i++){const x=348+i*44,y=186-5*(i%3);shape(ctx,`M${x} ${y} q-8 -22 -21 -31 m21 31 q12 -23 23 -25`,null,'#a8b880',2.5);}
+    }
+    // Lower the wood onto the bank, squat briefly, then stand up as the wood stays on the ground.
+    const drop=settle(t,2.2),stand=settle(Math.max(0,t-2.15),.95);
+    const x=423,y=151+79*drop,angle=-.19+.19*drop;
+    ellipse(ctx,425,251,103,6,'#303a2a88');
+    const lean=22*(1-stand),headX=492-lean,headY=68+50*drop-50*stand;
+    ctx.save();ctx.translate(headX,headY);ctx.scale(-1,1);profileHead(ctx,0,0,1);ctx.restore();
+    const hipY=184+26*drop-25*stand;
+    shape(ctx,`M${headX-20} ${headY+38} Q${headX} ${headY+32} ${headX+26} ${headY+46} L531 ${hipY} Q487 ${hipY+14} 446 ${hipY} Z`,'#b9bc9e',ink,2.5);
+    shape(ctx,`M458 ${hipY} L438 244 H464 L480 ${hipY+4} M483 ${hipY+4} L498 244 H520 L507 ${hipY-2}`,'#a9a087',ink,2.2);
+    shape(ctx,'M436 244 H465 L466 253 H429 Z M496 244 H520 L528 253 H490 Z','#cfb48e',ink,1.8);
+    ctx.save();ctx.translate(x,y);ctx.rotate(angle);
+    shape(ctx,'M-92 -17 L65 -17 Q100 -5 64 19 L-92 19 Z','#b38857','#544734',2.4);
+    for(let i=0;i<4;i++)shape(ctx,`M-77 ${-11+i*8} Q-33 ${-14+i*8} 61 ${-9+i*8}`,null,'#765738',1.8);
+    ellipse(ctx,-88,1,22,19,'#caa272');ellipse(ctx,-88,1,15,12,'#a4784e');ellipse(ctx,-88,1,9,7,'#d2ae7c');
+    ctx.restore();
+    const hx=443+46*stand,hy=y-12-45*stand;
+    shape(ctx,`M${headX-19} ${headY+48} Q${headX-38} ${headY+80} ${hx} ${hy}`,null,ink,21);
+    shape(ctx,`M${headX-19} ${headY+48} Q${headX-38} ${headY+80} ${hx} ${hy}`,null,'#b8bca1',17);
+    ellipse(ctx,hx,hy,8,6,skin);
+    if(scenery){shape(ctx,'M319 172 Q313 231 279 300',null,'#e2cba1',2.4);for(let i=0;i<4;i++){const z=(i*51+t*25)%205;shape(ctx,`M${38+z} ${211+i*13} q14 -4 31 1`,null,'#b3c5b5',1.5);}}
+  }
+
   function boundaryPlant(ctx,t,scenery=true){
     const q=settle(t,2.8);
     if(scenery){backdrop(ctx);shape(ctx,'M25 224 Q115 195 227 217 T578 225 L600 300 H0 Z','#41523c');shape(ctx,'M35 248 Q192 222 300 250 T573 241 M44 266 Q185 242 313 267 T558 262',null,'#8a916a',2.2);}
@@ -5747,11 +5973,18 @@
     "single-clan": scene(singleClan),
     "court-govern": scene(courtGovern),
     "call-hu": scene(callHu),
+    "ceremonial-arrival": scene(ceremonialArrival),
+    "ritual-display": scene(ritualDisplay),
     "hold-implement": scene(holdImplement),
     "standing-upright": scene(standingUpright),
     "restless-dog": scene(restlessDog),
     "leave-seat": scene(leaveSeat),
     "boundary-plant": scene(boundaryPlant),
+    "distinct-appearance": scene(distinctAppearance),
+    "auspicious-ram": scene(auspiciousRam),
+    "cooperative-lift": scene(cooperativeLift),
+    "linked-hook": scene(linkedHook),
+    "gan-riverbank": scene(ganRiverbank),
     "bone-support": scene(boneSupport),
     "hui-thread-whorl": scene(huiThreadWhorl),
     "dig-earth-caves": scene(digEarthCaves),

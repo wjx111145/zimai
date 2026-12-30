@@ -31,7 +31,10 @@ if(fs.existsSync(path.join(root,'archive/common-search-aliases.js')))load('archi
  assert.equal(hits[0].match.archiveId,undefined,'do not substitute another route');
  assert.equal(search.query({q:'億'})[0].entry.id,'u5104');
  assert.equal(search.query({q:'億'})[0].match.note,undefined);
- for(const [q,id] of [['门','gate'],['车','cart'],['干','u5e72']])assert.equal(search.query({q})[0].entry.id,id);
+ for(const [q,id] of [['门','gate'],['车','cart'],['干','gan-riverbank']])assert.equal(search.query({q})[0].entry.id,id);
+ assert.equal(compiled.byId.get('u5e72').curatedId,'gan-riverbank','new exact 干 lesson keeps its original archive route');
+ assert.notEqual(search.query({q:'乾'})[0]?.entry.id,'gan-riverbank');
+ assert.notEqual(search.query({q:'幹'})[0]?.entry.id,'gan-riverbank');
  assert.equal(search.query({q:'发'}).some(h=>h.match.note?.startsWith('规范字')),false);
  assert.equal(search.query({q:'亿亿'}).some(h=>h.entry.id==='u5104'),false);
  assert.equal(search.query({q:'亿！'}).some(h=>h.match.note?.startsWith('规范字')),false);
