@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f
 const w={},c=vm.createContext({window:w,document:{createElement(){return {remove(){}}},head:{append(tag){try{load(tag.src);tag.onload()}catch(e){tag.onerror()}}}}});
 const load=f=>vm.runInContext(read(f),c,{filename:f});
 for(const f of ['archive/dictionary-only/index.js','archive/dictionary-xref/index.js','archive/dictionary-learner/index.js','archive/dictionary-bilingual/index.js','dictionary-only.js'])load(f);
-const wanted='斌狰肛羚凰榴渤鹃芦椰尴痪吩徊榄';
+const wanted='斌狰肛羚凰榴渤鹃芦椰尴痪吩徊榄莉豌蘑鸵橄';
 assert.ok(fs.existsSync(path.join(root,'archive/dictionary-classical/index.js')),'source-backed classical dictionary index exists');
 load('archive/dictionary-classical/index.js');
 (async()=>{
@@ -38,5 +38,5 @@ load('archive/dictionary-classical/index.js');
  const lu=await w.ZimaiDictionaryOnly.rows(related);
  assert.ok(lu.glosses.some(x=>x[2].includes('滷')));
  assert.ok(w.ZimaiDictionaryOnly.lookup('着',catalog,[]).bilingual);
- console.log('PASS 16 source-linked entries, lazily loaded, exact archive precedence, old CC-CEDICT route preserved');
+ console.log('PASS 21 source-linked entries, lazily loaded, exact archive precedence, old CC-CEDICT route preserved');
 })().catch(e=>{console.error(e);process.exitCode=1});

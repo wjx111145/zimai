@@ -67,3 +67,32 @@
 - [屈大均《广东新语》卷二十五·木语](https://zh.wikisource.org/wiki/%E5%BB%A3%E6%9D%B1%E6%96%B0%E8%AA%9E/%E5%8D%B725)：橄欖，有青、烏二種，閩人以白者為青果，粵中止名白欖，不曰青果也。
 - [屈大均《广东新语》卷二十五·木语](https://zh.wikisource.org/wiki/%E5%BB%A3%E6%9D%B1%E6%96%B0%E8%AA%9E/%E5%8D%B725)：有雌有雄，雌子而雄花，雄者俗曰欖公。
 - [教育部《異體字字典》· 欖（A02051，2024）](https://dict.variants.moe.edu.tw/dictView.jsp?ID=22226)
+
+## 12月31日补充
+
+### 莉（莉）
+- [《康熙字典》同文书局本·艸部七画](https://zh.wikisource.org/zh-hant/康熙字典_(同文書局本)/艸部/七畫#莉)：姓也。〖姓苑〗云：淮南人。
+- [《康熙字典》同文书局本·艸部七画](https://zh.wikisource.org/zh-hant/康熙字典_(同文書局本)/艸部/七畫#莉)：芘莉，織荊。又〖玉篇〗草名。
+- [教育部《異體字字典》· 莉（A03490，2024）](https://dict.variants.moe.edu.tw/dictView.jsp?ID=37987)
+
+### 豌（豌）
+- [《说文解字》四部丛刊本·卷六豆部](https://ctext.org/shuo-wen-jie-zi/dou-bu1/zh)：𧯡：豆飴也。
+- [《康熙字典》·豆部五画](https://zh.wikisource.org/zh-hant/康熙字典/豆部/五畫)：又〖類篇〗與豌同。
+- [《汉川图记征实》第四册·物产谷类，第48扫描页](https://upload.wikimedia.org/wikipedia/commons/4/42/NLC892-GBZX0301010744-250995_%E6%BC%A2%E5%B7%9D%E5%9C%96%E8%A8%98%E5%BE%B5%E5%AF%A6_%E4%BA%94%E5%8D%81%E4%B8%89%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf#page=48)：蠶豆亦名胡豆今俗呼大豌有二種子大者為淮豌
+- [教育部《異體字字典》· 豌（A03908，2024）](https://dict.variants.moe.edu.tw/dictView.jsp?ID=42549)
+
+### 蘑（蘑）
+- [张拱垣《（民国）辑安县志》卷四·菌类](https://www.shidianguji.com/book/DBFZ0050/chapter/1mnloskxspzih)：松蘑秋后产于松林下
+- [张拱垣《（民国）辑安县志》卷四·菌类](https://www.shidianguji.com/book/DBFZ0050/chapter/1mnloskxspzih)：榆蘑生新榆枯枝及树穴中
+- [教育部《異體字字典》· 蘑（A03593，2024）](https://dict.variants.moe.edu.tw/dictView.jsp?ID=39132)
+
+### 鸵（鴕）
+- [《康熙字典》同文书局本·鸟部五画](https://zh.wikisource.org/zh-hant/康熙字典_(同文書局本)/鳥部/五畫#鴕)：〖集韻〗唐何切，音駝。鴕鳥似雉。
+- [教育部《異體字字典》· 鴕异体（A04723-001，2024）](https://dict.variants.moe.edu.tw/dictView.jsp?ID=52587)
+- [教育部《異體字字典》· 鴕（A04723，2024）](https://dict.variants.moe.edu.tw/dictView.jsp?ID=52586)
+
+### 橄（橄）
+- [《玉篇》元刊本·木部（教育部藏字例）](https://dict.variants.moe.edu.tw/book_piece/024/108338.png)：古覽切果木橄欖也
+- [教育部《異體字字典》· 橄（A02025，2024）](https://dict.variants.moe.edu.tw/dictView.jsp?ID=21995)
+
+《汉川图记征实》第四册第48扫描页实物核读：原文首字为“蠶”，大豌是当地蚕豆称呼。其与现代豌豆分别释读。
