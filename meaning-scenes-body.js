@@ -448,6 +448,28 @@
     shape(ctx,`M${rh-5} 132 v15 M${rh+1} 131 v16 M${rh+7} 132 v16`,null,'#9b7354',1.3);
   }
 
+  function jadePlay(ctx,t,scenery=true) {
+    const q=settle(t,2.6),angle=-.19+.36*q+.045*Math.sin(t*3);
+    if(scenery){backdrop(ctx,true);shape(ctx,'M45 244 Q300 231 555 244 L568 285 H32 Z','#796c50','#b6a37e',1.4);ellipse(ctx,300,260,156,11,'#202b2166');}
+    // Hands hold and turn a long polished jade pendant; the central jade follows their motion.
+    ctx.save();ctx.translate(300,148);ctx.rotate(angle);
+    const jade=ctx.createLinearGradient(-50,-90,70,90);jade.addColorStop(0,'#c8d4ac');jade.addColorStop(.48,'#8aa88c');jade.addColorStop(1,'#547c6b');
+    shape(ctx,'M-39 -91 Q-44 -108 -25 -111 H25 Q45 -108 40 -91 L43 89 Q44 106 26 110 H-25 Q-43 107 -43 89Z',jade,'#dbe1ba',2.7);
+    shape(ctx,'M-29 -91 L-28 93 M-10 -102 Q-16 -35 -6 29 T-3 103 M24 -99 Q16 -31 26 25 T22 99',null,'#d5e0bd77',2.1);
+    ellipse(ctx,0,-79,8.5,7.5,'#384f46');ellipse(ctx,0,-80,5.5,5,'#1c342b');
+    shape(ctx,'M-25 91 L25 91 M-25 -92 H25',null,'#668e79',1.4);
+    // Open palms cradle the two sides; fingers curl over the jade, not through it.
+    const hx=-58,hy=18;
+    for(const side of [-1,1]){
+      ctx.save();ctx.scale(side,1);
+      shape(ctx,'M-264 57 Q-192 41 -92 29 L-81 67 Q-159 98 -256 101 Z',side===1?'#a1ac92':'#bca588',ink,2.1);
+      shape(ctx,'M-100 30 Q-81 14 -58 17 L-40 5 Q-34 3 -30 11 Q-28 18 -42 27 L-47 31 L-32 37 Q-25 43 -33 50 L-48 52 Q-24 55 -34 65 L-51 63 Q-30 72 -42 79 Q-64 86 -86 70 L-96 65 Z',skin,'#86674f',2);
+      shape(ctx,'M-59 35 Q-48 39 -43 40 M-64 49 Q-53 52 -47 53 M-65 62 Q-55 65 -50 66',null,'#a38262',1.4);
+      shape(ctx,'M-102 31 L-88 70',null,'#e1ca9b',2.3);ctx.restore();
+    }
+    ctx.restore();
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6142,6 +6164,7 @@
     "hollow-tripod": scene(hollowTripod),
     "child-study": scene(childStudy),
     "leather-stretch": scene(leatherStretch),
+    "jade-play": scene(jadePlay),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),

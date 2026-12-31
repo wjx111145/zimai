@@ -26710,3 +26710,52 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END GENERATED CURATED GE31 GLYPHS
+
+// BEGIN GENERATED CURATED NONG31 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "jade-play-oracle": {
+    "image": "assets/glyphs/batch/jade-play-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙1800 賓組 · 合18189",
+    "source": "汉典字例 · 乙1800 賓組 · 合18189 · 字形 41_ECFC；hanzi-glyphs 固定版本保留的 SVG，参照 Unicode 甲骨文提案 A-18189 的拓片核读",
+    "url": "https://www.zdic.net/hans/%E5%BC%84/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/zhouyongh/hanzi-glyphs/blob/4c8dd2fe9ecb23bc6bd0c67a7cd55002e78bc836/glyphs/oracle-bone/4060.svg",
+    "alt": "乙1800 賓組 · 合18189「弄」字形",
+    "witnessId": "oracle-41_ECFC"
+  },
+  "jade-play-bronze": {
+    "image": "assets/glyphs/batch/jade-play-bronze.svg",
+    "period": "金文",
+    "label": "春秋晚期 · 子之弄鳥尊 · 集成5761",
+    "source": "中研院小學堂字形资料 · 春秋晚期 · 子之弄鳥尊 · 集成5761 · 字形 31_ED2F；識印固定版本字体轮廓（bronze-6.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%BC%84/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-6.woff2",
+    "alt": "春秋晚期 · 子之弄鳥尊 · 集成5761「弄」字形",
+    "witnessId": "bronze-31_ED2F"
+  },
+  "jade-play-seal": {
+    "image": "assets/glyphs/batch/jade-play-seal.svg",
+    "period": "小篆",
+    "label": "說文‧廾部",
+    "source": "中研院小學堂字形资料 · 說文‧廾部 · 字形 27_5F04；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BC%84/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧廾部「弄」字形",
+    "witnessId": "seal-27_5F04"
+  },
+  "jade-play-clerical": {
+    "image": "assets/glyphs/batch/jade-play-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子乙227上",
+    "source": "中研院小學堂字形资料 · 西漢 · 老子乙227上 · 字形 91_EF6B；識印固定版本字体轮廓（clerical-9.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%BC%84/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-9.woff2",
+    "alt": "西漢 · 老子乙227上「弄」字形",
+    "witnessId": "clerical-91_EF6B"
+  }
+});
+// END GENERATED CURATED NONG31 GLYPHS

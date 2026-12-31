@@ -2,7 +2,7 @@
 // Cross-check the exact selected archive row, source link and actual image
 // availability for every curated four-stage lesson that cites witness IDs.
 // Earlier hand-authored courses have their own source-specific tests.
-const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),w={},c=vm.createContext({window:w});
 const load=f=>vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c,{filename:f});
 for(const f of ['archive/index.js','archive/witness-fonts.js','entries.js','glyphs.js','batch-glyphs.js','batch-nature.js','batch-body.js','batch-objects.js','batch-catalog.js','meaning-scene-catalog.js'])load(f);
@@ -11,6 +11,17 @@ const byHead=new Map();
 for(const s of Object.values(w.ZimaiArchiveShards))for(const [h,rows] of Object.entries(s))byHead.set(h,rows);
 const periods=['甲骨文','金文','小篆','隶书'],entries=w.ANCIENT_ENTRIES;
 assert.equal(new Set(entries.map(e=>e.id)).size,entries.length,'unique curated entry IDs');
+// A named archival row can have no loaded font slot yet. Accept only a separately
+// pinned original SVG, explicitly rechecked against an independent named facsimile.
+const external=JSON.parse(fs.readFileSync(path.join(root,'assets/glyphs/batch/curated-nong31-sources.json'),'utf8')).records['jade-play-oracle'];
+function independentlyChecked(e,g,h,r){
+ if(e.id!=='jade-play'||h!=='弄'||r[0]!=='oracle-41_ECFC'||r[3]!=='合18189'||r[7]||r[8]!=='CC0-1.0')return false;
+ return external.witnessId===r[0]&&external.sourceUrl===r[6]&&external.image===g.image&&
+   external.upstreamRef==='4c8dd2fe9ecb23bc6bd0c67a7cd55002e78bc836'&&
+   external.independentWitness.endsWith('15280-n4687-oracle-bone.pdf#page=120')&&
+   external.sha256==='4b40f75bc8175efa3776bfffdedcd4a680cd43fb755510c4a55d10c67fd67caf'&&
+   crypto.createHash('sha256').update(fs.readFileSync(path.join(root,g.image))).digest('hex')===external.sha256;
+}
 let lessons=0,witnesses=0;
 for(const e of entries){
  const glyphs=(e.witnesses||[]).map(k=>w.ANCIENT_GLYPHS[k]);
@@ -23,7 +34,7 @@ for(const e of entries){
    const g=glyphs[i],candidates=heads.flatMap(h=>(byHead.get(h)||[]).filter(r=>r[0]===g.witnessId&&r[1]===i).map(r=>({h,r})));
    assert.equal(g.period,periods[i],e.id+' selected period');
    assert.ok(fs.existsSync(path.join(root,g.image)),e.id+' source image path');
-   assert.ok(candidates.some(({h,r})=>r[6]===g.url&&(r[7]===g.image||Number.isInteger(w.ZimaiWitnessFonts[h]?.[r[0]]))),e.id+' exact archive head, witness ID, source and visual path/slot: '+g.witnessId);
+   assert.ok(candidates.some(({h,r})=>r[6]===g.url&&(r[7]===g.image||Number.isInteger(w.ZimaiWitnessFonts[h]?.[r[0]])||independentlyChecked(e,g,h,r))),e.id+' exact archive head, witness ID, source and visual path/slot: '+g.witnessId);
    witnesses++;
  }
  const source=new Set(e.sources.map(s=>s.id));

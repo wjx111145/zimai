@@ -119928,3 +119928,221 @@ window.ANCIENT_ENTRIES.push({
     }
   ]
 });
+
+window.ANCIENT_ENTRIES.push({
+  "id": "jade-play",
+  "title": "弄",
+  "pinyin": "nòng",
+  "shortGloss": "玩赏、把玩；后来也表示摆弄、做、奏乐等。",
+  "summary": "甲骨文字形为双手持玉；金文保留双手把玩玉器的构形。小篆从廾持玉，《说文》释为玩赏；隶书笔画逐渐平直。现代常用于摆弄、弄清等词。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "玩赏、把玩；后来也表示摆弄、做、奏乐等。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "汉帛书《老子》乙本，弄读作寵，得宠和受辱都感到惊惧。",
+      "frame": 4,
+      "highlight": "弄辱若驚",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "弄",
+    "nong",
+    "nòng"
+  ],
+  "parts": [
+    "玉",
+    "廾"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "jade-play-oracle",
+    "jade-play-bronze",
+    "jade-play-seal",
+    "jade-play-clerical"
+  ],
+  "materialIds": [
+    "乙1800 賓組 · 合18189",
+    "春秋晚期 · 子之弄鳥尊 · 集成5761",
+    "說文‧廾部",
+    "西漢 · 老子乙227上"
+  ],
+  "frames": [
+    {
+      "id": "glyph-jade-play-oracle",
+      "title": "甲骨文里的「弄」",
+      "phase": "构形",
+      "description": "合18189甲骨字例：中间是玉形，两旁是手形。Unicode甲骨提案第120页列此拓片及归字。",
+      "visual": "character",
+      "glyph": "jade-play-oracle",
+      "evidence": "乙1800 賓組 · 合18189",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "jade-play-oracle",
+        "ratio": 1,
+        "boxes": [
+          {
+            "label": "玉形",
+            "x": 32,
+            "y": 5,
+            "w": 38,
+            "h": 87
+          },
+          {
+            "label": "左手",
+            "x": 12,
+            "y": 30,
+            "w": 23,
+            "h": 65
+          },
+          {
+            "label": "右手",
+            "x": 56,
+            "y": 33,
+            "w": 29,
+            "h": 64
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-jade-play-bronze",
+      "title": "金文里的「弄」",
+      "phase": "字形",
+      "description": "子之弄鸟尊集成5761的弄字，双手持玉的构形发展更为规整。",
+      "visual": "character",
+      "glyph": "jade-play-bronze",
+      "evidence": "春秋晚期 · 子之弄鳥尊 · 集成5761",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "jade-play-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-jade-play-seal",
+      "title": "小篆里的「弄」",
+      "phase": "字形",
+      "description": "《说文》廾部：“弄，玩也。从廾持玉。”",
+      "visual": "character",
+      "glyph": "jade-play-seal",
+      "evidence": "說文‧廾部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "jade-play-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-jade-play-clerical",
+      "title": "隶书里的「弄」",
+      "phase": "字形",
+      "description": "西汉马王堆帛书《老子》乙本第227行的弄，形体趋向隶书，文中读作寵。",
+      "visual": "character",
+      "glyph": "jade-play-clerical",
+      "evidence": "西漢 · 老子乙227上",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "ancient-example"
+      ],
+      "compareWith": "jade-play-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「弄」",
+      "phase": "字义",
+      "description": "汉帛书《老子》乙本，弄读作寵，得宠和受辱都感到惊惧。",
+      "display": "弄辱若驚",
+      "visual": "text",
+      "highlightChar": "弄",
+      "evidence": "马王堆帛书《老子》乙本第227行",
+      "citations": [
+        {
+          "label": "马王堆帛书《老子》乙本第227行",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "弄辱若驚",
+      "citation": "马王堆帛书《老子》乙本第227行",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "弄辱若驚"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 弄",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BC%84",
+      "note": "金文双手持玉，释本义为玩赏；《说文》从廾持玉。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "Unicode 甲骨文提案 N4687 · 第120页 A-18189",
+      "url": "https://www.unicode.org/L2/L2015/15280-n4687-oracle-bone.pdf#page=120",
+      "note": "合18189的字形、拓片及释读，编号1065。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "马王堆帛书《老子》乙本第227行（汉语多功能字库引文）",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BC%84",
+      "note": "弄读作寵，“弄（寵）辱若驚”。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙1800 賓組 · 合18189",
+      "url": "https://www.zdic.net/hans/%E5%BC%84/jiaguwen",
+      "note": "汉典字例 · 乙1800 賓組 · 合18189 · 字形 41_ECFC；hanzi-glyphs 固定版本保留的 SVG，参照 Unicode 甲骨文提案 A-18189 的拓片核读"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋晚期 · 子之弄鳥尊 · 集成5761",
+      "url": "https://www.zdic.net/hans/%E5%BC%84/jinwen",
+      "note": "中研院小學堂字形资料 · 春秋晚期 · 子之弄鳥尊 · 集成5761 · 字形 31_ED2F；識印固定版本字体轮廓（bronze-6.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧廾部",
+      "url": "https://www.zdic.net/hans/%E5%BC%84/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧廾部 · 字形 27_5F04；識印固定版本字体轮廓（seal-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子乙227上",
+      "url": "https://www.zdic.net/hans/%E5%BC%84/lishu",
+      "note": "中研院小學堂字形资料 · 西漢 · 老子乙227上 · 字形 91_EF6B；識印固定版本字体轮廓（clerical-9.woff2，slot 0）"
+    }
+  ]
+});

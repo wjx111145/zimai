@@ -744,6 +744,10 @@ window.AncientMeaningCatalog = (() => {
     ["leather-stretch","leather-stretch-oracle","加工后的皮革；引申为改变、革新。","两手牵紧木架两侧的系绳，革片展平，呈现皮革的边缘形状及质地。","本义示意","form-and-meaning"]
   ]);
 
+  group('meaning-scenes-body.js', [
+    ["jade-play","jade-play-oracle","玩赏、把玩；后来也表示摆弄、做、奏乐等。","双手托持长形玉器并轻轻转动，呈现两手持玉、把玩玉器的构形。","本义示意","form-and-meaning"]
+  ]);
+
   function loadScript(path) {
     if (!requests.has(path)) {
       const script = document.createElement('script');
