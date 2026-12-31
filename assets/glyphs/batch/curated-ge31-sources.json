@@ -1,0 +1,78 @@
+{
+  "datasetCommit": "4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+  "datasetHashes": {
+    "data.json": "b504b0d4e7a0126d494c161f5445c5ee4225659ff5e94182685fce35d261aa19",
+    "main.json": "17db8ffebf246571dd004c5ef7c42316e6c6dde74210fbdab466a4067c45de6e",
+    "facsimile.zip": "b1544e34ee1a6a34fc0a83475a227fd2141a67293f795eaa3c52760fedb50b0e",
+    "LICENSE": "e576994f883eb8533005f1547f8805cb66e778784b2f05402b097c4a3bcc7312"
+  },
+  "records": {
+    "leather-stretch-oracle": {
+      "character": "革",
+      "period": 0,
+      "sourceRecord": "HD474",
+      "originalPath": "facsimile/hd474.jpg",
+      "group": "InscriptionSentence4",
+      "order": 8,
+      "label": "usqcyemfku",
+      "bbox": [
+        809,
+        2544,
+        60,
+        126
+      ],
+      "crop": [
+        809,
+        2544,
+        869,
+        2670
+      ],
+      "sourceUrl": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "license": "CC-BY-4.0",
+      "facsimile": "archive/obimd/hd474.jpg",
+      "facsimileSha256": "02c9ec1e91b0333c9992d58ca3cb4c9572a7277027a454e2ef5b3108a1c8cb93",
+      "rawCrop": "archive/obimd/hd474-ge-crop.png",
+      "rawCropSha256": "95798df4149299c38de3010455a8a94bd22fdc71e45241615ee2227f7b02e72f",
+      "image": "assets/glyphs/batch/leather-stretch-oracle.svg",
+      "sha256": "5503b1884e03aa6c025505ca8d33a57177aada8d5c53d2ae960662d32dd44314",
+      "inkImage": "assets/glyphs/batch/leather-stretch-oracle.png",
+      "inkSha256": "a54b5e2518dad4d2b03791c97f2f9e1b12f97f2a7fb325a6fdc8106c74f2aa9b"
+    },
+    "leather-stretch-bronze": {
+      "character": "革",
+      "period": 1,
+      "witnessId": "bronze-31_EDBB",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9D%A9/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/leather-stretch-bronze.svg",
+      "sha256": "f80a3463e7528d28a6934121e3ce5ceca379d1d19bb2c77186fb7cfd20d0faa4",
+      "font": "archive/typography/bronze-2.woff2",
+      "slot": 0,
+      "fontSha256": "150bbb6db123d54da84bb669e7296d72a9761f144e96c818f9e0a5442710c77f"
+    },
+    "leather-stretch-seal": {
+      "character": "革",
+      "period": 2,
+      "witnessId": "seal-27_9769",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9D%A9/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/leather-stretch-seal.svg",
+      "sha256": "f3ecda3644f700e593b3fec9aae75d92591b5b5c6a1e20d114c322e4be422500",
+      "font": "archive/typography/seal-1.woff2",
+      "slot": 0,
+      "fontSha256": "575805766b1bf55f967ea8e5423a9bfc03ecf6f012bb9fa6a72c1098d91a26fb"
+    },
+    "leather-stretch-clerical": {
+      "character": "革",
+      "period": 3,
+      "witnessId": "clerical-91_F007",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%9D%A9/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/leather-stretch-clerical.svg",
+      "sha256": "af92ead843787f5b505a865981243a7a0474bcc2d008e307e41782cfbe5390dd",
+      "font": "archive/typography/clerical-3.woff2",
+      "slot": 2,
+      "fontSha256": "5f249f406af3ece4f91cd9184b937ac204325414a6c7c9087dd11b51c3ce045d"
+    }
+  }
+}

@@ -731,6 +731,23 @@ window.AncientMeaningCatalog = (() => {
     ["gan-riverbank","gan-riverbank-oracle","古义之一：河岸。","木料轻放在河边岸上，清水在岸旁泛起细波。","文例示意","ancient-example"]
   ]);
 
+  group('meaning-scenes-body.js', [
+    ["silk-unroll","silk-unroll-oracle","丝织品；古时亦用作书写材料。","一手稳住丝帛卷，另一手展开并提起帛面，丝织品随之垂褶。","本义","form-and-meaning"],
+    ["hollow-tripod","hollow-tripod-oracle","古代煮食的炊器，三足中空，与器腹相通。","陶鬲架在火上，三只袋状空足与器腹连成一体，口中谷物渐热。","本义","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["child-study","child-study-oracle","年幼的人；儿童。古时还用于称奴仆等。","曹全碑“君童齔好學”：幼年学童坐在竹简前，执笔学习，长者指点。","文例示意","ancient-example"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["leather-stretch","leather-stretch-oracle","加工后的皮革；引申为改变、革新。","两手牵紧木架两侧的系绳，革片展平，呈现皮革的边缘形状及质地。","本义示意","form-and-meaning"]
+  ]);
+
+  group('meaning-scenes-body.js', [
+    ["jade-play","jade-play-oracle","玩赏、把玩；后来也表示摆弄、做、奏乐等。","双手托持长形玉器并轻轻转动，呈现两手持玉、把玩玉器的构形。","本义示意","form-and-meaning"]
+  ]);
+
   function loadScript(path) {
     if (!requests.has(path)) {
       const script = document.createElement('script');

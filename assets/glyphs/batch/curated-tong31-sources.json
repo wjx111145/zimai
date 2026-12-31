@@ -1,0 +1,52 @@
+{
+  "records": {
+    "child-study-oracle": {
+      "character": "童",
+      "period": 0,
+      "witnessId": "oracle-44_E2D5",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%A5/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/child-study-oracle.svg",
+      "sha256": "85d803db6a96d9ee1b27f0f506cdcf3305f6aebc5aaf477417040e77d4751e01",
+      "font": "archive/typography/oracle-9.woff2",
+      "slot": 1,
+      "fontSha256": "501b65d92890d72dc161139ebb6f9116f834435ec6c24d7327751804ebf73d6b"
+    },
+    "child-study-bronze": {
+      "character": "童",
+      "period": 1,
+      "witnessId": "bronze-31_EC92",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%A5/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/child-study-bronze.svg",
+      "sha256": "33ff2eb6f2676efb92c642af690a1da9af02cf8212e4297ad472c0eec47f23ee",
+      "font": "archive/typography/bronze-9.woff2",
+      "slot": 2,
+      "fontSha256": "742f0467d0ef0b390b506a115a00a42e8b71405fa280777c816f56a717ded105"
+    },
+    "child-study-seal": {
+      "character": "童",
+      "period": 2,
+      "witnessId": "seal-27_7AE5",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%A5/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/child-study-seal.svg",
+      "sha256": "74a36065d8a40d2f783b31aac2128c183147f1b2083420bbee2850f959d20b39",
+      "font": "archive/typography/seal-5.woff2",
+      "slot": 0,
+      "fontSha256": "7d56e069244b4b8782818798786b0ac82921898dd03f1c9b2f0eeba751cb1a6f"
+    },
+    "child-study-clerical": {
+      "character": "童",
+      "period": 3,
+      "witnessId": "clerical-91_EF1A",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%AB%A5/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/child-study-clerical.svg",
+      "sha256": "7f0e8805c881e18788e0ac3d6db72f7a9aa72289c8302a9bdc1f29ce0693f54a",
+      "font": "archive/typography/clerical-13.woff2",
+      "slot": 2,
+      "fontSha256": "8ffbfd86566d1011fa6e2bfbabc1ac3671b8133deef1c44799fe9a0c39c9c6a3"
+    }
+  }
+}

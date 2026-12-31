@@ -1,0 +1,100 @@
+{
+  "records": {
+    "silk-unroll-oracle": {
+      "character": "帛",
+      "period": 0,
+      "witnessId": "oracle-42_F45A",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B8%9B/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/silk-unroll-oracle.svg",
+      "sha256": "0d7204ed9c310f34973189ddfd5c49dd9358a066cc0de863b6dabf59ebc0bfcd",
+      "font": "archive/typography/oracle-0.woff2",
+      "slot": 1,
+      "fontSha256": "294ae49e6f55c102d50abb5d6af4efa7dbcf641c64ee79cab7d103fccc44b35b"
+    },
+    "silk-unroll-bronze": {
+      "character": "帛",
+      "period": 1,
+      "witnessId": "bronze-32_F6DB",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B8%9B/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/silk-unroll-bronze.svg",
+      "sha256": "bd4d4f5aa1aa4c407df9346056baec2cc2b9f0579638263dcdb72ed7eb94146b",
+      "font": "archive/typography/bronze-0.woff2",
+      "slot": 3,
+      "fontSha256": "4c5a88d8bf3e98d9c493c5a411a0ec23a280cc4a7fc624f46d14b979e394e7ef"
+    },
+    "silk-unroll-seal": {
+      "character": "帛",
+      "period": 2,
+      "witnessId": "seal-27_5E1B",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B8%9B/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/silk-unroll-seal.svg",
+      "sha256": "804096f964c28fb77c5567913b0f94a7d96886618d4321688f5f689202585abc",
+      "font": "archive/typography/seal-0.woff2",
+      "slot": 0,
+      "fontSha256": "1de1995ab01707f1293b94eea7e5b433a286338cb0bf68b890860f07efe0a2bd"
+    },
+    "silk-unroll-clerical": {
+      "character": "帛",
+      "period": 3,
+      "witnessId": "clerical-92_F53B",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%B8%9B/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/silk-unroll-clerical.svg",
+      "sha256": "617528205c2baea534b5f32d394af667689893a61553138c7d6fcf6f615dca23",
+      "font": "archive/typography/clerical-0.woff2",
+      "slot": 1,
+      "fontSha256": "57ea98c43379aff8a2506eaef30d7bd191ae31a6c698d82c28b6f79b66f28d5a"
+    },
+    "hollow-tripod-oracle": {
+      "character": "鬲",
+      "period": 0,
+      "witnessId": "oracle-41_EDC7",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%AC%B2/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hollow-tripod-oracle.svg",
+      "sha256": "6ee002f6a0380404b600ec2d2be764c4ab5f42eaeefb21a63aad99f0a527476e",
+      "font": "archive/typography/oracle-13.woff2",
+      "slot": 1,
+      "fontSha256": "c3fa21d707faa66b324cf173d251f1095600ff679ef30e7d07e71d117cb40f4b"
+    },
+    "hollow-tripod-bronze": {
+      "character": "鬲",
+      "period": 1,
+      "witnessId": "bronze-31_EE11",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%AC%B2/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hollow-tripod-bronze.svg",
+      "sha256": "821bf30febb5c1bc96dc4299c014070ee5fc3083de2f895824bd2b01baca7a13",
+      "font": "archive/typography/bronze-14.woff2",
+      "slot": 1,
+      "fontSha256": "553845c421fb98206d1ae13133191044095be8b23a94ae17b62b641aa6bd3ade"
+    },
+    "hollow-tripod-seal": {
+      "character": "鬲",
+      "period": 2,
+      "witnessId": "seal-27_9B32",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%AC%B2/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hollow-tripod-seal.svg",
+      "sha256": "1394b2e7f9a580525806f90a998a2ff1ef79e55df3459b421634d510db500ade",
+      "font": "archive/typography/seal-7.woff2",
+      "slot": 0,
+      "fontSha256": "321c16f2d1fafaefe2fb5f665a680d52d1589b92fcfa8da60912a676fd146340"
+    },
+    "hollow-tripod-clerical": {
+      "character": "鬲",
+      "period": 3,
+      "witnessId": "clerical-91_F034",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%AC%B2/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/hollow-tripod-clerical.svg",
+      "sha256": "a7ddc7bfbf73272cc3a8a91dc5020a218928995ae377f856ba3bad6edb5559da",
+      "font": "archive/typography/clerical-18.woff2",
+      "slot": 2,
+      "fontSha256": "fb2d5badaab6b0e4197509da3658d1c4137ecd843fd8b297dd5cf41e8f65a774"
+    }
+  }
+}

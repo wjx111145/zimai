@@ -1,0 +1,52 @@
+{
+  "records": {
+    "jade-play-oracle": {
+      "character": "弄",
+      "period": 0,
+      "witnessId": "oracle-41_ECFC",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BC%84/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-play-oracle.svg",
+      "sha256": "4b40f75bc8175efa3776bfffdedcd4a680cd43fb755510c4a55d10c67fd67caf",
+      "upstreamRef": "4c8dd2fe9ecb23bc6bd0c67a7cd55002e78bc836",
+      "upstreamPath": "glyphs/oracle-bone/4060.svg",
+      "independentWitness": "https://www.unicode.org/L2/L2015/15280-n4687-oracle-bone.pdf#page=120"
+    },
+    "jade-play-bronze": {
+      "character": "弄",
+      "period": 1,
+      "witnessId": "bronze-31_ED2F",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BC%84/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-play-bronze.svg",
+      "sha256": "8576799e07892bab771d375815a69b152e1b55a68d0e015ac55f730aa0f6ca10",
+      "font": "archive/typography/bronze-6.woff2",
+      "slot": 1,
+      "fontSha256": "0b3d081565642ead659d2f325c38c03129a846114dfb1ef7feccfc72c48d7640"
+    },
+    "jade-play-seal": {
+      "character": "弄",
+      "period": 2,
+      "witnessId": "seal-27_5F04",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BC%84/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-play-seal.svg",
+      "sha256": "579936b1abdd0b6466809c2c8429c540d3c4234f8735522e9e65ad51258af9c1",
+      "font": "archive/typography/seal-3.woff2",
+      "slot": 0,
+      "fontSha256": "c164b390751f7136d54d7744ee6d14ec18933d58d2d6062d1bfbbe058294b5fd"
+    },
+    "jade-play-clerical": {
+      "character": "弄",
+      "period": 3,
+      "witnessId": "clerical-91_EF6B",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%BC%84/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-play-clerical.svg",
+      "sha256": "d6760dbb6825c63ca0c31ad8f640c628363e07d243a8fb0933dc25581ce91cf1",
+      "font": "archive/typography/clerical-9.woff2",
+      "slot": 0,
+      "fontSha256": "c74b00645d3115d9da7ac40d625311261eed6486acfddb38ef341dcfec146a00"
+    }
+  }
+}
