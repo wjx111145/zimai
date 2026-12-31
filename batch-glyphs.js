@@ -26662,3 +26662,51 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END GENERATED CURATED TONG31 GLYPHS
+
+// BEGIN GENERATED CURATED GE31 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "leather-stretch-oracle": {
+    "image": "assets/glyphs/batch/leather-stretch-oracle.svg",
+    "period": "甲骨文",
+    "label": "商代 · 殷墟花园庄东地甲骨474",
+    "source": "OBIMD（KLOBIP）专家摹本 HD474；保留原图像裁片、反相灰度透明墨像，CC BY 4.0。",
+    "url": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+    "license": "CC BY 4.0",
+    "assetSource": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+    "alt": "花园庄东地甲骨474专家摹本「革」字形"
+  },
+  "leather-stretch-bronze": {
+    "image": "assets/glyphs/batch/leather-stretch-bronze.svg",
+    "period": "金文",
+    "label": "戰國中期 · 鄂君啟車節 · 集成12110",
+    "source": "中研院小學堂字形资料 · 戰國中期 · 鄂君啟車節 · 集成12110 · 字形 31_EDBB；識印固定版本字体轮廓（bronze-2.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%9D%A9/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-2.woff2",
+    "alt": "戰國中期 · 鄂君啟車節 · 集成12110「革」字形",
+    "witnessId": "bronze-31_EDBB"
+  },
+  "leather-stretch-seal": {
+    "image": "assets/glyphs/batch/leather-stretch-seal.svg",
+    "period": "小篆",
+    "label": "說文‧革部",
+    "source": "中研院小學堂字形资料 · 說文‧革部 · 字形 27_9769；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%9D%A9/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧革部「革」字形",
+    "witnessId": "seal-27_9769"
+  },
+  "leather-stretch-clerical": {
+    "image": "assets/glyphs/batch/leather-stretch-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 楊統碑",
+    "source": "中研院小學堂字形资料 · 東漢 · 楊統碑 · 字形 91_F007；識印固定版本字体轮廓（clerical-3.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E9%9D%A9/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-3.woff2",
+    "alt": "東漢 · 楊統碑「革」字形",
+    "witnessId": "clerical-91_F007"
+  }
+});
+// END GENERATED CURATED GE31 GLYPHS

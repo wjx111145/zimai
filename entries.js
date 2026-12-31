@@ -119710,3 +119710,221 @@ window.ANCIENT_ENTRIES.push({
     }
   ]
 });
+
+window.ANCIENT_ENTRIES.push({
+  "id": "leather-stretch",
+  "title": "革",
+  "pinyin": "gé",
+  "shortGloss": "加工后的皮革；引申为改变、革新、革除。",
+  "summary": "古文字革象处理过的兽皮。花园庄东地甲骨所见早期字形由喻遂生等研究；卜辞中的具体用义尚待考。金文有皮革义；《说文》革部解释为去毛加工过的皮，后来引申为变更、革除。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "加工后的皮革；引申为改变、革新、革除。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "碑文赞颂杨统行止一贯，革指改变。",
+      "frame": 4,
+      "highlight": "身帥靡革",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "革",
+    "ge",
+    "gé"
+  ],
+  "parts": [
+    "革"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "leather-stretch-oracle",
+    "leather-stretch-bronze",
+    "leather-stretch-seal",
+    "leather-stretch-clerical"
+  ],
+  "materialIds": [
+    "商代 · 殷墟花园庄东地甲骨474",
+    "戰國中期 · 鄂君啟車節 · 集成12110",
+    "說文‧革部",
+    "東漢 · 楊統碑"
+  ],
+  "frames": [
+    {
+      "id": "glyph-leather-stretch-oracle",
+      "title": "甲骨文里的「革」",
+      "phase": "构形",
+      "description": "花园庄东地474的真实专家摹本，喻遂生以皮革形象解释早期字形。卜辞中该字的具体用义尚待考。",
+      "visual": "character",
+      "glyph": "leather-stretch-oracle",
+      "evidence": "商代 · 殷墟花园庄东地甲骨474",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "leather-stretch-oracle",
+        "ratio": 0.47619047619047616,
+        "boxes": [
+          {
+            "label": "上部轮廓",
+            "x": 20,
+            "y": 0,
+            "w": 65,
+            "h": 32
+          },
+          {
+            "label": "皮革中部",
+            "x": 3,
+            "y": 29,
+            "w": 91,
+            "h": 32
+          },
+          {
+            "label": "下部轮廓",
+            "x": 18,
+            "y": 61,
+            "w": 74,
+            "h": 37
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-leather-stretch-bronze",
+      "title": "金文里的「革」",
+      "phase": "字形",
+      "description": "鄂君启车节的革，承接皮革的轮廓形。铭文中革已用于皮革相关语义。",
+      "visual": "character",
+      "glyph": "leather-stretch-bronze",
+      "evidence": "戰國中期 · 鄂君啟車節 · 集成12110",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "oracle-research"
+      ],
+      "compareWith": "leather-stretch-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-leather-stretch-seal",
+      "title": "小篆里的「革」",
+      "phase": "字形",
+      "description": "《说文》革部，“獸皮治去其毛曰革”；更改是由皮革义引申的发展。",
+      "visual": "character",
+      "glyph": "leather-stretch-seal",
+      "evidence": "說文‧革部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "leather-stretch-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-leather-stretch-clerical",
+      "title": "隶书里的「革」",
+      "phase": "字形",
+      "description": "东汉杨统碑，革字的笔画平直，结构接近今楷。碑文用革表示改变。",
+      "visual": "character",
+      "glyph": "leather-stretch-clerical",
+      "evidence": "東漢 · 楊統碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "ancient-example"
+      ],
+      "compareWith": "leather-stretch-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「革」",
+      "phase": "字义",
+      "description": "碑文赞颂杨统行止一贯，革指改变。",
+      "display": "身帥靡革",
+      "visual": "text",
+      "highlightChar": "革",
+      "evidence": "《沛相杨统碑》",
+      "citations": [
+        {
+          "label": "《沛相杨统碑》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "身帥靡革",
+      "citation": "《沛相杨统碑》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "身帥靡革"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 革",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%9D%A9",
+      "note": "甲骨、金文字形与《说文》革部解释。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "喻遂生《甲金文的“皮”“革”和東巴文的“皮”》",
+      "url": "https://wxs.swu.edu.cn/info/1024/1379.htm",
+      "note": "花东474真实甲骨字形，鄂君启车节皮革义及构形解释。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "洪适《隸釋》录《沛相楊統碑》",
+      "url": "https://www.shidianguji.com/zh/book/SBCK426/chapter/SBCK426_80",
+      "note": "碑文“身帥靡革”，革指改变。"
+    },
+    {
+      "id": "witness-0",
+      "label": "商代 · 殷墟花园庄东地甲骨474",
+      "url": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "note": "OBIMD（KLOBIP）专家摹本 HD474；保留原图像裁片、反相灰度透明墨像，CC BY 4.0。"
+    },
+    {
+      "id": "witness-1",
+      "label": "戰國中期 · 鄂君啟車節 · 集成12110",
+      "url": "https://www.zdic.net/hans/%E9%9D%A9/jinwen",
+      "note": "中研院小學堂字形资料 · 戰國中期 · 鄂君啟車節 · 集成12110 · 字形 31_EDBB；識印固定版本字体轮廓（bronze-2.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧革部",
+      "url": "https://www.zdic.net/hans/%E9%9D%A9/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧革部 · 字形 27_9769；識印固定版本字体轮廓（seal-1.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 楊統碑",
+      "url": "https://www.zdic.net/hans/%E9%9D%A9/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 楊統碑 · 字形 91_F007；識印固定版本字体轮廓（clerical-3.woff2，slot 2）"
+    }
+  ]
+});

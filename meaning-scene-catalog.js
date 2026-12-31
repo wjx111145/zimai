@@ -740,6 +740,10 @@ window.AncientMeaningCatalog = (() => {
     ["child-study","child-study-oracle","年幼的人；儿童。古时还用于称奴仆等。","曹全碑“君童齔好學”：幼年学童坐在竹简前，执笔学习，长者指点。","文例示意","ancient-example"]
   ]);
 
+  group('meaning-scenes-body.js', [
+    ["leather-stretch","leather-stretch-oracle","加工后的皮革；引申为改变、革新。","两手牵紧木架两侧的系绳，革片展平，呈现皮革的边缘形状及质地。","本义示意","form-and-meaning"]
+  ]);
+
   function loadScript(path) {
     if (!requests.has(path)) {
       const script = document.createElement('script');

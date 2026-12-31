@@ -410,6 +410,44 @@
     shape(ctx,`M${tx+16} ${ty-12} Q${tx+3} ${ty-14} ${tx-9} ${ty+5} Q${tx-10} ${ty+9} ${tx-4} ${ty+9} L${tx+7} ${ty-1} Q${tx+12} ${ty+3} ${tx+19} ${ty-1}Z`,skin,'#80634e',1.4);
   }
 
+  function leatherStretch(ctx,t,scenery=true) {
+    const q=settle(t,2.6),width=90+38*q,height=74+14*q;
+    const cx=303,cy=142;
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M113 253 H492 M130 260 H475',null,'#c4a26d66',2);
+      ellipse(ctx,300,268,168,9,'#10191488');
+    }
+    // Curved stretched hide on a pegged wooden rack. No skin-removal scene.
+    shape(ctx,'M170 31 H432 V45 H170 Z M164 43 H178 V240 H164 Z M425 43 H439 V240 H425 Z M170 235 H432 V249 H170 Z','#9d794e','#d3b682',2.2);
+    shape(ctx,'M163 248 H182 L153 270 H140 Z M423 248 H441 L467 270 H451 Z','#8b6945','#c8a16f',1.8);
+    for(const [x,y] of [[183,53],[419,53],[183,232],[419,232],[176,143],[432,143]])ellipse(ctx,x,y,4.5,4.5,'#654a33');
+    ctx.save();ctx.translate(cx,cy);
+    const s=width/112,v=height/82;ctx.scale(s,v);
+    const d='M-35 -81 Q-60 -76 -73 -60 L-105 -62 -101 -46 -83 -34 Q-111 -18 -105 8 L-90 27 -112 58 -95 68 -70 51 Q-42 77 -8 75 Q0 88 16 75 Q44 74 70 51 L94 69 109 57 91 26 Q108 7 102 -14 L82 -34 104 -50 99 -61 68 -59 Q49 -77 29 -81 Q0 -72 -35 -81 Z';
+    const fill=ctx.createRadialGradient(-14,-22,10,0,0,130);fill.addColorStop(0,'#d2a16b');fill.addColorStop(.56,'#c18b57');fill.addColorStop(1,'#956840');
+    shape(ctx,d,fill,'#553b28',2.6);
+    ctx.save();ctx.clip(new Path2D(d));for(let k=0;k<80;k++){const x=(k*47%205)-102,y=(k*71%150)-75;ellipse(ctx,x,y,1.0+k%3*.45,.8,'#76513538');}
+    for(let k=0;k<8;k++)shape(ctx,`M${-80+k*23} -71 q${Math.sin(k)*14} 70 ${Math.sin(k)*8} 141`,null,'#f6d3a52b',1.5);
+    ctx.restore();
+    for(const [x,y] of [[-82,-48],[81,-48],[-95,48],[94,48],[-76,-2],[86,-2],[-14,-75],[14,75]])ellipse(ctx,x,y,3.3,3.3,'#735138');
+    ctx.restore();
+    // Lacing stays anchored as the workpiece tightens; hands pull the lateral cords.
+    const lx=cx-76*s,rx=cx+86*s,by=cy+48*v,ty=cy-48*v;
+    for(const d of [
+      `M183 53 L${cx-82*s} ${ty} L183 96`,`M419 53 L${cx+81*s} ${ty} L419 96`,
+      `M183 232 L${cx-95*s} ${by} L176 195`,`M419 232 L${cx+94*s} ${by} L432 195`,
+      `M303 45 L${cx-14*s} ${cy-75*v}`,`M303 235 L${cx+14*s} ${cy+75*v}`
+    ])shape(ctx,d,null,'#d6bc8f',2.4);
+    const lh=159-42*q,rh=449+38*q;shape(ctx,`M${lx} 141 L${lh} 141 M${rx} 141 L${rh} 141`,null,'#e8cc99',3.4);
+    shape(ctx,`M31 95 Q82 104 ${lh-12} 130 L${lh-11} 153 76 150 29 135Z`,'#98a58b',ink,2);
+    shape(ctx,`M${lh-18} 126 Q${lh+5} 124 ${lh+12} 136 L${lh+10} 148 Q${lh+5} 156 ${lh-15} 149 Z`,skin,'#80654c',1.8);
+    shape(ctx,`M${lh+5} 132 v15 M${lh-1} 131 v16 M${lh-7} 132 v16`,null,'#9b7354',1.3);
+    shape(ctx,`M572 97 Q529 103 ${rh+12} 130 L${rh+11} 153 526 150 573 135Z`,'#b29b79',ink,2);
+    shape(ctx,`M${rh+18} 126 Q${rh-5} 124 ${rh-12} 136 L${rh-10} 148 Q${rh-5} 156 ${rh+15} 149 Z`,skin,'#80654c',1.8);
+    shape(ctx,`M${rh-5} 132 v15 M${rh+1} 131 v16 M${rh+7} 132 v16`,null,'#9b7354',1.3);
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6103,6 +6141,7 @@
     "silk-unroll": scene(silkUnroll),
     "hollow-tripod": scene(hollowTripod),
     "child-study": scene(childStudy),
+    "leather-stretch": scene(leatherStretch),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),
