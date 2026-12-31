@@ -119069,3 +119069,644 @@ window.ANCIENT_ENTRIES.push(
   ]
 }
 );
+
+window.ANCIENT_ENTRIES.push({
+  "id": "silk-unroll",
+  "title": "帛",
+  "pinyin": "bó",
+  "shortGloss": "丝织品；古时也可用作书写材料。",
+  "summary": "早期帛形上部为白，下部为巾。甲骨文用作地名；西周九年卫鼎已见丝织品义。《说文》：“繒也。从巾白聲。”白为声符，巾表布帛之属。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "丝织品；古时也可用作书写材料。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "碑文列举祭祀所用的牲、玉和丝帛，帛指丝织品。",
+      "frame": 4,
+      "highlight": "犧牲玉帛",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "帛",
+    "bó"
+  ],
+  "parts": [
+    "白",
+    "巾"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "silk-unroll-oracle",
+    "silk-unroll-bronze",
+    "silk-unroll-seal",
+    "silk-unroll-clerical"
+  ],
+  "materialIds": [
+    "前2.12.4 黃組 · 合36842",
+    "西周中期 · 九年衛鼎 · 集成2831",
+    "說文‧帛部",
+    "東漢 · 白石神君碑"
+  ],
+  "frames": [
+    {
+      "id": "glyph-silk-unroll-oracle",
+      "title": "甲骨文里的「帛」",
+      "phase": "构形",
+      "description": "合36842卜辞“才（在）帛”以帛为地名。上部白形，下部有垂巾的形态。",
+      "visual": "character",
+      "glyph": "silk-unroll-oracle",
+      "evidence": "前2.12.4 黃組 · 合36842",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "silk-unroll-oracle",
+        "ratio": 0.43517441860465117,
+        "boxes": [
+          {
+            "label": "上部「白」",
+            "x": 23,
+            "y": 0,
+            "w": 54,
+            "h": 42
+          },
+          {
+            "label": "下部「巾」",
+            "x": 0,
+            "y": 44,
+            "w": 100,
+            "h": 56
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-silk-unroll-bronze",
+      "title": "金文里的「帛」",
+      "phase": "字形",
+      "description": "九年卫鼎铭文的帛，上白下巾。该鼎有“舍（捨）矩姜帛三兩”的丝帛用例，也见借帛为白的写法。",
+      "visual": "character",
+      "glyph": "silk-unroll-bronze",
+      "evidence": "西周中期 · 九年衛鼎 · 集成2831",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "silk-unroll-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-silk-unroll-seal",
+      "title": "小篆里的「帛」",
+      "phase": "字形",
+      "description": "《说文》帛部字形，巾为意符，白为声符。",
+      "visual": "character",
+      "glyph": "silk-unroll-seal",
+      "evidence": "說文‧帛部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "silk-unroll-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-silk-unroll-clerical",
+      "title": "隶书里的「帛」",
+      "phase": "字形",
+      "description": "白石神君碑中的帛，横折与竖画平直，仍保留上白下巾。",
+      "visual": "character",
+      "glyph": "silk-unroll-clerical",
+      "evidence": "東漢 · 白石神君碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "rubbing"
+      ],
+      "compareWith": "silk-unroll-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「帛」",
+      "phase": "字义",
+      "description": "碑文列举祭祀所用的牲、玉和丝帛，帛指丝织品。",
+      "display": "犧牲玉帛",
+      "visual": "text",
+      "highlightChar": "帛",
+      "evidence": "《白石神君碑》· 东汉光和六年（183）",
+      "citations": [
+        {
+          "label": "《白石神君碑》· 东汉光和六年（183）",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "犧牲玉帛",
+      "citation": "《白石神君碑》· 东汉光和六年（183）",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "犧牲玉帛"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 帛",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B8%9B",
+      "note": "早期字形、古义和文例释读。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《白石神君碑》· 东汉光和六年（183）",
+      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/287",
+      "note": "碑文列举祭祀所用的牲、玉和丝帛，帛指丝织品。"
+    },
+    {
+      "id": "rubbing",
+      "label": "国立历史博物馆 · 汉白石神君碑拓本（藏品10644）",
+      "url": "https://collections.culture.tw/nmh_collectionsweb/Collection?GID=M6MXM2MZMLM2",
+      "note": "碑文东汉光和六年纪年，馆藏为清代拓本。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前2.12.4 黃組 · 合36842",
+      "url": "https://www.zdic.net/hans/%E5%B8%9B/jiaguwen",
+      "note": "中研院小學堂字形资料 · 前2.12.4 黃組 · 合36842 · 字形 42_F45A；識印固定版本字体轮廓（oracle-0.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 九年衛鼎 · 集成2831",
+      "url": "https://www.zdic.net/hans/%E5%B8%9B/jinwen",
+      "note": "中研院小學堂字形资料 · 西周中期 · 九年衛鼎 · 集成2831 · 字形 32_F6DB；識印固定版本字体轮廓（bronze-0.woff2，slot 3）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧帛部",
+      "url": "https://www.zdic.net/hans/%E5%B8%9B/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧帛部 · 字形 27_5E1B；識印固定版本字体轮廓（seal-0.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 白石神君碑",
+      "url": "https://www.zdic.net/hans/%E5%B8%9B/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 白石神君碑 · 字形 92_F53B；識印固定版本字体轮廓（clerical-0.woff2，slot 1）"
+    }
+  ]
+});
+
+window.ANCIENT_ENTRIES.push({
+  "id": "hollow-tripod",
+  "title": "鬲",
+  "pinyin": "lì / gé",
+  "shortGloss": "读 lì，古代煮食的炊器，三足中空；gé 用于古地名等。",
+  "summary": "甲骨与金文象古代炊器，鬲的三足内空，足壁就是器腹的一部分，这和实足的鼎有明显区别。古代可用陶或铜制作，用于烧水煮食。读 gé 时用于古地名等。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "读 lì，古代煮食的炊器，三足中空；gé 用于古地名等。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "卜辞说放置鬲，鬲指炊器。",
+      "frame": 4,
+      "highlight": "其尊鬲",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "鬲",
+    "lì"
+  ],
+  "parts": [
+    "鬲"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "hollow-tripod-oracle",
+    "hollow-tripod-bronze",
+    "hollow-tripod-seal",
+    "hollow-tripod-clerical"
+  ],
+  "materialIds": [
+    "甲2132 賓組 · 合18631",
+    "西周晚期 · 同姜鬲 · 集成522",
+    "說文‧鬲部",
+    "東漢 · 馬姜墓記"
+  ],
+  "frames": [
+    {
+      "id": "glyph-hollow-tripod-oracle",
+      "title": "甲骨文里的「鬲」",
+      "phase": "构形",
+      "description": "合18631的字形呈敞口器腹和三个下垂的袋足，反映鬲的典型结构。",
+      "visual": "character",
+      "glyph": "hollow-tripod-oracle",
+      "evidence": "甲2132 賓組 · 合18631",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0"
+      ],
+      "shapeMarks": {
+        "glyph": "hollow-tripod-oracle",
+        "ratio": 0.7846316905140435,
+        "boxes": [
+          {
+            "label": "敞口器身",
+            "x": 2,
+            "y": 0,
+            "w": 96,
+            "h": 47
+          },
+          {
+            "label": "三袋状足",
+            "x": 5,
+            "y": 48,
+            "w": 91,
+            "h": 52
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-hollow-tripod-bronze",
+      "title": "金文里的「鬲」",
+      "phase": "字形",
+      "description": "同姜鬲（集成522）铭形，器颈与腹部轮廓更为规整，腹内有纹饰。",
+      "visual": "character",
+      "glyph": "hollow-tripod-bronze",
+      "evidence": "西周晚期 · 同姜鬲 · 集成522",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "hollow-tripod-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-hollow-tripod-seal",
+      "title": "小篆里的「鬲」",
+      "phase": "字形",
+      "description": "《说文》鬲部字形，器口、腹部交文和三足的结构仍可辨认。",
+      "visual": "character",
+      "glyph": "hollow-tripod-seal",
+      "evidence": "說文‧鬲部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "hollow-tripod-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-hollow-tripod-clerical",
+      "title": "隶书里的「鬲」",
+      "phase": "字形",
+      "description": "马姜墓记中的鬲，线条已隶化。墓记所记“其次適鬲侯朱氏”，鬲用于名号。",
+      "visual": "character",
+      "glyph": "hollow-tripod-clerical",
+      "evidence": "東漢 · 馬姜墓記",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "epigraphy"
+      ],
+      "compareWith": "hollow-tripod-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「鬲」",
+      "phase": "字义",
+      "description": "卜辞说放置鬲，鬲指炊器。",
+      "display": "其尊鬲",
+      "visual": "text",
+      "highlightChar": "鬲",
+      "evidence": "《甲骨文合集》1975",
+      "citations": [
+        {
+          "label": "《甲骨文合集》1975",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "其尊鬲",
+      "citation": "《甲骨文合集》1975",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "其尊鬲"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 鬲",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%AC%B2",
+      "note": "早期字形、古义和文例释读。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》1975",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%AC%B2",
+      "note": "卜辞说放置鬲，鬲指炊器。"
+    },
+    {
+      "id": "vessel",
+      "label": "中央研究院历史语言研究所历史文物陈列馆 · 鬲",
+      "url": "https://museum.sinica.edu.tw/resources/item/65/",
+      "note": "馆藏炊器形制，辨明袋状空足。"
+    },
+    {
+      "id": "epigraphy",
+      "label": "中央研究院 · 汉碑集释（马姜墓记）",
+      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/287",
+      "note": "“其次適鬲侯朱氏”。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲2132 賓組 · 合18631",
+      "url": "https://www.zdic.net/hans/%E9%AC%B2/jiaguwen",
+      "note": "中研院小學堂字形资料 · 甲2132 賓組 · 合18631 · 字形 41_EDC7；識印固定版本字体轮廓（oracle-13.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 同姜鬲 · 集成522",
+      "url": "https://www.zdic.net/hans/%E9%AC%B2/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 同姜鬲 · 集成522 · 字形 31_EE11；識印固定版本字体轮廓（bronze-14.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧鬲部",
+      "url": "https://www.zdic.net/hans/%E9%AC%B2/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧鬲部 · 字形 27_9B32；識印固定版本字体轮廓（seal-7.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 馬姜墓記",
+      "url": "https://www.zdic.net/hans/%E9%AC%B2/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 馬姜墓記 · 字形 91_F034；識印固定版本字体轮廓（clerical-18.woff2，slot 2）"
+    }
+  ]
+});
+
+window.ANCIENT_ENTRIES.push({
+  "id": "child-study",
+  "title": "童",
+  "pinyin": "tóng",
+  "shortGloss": "幼年的人，儿童；古时也用作奴仆等称谓。",
+  "summary": "甲骨文童字由上部辛或䇂的构件与目、人等组合，学者对初义有不同解释。早期可作地名，金文亦可借为動。《说文》释作古代男奴，传世文献中童还指幼小、儿童。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "古今释义",
+      "gloss": "幼年的人，儿童；古时也用作奴仆等称谓。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "曹全从换乳牙的年纪就好学，童指年幼。",
+      "frame": 4,
+      "highlight": "君童齔好學",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "童",
+    "tong",
+    "tóng"
+  ],
+  "parts": [
+    "立",
+    "里"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "child-study-oracle",
+    "child-study-bronze",
+    "child-study-seal",
+    "child-study-clerical"
+  ],
+  "materialIds": [
+    "合30178 無名組 · 合30178",
+    "西周晚期 · 毛公鼎 · 集成2841",
+    "說文‧䇂部",
+    "東漢 · 曹全碑"
+  ],
+  "frames": [
+    {
+      "id": "glyph-child-study-oracle",
+      "title": "甲骨文里的「童」",
+      "phase": "构形",
+      "description": "合30178有童字。古形由上部辛或䇂的构件、目与人形组合；对构形初义有不同解释。",
+      "visual": "character",
+      "glyph": "child-study-oracle",
+      "evidence": "合30178 無名組 · 合30178",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "child-study-oracle",
+        "ratio": 0.4767404895623609,
+        "boxes": [
+          {
+            "label": "上方构件",
+            "x": 12,
+            "y": 0,
+            "w": 67,
+            "h": 30
+          },
+          {
+            "label": "中部目形",
+            "x": 0,
+            "y": 31,
+            "w": 87,
+            "h": 40
+          },
+          {
+            "label": "下部人形",
+            "x": 42,
+            "y": 70,
+            "w": 57,
+            "h": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-child-study-bronze",
+      "title": "金文里的「童」",
+      "phase": "字形",
+      "description": "毛公鼎铭“毋童（動）余一人才（在）立（位）”中的童，借为動，表示惊动。",
+      "visual": "character",
+      "glyph": "child-study-bronze",
+      "evidence": "西周晚期 · 毛公鼎 · 集成2841",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "child-study-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-child-study-seal",
+      "title": "小篆里的「童」",
+      "phase": "字形",
+      "description": "《说文》䇂部正篆；字书称古代男奴为童，传世文献也用童表示年幼。",
+      "visual": "character",
+      "glyph": "child-study-seal",
+      "evidence": "說文‧䇂部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "child-study-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-child-study-clerical",
+      "title": "隶书里的「童」",
+      "phase": "字形",
+      "description": "东汉曹全碑“君童齔好學”，童字上下横画清晰，字形已接近今楷。",
+      "visual": "character",
+      "glyph": "child-study-clerical",
+      "evidence": "東漢 · 曹全碑",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "ancient-example"
+      ],
+      "compareWith": "child-study-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「童」",
+      "phase": "字义",
+      "description": "曹全从换乳牙的年纪就好学，童指年幼。",
+      "display": "君童齔好學",
+      "visual": "text",
+      "highlightChar": "童",
+      "evidence": "《曹全碑》",
+      "citations": [
+        {
+          "label": "《曹全碑》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "君童齔好學",
+      "citation": "《曹全碑》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "君童齔好學"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 童",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%AB%A5",
+      "note": "列述甲金文结构、初义的数种解释、古地名、毛公鼎借为動。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "周忠兵《历组、宾组同卜一事新例》",
+      "url": "https://www.sohu.com/a/381551647_488717",
+      "note": "讨论合30178及屯南2849同文卜辞，明确合30178的童。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "东汉 《曹全碑》",
+      "url": "https://zh.wikisource.org/zh-hant/%E6%9B%B9%E5%85%A8%E7%A2%91",
+      "note": "碑文“君童齔好學”。"
+    },
+    {
+      "id": "witness-0",
+      "label": "合30178 無名組 · 合30178",
+      "url": "https://www.zdic.net/hans/%E7%AB%A5/jiaguwen",
+      "note": "中研院小學堂字形资料 · 合30178 無名組 · 合30178 · 字形 44_E2D5；識印固定版本字体轮廓（oracle-9.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 毛公鼎 · 集成2841",
+      "url": "https://www.zdic.net/hans/%E7%AB%A5/jinwen",
+      "note": "中研院小學堂字形资料 · 西周晚期 · 毛公鼎 · 集成2841 · 字形 31_EC92；識印固定版本字体轮廓（bronze-9.woff2，slot 2）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧䇂部",
+      "url": "https://www.zdic.net/hans/%E7%AB%A5/xiaozhuan",
+      "note": "中研院小學堂字形资料 · 說文‧䇂部 · 字形 27_7AE5；識印固定版本字体轮廓（seal-5.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 曹全碑",
+      "url": "https://www.zdic.net/hans/%E7%AB%A5/lishu",
+      "note": "中研院小學堂字形资料 · 東漢 · 曹全碑 · 字形 91_EF1A；識印固定版本字体轮廓（clerical-13.woff2，slot 2）"
+    }
+  ]
+});

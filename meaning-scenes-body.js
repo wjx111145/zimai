@@ -290,6 +290,126 @@
     figure(300,146,.93,true,q);
   }
 
+  function silkUnroll(ctx,t,scenery=true) {
+    const q=settle(Math.max(0,t-.25),2.1), lift=settle(Math.max(0,t-1.65),1.45);
+    const endX=290+145*q, endY=176-53*lift, startX=190,startY=170;
+    if(scenery){
+      backdrop(ctx);
+      shape(ctx,'M100 194 L474 194 539 252 55 252 Z','#6d5a42','#c5ae83',2);
+      shape(ctx,'M55 252 H539 V266 H55 Z M76 266 H95 L92 296 H77 Z M503 266 H522 L521 296 H506 Z','#594c37','#a99170',1.5);
+      for(let k=0;k<4;k++)shape(ctx,`M${111-k*11} ${204+k*11} L${481+k*11} ${204+k*11}`,null,'#ab956555',1.3);
+      ellipse(ctx,305,210,179,18,'#10191448');
+    }
+    // The roll's far cylinder face remains anchored; the loose sheet unfurls and lifts.
+    const grad=ctx.createLinearGradient(startX,134,endX,231);grad.addColorStop(0,'#a98f68');grad.addColorStop(.26,'#eee2c4');grad.addColorStop(.57,'#c7b28b');grad.addColorStop(.82,'#f4e8cd');grad.addColorStop(1,'#d1b789');
+    const topY=endY-25, bottomY=endY+46;
+    const fabric=`M${startX} 137 C${startX+63} 143 ${endX-73} ${topY+52} ${endX} ${topY} L${endX+9} ${bottomY} C${endX-63} ${bottomY+39} ${startX+66} 214 ${startX} 218 Z`;
+    shape(ctx,fabric,grad,'#a8916d',2);
+    ctx.save();ctx.clip(new Path2D(fabric));
+    for(let k=0;k<12;k++){
+      const f=k/11;
+      shape(ctx,`M${startX-2} ${139+77*f} C${startX+62} ${145+69*f} ${endX-75} ${topY+53+86*f} ${endX+9*f} ${topY+71*f}`,null,k%2?'#b29a732c':'#fffae374',1.5);
+    }
+    for(let k=0;k<23;k++){const f=k/22,x=startX+(endX-startX)*f;shape(ctx,`M${x} ${128+(topY-128)*f+40*Math.sin(Math.PI*f)} q-2 40 7 94`,null,'#9d89673b',.9);}
+    ctx.restore();
+    shape(ctx,`M${startX} 218 C${startX+66} 214 ${endX-63} ${bottomY+39} ${endX+9} ${bottomY}`,null,'#f7e6bd',2.8);
+    const roll=ctx.createLinearGradient(157,140,211,208);roll.addColorStop(0,'#cab792');roll.addColorStop(.55,'#f7e9cb');roll.addColorStop(1,'#a68b68');
+    shape(ctx,'M169 131 L206 119 Q224 141 225 192 L190 219 Q168 225 158 204 L147 154 Z',roll,'#988663',2);
+    ellipse(ctx,172,183,22,36,'#cdbb96');ellipse(ctx,172,183,16,28,'#8f7759');ellipse(ctx,172,183,11,19,'#e4d5b1');ellipse(ctx,172,183,5,9,'#927858');
+    shape(ctx,'M171 155 Q194 166 182 198 M185 140 L215 130 M185 213 L221 188',null,'#fff1d3',1.8);
+    // Sleeves and visible fingers hold the roll and the lifted silk edge.
+    shape(ctx,'M28 71 Q86 71 118 98 L169 133 150 156 103 135 29 118 Z','#9ca58a',ink,2.3);
+    shape(ctx,'M127 106 L149 117 133 141 113 131 Z','#c5b08a',ink,1.5);
+    shape(ctx,'M143 119 Q161 117 173 126 L191 141 Q193 149 185 151 L173 143 Q180 153 175 157 Q168 161 159 150 L150 145 Q141 146 135 138 Z',skin,'#896c51',1.7);
+    shape(ctx,'M168 130 L183 141 M160 137 L176 149',null,'#946e52',1.5);
+    const hx=endX+5,hy=topY+15;
+    shape(ctx,`M568 44 Q516 52 484 82 L${hx+21} ${hy-7} L${hx+24} ${hy+18} L500 111 580 92Z`,'#aa8e6e',ink,2.1);
+    shape(ctx,`M${hx+28} ${hy-14} L${hx+47} ${hy-27} L${hx+63} ${hy-5} L${hx+41} ${hy+12} Z`,'#d1ba93',ink,1.5);
+    shape(ctx,`M${hx+31} ${hy-10} Q${hx+12} ${hy-14} ${hx-1} ${hy-2} L${hx-13} ${hy+9} Q${hx-14} ${hy+16} ${hx-5} ${hy+17} L${hx+9} ${hy+6} Q${hx+6} ${hy+17} ${hx+12} ${hy+21} L${hx+35} ${hy+12} Z`,skin,'#886d53',1.7);
+    shape(ctx,`M${hx+3} ${hy+4} Q${hx+11} ${hy-5} ${hx+19} ${hy-2} M${hx+13} ${hy+11} L${hx+24} ${hy+6}`,null,'#946f54',1.5);
+  }
+
+  function hollowTripod(ctx,t,scenery=true) {
+    const q=settle(t,2.1), heat=settle(Math.max(0,t-.55),2.2);
+    if(scenery){
+      backdrop(ctx,true);ellipse(ctx,300,267,155,11,'#10191488');
+      shape(ctx,'M172 258 Q287 245 429 258 L443 275 H154 Z','#74644b','#af9870',1.5);
+      for(let k=0;k<6;k++)ellipse(ctx,193+k*38,266+Math.sin(k*2)*4,9,3,'#c3a680');
+    }
+    // Three bag-shaped hollow legs are continuous with the clay vessel belly.
+    const y=15*(1-q);
+    ctx.save();ctx.translate(0,y);
+    const clay=ctx.createLinearGradient(196,85,399,217);
+    clay.addColorStop(0,'#a8815b');clay.addColorStop(.38,'#d0ac80');clay.addColorStop(.72,'#ba9266');clay.addColorStop(1,'#826348');
+    // Rear hollow leg is visible behind the two nearer lobes.
+    shape(ctx,'M270 165 Q282 215 301 244 Q320 231 337 169 Z','#9a7655','#513f30',2.2);
+    shape(ctx,'M208 99 Q205 121 185 145 Q175 169 197 194 Q203 223 229 251 Q249 246 259 207 Q274 218 300 210 Q326 218 341 205 Q349 239 373 253 Q401 218 410 190 Q430 165 412 143 Q394 118 392 99 Z',clay,'#584533',2.7);
+    // The swollen leg shapes flow from the body rather than being attached tripod rods.
+    shape(ctx,'M208 131 Q222 156 214 178 Q205 209 229 246 M281 159 Q281 190 259 207 M319 159 Q320 192 341 205 M393 130 Q376 161 391 179 Q400 205 373 246',null,'#795d44',2.4);
+    shape(ctx,'M221 141 Q213 156 223 170 M202 198 Q209 221 222 236 M382 146 Q389 163 383 176 M381 208 Q378 225 369 238',null,'#e2c391',2);
+    for(let k=0;k<8;k++)shape(ctx,`M${207+k*23} 146 q2 15 5 22`,null,'#745c426a',1.4);
+    // Flared rim, open mouth and porridge surface.
+    ellipse(ctx,300,103,96,22,'#745840');ellipse(ctx,300,103,85,15,'#433a2e');ellipse(ctx,300,105,72,10,'#b6a078');
+    shape(ctx,'M204 100 Q300 124 396 100 L396 109 Q300 134 204 109 Z','#caa477','#654c37',2);
+    shape(ctx,'M210 94 Q300 76 390 94',null,'#e1c39c',2.3);
+    for(let k=0;k<8;k++){const x=247+k*14;ellipse(ctx,x,104+Math.sin(k*2)*3,2.6,1.4,'#ecdbb0');}
+    // Near the end, a gentle cutaway-like translucent highlight follows the cavity.
+    if(heat>.55){
+      ctx.save();ctx.globalAlpha=Math.min(1,(heat-.55)*2.2);
+      // A section through the near-right lobe exposes its continuous interior.
+      shape(ctx,'M350 127 Q381 128 391 150 Q401 165 387 192 L374 232 Q363 212 359 189 Q352 171 335 157 Z','#6f5842','#e5c28e',2.6);
+      shape(ctx,'M352 139 Q376 135 384 153 Q392 164 381 187 L373 218 Q370 200 366 185 Q358 164 348 153 Z','#c3a77a',null);
+      shape(ctx,'M353 140 Q370 140 378 151',null,'#f0d6a4',1.6);ctx.restore();
+    }
+    ctx.restore();
+    // Flames between the hollow feet heat the body; the vessel remains steady on its supports.
+    for(let k=0;k<5;k++){
+      const x=265+k*18,h=15+heat*18+Math.sin(t*5+k*1.6)*6;
+      shape(ctx,`M${x-11} 259 Q${x-17} ${259-h*.55} ${x} ${259-h} Q${x+3} ${259-h*.5} ${x+9} ${259-h*.30} Q${x+16} 255 ${x+10} 259 Z`,'#b96c45',null);
+      shape(ctx,`M${x-4} 258 Q${x-6} 247 ${x+1} ${259-h*.64} Q${x+9} 250 ${x+5} 259 Z`,'#edba79');
+    }
+    shape(ctx,'M252 261 L348 258 M265 266 L338 266',null,'#5b4533',7);
+    if(scenery)for(let k=0;k<3;k++){const x=273+k*27,dy=(t*13+k*11)%22;ctx.save();ctx.globalAlpha=heat*.45;shape(ctx,`M${x} ${76-dy} q-10 -12 3 -23 t-3 -22`,null,'#efe7c6',3);ctx.restore();}
+  }
+
+  function childStudy(ctx,t,scenery=true) {
+    const q=settle(t,1.5), turn=settle(Math.max(0,t-1.4),1.6);
+    if(scenery){
+      backdrop(ctx,true);shape(ctx,'M92 240 Q300 228 515 240 L553 271 H48 Z','#716c50','#b7a47c',1.6);
+      for(let j=0;j<9;j++)shape(ctx,`M${94+j*48} 245 l-9 23`,null,'#b29d7166',1.3);
+    }
+    // A seated young pupil with a high forehead and short body, an elder beside him.
+    shape(ctx,'M168 214 Q134 218 125 241 Q151 253 197 248 L214 233 L190 212Z','#9b967b',ink,2);
+    shape(ctx,'M380 208 Q406 213 427 240 Q403 252 345 246 L331 232 Z','#969576',ink,2);
+    const hx=168+13*q,hy=114+6*q;
+    shape(ctx,`M${hx-24} ${hy+32} Q${hx} ${hy+26} ${hx+24} ${hy+39} L210 213 Q166 236 138 204 L140 172Z`,'#bfa889',ink,2);
+    shape(ctx,`M${hx-15} ${hy+35} L${hx+11} ${hy+69} L${hx+25} ${hy+44} M140 194 Q174 204 203 197`,null,'#e1c9a0',2.2);
+    ctx.save();ctx.translate(hx,hy);ctx.rotate(.1+.19*q);profileHead(ctx,0,0,1.03);ellipse(ctx,-8,-26,10,8,'#514c3b');ctx.restore();
+    // Adult teacher seated on the far side, bending slightly toward the slips.
+    ctx.save();ctx.translate(415,73);ctx.scale(-1,1);profileHead(ctx,0,0,1.32);ctx.restore();
+    shape(ctx,'M390 108 Q422 103 445 124 L459 214 Q413 233 376 210 L375 144Z','#81947c',ink,2.2);
+    shape(ctx,'M391 113 L418 154 L442 122 M379 194 Q418 205 450 196',null,'#d0c39b',2.2);
+    shape(ctx,'M202 189 H380 L410 214 H176Z','#b18f5d','#5d4c37',2);
+    shape(ctx,'M176 214 H410 V227 H176 Z M190 227 H201 L197 255 H186 Z M384 227 H395 L402 255 H391 Z','#89704c','#c4a977',1.5);
+    // Open bamboo document, ties and writing columns remain fixed under the pupil's brush.
+    for(let k=0;k<10;k++){
+      const x=232+k*12, yy=190+(k%2)*.6;
+      shape(ctx,`M${x} ${yy} l10 0 7 18 -11 0Z`,'#e0c79a','#8f7757',.8);
+      if(k<Math.floor(3+5*turn))shape(ctx,`M${x+5} 194 l2 4 -1 2 m-2 -3 h4`,null,'#514737',1.1);
+    }
+    shape(ctx,'M235 194 L353 195 M240 204 L358 205',null,'#92785c',1.2);
+    const wx=247+27*turn,wy=191+2*Math.sin(t*3);
+    shape(ctx,`M${hx+12} ${hy+46} Q213 168 ${wx-8} ${wy-18}`,null,ink,24);
+    shape(ctx,`M${hx+12} ${hy+46} Q213 168 ${wx-8} ${wy-18}`,null,'#cab393',19);
+    ellipse(ctx,wx-7,wy-15,9,6,skin);
+    shape(ctx,`M${wx-12} ${wy-31} L${wx+2} ${wy+2}`,null,'#6e5840',3.2);
+    shape(ctx,`M${wx+2} ${wy+2} l2 6`,null,ink,2.4);
+    const tx=338-17*q,ty=183;
+    shape(ctx,`M393 125 Q379 163 ${tx+16} ${ty-5}`,null,ink,26);
+    shape(ctx,`M393 125 Q379 163 ${tx+16} ${ty-5}`,null,'#91a387',21);
+    shape(ctx,`M${tx+16} ${ty-12} Q${tx+3} ${ty-14} ${tx-9} ${ty+5} Q${tx-10} ${ty+9} ${tx-4} ${ty+9} L${tx+7} ${ty-1} Q${tx+12} ${ty+3} ${tx+19} ${ty-1}Z`,skin,'#80634e',1.4);
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -5980,6 +6100,9 @@
     "restless-dog": scene(restlessDog),
     "leave-seat": scene(leaveSeat),
     "boundary-plant": scene(boundaryPlant),
+    "silk-unroll": scene(silkUnroll),
+    "hollow-tripod": scene(hollowTripod),
+    "child-study": scene(childStudy),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),

@@ -26520,3 +26520,145 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END GENERATED CURATED GAN30EVE GLYPHS
+
+// BEGIN GENERATED CURATED 31AM GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "silk-unroll-oracle": {
+    "image": "assets/glyphs/batch/silk-unroll-oracle.svg",
+    "period": "甲骨文",
+    "label": "前2.12.4 黃組 · 合36842",
+    "source": "中研院小學堂字形资料 · 前2.12.4 黃組 · 合36842 · 字形 42_F45A；識印固定版本字体轮廓（oracle-0.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%B8%9B/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-0.woff2",
+    "alt": "前2.12.4 黃組 · 合36842「帛」字形",
+    "witnessId": "oracle-42_F45A"
+  },
+  "silk-unroll-bronze": {
+    "image": "assets/glyphs/batch/silk-unroll-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 九年衛鼎 · 集成2831",
+    "source": "中研院小學堂字形资料 · 西周中期 · 九年衛鼎 · 集成2831 · 字形 32_F6DB；識印固定版本字体轮廓（bronze-0.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E5%B8%9B/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-0.woff2",
+    "alt": "西周中期 · 九年衛鼎 · 集成2831「帛」字形",
+    "witnessId": "bronze-32_F6DB"
+  },
+  "silk-unroll-seal": {
+    "image": "assets/glyphs/batch/silk-unroll-seal.svg",
+    "period": "小篆",
+    "label": "說文‧帛部",
+    "source": "中研院小學堂字形资料 · 說文‧帛部 · 字形 27_5E1B；識印固定版本字体轮廓（seal-0.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%B8%9B/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-0.woff2",
+    "alt": "說文‧帛部「帛」字形",
+    "witnessId": "seal-27_5E1B"
+  },
+  "silk-unroll-clerical": {
+    "image": "assets/glyphs/batch/silk-unroll-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 白石神君碑",
+    "source": "中研院小學堂字形资料 · 東漢 · 白石神君碑 · 字形 92_F53B；識印固定版本字体轮廓（clerical-0.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E5%B8%9B/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-0.woff2",
+    "alt": "東漢 · 白石神君碑「帛」字形",
+    "witnessId": "clerical-92_F53B"
+  },
+  "hollow-tripod-oracle": {
+    "image": "assets/glyphs/batch/hollow-tripod-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲2132 賓組 · 合18631",
+    "source": "中研院小學堂字形资料 · 甲2132 賓組 · 合18631 · 字形 41_EDC7；識印固定版本字体轮廓（oracle-13.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E9%AC%B2/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-13.woff2",
+    "alt": "甲2132 賓組 · 合18631「鬲」字形",
+    "witnessId": "oracle-41_EDC7"
+  },
+  "hollow-tripod-bronze": {
+    "image": "assets/glyphs/batch/hollow-tripod-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 同姜鬲 · 集成522",
+    "source": "中研院小學堂字形资料 · 西周晚期 · 同姜鬲 · 集成522 · 字形 31_EE11；識印固定版本字体轮廓（bronze-14.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E9%AC%B2/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-14.woff2",
+    "alt": "西周晚期 · 同姜鬲 · 集成522「鬲」字形",
+    "witnessId": "bronze-31_EE11"
+  },
+  "hollow-tripod-seal": {
+    "image": "assets/glyphs/batch/hollow-tripod-seal.svg",
+    "period": "小篆",
+    "label": "說文‧鬲部",
+    "source": "中研院小學堂字形资料 · 說文‧鬲部 · 字形 27_9B32；識印固定版本字体轮廓（seal-7.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%AC%B2/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-7.woff2",
+    "alt": "說文‧鬲部「鬲」字形",
+    "witnessId": "seal-27_9B32"
+  },
+  "hollow-tripod-clerical": {
+    "image": "assets/glyphs/batch/hollow-tripod-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 馬姜墓記",
+    "source": "中研院小學堂字形资料 · 東漢 · 馬姜墓記 · 字形 91_F034；識印固定版本字体轮廓（clerical-18.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E9%AC%B2/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-18.woff2",
+    "alt": "東漢 · 馬姜墓記「鬲」字形",
+    "witnessId": "clerical-91_F034"
+  }
+});
+// END GENERATED CURATED 31AM GLYPHS
+
+// BEGIN GENERATED CURATED TONG31 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "child-study-oracle": {
+    "image": "assets/glyphs/batch/child-study-oracle.svg",
+    "period": "甲骨文",
+    "label": "合30178 無名組 · 合30178",
+    "source": "中研院小學堂字形资料 · 合30178 無名組 · 合30178 · 字形 44_E2D5；識印固定版本字体轮廓（oracle-9.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%AB%A5/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "合30178 無名組 · 合30178「童」字形",
+    "witnessId": "oracle-44_E2D5"
+  },
+  "child-study-bronze": {
+    "image": "assets/glyphs/batch/child-study-bronze.svg",
+    "period": "金文",
+    "label": "西周晚期 · 毛公鼎 · 集成2841",
+    "source": "中研院小學堂字形资料 · 西周晚期 · 毛公鼎 · 集成2841 · 字形 31_EC92；識印固定版本字体轮廓（bronze-9.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%AB%A5/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-9.woff2",
+    "alt": "西周晚期 · 毛公鼎 · 集成2841「童」字形",
+    "witnessId": "bronze-31_EC92"
+  },
+  "child-study-seal": {
+    "image": "assets/glyphs/batch/child-study-seal.svg",
+    "period": "小篆",
+    "label": "說文‧䇂部",
+    "source": "中研院小學堂字形资料 · 說文‧䇂部 · 字形 27_7AE5；識印固定版本字体轮廓（seal-5.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%AB%A5/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-5.woff2",
+    "alt": "說文‧䇂部「童」字形",
+    "witnessId": "seal-27_7AE5"
+  },
+  "child-study-clerical": {
+    "image": "assets/glyphs/batch/child-study-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 曹全碑",
+    "source": "中研院小學堂字形资料 · 東漢 · 曹全碑 · 字形 91_EF1A；識印固定版本字体轮廓（clerical-13.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E7%AB%A5/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "東漢 · 曹全碑「童」字形",
+    "witnessId": "clerical-91_EF1A"
+  }
+});
+// END GENERATED CURATED TONG31 GLYPHS
