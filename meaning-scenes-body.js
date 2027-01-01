@@ -497,6 +497,20 @@
     }
   }
 
+
+  function fieldPassage(ctx,t,scenery=true) {
+    if(scenery) {
+      backdrop(ctx,true);
+      shape(ctx,'M70 248 Q290 226 530 248 L556 273 H44 Z','#746c48','#b7a074',2);
+      shape(ctx,'M230 244 Q282 232 336 241 L364 268 H203 Z','#b09b73','#d4c19a',1.3);
+      for(const x of [70,125,475,530])grainPlantPm(ctx,x,250,.55,5*Math.sin(t*1.6+x),'#8c8752');
+    }
+    grainPlantPm(ctx,171,249,.87,5*Math.sin(t*2),'#ba9457');
+    grainPlantPm(ctx,436,249,.88,5*Math.sin(t*2+1),'#c5a068');
+    // The original articulated walk, facing left in the space between two plants.
+    ctx.save();ctx.translate(-7,28);ctx.scale(.94,.9);person(ctx,t,false);ctx.restore();
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6193,6 +6207,7 @@
     "leather-stretch": scene(leatherStretch),
     "jade-play": scene(jadePlay),
     "jade-qi-display": scene(jadeQiDisplay),
+    "field-passage": scene(fieldPassage),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),

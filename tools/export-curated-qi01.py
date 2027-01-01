@@ -9,7 +9,7 @@ from fontTools.pens.transformPen import TransformPen
 ROOT=Path(__file__).resolve().parents[1]
 ATLAS='ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9'
 BASE=f'https://github.com/InkStain258/glyph-atlas/blob/{ATLAS}/fonts/'
-RECORDS=[['jade-qi-display-oracle', '戚', 'c012', 'oracle-45_EFE4', 'oracle-6.woff2', 2, '736e14e73d338b2b7e4874b118f7d5dfb32e5f08'], ['jade-qi-display-bronze', '戚', 'c012', 'bronze-34_EEC3', 'bronze-7.woff2', 1, '2483de778ef1167cf7ddeb09de680995ba2d0dab'], ['jade-qi-display-seal', '戚', 'c012', 'seal-27_621A', 'seal-3.woff2', 0, 'bce1f07e160aad7675aa914d329833e86d7ffbe0'], ['jade-qi-display-clerical', '戚', 'c012', 'clerical-94_E043', 'clerical-10.woff2', 2, '1ce6612d5ac33aa80b9d088392ae925de679ddb4']]
+RECORDS=[['jade-qi-display-oracle', '戚', 'c012', 'oracle-45_EFE4', 'oracle-6.woff2', 2, '736e14e73d338b2b7e4874b118f7d5dfb32e5f08'], ['jade-qi-display-bronze', '戚', 'c012', 'bronze-33_F42F', 'bronze-7.woff2', 0, '2483de778ef1167cf7ddeb09de680995ba2d0dab'], ['jade-qi-display-seal', '戚', 'c012', 'seal-27_621A', 'seal-3.woff2', 0, 'bce1f07e160aad7675aa914d329833e86d7ffbe0'], ['jade-qi-display-clerical', '戚', 'c012', 'clerical-94_E043', 'clerical-10.woff2', 2, '1ce6612d5ac33aa80b9d088392ae925de679ddb4']]
 def js(path):
  text=(ROOT/path).read_text().split(' = ' if 'shards/' in path else 'window.ZimaiWitnessFonts=',1)[1].strip().rstrip(';')
  return json.loads(re.sub(r',\s*}(?=\s*$)','}',text))

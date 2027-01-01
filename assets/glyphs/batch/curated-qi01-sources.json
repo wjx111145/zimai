@@ -16,14 +16,14 @@
     "jade-qi-display-bronze": {
       "character": "戚",
       "period": 1,
-      "witnessId": "bronze-34_EEC3",
-      "archiveLabel": "西周早期 · 啟卣 · 集成5410",
+      "witnessId": "bronze-33_F42F",
+      "archiveLabel": "西周中期 · 戈火姬簋 · 集成3569",
       "sourceUrl": "https://www.zdic.net/hans/%E6%88%9A/jinwen",
       "license": "CC0-1.0",
       "image": "assets/glyphs/batch/jade-qi-display-bronze.svg",
-      "sha256": "a2eaaa7002ac0e904c8346b2558a5b2c3c5ea77777637ef872491d9cf5fbf982",
+      "sha256": "01fa91911331033f01719f1abbb5e67fcb492cdd08f58064aafc73ee28d37092",
       "font": "archive/typography/bronze-7.woff2",
-      "slot": 1,
+      "slot": 0,
       "fontSha256": "64abe35967bb453d40f4ca2ed5c50411f89ddd5344f04584f2f335300c38446c"
     },
     "jade-qi-display-seal": {

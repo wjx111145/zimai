@@ -120197,7 +120197,7 @@ window.ANCIENT_ENTRIES.push({
   ],
   "materialIds": [
     "粹1546 無名組 · 合31036",
-    "西周早期 · 啟卣 · 集成5410",
+    "西周中期 · 戈火姬簋 · 集成3569",
     "說文‧戉部",
     "東漢 · 禮器碑陰"
   ],
@@ -120240,14 +120240,14 @@ window.ANCIENT_ENTRIES.push({
       "id": "glyph-jade-qi-display-bronze",
       "title": "金文里的「戚」",
       "phase": "字形",
-      "description": "西周早期啟卣铭文中可见戚的象形字例；器身轮廓与孔状部位仍然清楚。",
+      "description": "集成3569的金文用于女子称名，香港中文大学字库释作戚姬；陈英杰亦列出戚、密两种释读。",
       "visual": "character",
       "glyph": "jade-qi-display-bronze",
-      "evidence": "西周早期 · 啟卣 · 集成5410",
+      "evidence": "西周中期 · 戈火姬簋 · 集成3569",
       "sourceIds": [
         "form-and-meaning",
         "witness-1",
-        "oracle-research"
+        "bronze-reading"
       ],
       "compareWith": "jade-qi-display-oracle",
       "compareCaption": "甲骨文与金文字形实例对照"
@@ -120325,7 +120325,7 @@ window.ANCIENT_ENTRIES.push({
       "id": "oracle-research",
       "label": "陈剑《说殷墟甲骨文中的“玉戚”》",
       "url": "https://www.fdgwz.org.cn/Web/Show/902",
-      "note": "对照合31036等戚字形、商周玉戚遗物与金文。"
+      "note": "陈剑列合31036为戚的象形字例；甲骨见证据此释读。"
     },
     {
       "id": "clerical-reading",
@@ -120347,9 +120347,9 @@ window.ANCIENT_ENTRIES.push({
     },
     {
       "id": "witness-1",
-      "label": "西周早期 · 啟卣 · 集成5410",
+      "label": "西周中期 · 戈火姬簋 · 集成3569",
       "url": "https://www.zdic.net/hans/%E6%88%9A/jinwen",
-      "note": "小学堂字形资料 · bronze-34_EEC3；識印固定版本字体轮廓（bronze-7.woff2，slot 1）"
+      "note": "小学堂字形资料 · bronze-33_F42F；識印固定版本字体轮廓（bronze-7.woff2，slot 0）"
     },
     {
       "id": "witness-2",
@@ -120362,6 +120362,249 @@ window.ANCIENT_ENTRIES.push({
       "label": "東漢 · 禮器碑陰",
       "url": "https://www.zdic.net/hans/%E6%88%9A/lishu",
       "note": "小学堂字形资料 · clerical-94_E043；識印固定版本字体轮廓（clerical-10.woff2，slot 2）"
+    },
+    {
+      "id": "bronze-reading",
+      "label": "陈英杰《金文中“君”字之意义及其相关问题探析》",
+      "url": "https://www.fdgwz.org.cn/Web/Show/389",
+      "note": "集成3569的不同释读，列出戚和密的研究意见。"
+    }
+  ]
+});
+
+window.ANCIENT_ENTRIES.push({
+  "id": "field-passage",
+  "title": "歷",
+  "pinyin": "lì",
+  "shortGloss": "经过、经历；引申为过去的事、依次、遍及。",
+  "summary": "甲骨从两禾、止（足形），可以理解为经过禾田；也有从止、秝声的解释。金文有省写作厤的实例。现代简体「历」兼写歷与曆，歷主要用于历史、经历等词。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "经过、经历；引申为过去的事、依次、遍及。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "毛公鼎的厤自今，表示从现在开始、从今以后。",
+      "frame": 4,
+      "highlight": "厤自今",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "歷",
+    "lì"
+  ],
+  "parts": [
+    "止",
+    "禾",
+    "秝"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "field-passage-oracle",
+    "field-passage-bronze",
+    "field-passage-seal",
+    "field-passage-clerical"
+  ],
+  "materialIds": [
+    "前1.33.1 賓組 · 合10682",
+    "西周晚期 · 毛公鼎 · 集成2841",
+    "說文‧止部",
+    "西漢 · 蒼頡篇10"
+  ],
+  "frames": [
+    {
+      "id": "glyph-field-passage-oracle",
+      "title": "甲骨文里的「歷」",
+      "phase": "构形",
+      "description": "合10682甲骨字例上部为两个禾形，下部为足形的止。有关本义为经过的解释，见汉语多功能字库。",
+      "visual": "character",
+      "glyph": "field-passage-oracle",
+      "evidence": "前1.33.1 賓組 · 合10682",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "field-passage-oracle",
+        "ratio": 0.49767441860465117,
+        "boxes": [
+          {
+            "label": "两禾",
+            "x": 2,
+            "y": 3,
+            "w": 95,
+            "h": 54
+          },
+          {
+            "label": "止（足形）",
+            "x": 8,
+            "y": 52,
+            "w": 87,
+            "h": 47
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-field-passage-bronze",
+      "title": "金文里的「歷」",
+      "phase": "字形",
+      "description": "毛公鼎铭文中的歷写作厤，保留两禾与外部厂形，为歷的异体。",
+      "visual": "character",
+      "glyph": "field-passage-bronze",
+      "evidence": "西周晚期 · 毛公鼎 · 集成2841",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "bronze-reading"
+      ],
+      "compareWith": "field-passage-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-field-passage-seal",
+      "title": "小篆里的「歷」",
+      "phase": "字形",
+      "description": "《说文》止部：“歷，過也。从止，厤声。”小篆中止在下。",
+      "visual": "character",
+      "glyph": "field-passage-seal",
+      "evidence": "說文‧止部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "field-passage-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-field-passage-clerical",
+      "title": "隶书里的「歷」",
+      "phase": "字形",
+      "description": "西汉阜阳简《苍颉篇》C10“爰歷次魄”，字形笔画趋于平直，保留两禾形。",
+      "visual": "character",
+      "glyph": "field-passage-clerical",
+      "evidence": "西漢 · 蒼頡篇10",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "clerical-reading"
+      ],
+      "compareWith": "field-passage-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「歷」",
+      "phase": "字义",
+      "description": "毛公鼎的厤自今，表示从现在开始、从今以后。",
+      "display": "厤自今",
+      "visual": "text",
+      "highlightChar": "厤",
+      "evidence": "毛公鼎 · 集成2841",
+      "citations": [
+        {
+          "label": "毛公鼎铭文",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "厤自今",
+      "citation": "毛公鼎 · 集成2841",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "厤自今"
+    }
+  ],
+  "relations": [
+    {
+      "type": "简体",
+      "label": "历",
+      "sourceId": "form-and-meaning",
+      "note": "歷用于经历、历史；历也是曆的简化字。"
+    },
+    {
+      "type": "分化字",
+      "label": "曆",
+      "note": "四时运行、纪日所用的曆法，另写作曆。",
+      "sourceId": "form-and-meaning"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 歷",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%AD%B7",
+      "note": "甲骨从秝、止；經過为本义。有会意、形声兼会意等解释。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "Unicode 甲骨文提案 N4687 · PDF第71页 A-10682",
+      "url": "https://www.unicode.org/L2/L2015/15280-n4687-oracle-bone.pdf#page=71",
+      "note": "第617号甲骨字形与拓片，归字为歷。"
+    },
+    {
+      "id": "bronze-reading",
+      "label": "台北故宫博物院 · 毛公鼎",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1438?dep=U",
+      "note": "集成2841，铭文有厤（曆）自今；汉语多功能字库据此解为自今以后。"
+    },
+    {
+      "id": "clerical-reading",
+      "label": "梁静《出土文献与〈苍颉篇〉研究》 PDF第7页",
+      "url": "https://cccp.uchicago.edu/ChicagoWuhan2014/CWC2014/%E6%A2%81%E9%9D%99_%E5%87%BA%E5%9C%9F%E6%96%87%E7%8C%AE%E4%B8%8E%E3%80%8A%E8%8B%8D%E9%A2%89%E7%AF%87%E3%80%8B%E7%A0%94%E7%A9%B6.pdf#page=7",
+      "note": "阜阳汉简《苍颉篇》C10“爰歷次魄”。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "毛公鼎铭文 · 集成2841",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1438?dep=U",
+      "note": "“厤自今”；厤为歷的异体，表示从现在开始。"
+    },
+    {
+      "id": "witness-0",
+      "label": "前1.33.1 賓組 · 合10682",
+      "url": "https://www.zdic.net/hans/%E6%AD%B7/jiaguwen",
+      "note": "小学堂字形资料 · oracle-41_E75D；識印固定版本字体轮廓（oracle-23.woff2，slot 3）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 毛公鼎 · 集成2841",
+      "url": "https://www.zdic.net/hans/%E6%AD%B7/jinwen",
+      "note": "小学堂字形资料 · bronze-31_E70F；識印固定版本字体轮廓（bronze-27.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧止部",
+      "url": "https://www.zdic.net/hans/%E6%AD%B7/xiaozhuan",
+      "note": "小学堂字形资料 · seal-27_6B77；識印固定版本字体轮廓（seal-22.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 蒼頡篇10",
+      "url": "https://www.zdic.net/hans/%E6%AD%B7/lishu",
+      "note": "小学堂字形资料 · clerical-91_E84B；識印固定版本字体轮廓（clerical-36.woff2，slot 0）"
     }
   ]
 });
