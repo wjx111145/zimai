@@ -470,6 +470,33 @@
     ctx.restore();
   }
 
+
+  function jadeQiDisplay(ctx,t,scenery=true) {
+    const q=settle(t,2.5), x=300+170*q;
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M74 210 Q300 200 526 210 L548 272 H52 Z','#7e6d50','#b8a17d',2);
+      shape(ctx,'M136 211 H464 L480 256 H120 Z','#a57d60','#e0c199',2);
+      ellipse(ctx,300,246,144,10,'#17251b55');
+    }
+    // A museum-like ceremonial jade exhibit rests on a padded stand.
+    if(scenery)shape(ctx,'M205 222 Q300 205 395 222 L410 250 Q300 266 190 250 Z','#8f5b49','#dfbf98',2);
+    const jade=ctx.createLinearGradient(230,65,359,222);
+    jade.addColorStop(0,'#d3dec1');jade.addColorStop(.5,'#97b39d');jade.addColorStop(1,'#65897a');
+    shape(ctx,'M232 80 Q300 59 368 80 L358 117 Q371 128 355 139 Q367 151 351 164 Q360 175 346 185 L349 209 Q300 226 251 209 L254 185 Q240 175 249 164 Q233 151 245 139 Q229 128 242 117 Z',jade,'#dbe0bd',3);
+    ellipse(ctx,300,141,25,23,'#8d715e');ellipse(ctx,300,140,19,17,'#655b4f');
+    shape(ctx,'M260 92 Q276 142 258 200 M316 83 Q337 113 329 137 M327 164 Q325 189 336 207',null,'#e5eed077',2);
+    shape(ctx,'M267 86 Q298 81 334 85 M270 196 Q300 203 330 197',null,'#d7e4c4a0',1.5);
+    // A hand slides a folded display cloth away, revealing the inert piece.
+    if(scenery) {
+    shape(ctx,`M${x-94} 85 Q${x-42} 67 ${x+13} 95 L${x+66} 204 Q${x+4} 227 ${x-65} 207 Z`,'#b6a07e','#e1cd9c',2);
+    shape(ctx,`M${x-80} 94 Q${x-41} 128 ${x-54} 203 M${x-44} 89 Q${x-9} 120 ${x+3} 211 M${x-7} 96 Q${x+18} 131 ${x+43} 207`,null,'#8e775b',1.8);
+    shape(ctx,`M${x+16} 92 Q${x+47} 69 ${x+76} 75 L${x+83} 101 Q${x+49} 111 ${x+24} 111 Q${x+6} 114 ${x+6} 104 Z`,skin,'#856c53',2);
+    shape(ctx,`M${x+74} 73 Q${x+99} 67 ${x+118} 59 L${x+132} 98 Q${x+100} 112 ${x+79} 102 Z`,'#a9b69d',ink,2);
+    shape(ctx,`M${x+18} 96 L${x+32} 90 M${x+22} 104 L${x+38} 100`,null,'#89674f',1.5);
+    }
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6165,6 +6192,7 @@
     "child-study": scene(childStudy),
     "leather-stretch": scene(leatherStretch),
     "jade-play": scene(jadePlay),
+    "jade-qi-display": scene(jadeQiDisplay),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),

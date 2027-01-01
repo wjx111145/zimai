@@ -120146,3 +120146,222 @@ window.ANCIENT_ENTRIES.push({
     }
   ]
 });
+
+window.ANCIENT_ENTRIES.push({
+  "id": "jade-qi-display",
+  "title": "戚",
+  "pinyin": "qī",
+  "shortGloss": "古代斧钺类器物，也用作礼仪器物；后来表示亲属、忧伤等。",
+  "summary": "早期戚字象斧钺形器物，亦见礼仪用途；后来的字形增添声符尗，成为形声字。现代用于亲戚、休戚与共等词。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "古代斧钺类器物，也用作礼仪器物；后来表示亲属、忧伤等。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "礼乐文例中，朱干指红色盾牌，玉戚指玉制礼器。",
+      "frame": 4,
+      "highlight": "朱干玉戚",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "戚",
+    "qi",
+    "qī"
+  ],
+  "parts": [
+    "戉",
+    "尗",
+    "戈"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "jade-qi-display-oracle",
+    "jade-qi-display-bronze",
+    "jade-qi-display-seal",
+    "jade-qi-display-clerical"
+  ],
+  "materialIds": [
+    "粹1546 無名組 · 合31036",
+    "西周早期 · 啟卣 · 集成5410",
+    "說文‧戉部",
+    "東漢 · 禮器碑陰"
+  ],
+  "frames": [
+    {
+      "id": "glyph-jade-qi-display-oracle",
+      "title": "甲骨文里的「戚」",
+      "phase": "构形",
+      "description": "合31036甲骨字例有器身、孔状和边缘轮廓。陈剑将其列为戚字例。",
+      "visual": "character",
+      "glyph": "jade-qi-display-oracle",
+      "evidence": "粹1546 無名組 · 合31036",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "jade-qi-display-oracle",
+        "ratio": 0.5245412509009754,
+        "boxes": [
+          {
+            "label": "孔状轮廓",
+            "x": 20,
+            "y": 27,
+            "w": 52,
+            "h": 37
+          },
+          {
+            "label": "器身",
+            "x": 3,
+            "y": 4,
+            "w": 94,
+            "h": 91
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-jade-qi-display-bronze",
+      "title": "金文里的「戚」",
+      "phase": "字形",
+      "description": "西周早期啟卣铭文中可见戚的象形字例；器身轮廓与孔状部位仍然清楚。",
+      "visual": "character",
+      "glyph": "jade-qi-display-bronze",
+      "evidence": "西周早期 · 啟卣 · 集成5410",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "oracle-research"
+      ],
+      "compareWith": "jade-qi-display-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-jade-qi-display-seal",
+      "title": "小篆里的「戚」",
+      "phase": "字形",
+      "description": "《说文》戉部：“戚，戉也。从戉，尗声。”小篆以戉为形、尗为声。",
+      "visual": "character",
+      "glyph": "jade-qi-display-seal",
+      "evidence": "說文‧戉部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "jade-qi-display-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-jade-qi-display-clerical",
+      "title": "隶书里的「戚」",
+      "phase": "字形",
+      "description": "东汉《礼器碑》碑阴“彭城廣戚姜□子長二百”，廣戚是地名；字形趋于扁方。",
+      "visual": "character",
+      "glyph": "jade-qi-display-clerical",
+      "evidence": "東漢 · 禮器碑陰",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "clerical-reading"
+      ],
+      "compareWith": "jade-qi-display-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「戚」",
+      "phase": "字义",
+      "description": "礼乐文例中，朱干指红色盾牌，玉戚指玉制礼器。",
+      "display": "朱干玉戚",
+      "visual": "text",
+      "highlightChar": "戚",
+      "evidence": "《礼记·明堂位》",
+      "citations": [
+        {
+          "label": "《礼记·明堂位》",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "朱干玉戚",
+      "citation": "《礼记·明堂位》",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "朱干玉戚"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 戚",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%88%9A",
+      "note": "甲骨为斧钺类器物象形，金文发展出形声构形；记亲属、忧伤等义。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "陈剑《说殷墟甲骨文中的“玉戚”》",
+      "url": "https://www.fdgwz.org.cn/Web/Show/902",
+      "note": "对照合31036等戚字形、商周玉戚遗物与金文。"
+    },
+    {
+      "id": "clerical-reading",
+      "label": "台北故宫博物院 · 汉礼器碑墨拓本",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/34647?dep=P",
+      "note": "购拓00001300000，碑阴“彭城廣戚姜□子長二百”；廣戚为地名。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《礼记·明堂位》",
+      "url": "https://ctext.org/liji/ming-tang-wei/zh",
+      "note": "礼乐记载中的玉戚。"
+    },
+    {
+      "id": "witness-0",
+      "label": "粹1546 無名組 · 合31036",
+      "url": "https://www.zdic.net/hans/%E6%88%9A/jiaguwen",
+      "note": "小学堂字形资料 · oracle-45_EFE4；識印固定版本字体轮廓（oracle-6.woff2，slot 2）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 啟卣 · 集成5410",
+      "url": "https://www.zdic.net/hans/%E6%88%9A/jinwen",
+      "note": "小学堂字形资料 · bronze-34_EEC3；識印固定版本字体轮廓（bronze-7.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧戉部",
+      "url": "https://www.zdic.net/hans/%E6%88%9A/xiaozhuan",
+      "note": "小学堂字形资料 · seal-27_621A；識印固定版本字体轮廓（seal-3.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 禮器碑陰",
+      "url": "https://www.zdic.net/hans/%E6%88%9A/lishu",
+      "note": "小学堂字形资料 · clerical-94_E043；識印固定版本字体轮廓（clerical-10.woff2，slot 2）"
+    }
+  ]
+});

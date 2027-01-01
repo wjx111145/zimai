@@ -745,7 +745,8 @@ window.AncientMeaningCatalog = (() => {
   ]);
 
   group('meaning-scenes-body.js', [
-    ["jade-play","jade-play-oracle","玩赏、把玩；后来也表示摆弄、做、奏乐等。","双手托持长形玉器并轻轻转动，呈现两手持玉、把玩玉器的构形。","本义示意","form-and-meaning"]
+    ["jade-play","jade-play-oracle","玩赏、把玩；后来也表示摆弄、做、奏乐等。","双手托持长形玉器并轻轻转动，呈现两手持玉、把玩玉器的构形。","本义示意","form-and-meaning"],
+    ["jade-qi-display","jade-qi-display-oracle","古代斧钺类器物，也用作礼仪器物；后来表示亲属、忧伤等。","礼案上一块古代玉礼器随遮布揭开显露，呈现礼仪器物的轮廓。","本义示意","form-and-meaning"]
   ]);
 
   function loadScript(path) {

@@ -1,0 +1,56 @@
+{
+  "records": {
+    "jade-qi-display-oracle": {
+      "character": "戚",
+      "period": 0,
+      "witnessId": "oracle-45_EFE4",
+      "archiveLabel": "粹1546 無名組 · 合31036",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%88%9A/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-qi-display-oracle.svg",
+      "sha256": "86f1ad0ce2acd2dc510d20d02e24fa742c52d7ee1a60940e31d911a6ab34d85c",
+      "font": "archive/typography/oracle-6.woff2",
+      "slot": 2,
+      "fontSha256": "d0c9dcb647cfd099ae13b8170aa4d25f04bf5ea57d37ded2281e472ca606908f"
+    },
+    "jade-qi-display-bronze": {
+      "character": "戚",
+      "period": 1,
+      "witnessId": "bronze-34_EEC3",
+      "archiveLabel": "西周早期 · 啟卣 · 集成5410",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%88%9A/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-qi-display-bronze.svg",
+      "sha256": "a2eaaa7002ac0e904c8346b2558a5b2c3c5ea77777637ef872491d9cf5fbf982",
+      "font": "archive/typography/bronze-7.woff2",
+      "slot": 1,
+      "fontSha256": "64abe35967bb453d40f4ca2ed5c50411f89ddd5344f04584f2f335300c38446c"
+    },
+    "jade-qi-display-seal": {
+      "character": "戚",
+      "period": 2,
+      "witnessId": "seal-27_621A",
+      "archiveLabel": "說文‧戉部",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%88%9A/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-qi-display-seal.svg",
+      "sha256": "4db9c10f7720fde14199097c01da7683f3eac0f79258e8ad98356127c815b4d8",
+      "font": "archive/typography/seal-3.woff2",
+      "slot": 0,
+      "fontSha256": "c164b390751f7136d54d7744ee6d14ec18933d58d2d6062d1bfbbe058294b5fd"
+    },
+    "jade-qi-display-clerical": {
+      "character": "戚",
+      "period": 3,
+      "witnessId": "clerical-94_E043",
+      "archiveLabel": "東漢 · 禮器碑陰",
+      "sourceUrl": "https://www.zdic.net/hans/%E6%88%9A/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-qi-display-clerical.svg",
+      "sha256": "49ba10607b87e37a5da9ba794c2b36d4b27a04582fa5189daa86eae1a20a0839",
+      "font": "archive/typography/clerical-10.woff2",
+      "slot": 2,
+      "fontSha256": "e21d9ae95b9221fb198300a6834701fa89624277116d3629e91c630a518c08fe"
+    }
+  }
+}

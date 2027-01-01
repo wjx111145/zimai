@@ -26759,3 +26759,52 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END GENERATED CURATED NONG31 GLYPHS
+
+// BEGIN GENERATED CURATED QI01 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "jade-qi-display-oracle": {
+    "image": "assets/glyphs/batch/jade-qi-display-oracle.svg",
+    "period": "甲骨文",
+    "label": "粹1546 無名組 · 合31036",
+    "source": "汉典字形资料 · 粹1546 無名組 · 合31036 · 字形 45_EFE4；識印固定版本字体轮廓（oracle-6.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E6%88%9A/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-6.woff2",
+    "alt": "粹1546 無名組 · 合31036中的「戚」甲骨文字形",
+    "witnessId": "oracle-45_EFE4"
+  },
+  "jade-qi-display-bronze": {
+    "image": "assets/glyphs/batch/jade-qi-display-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 啟卣 · 集成5410",
+    "source": "汉典字形资料 · 西周早期 · 啟卣 · 集成5410 · 字形 34_EEC3；識印固定版本字体轮廓（bronze-7.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E6%88%9A/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-7.woff2",
+    "alt": "西周早期 · 啟卣 · 集成5410中的「戚」金文字形",
+    "witnessId": "bronze-34_EEC3"
+  },
+  "jade-qi-display-seal": {
+    "image": "assets/glyphs/batch/jade-qi-display-seal.svg",
+    "period": "小篆",
+    "label": "說文‧戉部",
+    "source": "汉典字形资料 · 說文‧戉部 · 字形 27_621A；識印固定版本字体轮廓（seal-3.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E6%88%9A/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-3.woff2",
+    "alt": "說文‧戉部中的「戚」小篆字形",
+    "witnessId": "seal-27_621A"
+  },
+  "jade-qi-display-clerical": {
+    "image": "assets/glyphs/batch/jade-qi-display-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 禮器碑陰",
+    "source": "汉典字形资料 · 東漢 · 禮器碑陰 · 字形 94_E043；識印固定版本字体轮廓（clerical-10.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E6%88%9A/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-10.woff2",
+    "alt": "東漢 · 禮器碑陰中的「戚」隶书字形",
+    "witnessId": "clerical-94_E043"
+  }
+});
+// END GENERATED CURATED QI01 GLYPHS
