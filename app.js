@@ -96,11 +96,11 @@ function entryCard(entry, match, lazyImage = false) {
 }
 
 function dictionaryCard(record) {
-  const label = record.relatedModern ? `现代字义 · 「${record.sourceHead}」` : record.classical ? `古今字义 · 对应字头「${record.sourceHead}」` : record.bilingual ? `现代释义 · CC-CEDICT「${record.sourceHead}」` : record.learner ? `辞典释义 · 简编本「${record.sourceHead}」` : record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
+  const label = record.wordReference ? `见词义 · 「${record.sourceHead}」` : record.relatedModern ? `现代字义 · 「${record.sourceHead}」` : record.classical ? `古今字义 · 对应字头「${record.sourceHead}」` : record.bilingual ? `现代释义 · CC-CEDICT「${record.sourceHead}」` : record.learner ? `辞典释义 · 简编本「${record.sourceHead}」` : record.reference ? `辞典互见 · 「${record.sourceHead}」` : record.sourceHead === record.head ? '辞典释义' : `辞典释义 · 对应繁体「${record.sourceHead}」`;
   return `<a class="entry-card" href="#/dictionary/${record.id}">
     <div class="card-art" aria-hidden="true"><span class="glyph-character">${escapeHtml(record.head)}</span></div>
     <div class="card-copy"><div class="card-title"><h3>${escapeHtml(record.head)}</h3></div>
-      <p>${escapeHtml(label)} · ${(record.bilingual || record.classical) ? "白话释读与原文" : "阅读辞典原文"}</p></div></a>`;
+      <p>${escapeHtml(label)} · ${record.wordReference ? "白话释读与出处" : (record.bilingual || record.classical) ? "白话释读与原文" : "阅读辞典原文"}</p></div></a>`;
 }
 
 function learnerDictionaryPage(record, rows) {
@@ -162,7 +162,24 @@ function classicalDictionaryPage(record, data) {
     </section></section>`;
 }
 
+function wordReferencePage(record, data) {
+  return `<section class="wrap inner" aria-labelledby="dictionary-heading">
+    <p><a class="text-link" href="${escapeHtml(routeCatalog({q:record.head}))}">回查字结果</a></p>
+    <h1 id="dictionary-heading">${escapeHtml(record.head)}</h1>
+    <p class="inner-desc">见词义 · ${escapeHtml(record.sourceHead)}</p>
+    <section class="archive-definitions" aria-labelledby="dictionary-definition-heading">
+      <h2 id="dictionary-definition-heading">词语释义</h2>
+      <ul class="archive-definition-list word-reference-list">${data.words.map(w=>`<li><h3>${escapeHtml(w.word)} · ${escapeHtml(w.reading)}</h3>
+        <p class="archive-modern-text">${escapeHtml(w.gloss)}</p>
+        <p>${externalLink(w.url,'《重編國語辭典修訂本》 · '+w.traditional)}</p>
+        ${w.historical?`<p>${externalLink(w.historical.url,w.historical.label)} · ${escapeHtml(w.historical.quote||'')}`+'</p>':''}</li>`).join('')}</ul>
+      ${data.regional?.length?`<h2>地域字义</h2><ul class="archive-definition-list word-regional-list">${data.regional.map(r=>`<li><h3>${escapeHtml(r.region)} · ${escapeHtml(r.reading)}</h3><p class="archive-modern-text">${escapeHtml(r.gloss)}</p>${r.sources.map(s=>`<p>${externalLink(s.url,s.label)}${s.quote?' · '+escapeHtml(s.quote):''}</p>`).join('')}</li>`).join('')}</ul>`:''}
+      <p class="inner-desc">${externalLink('archive/dictionary-word/SOURCES.md','来源与整理说明')}</p>
+    </section></section>`;
+}
+
 function dictionaryPage(record, rows) {
+  if (record.wordReference) return wordReferencePage(record, rows);
   if (record.classical) return classicalDictionaryPage(record, rows);
   if (record.bilingual) return bilingualDictionaryPage(record, rows);
   if (record.learner) return learnerDictionaryPage(record, rows);
@@ -494,7 +511,8 @@ function renderCatalog(params) {
     const recordCount = matched.length - heads.length;
     const found = radical.value ? [radicalGroups.get(radical.value)] : [];
     found.push(`${heads.length} 个字头`);
-    if (dictionaryRecord || relatedModern) found.push('1 个辞典释义入口');
+    if (dictionaryRecord?.wordReference) found.push('1 个词义入口');
+    else if (dictionaryRecord || relatedModern) found.push('1 个辞典释义入口');
     if (recordCount) found.push(`${recordCount} 条材料记录`);
     count.textContent = found.join(' · ');
     const representative = radical.value && (
