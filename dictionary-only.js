@@ -16,12 +16,16 @@ window.ZimaiDictionaryOnly = (() => {
     if (bilingual) return { head, sourceHeads: bilingual[0], sourceHead: bilingual[0].join('、'), chunk: bilingual[1], id: idFor(head), bilingual: true };
     const classical = window.ZimaiDictionaryClassicalIndex?.[head];
     if (classical) return { head, sourceHead: classical[0], chunk: classical[1], id: idFor(head), classical: true, relatedModern: classical[2] === 'related-modern' };
+    const words = window.ZimaiDictionaryWordIndex?.[head];
+    if (words) return { head, sourceHead: words[0].join('、'), chunk: words[1], id: idFor(head), wordReference: true };
   }
   function lookup(query, catalog, curated) {
     const head = String(query ?? '').trim();
     if (!catalog) return;
-    const record = recordFor(head);
+    const wordHead = window.ZimaiDictionaryWordQueries?.[head];
+    const record = recordFor(wordHead || head);
     if (!record || record.relatedModern) return;
+    if (wordHead) return record.wordReference ? record : undefined;
     // New real archive or curated head always takes precedence.
     if (catalog.byId.has('u' + idFor(head)) ||
         curated.some(e => e.kind !== 'material' && (e.title === head || e.relations.some(r => r.type === '繁体' && r.label === head)))) return;
@@ -42,15 +46,25 @@ window.ZimaiDictionaryOnly = (() => {
   }
   async function rows(record) {
     const chunk = record.chunk;
-    if (!(record.classical ? /^h[0-9a-f]{2}$/u : record.bilingual ? /^m[0-9a-f]{2}$/u : record.learner ? /^l[0-9a-f]{2}$/u : record.reference ? /^x[0-9a-f]{2}$/u : /^d[0-9a-f]{2}$/u).test(chunk)) throw new Error('Invalid dictionary chunk');
+    if (!(record.wordReference ? /^w[0-9a-f]{2}$/u : record.classical ? /^h[0-9a-f]{2}$/u : record.bilingual ? /^m[0-9a-f]{2}$/u : record.learner ? /^l[0-9a-f]{2}$/u : record.reference ? /^x[0-9a-f]{2}$/u : /^d[0-9a-f]{2}$/u).test(chunk)) throw new Error('Invalid dictionary chunk');
     if (!requests.has(chunk)) requests.set(chunk, new Promise((resolve, reject) => {
       const tag = document.createElement('script');
-      tag.src = (record.classical ? 'archive/dictionary-classical/' : record.bilingual ? 'archive/dictionary-bilingual/' : record.learner ? 'archive/dictionary-learner/' : record.reference ? 'archive/dictionary-xref/' : 'archive/dictionary-only/') + chunk + '.js';
+      tag.src = (record.wordReference ? 'archive/dictionary-word/' : record.classical ? 'archive/dictionary-classical/' : record.bilingual ? 'archive/dictionary-bilingual/' : record.learner ? 'archive/dictionary-learner/' : record.reference ? 'archive/dictionary-xref/' : 'archive/dictionary-only/') + chunk + '.js';
       tag.onload = resolve;
       tag.onerror = () => { requests.delete(chunk); tag.remove(); reject(new Error('Dictionary data load failed')); };
       document.head.append(tag);
     }));
     await requests.get(chunk);
+    if (record.wordReference) {
+      const data = window.ZimaiDictionaryWordRows?.[chunk]?.[record.head];
+      const nonempty = x => typeof x === 'string' && x.trim().length > 0;
+      const url = x => nonempty(x) && /^https:\/\//u.test(x);
+      const goodSource = x => x && nonempty(x.label) && url(x.url) && (x.quote === undefined || nonempty(x.quote));
+      const goodWord = x => x && nonempty(x.word) && x.word.includes(record.head) && nonempty(x.traditional) && nonempty(x.reading) && nonempty(x.gloss) && url(x.url) && (!x.historical || goodSource(x.historical));
+      const goodRegion = x => x && nonempty(x.region) && nonempty(x.reading) && nonempty(x.gloss) && x.sources?.length && x.sources.every(goodSource);
+      if (!data?.words?.length || !data.words.every(goodWord) || (data.regional && !data.regional.every(goodRegion))) { requests.delete(chunk); throw new Error('Missing word reference data'); }
+      return data;
+    }
     if (record.classical) {
       const found = window.ZimaiDictionaryClassicalRows?.[chunk]?.[record.head];
       const nonempty = value => typeof value === 'string' && value.trim().length > 0;
