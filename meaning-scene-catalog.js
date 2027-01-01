@@ -745,7 +745,12 @@ window.AncientMeaningCatalog = (() => {
   ]);
 
   group('meaning-scenes-body.js', [
-    ["jade-play","jade-play-oracle","玩赏、把玩；后来也表示摆弄、做、奏乐等。","双手托持长形玉器并轻轻转动，呈现两手持玉、把玩玉器的构形。","本义示意","form-and-meaning"]
+    ["jade-play","jade-play-oracle","玩赏、把玩；后来也表示摆弄、做、奏乐等。","双手托持长形玉器并轻轻转动，呈现两手持玉、把玩玉器的构形。","本义示意","form-and-meaning"],
+    ["jade-qi-display","jade-qi-display-oracle","古代斧钺类器物，也用作礼仪器物；后来表示亲属、忧伤等。","礼案上一块古代玉礼器随遮布揭开显露，呈现礼仪器物的轮廓。","本义示意","form-and-meaning"],
+    ["field-passage","field-passage-oracle","经过、经历；引申为过去的事、依次、遍及。","行人沿田间小径从两株谷禾之间走过，脚步与禾形对应。","本义示意","form-and-meaning"],
+    ["grain-case","grain-case-oracle","劫掠、侵扰；也指实施劫掠的人。","居民捧空粮篮向官员陈述失粮，官员记录案情，表现寇盗之患。","本义示意","form-and-meaning"],
+    ["river-edge-walk","river-edge-walk-oracle","旁边、边缘；引申为边境、边远地区。","行人沿河岸小径缓步而行，岸与水分界清楚。","本义示意","form-and-meaning"],
+    ["formal-respect","formal-respect-oracle","端庄的仪容、合宜的举止；引申为仁义、道义和正当。","两人相见，举手作揖，俯身致敬，再端身相对。","古义示意","form-and-meaning"]
   ]);
 
   function loadScript(path) {

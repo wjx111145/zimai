@@ -470,6 +470,136 @@
     ctx.restore();
   }
 
+
+  function jadeQiDisplay(ctx,t,scenery=true) {
+    const q=settle(t,2.5), x=300+170*q;
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M74 210 Q300 200 526 210 L548 272 H52 Z','#7e6d50','#b8a17d',2);
+      shape(ctx,'M136 211 H464 L480 256 H120 Z','#a57d60','#e0c199',2);
+      ellipse(ctx,300,246,144,10,'#17251b55');
+    }
+    // A museum-like ceremonial jade exhibit rests on a padded stand.
+    if(scenery)shape(ctx,'M205 222 Q300 205 395 222 L410 250 Q300 266 190 250 Z','#8f5b49','#dfbf98',2);
+    const jade=ctx.createLinearGradient(230,65,359,222);
+    jade.addColorStop(0,'#d3dec1');jade.addColorStop(.5,'#97b39d');jade.addColorStop(1,'#65897a');
+    shape(ctx,'M232 80 Q300 59 368 80 L358 117 Q371 128 355 139 Q367 151 351 164 Q360 175 346 185 L349 209 Q300 226 251 209 L254 185 Q240 175 249 164 Q233 151 245 139 Q229 128 242 117 Z',jade,'#dbe0bd',3);
+    ellipse(ctx,300,141,25,23,'#8d715e');ellipse(ctx,300,140,19,17,'#655b4f');
+    shape(ctx,'M260 92 Q276 142 258 200 M316 83 Q337 113 329 137 M327 164 Q325 189 336 207',null,'#e5eed077',2);
+    shape(ctx,'M267 86 Q298 81 334 85 M270 196 Q300 203 330 197',null,'#d7e4c4a0',1.5);
+    // A hand slides a folded display cloth away, revealing the inert piece.
+    if(scenery) {
+    shape(ctx,`M${x-94} 85 Q${x-42} 67 ${x+13} 95 L${x+66} 204 Q${x+4} 227 ${x-65} 207 Z`,'#b6a07e','#e1cd9c',2);
+    shape(ctx,`M${x-80} 94 Q${x-41} 128 ${x-54} 203 M${x-44} 89 Q${x-9} 120 ${x+3} 211 M${x-7} 96 Q${x+18} 131 ${x+43} 207`,null,'#8e775b',1.8);
+    shape(ctx,`M${x+16} 92 Q${x+47} 69 ${x+76} 75 L${x+83} 101 Q${x+49} 111 ${x+24} 111 Q${x+6} 114 ${x+6} 104 Z`,skin,'#856c53',2);
+    shape(ctx,`M${x+74} 73 Q${x+99} 67 ${x+118} 59 L${x+132} 98 Q${x+100} 112 ${x+79} 102 Z`,'#a9b69d',ink,2);
+    shape(ctx,`M${x+18} 96 L${x+32} 90 M${x+22} 104 L${x+38} 100`,null,'#89674f',1.5);
+    }
+  }
+
+
+  function fieldPassage(ctx,t,scenery=true) {
+    if(scenery) {
+      backdrop(ctx,true);
+      shape(ctx,'M70 248 Q290 226 530 248 L556 273 H44 Z','#746c48','#b7a074',2);
+      shape(ctx,'M230 244 Q282 232 336 241 L364 268 H203 Z','#b09b73','#d4c19a',1.3);
+      for(const x of [70,125,475,530])grainPlantPm(ctx,x,250,.55,5*Math.sin(t*1.6+x),'#8c8752');
+    }
+    grainPlantPm(ctx,171,249,.87,5*Math.sin(t*2),'#ba9457');
+    grainPlantPm(ctx,436,249,.88,5*Math.sin(t*2+1),'#c5a068');
+    // The original articulated walk, facing left in the space between two plants.
+    ctx.save();ctx.translate(-7,28);ctx.scale(.94,.9);person(ctx,t,false);ctx.restore();
+  }
+
+
+  function grainCase(ctx,t,scenery=true) {
+    const q=settle(t,2.45);
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M64 101 L300 35 L536 101 M92 95 V252 M508 95 V252 M70 251 H532',null,'#ad9875',7);
+      shape(ctx,'M91 103 H508 M98 246 H502',null,'#806e52',2);
+      ellipse(ctx,300,254,203,9,'#111e1766');
+    }
+    // The resident presents an empty woven grain basket; the official records the complaint.
+    ctx.save();ctx.translate(170,159);walkingLeg(ctx,.08,0,'#a99270');ctx.save();ctx.translate(-11,0);walkingLeg(ctx,-.1,0,'#bba688');ctx.restore();
+    shape(ctx,'M-23 -65 Q-1 -73 18 -58 L29 13 L-29 13 Z','#c7b28c',ink,2);
+    shape(ctx,'M-23 -16 L26 -15 L26 -8 L-24 -8 Z','#987553',ink,1.1);
+    profileHead(ctx,-2,-91,.94);
+    shape(ctx,'M8 -103 Q13 -106 19 -102 M9 -79 Q14 -83 20 -81',null,'#5f4535',1.8);
+    ctx.restore();
+    ctx.save();ctx.translate(434,159);ctx.scale(-1,1);walkingLeg(ctx,.08,0,'#9f987b');ctx.save();ctx.translate(-10,0);walkingLeg(ctx,-.1,0,'#b7b196');ctx.restore();
+    shape(ctx,'M-25 -65 Q0 -73 22 -58 L30 14 L-30 13 Z','#a9b49b',ink,2);
+    shape(ctx,'M-25 -15 L26 -15 L26 -8 L-25 -8 Z','#7a886c',ink,1.2);
+    profileHead(ctx,0,-92,.94,true);ctx.restore();
+    const bx=234+24*q,by=149-10*q;
+    shape(ctx,`M180 104 Q207 116 ${bx-24} ${by+4} M168 126 Q199 151 ${bx+24} ${by+12}`,null,'#a68d6b',20);
+    shape(ctx,`M180 104 Q207 116 ${bx-24} ${by+4} M168 126 Q199 151 ${bx+24} ${by+12}`,null,'#c7b28c',15);
+    ellipse(ctx,bx-24,by+4,8,7,skin);ellipse(ctx,bx+23,by+12,8,7,skin);
+    shape(ctx,`M${bx-40} ${by} L${bx-30} ${by+46} Q${bx} ${by+55} ${bx+30} ${by+46} L${bx+40} ${by} Z`,'#ad8757','#dec392',2.4);
+    ellipse(ctx,bx,by,40,13,'#e1c99a','#e1c99a');ellipse(ctx,bx,by,34,9,'#514b38'); 
+    for(let i=0;i<3;i++)ellipse(ctx,bx-9+i*8,by+3+(i%2),3.6,1.6,'#d7b56d');
+    for(let n=-28;n<=28;n+=8)shape(ctx,`M${bx+n} ${by+12} L${bx+n*.76} ${by+43}`,null,'#765b3f',1.2);
+    for(let n=16;n<45;n+=8)shape(ctx,`M${bx-29} ${by+n} Q${bx} ${by+n+6} ${bx+29} ${by+n}`,null,'#d8b47b',1.1);
+    shape(ctx,'M374 169 L465 169 L484 189 H355 Z','#a8825d','#d6b891',2);
+    shape(ctx,'M365 189 L376 189 L374 248 H363 Z M463 189 H474 L477 248 H465 Z','#9d7955',ink,1.7);
+    shape(ctx,'M380 169 L440 169 L451 183 H375 Z','#d4bf94','#8a7152',1.3);
+    for(let i=0;i<7;i++)shape(ctx,`M${384+i*9} 170 l-4 12`,null,'#9a8060',1);
+    const penX=415-22*q,penY=172+2*Math.sin(t*8);
+    shape(ctx,`M415 105 Q391 124 ${penX} ${penY-15}`,null,'#a9b49b',17);
+    ellipse(ctx,penX,penY-15,8,9,skin);shape(ctx,`M${penX+7} ${penY-35} L${penX-3} ${penY+2}`,null,'#5d4733',3.2);
+    for(let i=0;i<Math.floor(5*q);i++)shape(ctx,`M${393+i*7} 175 v5`,null,'#3c3a2b',1.1);
+  }
+
+  function riverEdgeWalk(ctx,t,scenery=true) {
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M16 85 Q142 65 250 89 T584 74 L584 188 Q434 161 308 184 Q166 212 16 180 Z','#527e7c','#9cbbb0',2);
+      for(let i=0;i<12;i++){let x=24+i*48,y=104+(i%3)*19;shape(ctx,`M${x+8*Math.sin(t*1.5+i)} ${y} q17 -8 33 0`,null,'#a6c6b8',1.8);}
+      shape(ctx,'M16 181 Q166 212 308 184 Q434 161 584 188 L584 271 H16 Z','#9a8c62','#c9b17e',2);
+      shape(ctx,'M16 185 Q165 216 310 188 Q434 165 584 192',null,'#ecd2a0',3.7);
+      for(const [x,y] of [[60,208],[126,216],[467,193],[530,202]]){ellipse(ctx,x,y,17,5,'#596d5b');shape(ctx,`M${x} ${y} q-10 -20 -14 -26 M${x} ${y} q2 -22 11 -25 M${x} ${y} q14 -15 23 -22`,null,'#aab380',2);}
+    }
+    // A short length of bank remains the subject when the scene aggregates into the glyph.
+    if(!scenery){shape(ctx,'M82 183 Q170 210 306 185 Q406 168 520 187 L520 235 Q410 216 306 234 Q166 260 82 230 Z','#7aab9e','#d0c29e',2);shape(ctx,'M82 230 Q166 260 306 234 Q410 216 520 235',null,'#d1b57d',4);}
+    ctx.save();ctx.translate(42,24);ctx.scale(.84,.96);person(ctx,t,false);ctx.restore();
+  }
+
+  function formalRespect(ctx,t,scenery=true) {
+    const q=settle(t,1.25),r=settle(Math.max(0,t-.55),1.28);
+    const rising=settle(Math.max(0,t-1.82),1.1);
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M62 89 L300 37 L538 89 M89 88 V253 M511 88 V253 M67 251 H533',null,'#ac9875',6);
+      shape(ctx,'M90 90 H510 M92 245 H508',null,'#806e52',2);
+      ellipse(ctx,300,253,185,8,'#111e1761');
+      shape(ctx,'M100 237 H500',null,'#8e7c5e',1.3);
+    }
+    function greeter(x,mirror,progress,robe,hem,elder) {
+      ctx.save();ctx.translate(x,227);ctx.scale(mirror,1);
+      // Robes trail downward while the torso bows from the waist.
+      ellipse(ctx,-11,16,41,5,'#171f17');
+      shape(ctx,'M-24 -75 Q-35 -34 -39 8 L30 8 Q25 -23 16 -75 Z',robe,ink,2);
+      shape(ctx,'M-39 3 H30 V9 H-39 Z',hem,ink,1.3);
+      shape(ctx,'M-27 7 L-29 14 L-6 14 L-3 8 M12 8 L11 14 L34 14 L29 7',hem,ink,1.7);
+      shape(ctx,'M-15 -64 L-18 -3 M6 -57 L18 -4',null,'#d5c4a0',1.2);
+      ctx.translate(-7,-75);ctx.rotate(.42*progress);
+      shape(ctx,'M-25 -55 Q-5 -68 18 -60 Q31 -45 30 -7 L22 8 Q0 13 -28 2 Z',robe,ink,2);
+      shape(ctx,'M-27 -6 Q0 0 26 -7 L27 2 Q0 8 -27 3 Z',hem,ink,1.5);
+      shape(ctx,'M-21 -55 L6 -30 L18 -56 M6 -30 L17 -13',null,'#d8c6a0',2.1);
+      profileHead(ctx,-3,-88,.93,elder);
+      shape(ctx,'M-22 -102 Q-28 -112 -12 -116 Q-1 -121 3 -111 L-7 -108 Z',hem,ink,1.5);
+      const hx=37+13*progress,hy=-25-29*progress;
+      shape(ctx,`M-11 -47 Q4 -15 ${hx-6} ${hy+7} L${hx-7} ${hy-10} Q13 -42 10 -52 Z`,robe,ink,1.8);
+      shape(ctx,`M11 -48 Q26 -43 ${hx+5} ${hy-4} L${hx+5} ${hy+10} Q20 -13 2 -29 Z`,hem,ink,1.6);
+      ellipse(ctx,hx+5,hy-3,9,7,skin,ink,1.5);
+      ellipse(ctx,hx+1,hy+2,7,6,skin,ink,1.2);
+      shape(ctx,`M${hx-4} ${hy+2} q7 -5 12 0`,null,'#69513e',1.1);
+      ctx.restore();
+    }
+    greeter(211,1,q*(1-.7*rising),'#c5ab82','#82664d',false);
+    greeter(389,-1,r*(1-.7*rising),'#9aa999','#667d71',true);
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6165,6 +6295,11 @@
     "child-study": scene(childStudy),
     "leather-stretch": scene(leatherStretch),
     "jade-play": scene(jadePlay),
+    "jade-qi-display": scene(jadeQiDisplay),
+    "field-passage": scene(fieldPassage),
+    "grain-case": scene(grainCase),
+    "river-edge-walk": scene(riverEdgeWalk),
+    "formal-respect": scene(formalRespect),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),
