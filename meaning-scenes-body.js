@@ -564,6 +564,42 @@
     ctx.save();ctx.translate(42,24);ctx.scale(.84,.96);person(ctx,t,false);ctx.restore();
   }
 
+  function formalRespect(ctx,t,scenery=true) {
+    const q=settle(t,1.25),r=settle(Math.max(0,t-.55),1.28);
+    const rising=settle(Math.max(0,t-1.82),1.1);
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M62 89 L300 37 L538 89 M89 88 V253 M511 88 V253 M67 251 H533',null,'#ac9875',6);
+      shape(ctx,'M90 90 H510 M92 245 H508',null,'#806e52',2);
+      ellipse(ctx,300,253,185,8,'#111e1761');
+      shape(ctx,'M100 237 H500',null,'#8e7c5e',1.3);
+    }
+    function greeter(x,mirror,progress,robe,hem,elder) {
+      ctx.save();ctx.translate(x,227);ctx.scale(mirror,1);
+      // Robes trail downward while the torso bows from the waist.
+      ellipse(ctx,-11,16,41,5,'#171f17');
+      shape(ctx,'M-24 -75 Q-35 -34 -39 8 L30 8 Q25 -23 16 -75 Z',robe,ink,2);
+      shape(ctx,'M-39 3 H30 V9 H-39 Z',hem,ink,1.3);
+      shape(ctx,'M-27 7 L-29 14 L-6 14 L-3 8 M12 8 L11 14 L34 14 L29 7',hem,ink,1.7);
+      shape(ctx,'M-15 -64 L-18 -3 M6 -57 L18 -4',null,'#d5c4a0',1.2);
+      ctx.translate(-7,-75);ctx.rotate(.42*progress);
+      shape(ctx,'M-25 -55 Q-5 -68 18 -60 Q31 -45 30 -7 L22 8 Q0 13 -28 2 Z',robe,ink,2);
+      shape(ctx,'M-27 -6 Q0 0 26 -7 L27 2 Q0 8 -27 3 Z',hem,ink,1.5);
+      shape(ctx,'M-21 -55 L6 -30 L18 -56 M6 -30 L17 -13',null,'#d8c6a0',2.1);
+      profileHead(ctx,-3,-88,.93,elder);
+      shape(ctx,'M-22 -102 Q-28 -112 -12 -116 Q-1 -121 3 -111 L-7 -108 Z',hem,ink,1.5);
+      const hx=37+13*progress,hy=-25-29*progress;
+      shape(ctx,`M-11 -47 Q4 -15 ${hx-6} ${hy+7} L${hx-7} ${hy-10} Q13 -42 10 -52 Z`,robe,ink,1.8);
+      shape(ctx,`M11 -48 Q26 -43 ${hx+5} ${hy-4} L${hx+5} ${hy+10} Q20 -13 2 -29 Z`,hem,ink,1.6);
+      ellipse(ctx,hx+5,hy-3,9,7,skin,ink,1.5);
+      ellipse(ctx,hx+1,hy+2,7,6,skin,ink,1.2);
+      shape(ctx,`M${hx-4} ${hy+2} q7 -5 12 0`,null,'#69513e',1.1);
+      ctx.restore();
+    }
+    greeter(211,1,q*(1-.7*rising),'#c5ab82','#82664d',false);
+    greeter(389,-1,r*(1-.7*rising),'#9aa999','#667d71',true);
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6263,6 +6299,7 @@
     "field-passage": scene(fieldPassage),
     "grain-case": scene(grainCase),
     "river-edge-walk": scene(riverEdgeWalk),
+    "formal-respect": scene(formalRespect),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),

@@ -8,7 +8,7 @@ const w=context.window;
 if(fs.existsSync(path.join(root,'archive/common-search-aliases.js')))load('archive/common-search-aliases.js');
 (async()=>{
  const published=[...(w.ZimaiCommonSearchAliases??[])];
- const reviewedSelf = '义风办劝双厉电仪尔头动权过压迁乔伤壮刘戏欢寿报两时旷乱应庐穷补际环势图侠庙郑浅实参挟荣点尝虾蚁响毡选独峦弯娄窃袄逊娇热晒罢称笔恋斋递涛剧难职萝逻矫躯衅盖断惧祷弹随隐琼趋惩蛮属屡摊楼碍辞粮数滨滩誉稳箩篓';
+ const reviewedSelf = '风办劝双厉电仪尔头动权过压迁乔伤壮刘戏欢寿报两时旷乱应庐穷补际环势图侠庙郑浅实参挟荣点尝虾蚁响毡选独峦弯娄窃袄逊娇热晒罢称笔恋斋递涛剧难职萝逻矫躯衅盖断惧祷弹随隐琼趋惩蛮属屡摊楼碍辞粮数滨滩誉稳箩篓';
  const bySimplified = new Map(published);
  for (const h of reviewedSelf) assert.ok(bySimplified.has(h), 'reviewed self-listed standardized counterpart: '+h);
  for (const h of '仅扑优庄灯块声芦还园体佣犹怀构怜适胆蚕烛腊霉') assert.ok(!bySimplified.has(h), 'distinct ancient or unresolved self-listed head: '+h);
@@ -19,7 +19,7 @@ if(fs.existsSync(path.join(root,'archive/common-search-aliases.js')))load('archi
  const radicals={...compiled.radicalMap,...w.ANCIENT_RADICALS};
  const search=w.AncientCatalogSearch.create(compiled.searchable,w.ANCIENT_GLYPHS,radicals);
  for(const [q,id] of [['来','coming'],['麦','wheat'],['龟','turtle'],['龙','dragon'],['凤','phoenix'],['鸡','chicken'],['见','seeing'],['鸣','chirping'],['献','present-offering'],['对','reply'],['岁','yearcycle'],['远','distant'],['梦','dream'],['宾','welcome-guest'],['宝','stored-treasure'],['乐','music-strings'],['亚','cross-chamber'],['孙','grandchildLine'],['视','inspectPottery'],['礼','jade-rites'],['会','lid-union'],['劳','sewByLamplight'],['归','brideArrival'],['渊','deep-pool']]) assert.equal(search.query({q})[0]?.entry.id,id);
- for (const [q,t,id] of [["单","單","single-clan"],["区","區","canonical-hidden-vessels"],["长","長","variant-longhair"],["帅","帥","lead-by-hand"],["执","執","variant-officialholding"],["页","頁","sealextra-pagehead"],["阶","階","stone-stairs"],["责","責","variant-levy"],["丧","喪","variant-mourning"],["画","畫","variant-drawpattern"],["罗","羅","open-birdnet"],["艰","艱","variant-difficulty"],["绅","紳","variant-girdle"],["昼","晝","variant-daylight"],["聋","聾","exact-hearing"],["联","聯","variant-ear-cord"],["边","邊","river-edge-walk"]]) { assert.equal(bySimplified.has(q),false);assert.equal(search.query({q})[0]?.entry.id,id);assert.equal(search.query({q:t})[0]?.entry.id,id); }
+ for (const [q,t,id] of [["单","單","single-clan"],["区","區","canonical-hidden-vessels"],["长","長","variant-longhair"],["帅","帥","lead-by-hand"],["执","執","variant-officialholding"],["页","頁","sealextra-pagehead"],["阶","階","stone-stairs"],["责","責","variant-levy"],["丧","喪","variant-mourning"],["画","畫","variant-drawpattern"],["罗","羅","open-birdnet"],["艰","艱","variant-difficulty"],["绅","紳","variant-girdle"],["昼","晝","variant-daylight"],["聋","聾","exact-hearing"],["联","聯","variant-ear-cord"],["边","邊","river-edge-walk"],["义","義","formal-respect"]]) { assert.equal(bySimplified.has(q),false);assert.equal(search.query({q})[0]?.entry.id,id);assert.equal(search.query({q:t})[0]?.entry.id,id); }
  assert.equal(search.query({q:'并'})[0]?.entry.id,'u5e76','exact historical 并 remains first');
  assert.ok(search.query({q:'并'}).some(h=>h.entry.id==='two-standing'&&h.match.note?.includes('现代简化字')),'modern 并 can reach distinct 並 course');
  const before=w.AncientCatalogSearch.create(compiled.searchable.map(e=>({...e,lookupAliases:[]})),w.ANCIENT_GLYPHS,radicals);

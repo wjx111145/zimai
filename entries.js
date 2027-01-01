@@ -121065,3 +121065,233 @@ window.ANCIENT_ENTRIES.push({
   ]
 });
 
+window.ANCIENT_ENTRIES.push({
+  "id": "formal-respect",
+  "title": "義",
+  "pinyin": "yì",
+  "shortGloss": "端庄的仪容、合宜的举止；引申为仁义、道义和正当。",
+  "summary": "甲金文从羊、我，羊常与美善相联系，一说我兼表声与威仪。《说文》释为“己之威儀也”。后来表示合宜的行为和道义。现代简体作义。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "端庄的仪容、合宜的举止；引申为仁义、道义和正当。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "马王堆帛书《老子》甲本以“絕仁棄義”反思刻意标举的仁义规范，主张回归质朴。",
+      "frame": 4,
+      "highlight": "絕仁棄義",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "義",
+    "义",
+    "yì"
+  ],
+  "parts": [
+    "羊",
+    "我"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "formal-respect-oracle",
+    "formal-respect-bronze",
+    "formal-respect-seal",
+    "formal-respect-clerical"
+  ],
+  "materialIds": [
+    "甲3445 · 合17620",
+    "西周 · 義伯簋 · 集成3619",
+    "說文‧我部",
+    "西漢 · 老子甲125"
+  ],
+  "frames": [
+    {
+      "id": "glyph-formal-respect-oracle",
+      "title": "甲骨文里的「義」",
+      "phase": "构形",
+      "description": "合17620的甲骨字例上端呈角状，下方竖画与侧向笔画相连。IRG 古汉字提案收录原拓和摹本，将此字归为義。",
+      "visual": "character",
+      "glyph": "formal-respect-oracle",
+      "evidence": "甲3445 · 合17620",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "formal-respect-oracle",
+        "ratio": 0.7206716940060639,
+        "boxes": [
+          {
+            "label": "角状上部",
+            "x": 5,
+            "y": 1,
+            "w": 88,
+            "h": 27
+          },
+          {
+            "label": "竖画与侧画",
+            "x": 4,
+            "y": 26,
+            "w": 92,
+            "h": 72
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-formal-respect-bronze",
+      "title": "金文里的「義」",
+      "phase": "字形",
+      "description": "西周义伯簋铭有“義伯作”，義是氏名。金文上部羊形、下部我形更易辨识。",
+      "visual": "character",
+      "glyph": "formal-respect-bronze",
+      "evidence": "西周 · 義伯簋 · 集成3619",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "bronze-reading"
+      ],
+      "compareWith": "formal-respect-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-formal-respect-seal",
+      "title": "小篆里的「義」",
+      "phase": "字形",
+      "description": "《说文·我部》：“義，己之威儀也。从我、羊。” 小篆上羊下我，结构更加整齐。",
+      "visual": "character",
+      "glyph": "formal-respect-seal",
+      "evidence": "說文‧我部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "formal-respect-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-formal-respect-clerical",
+      "title": "隶书里的「義」",
+      "phase": "字形",
+      "description": "西汉马王堆帛书《老子》甲本第125行的義，线条趋于平直舒展。",
+      "visual": "character",
+      "glyph": "formal-respect-clerical",
+      "evidence": "西漢 · 老子甲125",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "clerical-reading"
+      ],
+      "compareWith": "formal-respect-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「義」",
+      "phase": "字义",
+      "description": "马王堆帛书《老子》甲本以“絕仁棄義”反思刻意标举的仁义规范，主张回归质朴。",
+      "display": "絕仁棄義",
+      "visual": "text",
+      "highlightChar": "義",
+      "evidence": "马王堆帛书 · 老子甲125",
+      "citations": [
+        {
+          "label": "马王堆帛书 · 老子甲125",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "絕仁棄義",
+      "citation": "马王堆帛书 · 老子甲125",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "絕仁棄義"
+    }
+  ],
+  "relations": [
+    {
+      "type": "简体",
+      "label": "义",
+      "sourceId": "form-and-meaning",
+      "note": "现代简体写作义。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 義",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BE%A9",
+      "note": "羊、我构形的两种解释；威仪、美善、仁义。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "IRG 古汉字提案 N1558 · 第98页 T04625",
+      "url": "https://www.unicode.org/irg/docs/n1558-OldHanziConsolidatedSubmission.pdf#page=98",
+      "note": "A-17620 辞例的原拓和摹本，释为義。"
+    },
+    {
+      "id": "bronze-reading",
+      "label": "国立政治大学中国文学系硕士论文 · 第41页",
+      "url": "https://nccur.lib.nccu.edu.tw/retrieve/79336/013101.pdf#page=41",
+      "note": "义伯簋（集成3619）铭文“義伯作”，以義为氏。"
+    },
+    {
+      "id": "clerical-reading",
+      "label": "中研院史语所文物图象研究室 · 马王堆老子甲本释文",
+      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/309",
+      "note": "老子甲本第125行“絕仁棄義”，下接第126行。"
+    },
+    {
+      "id": "witness-0",
+      "label": "甲3445 · 合17620",
+      "url": "https://www.zdic.net/hans/%E7%BE%A9/jiaguwen",
+      "note": "汉典字形资料 · oracle-43_EFD5；識印固定版本字体轮廓（oracle-26.woff2，slot 1）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周 · 義伯簋 · 集成3619",
+      "url": "https://www.zdic.net/hans/%E7%BE%A9/jinwen",
+      "note": "汉典字形资料 · bronze-33_F45D；識印固定版本字体轮廓（bronze-31.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧我部",
+      "url": "https://www.zdic.net/hans/%E7%BE%A9/xiaozhuan",
+      "note": "汉典字形资料 · seal-27_7FA9；識印固定版本字体轮廓（seal-27.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 老子甲125",
+      "url": "https://www.zdic.net/hans/%E7%BE%A9/lishu",
+      "note": "汉典字形资料 · clerical-94_E054；識印固定版本字体轮廓（clerical-43.woff2，slot 1）"
+    },
+    {
+      "id": "ancient-example",
+      "label": "马王堆帛书 · 老子甲125",
+      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/309",
+      "note": "老子甲本第125行“絕仁棄義”，下接“民复孝慈”。"
+    }
+  ]
+});

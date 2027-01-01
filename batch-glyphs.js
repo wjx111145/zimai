@@ -26955,3 +26955,52 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END GENERATED CURATED BIAN01 GLYPHS
+
+// BEGIN GENERATED CURATED YI01 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "formal-respect-oracle": {
+    "image": "assets/glyphs/batch/formal-respect-oracle.svg",
+    "period": "甲骨文",
+    "label": "甲3445 · 合17620",
+    "source": "汉典字形资料 · 甲3445 · 合17620 · 字形 43_EFD5；識印固定版本字体轮廓（oracle-26.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%BE%A9/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-26.woff2",
+    "alt": "甲3445 · 合17620中的「義」甲骨文字形",
+    "witnessId": "oracle-43_EFD5"
+  },
+  "formal-respect-bronze": {
+    "image": "assets/glyphs/batch/formal-respect-bronze.svg",
+    "period": "金文",
+    "label": "西周 · 義伯簋 · 集成3619",
+    "source": "汉典字形资料 · 西周 · 義伯簋 · 集成3619 · 字形 33_F45D；識印固定版本字体轮廓（bronze-31.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%BE%A9/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-31.woff2",
+    "alt": "西周 · 義伯簋 · 集成3619中的「義」金文字形",
+    "witnessId": "bronze-33_F45D"
+  },
+  "formal-respect-seal": {
+    "image": "assets/glyphs/batch/formal-respect-seal.svg",
+    "period": "小篆",
+    "label": "說文‧我部",
+    "source": "汉典字形资料 · 說文‧我部 · 字形 27_7FA9；識印固定版本字体轮廓（seal-27.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E7%BE%A9/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-27.woff2",
+    "alt": "說文‧我部中的「義」小篆字形",
+    "witnessId": "seal-27_7FA9"
+  },
+  "formal-respect-clerical": {
+    "image": "assets/glyphs/batch/formal-respect-clerical.svg",
+    "period": "隶书",
+    "label": "西漢 · 老子甲125",
+    "source": "汉典字形资料 · 西漢 · 老子甲125 · 字形 94_E054；識印固定版本字体轮廓（clerical-43.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E7%BE%A9/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-43.woff2",
+    "alt": "西漢 · 老子甲125中的「義」隶书字形",
+    "witnessId": "clerical-94_E054"
+  }
+});
+// END GENERATED CURATED YI01 GLYPHS
