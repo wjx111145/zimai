@@ -1,0 +1,56 @@
+{
+  "records": {
+    "river-edge-walk-oracle": {
+      "character": "邊",
+      "period": 0,
+      "witnessId": "oracle-41_F560",
+      "archiveLabel": "後2.22.16 無名組 · 合28058",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%82%8A/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/river-edge-walk-oracle.svg",
+      "sha256": "6c53bdf1fde346007b619a44903b98224463ceb9cfb151ca647119cc0a66d791",
+      "font": "archive/typography/oracle-28.woff2",
+      "slot": 0,
+      "fontSha256": "d80375daad10c0df58fee5b6226048a50be5757142cd1948b315311301726593"
+    },
+    "river-edge-walk-bronze": {
+      "character": "邊",
+      "period": 1,
+      "witnessId": "bronze-31_E8EB",
+      "archiveLabel": "西周晚期 · 散氏盤 · 集成10176",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%82%8A/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/river-edge-walk-bronze.svg",
+      "sha256": "9193686167aa655a6383cf9fff5b4cbbc1c1a6e34e997b2e6180b700760fe8a2",
+      "font": "archive/typography/bronze-35.woff2",
+      "slot": 1,
+      "fontSha256": "987475f976baf3d414215eb45a4aaa5a1c7d4023d2e23686ef5c8918026e6c98"
+    },
+    "river-edge-walk-seal": {
+      "character": "邊",
+      "period": 2,
+      "witnessId": "seal-27_908A",
+      "archiveLabel": "說文‧辵部",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%82%8A/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/river-edge-walk-seal.svg",
+      "sha256": "113ea40a1d8d84cc66963b5562e938721686eb909cd918b275d6e70f4e95a485",
+      "font": "archive/typography/seal-32.woff2",
+      "slot": 0,
+      "fontSha256": "b4ff8328e47760020b20355a8d60d5761c77aa36c92e64ba4f425f515f830adc"
+    },
+    "river-edge-walk-clerical": {
+      "character": "邊",
+      "period": 3,
+      "witnessId": "clerical-91_EA56",
+      "archiveLabel": "西漢 · 縱橫家書116",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%82%8A/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/river-edge-walk-clerical.svg",
+      "sha256": "e6d1446f03524e8fb7919d9e99bf067c8f8aecae6635c2e9455274b27cd04937",
+      "font": "archive/typography/clerical-49.woff2",
+      "slot": 0,
+      "fontSha256": "1fc737b29d6477a8656865488012c93a2d4bec4791531c2bb6b7b0f0cb538115"
+    }
+  }
+}

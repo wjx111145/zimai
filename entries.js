@@ -120608,3 +120608,460 @@ window.ANCIENT_ENTRIES.push({
     }
   ]
 });
+
+window.ANCIENT_ENTRIES.push({
+  "id": "grain-case",
+  "title": "寇",
+  "pinyin": "kòu",
+  "shortGloss": "劫掠、侵扰；也指实施劫掠的人。",
+  "summary": "早期字形有宀、元和攴一类构形，金文明确用于劫掠，甲骨合590用作人名。古代司寇为掌管刑狱等事务的官名。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "劫掠、侵扰；也指实施劫掠的人。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "合590的寇是人名子寇，卜问他是否没有忧患。",
+      "frame": 4,
+      "highlight": "寇亡忧",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "寇",
+    "kòu"
+  ],
+  "parts": [
+    "宀",
+    "元",
+    "攴"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "grain-case-oracle",
+    "grain-case-bronze",
+    "grain-case-seal",
+    "grain-case-clerical"
+  ],
+  "materialIds": [
+    "乙4046 賓組 · 合590",
+    "西周中期 · 曶鼎 · 集成2838",
+    "說文‧攴部",
+    "西漢 · 春秋事語12"
+  ],
+  "frames": [
+    {
+      "id": "glyph-grain-case-oracle",
+      "title": "甲骨文里的「寇」",
+      "phase": "构形",
+      "description": "合590字形有屋形及屋下构件。周博据卜辞考证，此处寇用作人名。",
+      "visual": "character",
+      "glyph": "grain-case-oracle",
+      "evidence": "乙4046 賓組 · 合590",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "grain-case-oracle",
+        "ratio": 0.49217758985200843,
+        "boxes": [
+          {
+            "label": "屋形",
+            "x": 2,
+            "y": 2,
+            "w": 96,
+            "h": 48
+          },
+          {
+            "label": "屋下构件",
+            "x": 18,
+            "y": 34,
+            "w": 78,
+            "h": 62
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-grain-case-bronze",
+      "title": "金文里的「寇」",
+      "phase": "字形",
+      "description": "西周曶鼎铭文记粮食被劫掠之事，寇为动词。从宀、元、攴等构件。",
+      "visual": "character",
+      "glyph": "grain-case-bronze",
+      "evidence": "西周中期 · 曶鼎 · 集成2838",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "bronze-reading"
+      ],
+      "compareWith": "grain-case-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-grain-case-seal",
+      "title": "小篆里的「寇」",
+      "phase": "字形",
+      "description": "《说文》攴部：“寇，暴也。从攴从完。”小篆将屋下构件写得整齐。",
+      "visual": "character",
+      "glyph": "grain-case-seal",
+      "evidence": "說文‧攴部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "grain-case-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-grain-case-clerical",
+      "title": "隶书里的「寇」",
+      "phase": "字形",
+      "description": "西汉马王堆帛书《春秋事语》第12行有寇字，所在文段有缺字，笔画趋于平直。",
+      "visual": "character",
+      "glyph": "grain-case-clerical",
+      "evidence": "西漢 · 春秋事語12",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "clerical-reading"
+      ],
+      "compareWith": "grain-case-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「寇」",
+      "phase": "字义",
+      "description": "合590的寇是人名子寇，卜问他是否没有忧患。",
+      "display": "寇亡忧",
+      "visual": "text",
+      "highlightChar": "寇",
+      "evidence": "《甲骨文合集》590正（周博释文）",
+      "citations": [
+        {
+          "label": "《甲骨文合集》590正（周博释文）",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "寇亡忧",
+      "citation": "《甲骨文合集》590正（周博释文）",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "寇亡忧"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 寇",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AF%87",
+      "note": "金文用作劫掠及官名；《说文》释暴。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "周博《卜辞所见商代寇贼的犯罪与惩罚》 · 第127页",
+      "url": "https://wkxb.scu.edu.cn/rc-pub/front/front-article/download/58936391/lowqualitypdf/%E5%8D%9C%E8%BE%9E%E6%89%80%E8%A7%81%E5%95%86%E4%BB%A3%E5%AF%87%E8%B4%BC%E7%9A%84%E7%8A%AF%E7%BD%AA%E4%B8%8E%E6%83%A9%E7%BD%9A.pdf#page=4",
+      "note": "合590正：“寇亡忧”，寇指子寇。"
+    },
+    {
+      "id": "bronze-reading",
+      "label": "香港中文大学《汉语多功能字库》 · 曶鼎铭文",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AF%87",
+      "note": "曶鼎集成2838，寇在此作劫掠解。"
+    },
+    {
+      "id": "clerical-reading",
+      "label": "中研院史语所文物图象研究室 · 春秋事语释文第4页",
+      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/308",
+      "note": "燕大夫章第12行有寇字。"
+    },
+    {
+      "id": "witness-0",
+      "label": "乙4046 賓組 · 合590",
+      "url": "https://www.zdic.net/hans/%E5%AF%87/jiaguwen",
+      "note": "小学堂字形资料 · oracle-45_EAFD；識印固定版本字体轮廓（oracle-4.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周中期 · 曶鼎 · 集成2838",
+      "url": "https://www.zdic.net/hans/%E5%AF%87/jinwen",
+      "note": "小学堂字形资料 · bronze-31_F259；識印固定版本字体轮廓（bronze-5.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧攴部",
+      "url": "https://www.zdic.net/hans/%E5%AF%87/xiaozhuan",
+      "note": "小学堂字形资料 · seal-27_5BC7；識印固定版本字体轮廓（seal-2.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 春秋事語12",
+      "url": "https://www.zdic.net/hans/%E5%AF%87/lishu",
+      "note": "小学堂字形资料 · clerical-91_F2E4；識印固定版本字体轮廓（clerical-7.woff2，slot 0）"
+    },
+    {
+      "id": "ancient-example",
+      "label": "《甲骨文合集》590正（周博释文）",
+      "url": "https://wkxb.scu.edu.cn/rc-pub/front/front-article/download/58936391/lowqualitypdf/%E5%8D%9C%E8%BE%9E%E6%89%80%E8%A7%81%E5%95%86%E4%BB%A3%E5%AF%87%E8%B4%BC%E7%9A%84%E7%8A%AF%E7%BD%AA%E4%B8%8E%E6%83%A9%E7%BD%9A.pdf#page=4",
+      "note": "合590的寇是人名子寇，卜问他是否没有忧患。"
+    }
+  ]
+});
+
+window.ANCIENT_ENTRIES.push({
+  "id": "river-edge-walk",
+  "title": "邊",
+  "pinyin": "biān",
+  "shortGloss": "旁边、边缘；引申为边境、边远地区。",
+  "summary": "金文由辵、自、丙、方等部件组成，本义为旁边。《说文》以行于垂崖解释小篆𨘢。现代简体写作边。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "旁边、边缘；引申为边境、边远地区。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "散氏盘记勘察田地界线，至于邊柳，就是到达名为邊柳的地点。",
+      "frame": 4,
+      "highlight": "至于邊柳",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "邊",
+    "边",
+    "biān"
+  ],
+  "parts": [
+    "辵",
+    "方",
+    "自"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "river-edge-walk-oracle",
+    "river-edge-walk-bronze",
+    "river-edge-walk-seal",
+    "river-edge-walk-clerical"
+  ],
+  "materialIds": [
+    "後2.22.16 無名組 · 合28058",
+    "西周晚期 · 散氏盤 · 集成10176",
+    "說文‧辵部",
+    "西漢 · 縱橫家書116"
+  ],
+  "frames": [
+    {
+      "id": "glyph-river-edge-walk-oracle",
+      "title": "甲骨文里的「邊」",
+      "phase": "构形",
+      "description": "合28058的甲骨字例在 Unicode 甲骨文提案第764项归入邊。该例形体较简，具体用义尚待考证。",
+      "visual": "character",
+      "glyph": "river-edge-walk-oracle",
+      "evidence": "後2.22.16 無名組 · 合28058",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-research"
+      ],
+      "shapeMarks": {
+        "glyph": "river-edge-walk-oracle",
+        "ratio": 0.3447674418604651,
+        "boxes": [
+          {
+            "label": "上部",
+            "x": 5,
+            "y": 2,
+            "w": 89,
+            "h": 63
+          },
+          {
+            "label": "下部",
+            "x": 5,
+            "y": 61,
+            "w": 90,
+            "h": 37
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-river-edge-walk-bronze",
+      "title": "金文里的「邊」",
+      "phase": "字形",
+      "description": "西周晚期散氏盘，以邊柳作地名，铭文记录田地的勘界。",
+      "visual": "character",
+      "glyph": "river-edge-walk-bronze",
+      "evidence": "西周晚期 · 散氏盤 · 集成10176",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "bronze-reading"
+      ],
+      "compareWith": "river-edge-walk-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-river-edge-walk-seal",
+      "title": "小篆里的「邊」",
+      "phase": "字形",
+      "description": "《说文》辵部的邊正篆作𨘢：“行垂崖也。从辵，𦤝声。”",
+      "visual": "character",
+      "glyph": "river-edge-walk-seal",
+      "evidence": "說文‧辵部",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "river-edge-walk-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-river-edge-walk-clerical",
+      "title": "隶书里的「邊」",
+      "phase": "字形",
+      "description": "西汉马王堆帛书《战国纵横家书》第116行有“王之邊吏”，指边境官吏。",
+      "visual": "character",
+      "glyph": "river-edge-walk-clerical",
+      "evidence": "西漢 · 縱橫家書116",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-3",
+        "clerical-reading"
+      ],
+      "compareWith": "river-edge-walk-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「邊」",
+      "phase": "字义",
+      "description": "散氏盘记勘察田地界线，至于邊柳，就是到达名为邊柳的地点。",
+      "display": "至于邊柳",
+      "visual": "text",
+      "highlightChar": "邊",
+      "evidence": "散氏盘 · 集成10176",
+      "citations": [
+        {
+          "label": "散氏盘 · 集成10176",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "至于邊柳",
+      "citation": "散氏盘 · 集成10176",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "至于邊柳"
+    }
+  ],
+  "relations": [
+    {
+      "type": "简体",
+      "label": "边",
+      "sourceId": "form-and-meaning",
+      "note": "现代简体写作边。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 邊",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%82%8A",
+      "note": "本义旁边；金文形体及小篆𨘢。"
+    },
+    {
+      "id": "oracle-research",
+      "label": "Unicode 甲骨文提案 N4687 · 第88页第764项 A-28058",
+      "url": "https://www.unicode.org/L2/L2015/15280-n4687-oracle-bone.pdf#page=88",
+      "note": "合28058的独立拓片和摹本归字为邊。"
+    },
+    {
+      "id": "bronze-reading",
+      "label": "台北故宫博物院 · 散盘",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail?dep=U&id=1462",
+      "note": "散氏盘集成10176铭文“至于邊柳”，地名。"
+    },
+    {
+      "id": "clerical-reading",
+      "label": "中研院史语所文物图象研究室 · 战国纵横家书释文第47–48页",
+      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/308",
+      "note": "苏秦谓齐王章（四）第116行“王之邊吏”。"
+    },
+    {
+      "id": "witness-0",
+      "label": "後2.22.16 無名組 · 合28058",
+      "url": "https://www.zdic.net/hans/%E9%82%8A/jiaguwen",
+      "note": "小学堂字形资料 · oracle-41_F560；識印固定版本字体轮廓（oracle-28.woff2，slot 0）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周晚期 · 散氏盤 · 集成10176",
+      "url": "https://www.zdic.net/hans/%E9%82%8A/jinwen",
+      "note": "小学堂字形资料 · bronze-31_E8EB；識印固定版本字体轮廓（bronze-35.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "說文‧辵部",
+      "url": "https://www.zdic.net/hans/%E9%82%8A/xiaozhuan",
+      "note": "小学堂字形资料 · seal-27_908A；識印固定版本字体轮廓（seal-32.woff2，slot 0）"
+    },
+    {
+      "id": "witness-3",
+      "label": "西漢 · 縱橫家書116",
+      "url": "https://www.zdic.net/hans/%E9%82%8A/lishu",
+      "note": "小学堂字形资料 · clerical-91_EA56；識印固定版本字体轮廓（clerical-49.woff2，slot 0）"
+    },
+    {
+      "id": "ancient-example",
+      "label": "散氏盘 · 集成10176",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail?dep=U&id=1462",
+      "note": "散氏盘记勘察田地界线，至于邊柳，就是到达名为邊柳的地点。"
+    }
+  ]
+});
+

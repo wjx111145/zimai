@@ -511,6 +511,59 @@
     ctx.save();ctx.translate(-7,28);ctx.scale(.94,.9);person(ctx,t,false);ctx.restore();
   }
 
+
+  function grainCase(ctx,t,scenery=true) {
+    const q=settle(t,2.45);
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M64 101 L300 35 L536 101 M92 95 V252 M508 95 V252 M70 251 H532',null,'#ad9875',7);
+      shape(ctx,'M91 103 H508 M98 246 H502',null,'#806e52',2);
+      ellipse(ctx,300,254,203,9,'#111e1766');
+    }
+    // The resident presents an empty woven grain basket; the official records the complaint.
+    ctx.save();ctx.translate(170,159);walkingLeg(ctx,.08,0,'#a99270');ctx.save();ctx.translate(-11,0);walkingLeg(ctx,-.1,0,'#bba688');ctx.restore();
+    shape(ctx,'M-23 -65 Q-1 -73 18 -58 L29 13 L-29 13 Z','#c7b28c',ink,2);
+    shape(ctx,'M-23 -16 L26 -15 L26 -8 L-24 -8 Z','#987553',ink,1.1);
+    profileHead(ctx,-2,-91,.94);
+    shape(ctx,'M8 -103 Q13 -106 19 -102 M9 -79 Q14 -83 20 -81',null,'#5f4535',1.8);
+    ctx.restore();
+    ctx.save();ctx.translate(434,159);ctx.scale(-1,1);walkingLeg(ctx,.08,0,'#9f987b');ctx.save();ctx.translate(-10,0);walkingLeg(ctx,-.1,0,'#b7b196');ctx.restore();
+    shape(ctx,'M-25 -65 Q0 -73 22 -58 L30 14 L-30 13 Z','#a9b49b',ink,2);
+    shape(ctx,'M-25 -15 L26 -15 L26 -8 L-25 -8 Z','#7a886c',ink,1.2);
+    profileHead(ctx,0,-92,.94,true);ctx.restore();
+    const bx=234+24*q,by=149-10*q;
+    shape(ctx,`M180 104 Q207 116 ${bx-24} ${by+4} M168 126 Q199 151 ${bx+24} ${by+12}`,null,'#a68d6b',20);
+    shape(ctx,`M180 104 Q207 116 ${bx-24} ${by+4} M168 126 Q199 151 ${bx+24} ${by+12}`,null,'#c7b28c',15);
+    ellipse(ctx,bx-24,by+4,8,7,skin);ellipse(ctx,bx+23,by+12,8,7,skin);
+    shape(ctx,`M${bx-40} ${by} L${bx-30} ${by+46} Q${bx} ${by+55} ${bx+30} ${by+46} L${bx+40} ${by} Z`,'#ad8757','#dec392',2.4);
+    ellipse(ctx,bx,by,40,13,'#e1c99a','#e1c99a');ellipse(ctx,bx,by,34,9,'#514b38'); 
+    for(let i=0;i<3;i++)ellipse(ctx,bx-9+i*8,by+3+(i%2),3.6,1.6,'#d7b56d');
+    for(let n=-28;n<=28;n+=8)shape(ctx,`M${bx+n} ${by+12} L${bx+n*.76} ${by+43}`,null,'#765b3f',1.2);
+    for(let n=16;n<45;n+=8)shape(ctx,`M${bx-29} ${by+n} Q${bx} ${by+n+6} ${bx+29} ${by+n}`,null,'#d8b47b',1.1);
+    shape(ctx,'M374 169 L465 169 L484 189 H355 Z','#a8825d','#d6b891',2);
+    shape(ctx,'M365 189 L376 189 L374 248 H363 Z M463 189 H474 L477 248 H465 Z','#9d7955',ink,1.7);
+    shape(ctx,'M380 169 L440 169 L451 183 H375 Z','#d4bf94','#8a7152',1.3);
+    for(let i=0;i<7;i++)shape(ctx,`M${384+i*9} 170 l-4 12`,null,'#9a8060',1);
+    const penX=415-22*q,penY=172+2*Math.sin(t*8);
+    shape(ctx,`M415 105 Q391 124 ${penX} ${penY-15}`,null,'#a9b49b',17);
+    ellipse(ctx,penX,penY-15,8,9,skin);shape(ctx,`M${penX+7} ${penY-35} L${penX-3} ${penY+2}`,null,'#5d4733',3.2);
+    for(let i=0;i<Math.floor(5*q);i++)shape(ctx,`M${393+i*7} 175 v5`,null,'#3c3a2b',1.1);
+  }
+
+  function riverEdgeWalk(ctx,t,scenery=true) {
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M16 85 Q142 65 250 89 T584 74 L584 188 Q434 161 308 184 Q166 212 16 180 Z','#527e7c','#9cbbb0',2);
+      for(let i=0;i<12;i++){let x=24+i*48,y=104+(i%3)*19;shape(ctx,`M${x+8*Math.sin(t*1.5+i)} ${y} q17 -8 33 0`,null,'#a6c6b8',1.8);}
+      shape(ctx,'M16 181 Q166 212 308 184 Q434 161 584 188 L584 271 H16 Z','#9a8c62','#c9b17e',2);
+      shape(ctx,'M16 185 Q165 216 310 188 Q434 165 584 192',null,'#ecd2a0',3.7);
+      for(const [x,y] of [[60,208],[126,216],[467,193],[530,202]]){ellipse(ctx,x,y,17,5,'#596d5b');shape(ctx,`M${x} ${y} q-10 -20 -14 -26 M${x} ${y} q2 -22 11 -25 M${x} ${y} q14 -15 23 -22`,null,'#aab380',2);}
+    }
+    // A short length of bank remains the subject when the scene aggregates into the glyph.
+    if(!scenery){shape(ctx,'M82 183 Q170 210 306 185 Q406 168 520 187 L520 235 Q410 216 306 234 Q166 260 82 230 Z','#7aab9e','#d0c29e',2);shape(ctx,'M82 230 Q166 260 306 234 Q410 216 520 235',null,'#d1b57d',4);}
+    ctx.save();ctx.translate(42,24);ctx.scale(.84,.96);person(ctx,t,false);ctx.restore();
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6208,6 +6261,8 @@
     "jade-play": scene(jadePlay),
     "jade-qi-display": scene(jadeQiDisplay),
     "field-passage": scene(fieldPassage),
+    "grain-case": scene(grainCase),
+    "river-edge-walk": scene(riverEdgeWalk),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),
