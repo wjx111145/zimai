@@ -600,6 +600,68 @@
     greeter(389,-1,r*(1-.7*rising),'#9aa999','#667d71',true);
   }
 
+  function beardStroke(ctx,t,scenery=true) {
+    const lift=settle(t,1.05),draw=settle(Math.max(0,t-1.04),1.6);
+    const hx=365-29*lift+8*draw,hy=215-75*lift+65*draw;
+    if(scenery){
+      backdrop(ctx,false);
+      ellipse(ctx,277,154,107,116,'#31483f');
+      shape(ctx,'M78 251 Q188 247 279 252 T520 250',null,'#b99c763f',2);
+      shape(ctx,'M126 56 Q188 37 249 53 M126 63 Q186 46 234 62',null,'#b8a07b55',1.5);
+    }
+    // A close side profile: the three tapered locks hang from the chin.
+    shape(ctx,'M181 257 Q180 204 223 180 L253 173 L301 173 Q339 190 358 257 Z','#97836b',ink,2.7);
+    shape(ctx,'M180 253 Q229 221 247 177 L270 182 L284 226 L310 258 Z','#c5af86',ink,2);
+    shape(ctx,'M227 180 L250 172 L250 146 L291 149 L290 177 L279 196 Z',skin,ink,2);
+    shape(ctx,'M230 58 Q252 30 291 45 Q314 57 318 84 L317 98 L338 110 Q343 117 332 120 L322 121 L321 136 Q320 153 304 160 Q268 175 247 163 L221 139 Q205 111 211 85 Z',skin,ink,2.5);
+    shape(ctx,'M213 128 Q199 105 210 75 Q223 39 251 37 Q288 27 313 58 L317 78 Q295 65 278 66 Q263 84 234 94 L232 129 Z','#41463e',ink,2.3);
+    shape(ctx,'M215 79 Q205 50 228 39 Q241 20 261 28 Q277 35 269 43 Z','#3a3d35',ink,2);
+    shape(ctx,'M224 85 Q250 51 287 52 M224 91 Q266 68 284 65',null,'#7c7761',2);
+    shape(ctx,'M302 91 Q310 86 317 90 M305 97 L312 99 M251 104 Q240 97 238 112 Q239 127 250 123',null,'#654f3c',2.2);
+    shape(ctx,'M310 122 Q320 116 330 123 Q317 129 308 128 Z','#514d40',ink,1);
+    // Overlapping pointed strands are attached at jaw and cheek, not floating.
+    shape(ctx,'M279 140 Q296 145 318 132 Q324 159 313 177 Q309 198 324 228 Q298 218 287 203 Q287 229 275 252 Q265 214 261 190 Q253 163 263 151 Z','#504d40',ink,2.2);
+    shape(ctx,'M268 148 Q275 168 274 196 Q276 222 275 245 M282 150 Q292 177 288 204 M300 147 Q308 169 303 192 Q308 213 319 221',null,'#ad9a77',2);
+    shape(ctx,'M273 156 Q278 180 279 200 M293 156 Q299 170 295 189 M286 207 Q287 225 279 246',null,'#d0b58d',1.1);
+    // Right hand comes up and gently draws downward along the beard.
+    shape(ctx,'M314 188 Q344 192 365 218 L390 240 Q381 252 361 253 L323 224 Z','#a18a6b',ink,2.4);
+    const path=`M370 239 Q391 223 ${hx+16} ${hy+11}`;
+    shape(ctx,path,null,ink,41);shape(ctx,path,null,'#ac9877',35);
+    shape(ctx,`M${hx+14} ${hy-9} Q${hx+4} ${hy-22} ${hx-7} ${hy-17} L${hx-23} ${hy-7} Q${hx-31} ${hy+1} ${hx-20} ${hy+5} L${hx-9} ${hy-2} L${hx-5} ${hy+13} Q${hx+7} ${hy+17} ${hx+19} ${hy+7} Z`,skin,ink,1.8);
+    shape(ctx,`M${hx-18} ${hy+1} L${hx-7} ${hy-7} M${hx-9} ${hy-2} L${hx-2} ${hy+2} M${hx-6} ${hy+5} L${hx+1} ${hy+8}`,null,'#907051',1.2);
+  }
+
+  function coveredVesselHai(ctx,t,scenery=true) {
+    const q=settle(t,2.6),ly=65+78*q;
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M79 239 L523 239 L551 268 L51 268 Z','#79694b','#c6ad80',2);
+      shape(ctx,'M59 268 L543 268 V284 H59 Z','#6f5c46',ink,2);
+      ellipse(ctx,300,247,153,13,'#242d23');
+    }
+    // Ceramic/bronze vessel with a clearly visible lip and fitted lid.
+    shape(ctx,'M193 157 Q190 195 220 222 Q253 243 300 243 Q347 243 380 222 Q410 196 407 157 Z','#819b86',ink,3);
+    shape(ctx,'M209 171 Q212 204 240 222 Q270 237 299 237 Q328 237 349 228 Q382 209 389 171 Z','#6b8878','#c6ba91',1.4);
+    shape(ctx,'M189 165 Q158 155 151 181 Q151 202 188 208 L201 194 L189 191 Q168 195 167 181 Q170 171 190 178 Z','#879a84',ink,2);
+    shape(ctx,'M409 165 Q442 155 449 181 Q449 202 412 208 L399 194 L411 191 Q432 195 433 181 Q430 171 410 178 Z','#879a84',ink,2);
+    shape(ctx,'M256 235 L252 250 H348 L344 235 Z','#6f8879',ink,2);
+    ellipse(ctx,300,157,107,19,'#b0b49a');ellipse(ctx,300,157,93,12,'#263a30');shape(ctx,'M200 162 Q300 191 400 162',null,'#d0c29d',1.8);
+    for(let i=0;i<7;i++){const x=226+i*22;shape(ctx,`M${x} 193 l10 -7 10 7 -10 7 Z`,null,'#b2ad8e',1.4);}
+    // Cover lowered along the central axis. Its brim precisely meets the body.
+    ctx.save();ctx.translate(0,ly);
+    shape(ctx,'M193 12 Q209 -2 244 -8 Q300 -26 356 -8 Q391 -2 407 12 L407 17 Q300 34 193 17 Z','#a0b19a',ink,2.4);
+    shape(ctx,'M193 12 Q300 23 407 12',null,'#d1c39b',2.4);
+    shape(ctx,'M262 -13 Q281 -16 282 -27 Q285 -38 300 -38 Q315 -38 318 -27 Q319 -16 338 -13 Z','#a1b096',ink,2);
+    ellipse(ctx,300,-35,14,5,'#c4c9a8');
+    for(let i=0;i<6;i++){let x=228+i*28;shape(ctx,`M${x} 2 q14 -9 28 0`,null,'#687e70',1.5);}
+    ctx.restore();
+    const hy=ly-35;
+    const handArm=`M604 -15 Q467 24 376 ${hy-5} L326 ${hy-3}`;
+    shape(ctx,handArm,null,ink,36);shape(ctx,handArm,null,'#ae9976',31);
+    shape(ctx,`M326 ${hy-14} Q311 ${hy-16} 295 ${hy-8} Q285 ${hy-3} 293 ${hy+4} L306 ${hy+3} Q303 ${hy+16} 311 ${hy+18} Q325 ${hy+18} 338 ${hy-3} Z`,skin,ink,1.8);
+    shape(ctx,`M297 ${hy+3} L307 ${hy-7} M305 ${hy+6} L315 ${hy-3}`,null,'#967555',1.3);
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6300,6 +6362,8 @@
     "grain-case": scene(grainCase),
     "river-edge-walk": scene(riverEdgeWalk),
     "formal-respect": scene(formalRespect),
+    "beard-stroke": scene(beardStroke),
+    "covered-vessel-hai": scene(coveredVesselHai),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),
