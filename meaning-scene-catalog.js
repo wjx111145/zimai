@@ -752,7 +752,9 @@ window.AncientMeaningCatalog = (() => {
     ["river-edge-walk","river-edge-walk-oracle","旁边、边缘；引申为边境、边远地区。","行人沿河岸小径缓步而行，岸与水分界清楚。","本义示意","form-and-meaning"],
     ["formal-respect","formal-respect-oracle","端庄的仪容、合宜的举止；引申为仁义、道义和正当。","两人相见，举手作揖，俯身致敬，再端身相对。","古义示意","form-and-meaning"],
     ["beard-stroke","beard-stroke-oracle","胡须、面部的毛发；也表示等待、应当或必须。","长须从下颌垂下，男子抬手捋须，显出面毛形态。","本义示意","form-and-meaning"],
-    ["covered-vessel-hai","covered-vessel-hai-oracle","伤害、损害；也指祸害。早期字形有器盖相合等解释。","手持器盖缓缓扣在器皿上，示意早期构形的器盖相合说。","构形一说","form-and-meaning"]
+    ["covered-vessel-hai","covered-vessel-hai-oracle","伤害、损害；也指祸害。早期字形有器盖相合等解释。","手持器盖缓缓扣在器皿上，示意早期构形的器盖相合说。","构形一说","form-and-meaning"],
+    ["fear-dream","fear-dream-oracle","害怕、畏惧；也表示敬畏、尊重。","睡梦中出现令人惊恐的身影，男子惊醒后仰身退避，表现畏惧。","本义示意","form-and-meaning"],
+    ["jade-bi-offering","jade-bi-offering-oracle","中间有圆孔的扁圆形玉器，古代用于礼仪、祭祀和赠礼。","双手从礼台捧起扁圆的玉璧，翻转为正面示出中心小孔，表现进献玉器。","本义示意","form-and-meaning"]
   ]);
 
   function loadScript(path) {

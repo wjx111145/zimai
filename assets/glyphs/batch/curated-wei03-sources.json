@@ -1,0 +1,67 @@
+{
+  "records": {
+    "fear-dream-oracle": {
+      "character": "畏",
+      "period": 0,
+      "witnessId": "oracle-43_E1B5",
+      "sourceUrl": "https://www.zdic.net/hans/%E7%95%8F/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/fear-dream-oracle.svg",
+      "sha256": "944c4338172277cedd7450aea34012f253d2d7f0471aa74358cca4b9cb3f19c1",
+      "font": "archive/typography/oracle-9.woff2",
+      "slot": 3,
+      "fontSha256": "501b65d92890d72dc161139ebb6f9116f834435ec6c24d7327751804ebf73d6b"
+    },
+    "fear-dream-bronze": {
+      "character": "畏",
+      "period": 1,
+      "witnessId": "bronze-33_E71C",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E71C",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/fear-dream-bronze.svg",
+      "sha256": "bfc179b92c03de2419c7ef9a31c8f5f5a6904fc005a6028fcbfc19c4c29ecf43",
+      "font": "archive/typography/bronze-10.woff2",
+      "slot": 0,
+      "fontSha256": "5d98dbf83f3dd70bb0275504f73b6579fd5ed7fd15ba98a935a3c4fa57c087f0"
+    },
+    "fear-dream-clerical": {
+      "character": "畏",
+      "period": 3,
+      "witnessId": "clerical-93_E51F",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E51F",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/fear-dream-clerical.svg",
+      "sha256": "14376adc39aeffc7d4436c5feca99cc70661dd150da6d64c39b090f399279ca7",
+      "font": "archive/typography/clerical-13.woff2",
+      "slot": 2,
+      "fontSha256": "8ffbfd86566d1011fa6e2bfbabc1ac3671b8133deef1c44799fe9a0c39c9c6a3"
+    },
+    "fear-dream-seal": {
+      "character": "畏",
+      "period": 2,
+      "sourceId": "NLC09588-4-26-畏",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/fear-dream-seal.png",
+      "sha256": "84c11cafae6e9ad0a8f1dcdfaf1fb2b8afbd80a209d39c88a456cd9062bd6c4d",
+      "rawImage": "assets/glyphs/batch/fear-dream-seal-source.png",
+      "rawSha256": "798ba3d78e78063a1a850ecbbc23b1c199a12cf8b255dd52afcc399b15b16419",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "sourcePdfSha256": "a5313114f58a8458e3f9ac17ac9541699d7dcfe7bd18d67f7fa00c8ee19c2881",
+      "pdfPage": 26,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        2231,
+        515,
+        2326,
+        645
+      ],
+      "components": 4,
+      "section": "卷九上·甶部",
+      "inkCutoff": 145,
+      "inkRange": 115,
+      "edition": "宋元重修本第4册"
+    }
+  }
+}

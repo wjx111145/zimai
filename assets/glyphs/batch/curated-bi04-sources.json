@@ -1,0 +1,96 @@
+{
+  "datasetCommit": "4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+  "datasetHashes": {
+    "data.json": "b504b0d4e7a0126d494c161f5445c5ee4225659ff5e94182685fce35d261aa19",
+    "main.json": "17db8ffebf246571dd004c5ef7c42316e6c6dde74210fbdab466a4067c45de6e",
+    "facsimile.zip": "b1544e34ee1a6a34fc0a83475a227fd2141a67293f795eaa3c52760fedb50b0e",
+    "LICENSE": "e576994f883eb8533005f1547f8805cb66e778784b2f05402b097c4a3bcc7312"
+  },
+  "records": {
+    "jade-bi-offering-oracle": {
+      "character": "璧",
+      "period": 0,
+      "sourceRecord": "HD180",
+      "readingSource": "https://www.fdgwz.org.cn/Web/Show/902",
+      "datasetCodepoint": "U+74A7",
+      "datasetSubLabel": "e1w7ehl6a8",
+      "originalPath": "facsimile/hd180.jpg",
+      "group": "InscriptionSentence2",
+      "order": 7,
+      "label": "tnwvrq73qx",
+      "bbox": [
+        699,
+        1084,
+        63,
+        88
+      ],
+      "crop": [
+        695,
+        1079,
+        769,
+        1178
+      ],
+      "sourceUrl": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "license": "CC-BY-4.0",
+      "facsimile": "archive/obimd/hd180.jpg",
+      "facsimileSha256": "45599a017187525000835c720dfa204ea495294c3a5e960fd683cd7cd0359653",
+      "rawCrop": "archive/obimd/hd180-bi-crop.png",
+      "rawCropSha256": "330b0adee37440f4a58c09bace8ab5a9de28437e3f6be6e5170053e71b8df2e8",
+      "image": "assets/glyphs/batch/jade-bi-offering-oracle.svg",
+      "sha256": "93a6bc4da8139b193efb894921153144af378011946422f046c4eb42d81a5486",
+      "inkImage": "assets/glyphs/batch/jade-bi-offering-oracle.png",
+      "inkSha256": "c98917559f17276176c6a6e04cae4f252e263d51ddbc9da689812a0aa266fb8c"
+    },
+    "jade-bi-offering-bronze": {
+      "character": "璧",
+      "period": 1,
+      "witnessId": "bronze-35_E2B5",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=35.E2B5",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-bi-offering-bronze.svg",
+      "sha256": "d0ffaf381c9e8ea873f2c7eb2f261d2fb2839ac3241806b28f9b23799b5ba0c2",
+      "font": "archive/typography/bronze-16.woff2",
+      "slot": 1,
+      "fontSha256": "6023b0e614edaba12e7095c0bdfbfc9ca6cd5c2633c1e019201af478b2c21166"
+    },
+    "jade-bi-offering-clerical": {
+      "character": "璧",
+      "period": 3,
+      "witnessId": "clerical-91_E1AD",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.E1AD",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/jade-bi-offering-clerical.svg",
+      "sha256": "86be9da925ac54ee9b723324fb3cb696518f501eb0eaa6ffde287226ead26bf7",
+      "font": "archive/typography/clerical-22.woff2",
+      "slot": 1,
+      "fontSha256": "48fd68065925d313616ba6c2ca02fdafd16c38b52281e9a1668736bc9497b0c7"
+    },
+    "jade-bi-offering-seal": {
+      "character": "璧",
+      "period": 2,
+      "sourceId": "NLC09588-1-12-璧",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf",
+      "license": "PDM-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image": "assets/glyphs/batch/jade-bi-offering-seal.png",
+      "sha256": "bd89c323e1c1bef31fd0120c298690c5dcc141584219c3672794a73dec557947",
+      "rawImage": "assets/glyphs/batch/jade-bi-offering-seal-source.png",
+      "rawSha256": "92ac399c4020df184beada74200314b03c1977924896795375441ebb145d019b",
+      "sourcePdf": "https://upload.wikimedia.org/wikipedia/commons/d/d4/NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf",
+      "sourcePdfSha256": "520f1b4bf46a3eb74c5c1226dc7cec0d559d89fb93c9f06f692806e2dc78cbe8",
+      "pdfPage": 12,
+      "rasterLongEdge": 2800,
+      "cropBox": [
+        466,
+        1464,
+        559,
+        1579
+      ],
+      "components": 2,
+      "section": "卷一上·玉部",
+      "inkCutoff": 145,
+      "inkRange": 115,
+      "edition": "宋元重修本第1册"
+    }
+  }
+}

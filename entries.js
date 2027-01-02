@@ -121778,3 +121778,447 @@ window.ANCIENT_ENTRIES.push({
     }
   ]
 });
+
+window.ANCIENT_ENTRIES.push({
+  "id": "fear-dream",
+  "title": "畏",
+  "pinyin": "wèi",
+  "shortGloss": "害怕、畏惧；也表示敬畏、尊重。",
+  "summary": "「畏」的早期字形像鬼持杖，表示令人害怕。《说文》以鬼头、虎爪解释其可畏之形。后来也表示敬畏，如大盂鼎“畏天威”。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "害怕、畏惧；也表示敬畏、尊重。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "合集17442的卜辞有“畏夢”，即令人害怕的梦；商王占问是否需要举行禦祭。",
+      "frame": 4,
+      "highlight": "畏夢",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "畏",
+    "wèi"
+  ],
+  "parts": [
+    "甶",
+    "虎"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "fear-dream-oracle",
+    "fear-dream-bronze",
+    "fear-dream-seal",
+    "fear-dream-clerical"
+  ],
+  "materialIds": [
+    "餘1.2 · 賓組 · 合17442",
+    "西周早期 · 大盂鼎 · 集成2837",
+    "《说文解字》卷九上·甶部 · 宋元重修本第4册第26页",
+    "東漢 · 孔彪碑"
+  ],
+  "frames": [
+    {
+      "id": "glyph-fear-dream-oracle",
+      "title": "甲骨文里的「畏」",
+      "phase": "构形",
+      "description": "餘1.2（合集17442）的畏字，右侧是大头人形，左侧为持杖形。杜锋释作鬼持杖，表示令人畏惧。",
+      "visual": "character",
+      "glyph": "fear-dream-oracle",
+      "evidence": "餘1.2 · 賓組 · 合17442",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "ancient-example"
+      ],
+      "shapeMarks": {
+        "glyph": "fear-dream-oracle",
+        "ratio": 0.4434883720930232,
+        "boxes": [
+          {
+            "label": "大头人形",
+            "x": 31,
+            "y": 23,
+            "w": 68,
+            "h": 29
+          },
+          {
+            "label": "持杖形",
+            "x": 1,
+            "y": 1,
+            "w": 27,
+            "h": 56
+          },
+          {
+            "label": "身形",
+            "x": 35,
+            "y": 48,
+            "w": 59,
+            "h": 51
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-fear-dream-bronze",
+      "title": "金文里的「畏」",
+      "phase": "字形",
+      "description": "大盂鼎集成2837的字形大头分格，身形和杖形更简洁。铭文“畏天威”用畏表示敬畏。",
+      "visual": "character",
+      "glyph": "fear-dream-bronze",
+      "evidence": "西周早期 · 大盂鼎 · 集成2837",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1",
+        "bronze-reading"
+      ],
+      "compareWith": "fear-dream-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-fear-dream-seal",
+      "title": "小篆里的「畏」",
+      "phase": "字形",
+      "description": "《说文》释“畏，惡也。从甶，虎省。鬼頭而虎爪，可畏也。”正篆上部为甶形，下方为虎省形。",
+      "visual": "character",
+      "glyph": "fear-dream-seal",
+      "evidence": "《说文解字》卷九上·甶部 · 宋元重修本第4册第26页",
+      "sourceIds": [
+        "witness-2",
+        "seal-meaning"
+      ],
+      "compareWith": "fear-dream-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-fear-dream-clerical",
+      "title": "隶书里的「畏」",
+      "phase": "字形",
+      "description": "东汉《孔彪碑》的畏字上部方整，下部笔画横向舒展，形体接近今字。碑文“謹畏舊章”指谨慎敬畏旧有规章。",
+      "visual": "character",
+      "glyph": "fear-dream-clerical",
+      "evidence": "東漢 · 孔彪碑",
+      "sourceIds": [
+        "witness-3",
+        "clerical-reading"
+      ],
+      "compareWith": "fear-dream-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「畏」",
+      "phase": "字义",
+      "description": "合集17442的卜辞有“畏夢”，即令人害怕的梦；商王占问是否需要举行禦祭。",
+      "display": "畏夢",
+      "visual": "text",
+      "highlightChar": "畏",
+      "evidence": "甲骨文合集17442",
+      "citations": [
+        {
+          "label": "甲骨文合集17442",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "畏夢",
+      "citation": "甲骨文合集17442",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "畏夢"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "杜锋 · 花东卜辞中的“[鬼攵]”“心[鬼攵]”“心鬼”及相关问题",
+      "url": "https://wxs.swu.edu.cn/info/1024/1412.htm",
+      "note": "列出合17442、大盂鼎的畏字形，解释早期字形为鬼持杖。"
+    },
+    {
+      "id": "seal-meaning",
+      "label": "教育部《異體字字典》 · 畏（A02639）",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-28295&la=0",
+      "note": "列出《说文解字》甶部卷九上正篆字例及释义。"
+    },
+    {
+      "id": "bronze-reading",
+      "label": "中国国家博物馆 · 大盂鼎",
+      "url": "https://www.chnmuseum.cn/portals/0/web/zt/202106dayuding/",
+      "note": "铭文释文“畏天威”，敬畏天命、天威。"
+    },
+    {
+      "id": "clerical-reading",
+      "label": "台北故宫博物院 · 汉孔彪碑",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/2037?dep=P",
+      "note": "东汉建宁四年，碑文“謹畏□（舊）章”。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "黃天樹《甲骨文第一人稱代詞綜述》 · 例42",
+      "url": "https://chinese.thu.edu.tw/upload/newspaper_upload/28/06-%E9%BB%83%E5%A4%A9%E6%A8%B9.pdf#page=7",
+      "note": "《合集》17442，例42“畏夢”。"
+    },
+    {
+      "id": "witness-0",
+      "label": "餘1.2 · 賓組 · 合17442",
+      "url": "https://www.zdic.net/hans/%E7%95%8F/jiaguwen",
+      "note": "小學堂字形资料 · oracle-43_E1B5；識印固定版本字体轮廓（oracle-9.woff2，slot 3）"
+    },
+    {
+      "id": "witness-1",
+      "label": "西周早期 · 大盂鼎 · 集成2837",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E71C",
+      "note": "小學堂字形资料 · bronze-33_E71C；識印固定版本字体轮廓（bronze-10.woff2，slot 0）"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷九上·甶部 · 宋元重修本第4册第26页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+      "note": "中国国家图书馆藏宋元重修本（09588）第4册 PDF 第26页，原裁片及墨像像素；公有领域。"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 孔彪碑",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E51F",
+      "note": "小學堂字形资料 · clerical-93_E51F；識印固定版本字体轮廓（clerical-13.woff2，slot 2）"
+    }
+  ]
+});
+
+window.ANCIENT_ENTRIES.push({
+  "id": "jade-bi-offering",
+  "title": "璧",
+  "pinyin": "bì",
+  "shortGloss": "中间有圆孔的扁圆形玉器，古代用于礼仪、祭祀和赠礼。",
+  "summary": "「璧」是一种外圆内孔的玉制礼器，孔较小而肉（圆孔周围的玉体）较宽。商代花东卜辞记录进献玉璧；《说文》以玉为义符、辟为声符。",
+  "meanings": [
+    {
+      "id": "definition",
+      "label": "释义",
+      "gloss": "中间有圆孔的扁圆形玉器，古代用于礼仪、祭祀和赠礼。",
+      "frame": 0,
+      "sourceId": "form-and-meaning"
+    },
+    {
+      "id": "usage-ancient-example",
+      "label": "文例",
+      "gloss": "花东180的卜辞记“子肇丁璧”，意思是子向丁（商王武丁）进献玉璧。",
+      "frame": 4,
+      "highlight": "子肇丁璧",
+      "examples": [
+        "ancient-example"
+      ],
+      "sourceId": "ancient-example"
+    }
+  ],
+  "aliases": [
+    "璧",
+    "bì"
+  ],
+  "parts": [
+    "玉",
+    "辟"
+  ],
+  "periods": [
+    "甲骨文",
+    "金文",
+    "小篆",
+    "隶书"
+  ],
+  "witnesses": [
+    "jade-bi-offering-oracle",
+    "jade-bi-offering-bronze",
+    "jade-bi-offering-seal",
+    "jade-bi-offering-clerical"
+  ],
+  "materialIds": [
+    "商代 · 花園莊東地甲骨180",
+    "春秋晚期 · 洹子孟姜壺 · 集成9729",
+    "《说文解字》卷一上·玉部 · 宋元重修本第1册第12页",
+    "東漢 · 史晨碑"
+  ],
+  "frames": [
+    {
+      "id": "glyph-jade-bi-offering-oracle",
+      "title": "甲骨文里的「璧」",
+      "phase": "构形",
+      "description": "花东180的专家摹本字形一侧为小圆圈，象征玉璧；另一侧为辟的早期构形。卜辞记向丁进献玉璧。",
+      "visual": "character",
+      "glyph": "jade-bi-offering-oracle",
+      "evidence": "商代 · 花園莊東地甲骨180",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-0",
+        "oracle-study"
+      ],
+      "shapeMarks": {
+        "glyph": "jade-bi-offering-oracle",
+        "ratio": 0.7474747474747475,
+        "boxes": [
+          {
+            "label": "璧玉圆形",
+            "x": 13,
+            "y": 28,
+            "w": 44,
+            "h": 35
+          },
+          {
+            "label": "辟形",
+            "x": 43,
+            "y": 8,
+            "w": 55,
+            "h": 91
+          }
+        ]
+      }
+    },
+    {
+      "id": "glyph-jade-bi-offering-bronze",
+      "title": "金文里的「璧」",
+      "phase": "字形",
+      "description": "洹子孟姜壺集成9729的璧字加入玉形，铭文“用璧二備”中的璧即指玉璧。",
+      "visual": "character",
+      "glyph": "jade-bi-offering-bronze",
+      "evidence": "春秋晚期 · 洹子孟姜壺 · 集成9729",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-1"
+      ],
+      "compareWith": "jade-bi-offering-oracle",
+      "compareCaption": "甲骨文与金文字形实例对照"
+    },
+    {
+      "id": "glyph-jade-bi-offering-seal",
+      "title": "小篆里的「璧」",
+      "phase": "字形",
+      "description": "《说文·玉部》：“璧，瑞玉圜也。从玉，辟聲。”正篆以玉形表义、辟表音。",
+      "visual": "character",
+      "glyph": "jade-bi-offering-seal",
+      "evidence": "《说文解字》卷一上·玉部 · 宋元重修本第1册第12页",
+      "sourceIds": [
+        "form-and-meaning",
+        "witness-2"
+      ],
+      "compareWith": "jade-bi-offering-bronze",
+      "compareCaption": "金文与小篆字形实例对照"
+    },
+    {
+      "id": "glyph-jade-bi-offering-clerical",
+      "title": "隶书里的「璧」",
+      "phase": "字形",
+      "description": "东汉《史晨碑》的璧字呈方折笔画，玉和辟的结构仍可辨认。碑中“璧雍”即辟雍，古代举行礼乐、教化的场所。",
+      "visual": "character",
+      "glyph": "jade-bi-offering-clerical",
+      "evidence": "東漢 · 史晨碑",
+      "sourceIds": [
+        "witness-3",
+        "clerical-reading"
+      ],
+      "compareWith": "jade-bi-offering-seal",
+      "compareCaption": "小篆与隶书字形实例对照"
+    },
+    {
+      "id": "example-ancient-example",
+      "title": "文例里的「璧」",
+      "phase": "字义",
+      "description": "花东180的卜辞记“子肇丁璧”，意思是子向丁（商王武丁）进献玉璧。",
+      "display": "子肇丁璧",
+      "visual": "text",
+      "highlightChar": "璧",
+      "evidence": "花園莊東地甲骨180",
+      "citations": [
+        {
+          "label": "花園莊東地甲骨180",
+          "sourceId": "ancient-example"
+        }
+      ],
+      "sourceIds": [
+        "ancient-example"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ancient-example",
+      "text": "子肇丁璧",
+      "citation": "花園莊東地甲骨180",
+      "sourceId": "ancient-example",
+      "frame": 4,
+      "highlight": "子肇丁璧"
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "form-and-meaning",
+      "label": "香港中文大学《汉语多功能字库》 · 璧",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%92%A7",
+      "note": "璧的金文从玉、辟声，辟中的圆圈表玉璧；《说文》释瑞玉圜也。"
+    },
+    {
+      "id": "oracle-study",
+      "label": "陈剑《說殷墟甲骨文中的“玉戚”》 · 例18",
+      "url": "https://www.fdgwz.org.cn/Web/Show/902",
+      "note": "花东180“子肇丁璧”及“惠黃璧”卜辞，研究商代进献玉器。"
+    },
+    {
+      "id": "clerical-reading",
+      "label": "台北故宫博物院 · 汉史晨前碑",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/14968?dep=P",
+      "note": "東漢建寧二年，碑文有璧雍，即辟雍。"
+    },
+    {
+      "id": "ancient-example",
+      "label": "陈剑《說殷墟甲骨文中的“玉戚”》 · 例18",
+      "url": "https://www.fdgwz.org.cn/Web/Show/902",
+      "note": "花东180，甲子卜，子肇丁璧。"
+    },
+    {
+      "id": "witness-0",
+      "label": "商代 · 花園莊東地甲骨180",
+      "url": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "note": "OBIMD固定版本专家摹本HD180，组InscriptionSentence2第7字；保留原图及裁片，CC BY 4.0。"
+    },
+    {
+      "id": "witness-1",
+      "label": "春秋晚期 · 洹子孟姜壺 · 集成9729",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=35.E2B5",
+      "note": "小學堂字形资料 · bronze-35_E2B5；識印固定版本字体轮廓（bronze-16.woff2，slot 1）"
+    },
+    {
+      "id": "witness-2",
+      "label": "《说文解字》卷一上·玉部 · 宋元重修本第1册第12页",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf",
+      "note": "中国国家图书馆藏宋元重修本（09588）第1册 PDF 第12页原墨像及裁片；公有领域。"
+    },
+    {
+      "id": "witness-3",
+      "label": "東漢 · 史晨碑",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.E1AD",
+      "note": "小學堂字形资料 · clerical-91_E1AD；識印固定版本字体轮廓（clerical-22.woff2，slot 1）"
+    }
+  ]
+});
