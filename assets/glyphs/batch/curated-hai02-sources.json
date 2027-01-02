@@ -1,0 +1,81 @@
+{
+  "datasetCommit": "4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+  "datasetHashes": {
+    "data.json": "b504b0d4e7a0126d494c161f5445c5ee4225659ff5e94182685fce35d261aa19",
+    "main.json": "17db8ffebf246571dd004c5ef7c42316e6c6dde74210fbdab466a4067c45de6e",
+    "facsimile.zip": "b1544e34ee1a6a34fc0a83475a227fd2141a67293f795eaa3c52760fedb50b0e",
+    "LICENSE": "e576994f883eb8533005f1547f8805cb66e778784b2f05402b097c4a3bcc7312"
+  },
+  "records": {
+    "covered-vessel-hai-oracle": {
+      "character": "害",
+      "period": 0,
+      "sourceRecord": "H6615",
+      "readingSource": "https://www.fdgwz.org.cn/Web/Show/2093",
+      "datasetCodepoint": "U+FA52F",
+      "datasetSubLabel": "5dncs39rhd",
+      "originalPath": "facsimile/h06615.jpg",
+      "group": "InscriptionSentence1",
+      "order": 11,
+      "label": "hcj1lu3l9a",
+      "bbox": [
+        629,
+        89,
+        78,
+        223
+      ],
+      "crop": [
+        622,
+        83,
+        713,
+        318
+      ],
+      "sourceUrl": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+      "license": "CC-BY-4.0",
+      "facsimile": "archive/obimd/h06615.jpg",
+      "facsimileSha256": "e57ba87bb64a62c213c1294fa63b34999cd9f440a13338e93ba88680a9832416",
+      "rawCrop": "archive/obimd/h06615-hai-crop.png",
+      "rawCropSha256": "3051c663209b1a6775d6c7c2a50841bf2fdb99b210095793c339b4430c41b4bb",
+      "image": "assets/glyphs/batch/covered-vessel-hai-oracle.svg",
+      "sha256": "833a6738d1400d89f74bc5c12b09e69a50ef0cd51d610db890734f8aa8e44365",
+      "inkImage": "assets/glyphs/batch/covered-vessel-hai-oracle.png",
+      "inkSha256": "83fd7a1594eb9bda15eb5c1d331907591c8f9a6839ecf57b3c33252bba0e716b"
+    },
+    "covered-vessel-hai-bronze": {
+      "character": "害",
+      "period": 1,
+      "witnessId": "bronze-33_EB1B",
+      "sourceUrl": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EB1B",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/covered-vessel-hai-bronze.svg",
+      "sha256": "6928716111211749c4bb96e385212e5f62a5c4d35e7a7396fa97322df6824269",
+      "font": "archive/typography/bronze-3.woff2",
+      "slot": 4,
+      "fontSha256": "8b0265ea3d99c7465d3c93cb665f7d692ca844c48944e4ac356cf42c1a1b8f85"
+    },
+    "covered-vessel-hai-seal": {
+      "character": "害",
+      "period": 2,
+      "witnessId": "seal-27_5BB3",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%AE%B3/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/covered-vessel-hai-seal.svg",
+      "sha256": "09da1c2f32a9c98e9459cb14fbd4f277bf78e8168963e2e4adfb986dbd97f3f8",
+      "font": "archive/typography/seal-1.woff2",
+      "slot": 0,
+      "fontSha256": "575805766b1bf55f967ea8e5423a9bfc03ecf6f012bb9fa6a72c1098d91a26fb"
+    },
+    "covered-vessel-hai-clerical": {
+      "character": "害",
+      "period": 3,
+      "witnessId": "clerical-92_F311",
+      "sourceUrl": "https://www.zdic.net/hans/%E5%AE%B3/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/covered-vessel-hai-clerical.svg",
+      "sha256": "5a2a00322595a99a93759c912ad39a17ff3ecedb67a8d4ce274b99e43818f0dd",
+      "font": "archive/typography/clerical-4.woff2",
+      "slot": 2,
+      "fontSha256": "db246ac0861327dbfd2dc9cfe5571d5293fcd5ca8965c371015e2f76d857ce1c"
+    }
+  }
+}

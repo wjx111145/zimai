@@ -1,0 +1,56 @@
+{
+  "records": {
+    "beard-stroke-oracle": {
+      "character": "須",
+      "period": 0,
+      "witnessId": "oracle-45_ECB2",
+      "archiveLabel": "乙2601反",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%A0%88/jiaguwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/beard-stroke-oracle.svg",
+      "sha256": "312f8c8ce6c3756ee49fb970f10546c4abee6d2958ab64e81233d63a8dff001b",
+      "font": "archive/typography/oracle-29.woff2",
+      "slot": 1,
+      "fontSha256": "dc90860bb09a47822fb07a6587493762209bf2e053031f1127a1b446d697ecd8"
+    },
+    "beard-stroke-bronze": {
+      "character": "須",
+      "period": 1,
+      "witnessId": "bronze-33_E589",
+      "archiveLabel": "西周中期 · 遣叔吉父盨 · 集成4416",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%A0%88/jinwen",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/beard-stroke-bronze.svg",
+      "sha256": "65f7b2fbebcca35b1ea394729fd30e0674fa61d2d5bf6467dc1de79af0228d42",
+      "font": "archive/typography/bronze-38.woff2",
+      "slot": 2,
+      "fontSha256": "1bb7a4e676d9e3a40bdd9e0eac6b99d2f06ad1406fae416e030663a540c6c482"
+    },
+    "beard-stroke-seal": {
+      "character": "須",
+      "period": 2,
+      "witnessId": "seal-27_9808",
+      "archiveLabel": "說文‧須部",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%A0%88/xiaozhuan",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/beard-stroke-seal.svg",
+      "sha256": "5455766e9651bfa972df42d2125ea10840bfe22cd4b9029c5b45b0dd5a5aac68",
+      "font": "archive/typography/seal-34.woff2",
+      "slot": 0,
+      "fontSha256": "ce57fccc61c33303668af934d6eddec2da514a0c22d5b7637c83024c86974e23"
+    },
+    "beard-stroke-clerical": {
+      "character": "須",
+      "period": 3,
+      "witnessId": "clerical-93_E427",
+      "archiveLabel": "東漢 · 孔龢碑",
+      "sourceUrl": "https://www.zdic.net/hans/%E9%A0%88/lishu",
+      "license": "CC0-1.0",
+      "image": "assets/glyphs/batch/beard-stroke-clerical.svg",
+      "sha256": "85b6b0a15aa4c9b267d8680c3c8634edbe2f723e0e988e853b3551d398b2a427",
+      "font": "archive/typography/clerical-52.woff2",
+      "slot": 1,
+      "fontSha256": "6ee9844b10ea9e69216ba268484f50d5a881d8ecfb58aab9a49986cb9c4a438e"
+    }
+  }
+}

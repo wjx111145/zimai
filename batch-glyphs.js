@@ -27004,3 +27004,197 @@ Object.assign(window.ANCIENT_GLYPHS, {
   }
 });
 // END GENERATED CURATED YI01 GLYPHS
+
+// BEGIN GENERATED CURATED XU01 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "beard-stroke-oracle": {
+    "image": "assets/glyphs/batch/beard-stroke-oracle.svg",
+    "period": "甲骨文",
+    "label": "乙2601反",
+    "source": "汉典字形资料 · 乙2601反 · 字形 45_ECB2；識印固定版本字体轮廓（oracle-29.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E9%A0%88/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-29.woff2",
+    "alt": "乙2601反中的「須」甲骨文字形",
+    "witnessId": "oracle-45_ECB2"
+  },
+  "beard-stroke-bronze": {
+    "image": "assets/glyphs/batch/beard-stroke-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 遣叔吉父盨 · 集成4416",
+    "source": "汉典字形资料 · 西周中期 · 遣叔吉父盨 · 集成4416 · 字形 33_E589；識印固定版本字体轮廓（bronze-38.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E9%A0%88/jinwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-38.woff2",
+    "alt": "西周中期 · 遣叔吉父盨 · 集成4416中的「須」金文字形",
+    "witnessId": "bronze-33_E589"
+  },
+  "beard-stroke-seal": {
+    "image": "assets/glyphs/batch/beard-stroke-seal.svg",
+    "period": "小篆",
+    "label": "說文‧須部",
+    "source": "汉典字形资料 · 說文‧須部 · 字形 27_9808；識印固定版本字体轮廓（seal-34.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E9%A0%88/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-34.woff2",
+    "alt": "說文‧須部中的「須」小篆字形",
+    "witnessId": "seal-27_9808"
+  },
+  "beard-stroke-clerical": {
+    "image": "assets/glyphs/batch/beard-stroke-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 孔龢碑",
+    "source": "汉典字形资料 · 東漢 · 孔龢碑 · 字形 93_E427；識印固定版本字体轮廓（clerical-52.woff2，slot 1）",
+    "url": "https://www.zdic.net/hans/%E9%A0%88/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-52.woff2",
+    "alt": "東漢 · 孔龢碑中的「須」隶书字形",
+    "witnessId": "clerical-93_E427"
+  }
+});
+// END GENERATED CURATED XU01 GLYPHS
+
+// BEGIN GENERATED CURATED HAI02 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "covered-vessel-hai-oracle": {
+    "image": "assets/glyphs/batch/covered-vessel-hai-oracle.svg",
+    "period": "甲骨文",
+    "label": "商代 · 甲骨文合集 6615（劉釗釋害）",
+    "source": "OBIMD（KLOBIP）专家摹本 H6615；劉釗释为害（《甲骨文“害”字及从“害”諸字考釋》例5）；保留原图像裁片、反相灰度透明墨像，CC BY 4.0。",
+    "url": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+    "license": "CC BY 4.0",
+    "assetSource": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+    "alt": "甲骨文合集6615专家摹本「害」字形"
+  },
+  "covered-vessel-hai-bronze": {
+    "image": "assets/glyphs/batch/covered-vessel-hai-bronze.svg",
+    "period": "金文",
+    "label": "西周中期 · 史墻盤 · 集成10175",
+    "source": "中研院小學堂字形资料 · 西周中期 · 史墻盤 · 集成10175 · 字形 33_EB1B；識印固定版本字体轮廓（bronze-3.woff2，slot 4）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.EB1B",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-3.woff2",
+    "alt": "西周中期 · 史墻盤 · 集成10175「害」字形",
+    "witnessId": "bronze-33_EB1B"
+  },
+  "covered-vessel-hai-seal": {
+    "image": "assets/glyphs/batch/covered-vessel-hai-seal.svg",
+    "period": "小篆",
+    "label": "說文‧宀部",
+    "source": "中研院小學堂字形资料 · 說文‧宀部 · 字形 27_5BB3；識印固定版本字体轮廓（seal-1.woff2，slot 0）",
+    "url": "https://www.zdic.net/hans/%E5%AE%B3/xiaozhuan",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/seal-1.woff2",
+    "alt": "說文‧宀部「害」字形",
+    "witnessId": "seal-27_5BB3"
+  },
+  "covered-vessel-hai-clerical": {
+    "image": "assets/glyphs/batch/covered-vessel-hai-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 孔彪碑",
+    "source": "中研院小學堂字形资料 · 東漢 · 孔彪碑 · 字形 92_F311；識印固定版本字体轮廓（clerical-4.woff2，slot 2）",
+    "url": "https://www.zdic.net/hans/%E5%AE%B3/lishu",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-4.woff2",
+    "alt": "東漢 · 孔彪碑「害」字形",
+    "witnessId": "clerical-92_F311"
+  }
+});
+// END GENERATED CURATED HAI02 GLYPHS
+
+// BEGIN GENERATED CURATED WEI03 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "fear-dream-oracle": {
+    "image": "assets/glyphs/batch/fear-dream-oracle.svg",
+    "period": "甲骨文",
+    "label": "餘1.2 賓組 · 合17442",
+    "source": "中研院小學堂字形资料 · 餘1.2 賓組 · 合17442 · 字形 43_E1B5；識印固定版本字体轮廓（oracle-9.woff2，slot 3）",
+    "url": "https://www.zdic.net/hans/%E7%95%8F/jiaguwen",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/oracle-9.woff2",
+    "alt": "餘1.2 賓組 · 合17442「畏」字形",
+    "witnessId": "oracle-43_E1B5"
+  },
+  "fear-dream-bronze": {
+    "image": "assets/glyphs/batch/fear-dream-bronze.svg",
+    "period": "金文",
+    "label": "西周早期 · 大盂鼎 · 集成2837",
+    "source": "中研院小學堂字形资料 · 西周早期 · 大盂鼎 · 集成2837 · 字形 33_E71C；識印固定版本字体轮廓（bronze-10.woff2，slot 0）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=33.E71C",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-10.woff2",
+    "alt": "西周早期 · 大盂鼎 · 集成2837「畏」字形",
+    "witnessId": "bronze-33_E71C"
+  },
+  "fear-dream-clerical": {
+    "image": "assets/glyphs/batch/fear-dream-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 孔彪碑",
+    "source": "中研院小學堂字形资料 · 東漢 · 孔彪碑 · 字形 93_E51F；識印固定版本字体轮廓（clerical-13.woff2，slot 2）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=93.E51F",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-13.woff2",
+    "alt": "東漢 · 孔彪碑「畏」字形",
+    "witnessId": "clerical-93_E51F"
+  },
+  "fear-dream-seal": {
+    "image": "assets/glyphs/batch/fear-dream-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》卷九上·甶部 · 宋元重修本第4册 PDF 第26页",
+    "source": "中国国家图书馆藏本 09588 · 《说文解字》卷九上·甶部 · 宋元重修本第4册 PDF 第26页；据原墨像素分离，原裁片存档",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf",
+    "license": "Public domain",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NLC892-008432440-83622_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC4%E5%86%8A.pdf#page=26",
+    "alt": "《说文解字》卷九上·甶部 · 宋元重修本第4册 PDF 第26页「畏」正篆字形",
+    "externalSourceId": "NLC09588-4-26-畏"
+  }
+});
+// END GENERATED CURATED WEI03 GLYPHS
+
+// BEGIN GENERATED CURATED BI04 GLYPHS
+Object.assign(window.ANCIENT_GLYPHS, {
+  "jade-bi-offering-oracle": {
+    "image": "assets/glyphs/batch/jade-bi-offering-oracle.svg",
+    "period": "甲骨文",
+    "label": "商代 · 花園莊東地甲骨180",
+    "source": "OBIMD（KLOBIP）专家摹本 HD180；陈剑《說殷墟甲骨文中的“玉戚”》例18释文；保留原图裁片及灰度墨像。",
+    "url": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+    "license": "CC BY 4.0",
+    "assetSource": "https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+    "alt": "花東180专家摹本「璧」字形"
+  },
+  "jade-bi-offering-bronze": {
+    "image": "assets/glyphs/batch/jade-bi-offering-bronze.svg",
+    "period": "金文",
+    "label": "春秋晚期 · 洹子孟姜壺 · 集成9729",
+    "source": "中研院小學堂字形资料 · 春秋晚期 · 洹子孟姜壺 · 集成9729 · 字形 35_E2B5；識印固定版本字体轮廓（bronze-16.woff2，slot 1）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=35.E2B5",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/bronze-16.woff2",
+    "alt": "春秋晚期 · 洹子孟姜壺 · 集成9729「璧」字形",
+    "witnessId": "bronze-35_E2B5"
+  },
+  "jade-bi-offering-clerical": {
+    "image": "assets/glyphs/batch/jade-bi-offering-clerical.svg",
+    "period": "隶书",
+    "label": "東漢 · 史晨碑",
+    "source": "中研院小學堂字形资料 · 東漢 · 史晨碑 · 字形 91_E1AD；識印固定版本字体轮廓（clerical-22.woff2，slot 1）",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/char/?fontcode=91.E1AD",
+    "license": "CC0 1.0",
+    "assetSource": "https://github.com/InkStain258/glyph-atlas/blob/ff9b295ffb81e709e40aa0e851aaa51fa47f7ce9/fonts/clerical-22.woff2",
+    "alt": "東漢 · 史晨碑「璧」字形",
+    "witnessId": "clerical-91_E1AD"
+  },
+  "jade-bi-offering-seal": {
+    "image": "assets/glyphs/batch/jade-bi-offering-seal.png",
+    "period": "小篆",
+    "label": "《说文解字》卷一上·玉部 · 宋元重修本第1册 PDF 第12页",
+    "source": "中国国家图书馆藏本 09588 · 《说文解字》卷一上·玉部 · 宋元重修本第1册 PDF 第12页；据原墨像素分离，原裁片存档",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf",
+    "license": "Public domain",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d4/NLC892-008432440-83591_%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97_%E7%AC%AC1%E5%86%8A.pdf#page=12",
+    "alt": "《说文解字》卷一上·玉部 · 宋元重修本第1册 PDF 第12页「璧」正篆字形",
+    "externalSourceId": "NLC09588-1-12-璧"
+  }
+});
+// END GENERATED CURATED BI04 GLYPHS

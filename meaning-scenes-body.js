@@ -600,6 +600,154 @@
     greeter(389,-1,r*(1-.7*rising),'#9aa999','#667d71',true);
   }
 
+  function beardStroke(ctx,t,scenery=true) {
+    const lift=settle(t,1.05),draw=settle(Math.max(0,t-1.04),1.6);
+    const hx=365-29*lift+8*draw,hy=215-75*lift+65*draw;
+    if(scenery){
+      backdrop(ctx,false);
+      ellipse(ctx,277,154,107,116,'#31483f');
+      shape(ctx,'M78 251 Q188 247 279 252 T520 250',null,'#b99c763f',2);
+      shape(ctx,'M126 56 Q188 37 249 53 M126 63 Q186 46 234 62',null,'#b8a07b55',1.5);
+    }
+    // A close side profile: the three tapered locks hang from the chin.
+    shape(ctx,'M181 257 Q180 204 223 180 L253 173 L301 173 Q339 190 358 257 Z','#97836b',ink,2.7);
+    shape(ctx,'M180 253 Q229 221 247 177 L270 182 L284 226 L310 258 Z','#c5af86',ink,2);
+    shape(ctx,'M227 180 L250 172 L250 146 L291 149 L290 177 L279 196 Z',skin,ink,2);
+    shape(ctx,'M230 58 Q252 30 291 45 Q314 57 318 84 L317 98 L338 110 Q343 117 332 120 L322 121 L321 136 Q320 153 304 160 Q268 175 247 163 L221 139 Q205 111 211 85 Z',skin,ink,2.5);
+    shape(ctx,'M213 128 Q199 105 210 75 Q223 39 251 37 Q288 27 313 58 L317 78 Q295 65 278 66 Q263 84 234 94 L232 129 Z','#41463e',ink,2.3);
+    shape(ctx,'M215 79 Q205 50 228 39 Q241 20 261 28 Q277 35 269 43 Z','#3a3d35',ink,2);
+    shape(ctx,'M224 85 Q250 51 287 52 M224 91 Q266 68 284 65',null,'#7c7761',2);
+    shape(ctx,'M302 91 Q310 86 317 90 M305 97 L312 99 M251 104 Q240 97 238 112 Q239 127 250 123',null,'#654f3c',2.2);
+    shape(ctx,'M310 122 Q320 116 330 123 Q317 129 308 128 Z','#514d40',ink,1);
+    // Overlapping pointed strands are attached at jaw and cheek, not floating.
+    shape(ctx,'M279 140 Q296 145 318 132 Q324 159 313 177 Q309 198 324 228 Q298 218 287 203 Q287 229 275 252 Q265 214 261 190 Q253 163 263 151 Z','#504d40',ink,2.2);
+    shape(ctx,'M268 148 Q275 168 274 196 Q276 222 275 245 M282 150 Q292 177 288 204 M300 147 Q308 169 303 192 Q308 213 319 221',null,'#ad9a77',2);
+    shape(ctx,'M273 156 Q278 180 279 200 M293 156 Q299 170 295 189 M286 207 Q287 225 279 246',null,'#d0b58d',1.1);
+    // Right hand comes up and gently draws downward along the beard.
+    shape(ctx,'M314 188 Q344 192 365 218 L390 240 Q381 252 361 253 L323 224 Z','#a18a6b',ink,2.4);
+    const path=`M370 239 Q391 223 ${hx+16} ${hy+11}`;
+    shape(ctx,path,null,ink,41);shape(ctx,path,null,'#ac9877',35);
+    shape(ctx,`M${hx+14} ${hy-9} Q${hx+4} ${hy-22} ${hx-7} ${hy-17} L${hx-23} ${hy-7} Q${hx-31} ${hy+1} ${hx-20} ${hy+5} L${hx-9} ${hy-2} L${hx-5} ${hy+13} Q${hx+7} ${hy+17} ${hx+19} ${hy+7} Z`,skin,ink,1.8);
+    shape(ctx,`M${hx-18} ${hy+1} L${hx-7} ${hy-7} M${hx-9} ${hy-2} L${hx-2} ${hy+2} M${hx-6} ${hy+5} L${hx+1} ${hy+8}`,null,'#907051',1.2);
+  }
+
+  function coveredVesselHai(ctx,t,scenery=true) {
+    const q=settle(t,2.6),ly=65+78*q;
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M79 239 L523 239 L551 268 L51 268 Z','#79694b','#c6ad80',2);
+      shape(ctx,'M59 268 L543 268 V284 H59 Z','#6f5c46',ink,2);
+      ellipse(ctx,300,247,153,13,'#242d23');
+    }
+    // Ceramic/bronze vessel with a clearly visible lip and fitted lid.
+    shape(ctx,'M193 157 Q190 195 220 222 Q253 243 300 243 Q347 243 380 222 Q410 196 407 157 Z','#819b86',ink,3);
+    shape(ctx,'M209 171 Q212 204 240 222 Q270 237 299 237 Q328 237 349 228 Q382 209 389 171 Z','#6b8878','#c6ba91',1.4);
+    shape(ctx,'M189 165 Q158 155 151 181 Q151 202 188 208 L201 194 L189 191 Q168 195 167 181 Q170 171 190 178 Z','#879a84',ink,2);
+    shape(ctx,'M409 165 Q442 155 449 181 Q449 202 412 208 L399 194 L411 191 Q432 195 433 181 Q430 171 410 178 Z','#879a84',ink,2);
+    shape(ctx,'M256 235 L252 250 H348 L344 235 Z','#6f8879',ink,2);
+    ellipse(ctx,300,157,107,19,'#b0b49a');ellipse(ctx,300,157,93,12,'#263a30');shape(ctx,'M200 162 Q300 191 400 162',null,'#d0c29d',1.8);
+    for(let i=0;i<7;i++){const x=226+i*22;shape(ctx,`M${x} 193 l10 -7 10 7 -10 7 Z`,null,'#b2ad8e',1.4);}
+    // Cover lowered along the central axis. Its brim precisely meets the body.
+    ctx.save();ctx.translate(0,ly);
+    shape(ctx,'M193 12 Q209 -2 244 -8 Q300 -26 356 -8 Q391 -2 407 12 L407 17 Q300 34 193 17 Z','#a0b19a',ink,2.4);
+    shape(ctx,'M193 12 Q300 23 407 12',null,'#d1c39b',2.4);
+    shape(ctx,'M262 -13 Q281 -16 282 -27 Q285 -38 300 -38 Q315 -38 318 -27 Q319 -16 338 -13 Z','#a1b096',ink,2);
+    ellipse(ctx,300,-35,14,5,'#c4c9a8');
+    for(let i=0;i<6;i++){let x=228+i*28;shape(ctx,`M${x} 2 q14 -9 28 0`,null,'#687e70',1.5);}
+    ctx.restore();
+    const hy=ly-35;
+    const handArm=`M604 -15 Q467 24 376 ${hy-5} L326 ${hy-3}`;
+    shape(ctx,handArm,null,ink,36);shape(ctx,handArm,null,'#ae9976',31);
+    shape(ctx,`M326 ${hy-14} Q311 ${hy-16} 295 ${hy-8} Q285 ${hy-3} 293 ${hy+4} L306 ${hy+3} Q303 ${hy+16} 311 ${hy+18} Q325 ${hy+18} 338 ${hy-3} Z`,skin,ink,1.8);
+    shape(ctx,`M297 ${hy+3} L307 ${hy-7} M305 ${hy+6} L315 ${hy-3}`,null,'#967555',1.3);
+  }
+
+  function fearDream(ctx,t,scenery=true) {
+    const appear=settle(Math.max(0,t-.12),.9),startle=settle(Math.max(0,t-1.05),.85);
+    const settleBack=settle(Math.max(0,t-2.15),1.1),r=startle-.12*settleBack;
+    if(scenery){
+      backdrop(ctx,false);
+      ellipse(ctx,98,65,23,23,'#b9b89d');
+      ellipse(ctx,108,57,22,22,'#26382f');
+      for(const [x,y] of [[401,32],[492,31],[523,69],[378,53]]){shape(ctx,`M${x-4} ${y}h8M${x} ${y-4}v8`,null,'#e1ca8c',1.5);}
+      shape(ctx,'M65 245 Q266 254 540 249',null,'#d5b48b45',2);
+      shape(ctx,'M91 230 L364 230 L406 247 L112 247 Z','#a58a64',ink,2.5);
+      shape(ctx,'M112 247 H406 V259 H112 Z','#806d53',ink,2);
+      for(let x=124;x<391;x+=13)shape(ctx,`M${x} 247 l-34 -17 m34 18 v9`,null,'#d9c098',1.1);
+      shape(ctx,'M110 222 Q102 203 133 197 L178 199 Q195 201 198 222 Z','#c2ae88',ink,2);
+    }
+    // A symbolic nightmare, rendered as a distinct ghostlike apparition.
+    if(appear>0){
+      ctx.save();ctx.globalAlpha=appear*.88;
+      ctx.translate(425,102-8*appear);
+      ellipse(ctx,1,0,87,73,'#406454');
+      shape(ctx,'M-79 10 Q-96 -42 -55 -64 Q0 -90 56 -61 Q94 -42 79 8 Q85 53 51 70 Q19 88 -21 69 Q-62 84 -80 45 Q-87 25 -79 10 Z',null,'#b1bfa0',2.6);
+      shape(ctx,'M-42 21 Q-68 34 -59 63 L-34 54 L-20 77 L-4 60 L12 79 L28 56 L55 65 Q67 38 41 22 Z','#718b77',ink,2.5);
+      shape(ctx,'M-46 -22 Q-61 -51 -43 -54 L-22 -35 Q0 -45 22 -35 L43 -54 Q61 -52 46 -22 L50 -1 Q46 28 24 43 L-24 43 Q-49 26 -50 -1 Z','#c3c9ae',ink,3);
+      shape(ctx,'M-39 -14 Q-20 -14 -8 0 Q-23 7 -38 0 Z M39 -14 Q20 -14 8 0 Q23 7 38 0 Z','#35483d',ink,1.5);
+      ellipse(ctx,-22,-1,4,6,'#e5d4a5');ellipse(ctx,22,-1,4,6,'#e5d4a5');
+      shape(ctx,'M0 0 L-6 15 L6 15 Z','#5b7463',ink,1.5);
+      shape(ctx,'M-22 25 Q0 18 22 25 L16 36 H-16 Z','#3d5245',ink,1.5);
+      shape(ctx,'M-10 25 v7 M0 24 v10 M10 25 v7',null,'#dad6b9',2.8);
+      ctx.restore();
+      if(scenery){for(let k=0;k<3;k++)ellipse(ctx,329-k*17,149+k*14,5-k,4-k*.5,'#a6b99a');}
+    }
+    // The legs stay planted on the mat while the upper body sits upright.
+    shape(ctx,'M269 211 Q292 194 324 209 L352 225 L391 224 Q405 224 406 237 L344 240 L279 235 Z','#8a9f88',ink,2.7);
+    shape(ctx,'M264 222 Q292 214 322 224 L349 234 L385 233 Q395 235 395 242 L336 245 L266 239 Z','#aeb9a0',ink,2.3);
+    shape(ctx,'M387 224 Q399 221 405 225 L421 232 Q425 240 411 241 L395 237 Z',skin,ink,1.8);
+    ctx.save();ctx.translate(267,227);ctx.rotate(-1.22+1.04*r);
+    shape(ctx,'M-26 -75 Q-45 -60 -39 -21 L-27 8 Q4 18 29 1 L24 -54 Q23 -76 9 -80 Z','#aa9678',ink,2.6);
+    shape(ctx,'M-27 -75 L-12 -56 L16 -70 L19 -42 L-3 -18 L-16 4 L-28 2 Z','#c6b18f',ink,1.8);
+    shape(ctx,'M-15 -82 L-15 -67 L11 -65 L15 -88 Z',skin,ink,1.8);
+    shape(ctx,'M-28 -125 Q-12 -143 13 -133 Q30 -128 30 -108 L38 -100 Q42 -95 31 -92 L30 -82 Q27 -70 10 -72 L-11 -78 Q-26 -79 -31 -98 Z',skin,ink,2.5);
+    shape(ctx,'M-31 -96 Q-45 -110 -35 -131 Q-23 -149 1 -145 Q22 -145 32 -125 Q13 -132 6 -122 L-16 -108 L-20 -94 Z','#484b40',ink,2.2);
+    ellipse(ctx,-21,-145,11,9,'#484b40');
+    shape(ctx,'M-20 -106 Q-28 -107 -27 -98 Q-25 -91 -20 -94',null,'#80583d',1.8);
+    if(r<.35){shape(ctx,'M19 -105 Q23 -102 28 -105 M24 -85 L29 -85',null,'#6f503b',1.8);}
+    else {shape(ctx,'M17 -110 Q23 -116 28 -111',null,'#5d4737',2.3);ellipse(ctx,24,-104,6,4.8,'#f5e7c8');ellipse(ctx,27,-103,2.7,3.5,ink);ellipse(ctx,25,-85,5,6,'#704b38');}
+    const hx=27+38*r,hy=-30-57*r,ex=29+15*r,ey=-23-12*r;
+    shape(ctx,`M12 -57 Q${ex} ${ey} ${hx-6} ${hy+13}`,null,ink,27);
+    shape(ctx,`M12 -57 Q${ex} ${ey} ${hx-6} ${hy+13}`,null,'#b5a082',22);
+    shape(ctx,`M${hx-12} ${hy+12} Q${hx-20} ${hy-2} ${hx-11} ${hy-6} L${hx-7} ${hy+1} L${hx-3} ${hy-15} Q${hx+2} ${hy-19} ${hx+3} ${hy-12} L${hx+3} ${hy-4} L${hx+10} ${hy-13} Q${hx+15} ${hy-15} ${hx+13} ${hy-8} L${hx+10} ${hy+4} Q${hx+15} ${hy+15} ${hx+2} ${hy+18} Z`,skin,ink,1.7);
+    // Other hand braces the mat as he recoils.
+    const bx=4-51*r,by=-28+31*r,beX=-9-47*r,beY=-40+11*r;
+    shape(ctx,`M-24 -56 Q${beX} ${beY} ${bx} ${by}`,null,ink,22);
+    shape(ctx,`M-24 -56 Q${beX} ${beY} ${bx} ${by}`,null,'#b3a083',17);
+    shape(ctx,`M${bx-6} ${by-5} Q${bx-19} ${by+3} ${bx-16} ${by+8} L${bx+6} ${by+10} Q${bx+13} ${by+3} ${bx+5} ${by-5} Z`,skin,ink,1.6);
+    ctx.restore();
+  }
+
+  function jadeBiOffering(ctx,t,scenery=true) {
+    const q=settle(Math.max(0,t-.25),2.2),y=189-53*q,ry=44+35*q;
+    if(scenery){
+      backdrop(ctx,true);
+      shape(ctx,'M106 224 Q300 208 494 224 L516 250 L84 250 Z','#887757','#c4ab7c',2);
+      shape(ctx,'M93 250 H507 V271 H93 Z','#716148',ink,2.4);
+      shape(ctx,'M182 233 L418 233 L435 247 H165 Z','#ad9774',ink,1.8);
+      ellipse(ctx,300,237,92,12,'#343d2d70');
+    }
+    // The disc tilts upright as the hands lift it, keeping a real open central hole.
+    ctx.save();ctx.translate(300,y);ctx.scale(1,ry/79);
+    const ring=new Path2D('M0 -80 A80 80 0 1 1 0 80 A80 80 0 1 1 0 -80 Z M0 -24 A24 24 0 1 0 0 24 A24 24 0 1 0 0 -24 Z');
+    ctx.save();ctx.translate(0,7);ctx.fillStyle='#527565';ctx.fill(ring,'evenodd');ctx.strokeStyle=ink;ctx.lineWidth=2.4;ctx.stroke(ring);ctx.restore();
+    const jade=ctx.createLinearGradient(-70,-65,65,69);jade.addColorStop(0,'#d3dec1');jade.addColorStop(.42,'#9cb8a1');jade.addColorStop(1,'#648e79');
+    ctx.fillStyle=jade;ctx.fill(ring,'evenodd');ctx.strokeStyle='#d8e0be';ctx.lineWidth=2.2;ctx.stroke(ring);
+    // Incised concentric rings and delicate stone striations leave the hole open.
+    for(let r of [32,67,73]){ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.strokeStyle=r===32?'#e3e5bd88':'#537d6d88';ctx.lineWidth=1.3;ctx.stroke();}
+    ctx.save();ctx.clip(ring,'evenodd');shape(ctx,'M-76 -19 Q-43 -36 -17 -24 T55 -38 M-68 28 Q-39 17 -21 30 T74 26 M-54 53 Q-12 39 14 54 T65 38',null,'#e3edcc55',2.1);ctx.restore();
+    ctx.restore();
+    // Both hands support the rim from below, thumbs lying on the outer face.
+    for(const side of [-1,1]){
+      ctx.save();ctx.translate(300,y+ry*.52);ctx.scale(side,1);
+      shape(ctx,'M-296 42 Q-189 11 -100 -9 L-85 32 Q-159 65 -282 94 Z',side===1?'#9cac92':'#b4a184',ink,2.5);
+      shape(ctx,'M-108 -10 Q-89 -20 -77 -6 L-65 -22 Q-57 -30 -51 -23 Q-46 -17 -53 -10 L-64 3 L-59 11 Q-47 17 -49 24 Q-51 30 -67 23 Q-52 34 -60 40 Q-67 44 -83 34 L-102 22 Z',skin,ink,1.8);
+      shape(ctx,'M-74 3 L-65 7 M-76 14 L-65 18 M-80 25 L-70 29',null,'#9c7658',1.3);
+      shape(ctx,'M-112 -8 L-99 31',null,'#dbca9e',2);
+      ctx.restore();
+    }
+  }
+
   function scene(render) {
     function paint(ctx, t, showContext) {
       ctx.save();
@@ -6300,6 +6448,10 @@
     "grain-case": scene(grainCase),
     "river-edge-walk": scene(riverEdgeWalk),
     "formal-respect": scene(formalRespect),
+    "beard-stroke": scene(beardStroke),
+    "covered-vessel-hai": scene(coveredVesselHai),
+    "fear-dream": scene(fearDream),
+    "jade-bi-offering": scene(jadeBiOffering),
     "distinct-appearance": scene(distinctAppearance),
     "auspicious-ram": scene(auspiciousRam),
     "cooperative-lift": scene(cooperativeLift),
